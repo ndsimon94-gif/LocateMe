@@ -1,24 +1,28 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Instrument_Sans, Newsreader } from "next/font/google";
+import localFont from "next/font/local";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import "./globals.css";
 
-const cormorant = Cormorant_Garamond({
-  subsets: ["latin", "latin-ext"],
-  weight: ["300", "400", "500", "600"],
-  style: ["normal", "italic"],
+/* Fonts are self-hosted (variable, subset to Latin + Latin Extended) so no request goes to Google. */
+const cormorant = localFont({
+  src: [
+    { path: "../fonts/CormorantGaramond.woff2", weight: "300 700", style: "normal" },
+    { path: "../fonts/CormorantGaramond-Italic.woff2", weight: "300 700", style: "italic" },
+  ],
   variable: "--font-cormorant",
   display: "swap",
 });
-const newsreader = Newsreader({
-  subsets: ["latin", "latin-ext"],
-  style: ["normal", "italic"],
+const newsreader = localFont({
+  src: [
+    { path: "../fonts/Newsreader.woff2", weight: "200 800", style: "normal" },
+    { path: "../fonts/Newsreader-Italic.woff2", weight: "200 800", style: "italic" },
+  ],
   variable: "--font-newsreader",
   display: "swap",
 });
-const instrument = Instrument_Sans({
-  subsets: ["latin", "latin-ext"],
+const instrument = localFont({
+  src: [{ path: "../fonts/InstrumentSans.woff2", weight: "400 700", style: "normal" }],
   variable: "--font-instrument",
   display: "swap",
 });
