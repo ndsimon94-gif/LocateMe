@@ -85,7 +85,7 @@ export function ExploreClient({ stories }: { stories: StorySummary[] }) {
     write({});
   };
 
-  const langs = new Set(stories.map((s) => s.language)).size;
+  const langs = new Set(stories.map((s) => s.language).filter(Boolean)).size;
   const countries = new Set(stories.map((s) => s.country)).size;
 
   return (

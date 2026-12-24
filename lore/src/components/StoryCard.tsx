@@ -18,7 +18,7 @@ export function StoryCard({ story, size = "md", priority }: { story: StorySummar
         <h3 className={styles.title}>{story.title}</h3>
         <p className={styles.teller}>
           Told by {story.storyteller}
-          <span className={styles.lang}> in {story.language}</span>
+          {story.language && <span className={styles.lang}> in {story.language}</span>}
         </p>
         {story.demo && <span className={`demo-tag ${styles.demo}`}>Demo record</span>}
       </div>

@@ -39,9 +39,9 @@ export function Transcript({ language, translations }: { language: Language; tra
             </select>
           </label>
         )}
-        {!hasOriginal && !englishOriginal && (
+        {!hasOriginal && !englishOriginal && language.code !== "und" && (
           <p className={styles.pending}>
-            A transcript in {language.name} is being prepared with the storyteller. The translation is shown for now.
+            A transcript in {language.name} isn’t here yet. The English translation is shown for now.
           </p>
         )}
       </div>

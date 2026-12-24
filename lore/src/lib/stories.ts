@@ -41,8 +41,9 @@ export function toSummary(s: Story): StorySummary {
     country: s.country,
     region: s.region,
     coordinates: s.coordinates,
-    language: s.language.name,
-    languageEndonym: s.language.endonym,
+    // "und" marks a language not yet confirmed: left out of cards, filters and search.
+    language: s.language.code === "und" ? "" : s.language.name,
+    languageEndonym: s.language.code === "und" ? undefined : s.language.endonym,
     duration: s.duration,
     description: s.description,
     themes: s.themes,
@@ -90,7 +91,7 @@ export function facetValues(s: StorySummary, key: FacetKey): string[] {
     case "community":
       return [s.community];
     case "language":
-      return [s.language];
+      return s.language ? [s.language] : [];
     case "theme":
       return s.themes;
     case "type":

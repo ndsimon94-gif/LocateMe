@@ -114,7 +114,10 @@ export interface Story {
   culturalProtocol: CulturalProtocol;
 
   video: StoryMedia;
+  /** LORE's branded 16:9 thumbnail (title and storyteller set on the image): cards, map and the player before it starts. */
   thumbnail: StoryImage;
+  /** A 4:5 crop of the storyteller, without any text, for the storyteller section. */
+  portrait?: StoryImage;
   /** A wider still used on story pages and the featured slot. */
   still?: StoryImage;
 

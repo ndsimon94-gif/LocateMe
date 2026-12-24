@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { Language, StoryImage, StoryMedia } from "@/data/types";
 import { formatDuration } from "@/lib/stories";
+import { sitePath } from "@/lib/preview";
 import { Still } from "../Still";
 import { lineFor, usePlayback } from "./Playback";
 import styles from "./StoryPlayer.module.css";
@@ -94,8 +95,9 @@ export function StoryPlayer({
           <video
             ref={pb.registerVideo}
             className={styles.video}
-            src={media.src}
-            poster={media.poster}
+            src={sitePath(media.src)}
+            poster={media.poster && sitePath(media.poster)}
+            suppressHydrationWarning
             playsInline
             preload="metadata"
             onClick={toggle}

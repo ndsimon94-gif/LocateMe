@@ -1,5 +1,6 @@
 import { useId } from "react";
 import type { StoryImage } from "@/data/types";
+import { sitePath } from "@/lib/preview";
 import styles from "./Still.module.css";
 
 /**
@@ -27,7 +28,8 @@ export function Still({
       <div className={`${styles.still} ${className ?? ""}`}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={image.src}
+          src={sitePath(image.src)}
+          suppressHydrationWarning
           alt={image.alt}
           sizes={sizes}
           loading={priority ? "eager" : "lazy"}

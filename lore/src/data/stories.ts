@@ -7,8 +7,14 @@
  *
  * Only write what the storyteller says in the film or has approved.
  */
+import { DAY_THE_EARTH_REMEMBERED } from "./transcripts/day-earth";
+import { MOUNTAINS_UNSEEN_DOOR } from "./transcripts/door";
+import { HEART_OF_THE_WORLD } from "./transcripts/heart";
+import { INKWANO } from "./transcripts/inkwano";
 import { MAKARA_SANKRANTI } from "./transcripts/makara";
 import { RAMA_AND_THE_SQUIRREL } from "./transcripts/rama";
+import { SEED_MOUNTAINS_MEMORY } from "./transcripts/seed";
+import { URUJANGU } from "./transcripts/urujangu";
 import type { Language, Story } from "./types";
 
 /**
@@ -21,10 +27,58 @@ const film = (slug: string) => `${MEDIA_BASE}/${slug}.mp4`;
 
 const L = {
   en: { code: "en", name: "English" },
+  rw: { code: "rw", name: "Kinyarwanda", endonym: "Ikinyarwanda" },
+  /** Not yet confirmed: hidden from cards, filters and the story page. */
+  und: { code: "und", name: "To be confirmed" },
 } satisfies Record<string, Language>;
 
 const KJ_SRI_BIO =
   "K. J. Sri lives in Guntur, in Andhra Pradesh, in southern India. These stories and customs came from K. J. Sri’s elders and ancestors, and are still kept at home and in the village today.";
+
+const ARHUACO = {
+  storyteller: "The Arhuaco People of the Sierra Nevada",
+  storytellerBio:
+    "The Arhuaco are one of the Indigenous peoples of the Sierra Nevada de Santa Marta, in northern Colombia, a mountain range they know as the Heart of the World. Their spiritual guides, the Mamos, keep the ancestral knowledge that teaches how to care for the land.",
+  community: "Arhuaco people",
+  place: "Sierra Nevada de Santa Marta",
+  country: "Colombia",
+  region: "South America" as const,
+  coordinates: [-73.69, 10.83] as [number, number],
+  language: L.und,
+  subtitleLanguages: [L.en],
+  culturalProtocol: {
+    level: "attribution" as const,
+    notes: ["Please credit the Arhuaco people of the Sierra Nevada and LORE when you share or quote this story."],
+    steward: "LORE",
+  },
+  publicationDate: "2026-12-24",
+};
+
+const CATHERINE = {
+  storyteller: "Catherine Mukandamage",
+  storytellerBio: "Catherine Mukandamage is a storyteller from Kigali, in Rwanda, who passes on the stories told by the ancestors.",
+  community: "Rwandan families",
+  place: "Kigali",
+  country: "Rwanda",
+  region: "Africa" as const,
+  coordinates: [30.06, -1.95] as [number, number],
+  language: L.rw,
+  subtitleLanguages: [L.en],
+  culturalProtocol: {
+    level: "attribution" as const,
+    notes: ["Please credit Catherine Mukandamage and LORE when you share or quote this story."],
+    steward: "LORE",
+  },
+  publicationDate: "2026-12-24",
+};
+
+const images = (slug: string, portraitAlt: string, stillAlt: string) => ({
+  video: { src: film(slug), poster: `/stories/${slug}/thumbnail.jpg`, burnedInSubtitles: true },
+  // The title is set on the thumbnail and repeated beside it, so it needs no alt text.
+  thumbnail: { src: `/stories/${slug}/thumbnail.jpg`, alt: "" },
+  portrait: { src: `/stories/${slug}/portrait.jpg`, alt: portraitAlt },
+  still: { src: `/stories/${slug}/still.jpg`, position: "50% 25%", alt: stillAlt },
+});
 
 export const STORIES: Story[] = [
   {
@@ -59,8 +113,9 @@ export const STORIES: Story[] = [
       notes: ["Please credit K. J. Sri and LORE when you share or quote this story."],
       steward: "LORE",
     },
-    video: { src: film("rama-and-the-squirrel"), poster: "/stories/rama-and-the-squirrel/still.jpg", burnedInSubtitles: true },
-    thumbnail: { src: "/stories/rama-and-the-squirrel/thumb.jpg", alt: "K. J. Sri, in a red sari, seated in a carved wooden chair" },
+    video: { src: film("rama-and-the-squirrel"), poster: "/stories/rama-and-the-squirrel/thumbnail.jpg", burnedInSubtitles: true },
+    thumbnail: { src: "/stories/rama-and-the-squirrel/thumbnail.jpg", alt: "" },
+    portrait: { src: "/stories/rama-and-the-squirrel/portrait.jpg", alt: "K. J. Sri, in a red sari, seated in a carved wooden chair" },
     still: { src: "/stories/rama-and-the-squirrel/still.jpg", position: "50% 18%", alt: "K. J. Sri listening, seated against a pale wall" },
     pullQuote: "When there is devotion, no work is too small.",
     featured: true,
@@ -98,8 +153,9 @@ export const STORIES: Story[] = [
       notes: ["Please credit K. J. Sri and LORE when you share or quote this story."],
       steward: "LORE",
     },
-    video: { src: film("the-meaning-of-makara-sankranti"), poster: "/stories/the-meaning-of-makara-sankranti/still.jpg", burnedInSubtitles: true },
-    thumbnail: { src: "/stories/the-meaning-of-makara-sankranti/thumb.jpg", alt: "K. J. Sri, in a lilac sari, seated in a wooden chair" },
+    video: { src: film("the-meaning-of-makara-sankranti"), poster: "/stories/the-meaning-of-makara-sankranti/thumbnail.jpg", burnedInSubtitles: true },
+    thumbnail: { src: "/stories/the-meaning-of-makara-sankranti/thumbnail.jpg", alt: "" },
+    portrait: { src: "/stories/the-meaning-of-makara-sankranti/portrait.jpg", alt: "K. J. Sri, in a lilac sari, seated in a wooden chair" },
     still: { src: "/stories/the-meaning-of-makara-sankranti/still.jpg", position: "50% 18%", alt: "K. J. Sri with palms pressed together in greeting" },
     pullQuote: "We say goodbye to the old and welcome the new.",
     publicationDate: "2026-12-24",
@@ -131,9 +187,115 @@ export const STORIES: Story[] = [
       notes: ["Please credit Honza Petřišče and LORE when you share or quote this story."],
       steward: "LORE",
     },
-    video: { src: film("the-legend-of-fausts-house"), poster: "/stories/the-legend-of-fausts-house/still.jpg" },
-    thumbnail: { src: "/stories/the-legend-of-fausts-house/thumb.jpg", alt: "Honza Petřišče, in a flat cap and leather jacket, under the trees" },
+    video: { src: film("the-legend-of-fausts-house"), poster: "/stories/the-legend-of-fausts-house/thumbnail.jpg" },
+    thumbnail: { src: "/stories/the-legend-of-fausts-house/thumbnail.jpg", alt: "" },
+    portrait: { src: "/stories/the-legend-of-fausts-house/portrait.jpg", alt: "Honza Petřišče, in a flat cap and leather jacket, under the trees" },
     still: { src: "/stories/the-legend-of-fausts-house/still.jpg", position: "50% 18%", alt: "Honza Petřišče telling the story outdoors in Prague" },
     publicationDate: "2026-12-24",
+  },
+  {
+    ...ARHUACO,
+    id: "lore-0004",
+    slug: "the-heart-of-the-world",
+    title: "The Heart of the World",
+    duration: 349,
+    description:
+      "Ancestral teachings from Colombia’s Sierra Nevada de Santa Marta on Mother Earth, and our shared duty to restore the balance that sustains life.",
+    storyContext: [
+      "An Arhuaco storyteller shares ancestral teachings from Colombia’s Sierra Nevada de Santa Marta, known as the Heart of the World. The testimony explores humanity’s connection to Mother Earth and our responsibility to restore the balance that sustains life.",
+    ],
+    lineage: ["It is a teaching passed down from one generation to the next, and shared here with all of humanity."],
+    themes: ["Mother Earth", "Balance", "Mountains", "Sacred sites", "Responsibility"],
+    storyType: ["Teaching Story", "Ancestral Story", "Story of Place"],
+    transcript: HEART_OF_THE_WORLD,
+    ...images("the-heart-of-the-world", "An Arhuaco storyteller in white, seated against a stone wall", "An Arhuaco storyteller seated outside a thatched house of stone and clay"),
+    pullQuote: "When we protect the Heart of the World, we protect life itself.",
+  },
+  {
+    ...ARHUACO,
+    id: "lore-0005",
+    slug: "the-day-the-earth-remembered",
+    title: "The Day the Earth Remembered",
+    duration: 212,
+    description:
+      "People forgot the Creator’s teachings and took from the Earth without giving back, until an elder reminded them that the Earth remembers.",
+    storyContext: [
+      "An Arhuaco story tells of people who forgot the Creator’s teachings and took from the Earth without giving back. As rivers and rains changed, an elder reminded them that the Earth remembers our actions, and that a different way of living remains possible.",
+    ],
+    themes: ["Mother Earth", "Balance", "Elders", "Consequences", "Rivers"],
+    storyType: ["Teaching Story", "Ancestral Story"],
+    transcript: DAY_THE_EARTH_REMEMBERED,
+    ...images("the-day-the-earth-remembered", "An Arhuaco elder in a white woven cloak, under the trees", "Arhuaco elders seated together under the trees"),
+    pullQuote: "The Earth has not lost its voice.",
+  },
+  {
+    ...ARHUACO,
+    id: "lore-0006",
+    slug: "the-seed-that-carried-the-mountains-memory",
+    title: "The Seed That Carried the Mountain’s Memory",
+    duration: 263,
+    description:
+      "An elder places a seed beside a cup of coffee, and it becomes a promise that prosperity and care for the land must travel together.",
+    storyContext: [
+      "An Arhuaco account of ancestral land recovery tells of an elder who places a seed beside a cup of coffee. The seed becomes a promise to carry the mountain’s memory with every harvest, so prosperity and care for the land travel together.",
+    ],
+    themes: ["Land", "Harvest", "Coffee", "Elders", "Trade", "Mountains"],
+    storyType: ["Ancestral Story", "Historical Memory", "Teaching Story"],
+    transcript: SEED_MOUNTAINS_MEMORY,
+    ...images("the-seed-that-carried-the-mountains-memory", "An Arhuaco storyteller in white, seated beneath a tree", "An Arhuaco storyteller seated among trees and boulders"),
+    pullQuote: "A product is more than what the eye can see.",
+  },
+  {
+    ...ARHUACO,
+    id: "lore-0007",
+    slug: "the-mountains-unseen-door",
+    title: "The Mountain’s Unseen Door",
+    duration: 167,
+    description:
+      "A traveler climbs a mountain to explore, and learns why sacred places must be approached with permission.",
+    storyContext: [
+      "An Arhuaco story tells of a traveler who climbs a mountain seeking to explore. An elder explains why sacred places must be approached with permission, and how the Mamos guide visitors. The traveler learns that the mountain’s unseen door opens with respect.",
+    ],
+    themes: ["Sacred sites", "Respect", "Mountains", "Travel", "Permission"],
+    storyType: ["Sacred Story", "Story of Place", "Teaching Story"],
+    transcript: MOUNTAINS_UNSEEN_DOOR,
+    ...images("the-mountains-unseen-door", "An Arhuaco storyteller in white, seated against a tree trunk", "An Arhuaco storyteller seated on a dry mountainside"),
+    pullQuote: "The mountain’s unseen door opens to those who arrive with respect.",
+  },
+  {
+    ...CATHERINE,
+    id: "lore-0008",
+    slug: "inkwano",
+    title: "Inkwano: The Story of Bride Price",
+    duration: 188,
+    description:
+      "In a time of famine, three men go looking for food, and what happens at one in-law’s home gives rise to inkwano, the Rwandan bride price.",
+    storyContext: [
+      "An ancestral Rwandan story exploring the origins of inkwano (bride price), revealing the traditions, values, and family bonds that shaped Rwandan marriage customs.",
+    ],
+    lineage: ["Catherine Mukandamage tells the story as it was passed down by the ancestors."],
+    themes: ["Marriage", "Family", "Famine", "Hospitality", "Origins"],
+    storyType: ["Creation", "Ancestral Story", "Festival & Custom"],
+    transcript: INKWANO,
+    ...images("inkwano", "Catherine Mukandamage, in a yellow top and beaded necklace, seated in a woven chair", "Catherine Mukandamage seated outdoors among green trees"),
+    pullQuote: "Before then, bride price did not exist.",
+  },
+  {
+    ...CATHERINE,
+    id: "lore-0009",
+    slug: "urujangu-the-wild-mouse",
+    title: "Urujangu: The Wild Mouse",
+    duration: 112,
+    description:
+      "A house mouse boasts to Urujangu, the wild mouse of the fields, about the food it eats indoors, until they reach the house.",
+    storyContext: [
+      "This is a traditional Rwandan story about Urujangu, the wild mouse of the forest and mountains, and the house mouse that feeds on people’s food.",
+      "Catherine Mukandamage tells it as parents tell it to children, to teach through an example.",
+    ],
+    themes: ["Greed", "Animals", "Children", "Family values", "Home"],
+    storyType: ["Folktale", "Teaching Story"],
+    transcript: URUJANGU,
+    ...images("urujangu-the-wild-mouse", "An illustration of two mice on a country path", "An illustration of the house mouse and Urujangu, the wild mouse"),
+    pullQuote: "They should not be greedy or act recklessly.",
   },
 ];

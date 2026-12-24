@@ -68,7 +68,7 @@ export default async function StoryPage({ params }: PageProps<"/stories/[slug]">
           <div className={styles.filmInner}>
             <StoryPlayer
               media={story.video}
-              poster={story.still ?? story.thumbnail}
+              poster={story.thumbnail}
               title={story.title}
               storyteller={story.storyteller}
               language={story.language}
@@ -108,6 +108,7 @@ export default async function StoryPage({ params }: PageProps<"/stories/[slug]">
                   {story.place}, {story.country}
                 </dd>
               </div>
+              {story.language.code !== "und" && (
               <div>
                 <dt>Told in</dt>
                 <dd>
@@ -120,6 +121,7 @@ export default async function StoryPage({ params }: PageProps<"/stories/[slug]">
                   )}
                 </dd>
               </div>
+              )}
               {story.subtitleLanguages.length > 0 && (
                 <div>
                   <dt>Subtitles</dt>
@@ -167,7 +169,7 @@ export default async function StoryPage({ params }: PageProps<"/stories/[slug]">
 
             <Reveal as="section" id="storyteller" className={`${styles.section} ${styles.teller2}`}>
               <div className={styles.portrait}>
-                <Still image={story.thumbnail} className={styles.portraitImg} />
+                <Still image={story.portrait ?? story.thumbnail} className={styles.portraitImg} />
               </div>
               <div>
                 <h2 className={styles.h}>The storyteller</h2>
@@ -218,7 +220,9 @@ export default async function StoryPage({ params }: PageProps<"/stories/[slug]">
                 <p className={styles.sub}>
                   {story.language.code === "en"
                     ? "In the storyteller’s own words. Tap a time to hear that moment."
-                    : "In the storyteller’s own words, with translation alongside. Tap a time to hear that moment."}
+                    : story.transcript.some((t) => t.original)
+                      ? "In the storyteller’s own words, with translation alongside. Tap a time to hear that moment."
+                      : "The English translation shown in the film. Tap a time to hear that moment."}
                 </p>
                 <Transcript language={story.language} translations={story.subtitleLanguages} />
               </Reveal>

@@ -14,7 +14,7 @@ function loadIndex() {
   return indexPromise;
 }
 
-const PROMPTS = ["the sea", "grandmothers", "night", "Kiswahili", "journeys", "Peru", "teaching story"];
+const PROMPTS = ["Mother Earth", "mountains", "Rwanda", "festival", "animals", "Prague", "teaching story"];
 
 export function SearchOverlay({ open, onClose }: { open: boolean; onClose: () => void }) {
   const [q, setQ] = useState("");
@@ -74,7 +74,8 @@ export function SearchOverlay({ open, onClose }: { open: boolean; onClose: () =>
                 <Link href={`/stories/${s.slug}`} onClick={onClose} className={styles.result}>
                   <span className={styles.rTitle}>{s.title}</span>
                   <span className="meta">
-                    {s.storyteller} · {s.place}, {s.country} · {s.language}
+                    {s.storyteller} · {s.place}, {s.country}
+                    {s.language && ` · ${s.language}`}
                   </span>
                 </Link>
               </li>

@@ -50,9 +50,10 @@
 
 .bigPlay {
   position: absolute;
+  /* low and centred, clear of the title set on the left of each thumbnail */
   left: 50%;
-  top: 50%;
-  transform: translate(-50%, -50%);
+  bottom: 15%;
+  transform: translateX(-50%);
   display: flex;
   align-items: center;
   gap: 1.2rem;
