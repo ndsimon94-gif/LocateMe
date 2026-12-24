@@ -28,6 +28,7 @@ const film = (slug: string) => `${MEDIA_BASE}/${slug}.mp4`;
 const L = {
   en: { code: "en", name: "English" },
   rw: { code: "rw", name: "Kinyarwanda", endonym: "Ikinyarwanda" },
+  arh: { code: "arh", name: "Ika (Arhuaco)", endonym: "Ikʉ" },
   /** Not yet confirmed: hidden from cards, filters and the story page. */
   und: { code: "und", name: "To be confirmed" },
 } satisfies Record<string, Language>;
@@ -44,7 +45,7 @@ const ARHUACO = {
   country: "Colombia",
   region: "South America" as const,
   coordinates: [-73.69, 10.83] as [number, number],
-  language: L.und,
+  language: L.arh,
   subtitleLanguages: [L.en],
   culturalProtocol: {
     level: "attribution" as const,
