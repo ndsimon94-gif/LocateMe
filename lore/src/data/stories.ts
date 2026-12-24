@@ -10,6 +10,7 @@
 import { DAY_THE_EARTH_REMEMBERED } from "./transcripts/day-earth";
 import { MOUNTAINS_UNSEEN_DOOR } from "./transcripts/door";
 import { HEART_OF_THE_WORLD } from "./transcripts/heart";
+import { LEGEND_OF_FAUSTS_HOUSE } from "./transcripts/faust";
 import { INKWANO } from "./transcripts/inkwano";
 import { MAKARA_SANKRANTI } from "./transcripts/makara";
 import { RAMA_AND_THE_SQUIRREL } from "./transcripts/rama";
@@ -173,7 +174,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [14.42, 50.08],
     language: L.en,
-    subtitleLanguages: [],
+    subtitleLanguages: [L.en],
     duration: 550,
     description:
       "A centuries-old Prague legend of alchemy, human greed and the price of a pact with the devil.",
@@ -182,7 +183,7 @@ export const STORIES: Story[] = [
     ],
     themes: ["Alchemy", "Greed", "The devil", "Cities", "Houses"],
     storyType: ["Legend", "Story of Place"],
-    transcript: [],
+    transcript: LEGEND_OF_FAUSTS_HOUSE,
     culturalProtocol: {
       level: "attribution",
       notes: ["Please credit Honza Petřišče and LORE when you share or quote this story."],
