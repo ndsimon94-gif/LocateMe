@@ -7,21 +7,14 @@ import { StoryCard } from "@/components/StoryCard";
 import { WorldMap } from "@/components/WorldMap";
 import { STORY_TYPES } from "@/data/taxonomy";
 import { findEchoes } from "@/lib/echoes";
-import { buildFacets, formatDuration, getFeaturedStory, getStorySummaries } from "@/lib/stories";
+import { buildFacets, formatDuration, getAllStories, getFeaturedStory, getStorySummaries } from "@/lib/stories";
 import styles from "./page.module.css";
-
-/** Placeholder montage — replace with stills or muted clips from real recordings. */
-const SCENES: HeroScene[] = [
-  { image: { alt: "", placeholder: { kind: "landscape", tones: ["#1a1712", "#6b4a33", "#e0a86e"], seed: 5 } }, caption: "Placeholder · A coast at dusk" },
-  { image: { alt: "", placeholder: { kind: "portrait", tones: ["#1b140f", "#7b4f33", "#e8b980"], seed: 3 } }, caption: "Placeholder · A storyteller, evening" },
-  { image: { alt: "", placeholder: { kind: "landscape", tones: ["#14181a", "#4e5c5a", "#c9c3a8"], seed: 13 } }, caption: "Placeholder · Highlands, early morning" },
-  { image: { alt: "", placeholder: { kind: "portrait", tones: ["#121620", "#3f4a63", "#d6c3a0"], seed: 53 } }, caption: "Placeholder · A storyteller, blue hour" },
-  { image: { alt: "", placeholder: { kind: "landscape", tones: ["#20150e", "#9a5f37", "#efcf9c"], seed: 21 } }, caption: "Placeholder · Desert road" },
-  { image: { alt: "", placeholder: { kind: "portrait", tones: ["#16140f", "#6a4b2c", "#f0c27a"], seed: 23 } }, caption: "Placeholder · A storyteller, lamplight" },
-];
 
 export default function Home() {
   const featured = getFeaturedStory();
+  const scenes: HeroScene[] = getAllStories()
+    .filter((s) => s.still?.src)
+    .map((s) => ({ image: { ...s.still!, alt: "" }, caption: `${s.storyteller} · ${s.place}` }));
   const all = getStorySummaries();
   const facets = buildFacets(all);
   const echoes = findEchoes(all);
@@ -30,7 +23,7 @@ export default function Home() {
 
   return (
     <>
-      <HeroMontage scenes={SCENES} />
+      <HeroMontage scenes={scenes} />
 
       {/* ───────── Introduction ───────── */}
       <section id="begin" className={`section ${styles.intro}`}>
@@ -108,7 +101,7 @@ export default function Home() {
                 </span>
                 <span>
                   Watch the story
-                  <small>Sit with {featured.storyteller.split(" ").slice(-2).join(" ")} for {formatDuration(featured.duration)}</small>
+                  <small>Sit with {featured.storyteller} for {formatDuration(featured.duration)}</small>
                 </span>
               </Link>
               {featured.demo && <span className="demo-tag">Demo record</span>}

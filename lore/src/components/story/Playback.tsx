@@ -47,16 +47,19 @@ export function PlaybackProvider({
   segments,
   duration,
   hasVideo,
+  initialCaptions = "en",
   children,
 }: {
   segments: TranscriptSegment[];
   duration: number;
   hasVideo: boolean;
+  /** "off" for films whose subtitles are already in the picture. */
+  initialCaptions?: string;
   children: ReactNode;
 }) {
   const [time, setTime] = useState(0);
   const [playing, setPlaying] = useState(false);
-  const [captionLang, setCaptionLang] = useState("en");
+  const [captionLang, setCaptionLang] = useState(initialCaptions);
   const [readAlong, setReadAlong] = useState(false);
   const [dur, setDur] = useState(duration);
   const video = useRef<HTMLVideoElement | null>(null);

@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { previewRoot } from "@/lib/preview";
 import { useEffect, useMemo, useState } from "react";
 import { buildFacets, filterStories, type FacetKey, type Filters, type StorySummary } from "@/lib/stories";
 import { StoryCard } from "./StoryCard";
@@ -59,7 +60,8 @@ export function ExploreClient({ stories }: { stories: StorySummary[] }) {
     if (next.q) p.set("q", next.q);
     if (nextView === "map") p.set("view", "map");
     const s = p.toString();
-    router.replace(s ? `${pathname}?${s}` : pathname, { scroll: false });
+    if (previewRoot()) window.history.replaceState(null, "", s ? `?${s}` : window.location.pathname);
+    else router.replace(s ? `${pathname}?${s}` : pathname, { scroll: false });
     setShown(PAGE);
   };
 

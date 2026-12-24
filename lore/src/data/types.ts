@@ -57,12 +57,16 @@ export interface StoryMedia {
   poster?: string;
   /** WebVTT subtitle tracks, keyed by language code. */
   subtitles?: Record<string, string>;
+  /** The film already shows subtitles in the picture, so the site's own captions start switched off. */
+  burnedInSubtitles?: boolean;
 }
 
 export interface StoryImage {
   /** Real photograph / film still. When absent, a generated placeholder is drawn. */
   src?: string;
   alt: string;
+  /** CSS object-position for cropping a real image, e.g. "50% 20%" to keep a face in frame. */
+  position?: string;
   /** Placeholder rendering hints (used only when `src` is absent). */
   placeholder?: {
     kind: "portrait" | "landscape";

@@ -6,6 +6,7 @@ import { zoom as d3zoom, zoomIdentity, type ZoomBehavior, type ZoomTransform } f
 import "d3-transition";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { go } from "@/lib/preview";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { feature } from "topojson-client";
 import type { Topology, GeometryCollection } from "topojson-specification";
@@ -186,7 +187,7 @@ export function WorldMap({
       setActive({ cluster: c, pinned: true });
       return;
     }
-    router.push(`/stories/${c.stories[0].slug}`);
+    go(`/stories/${c.stories[0].slug}`, router.push);
   };
 
   const hover = (c: Cluster | null) => {

@@ -55,13 +55,13 @@ export default async function StoryPage({ params }: PageProps<"/stories/[slug]">
     { id: "storyteller", label: "The storyteller" },
     ...(story.lineage?.length ? [{ id: "lineage", label: "The story’s lineage" }] : []),
     { id: "place", label: "Place" },
-    { id: "transcript", label: "Transcript" },
+    ...(story.transcript.length ? [{ id: "transcript", label: "Transcript" }] : []),
     ...(story.culturalContext?.length ? [{ id: "context", label: "Cultural context" }] : []),
     { id: "care", label: "Care & permissions" },
   ];
 
   return (
-    <PlaybackProvider segments={story.transcript} duration={story.duration} hasVideo={!!story.video.src}>
+    <PlaybackProvider segments={story.transcript} duration={story.duration} hasVideo={!!story.video.src} initialCaptions={story.video.burnedInSubtitles ? "off" : "en"}>
       <article>
         {/* ───────── The film ───────── */}
         <section className={`dark ${styles.film}`} id="film" aria-label="The film">
@@ -120,10 +120,12 @@ export default async function StoryPage({ params }: PageProps<"/stories/[slug]">
                   )}
                 </dd>
               </div>
-              <div>
-                <dt>Subtitles</dt>
-                <dd>{story.subtitleLanguages.map((l) => l.name).join(", ")}</dd>
-              </div>
+              {story.subtitleLanguages.length > 0 && (
+                <div>
+                  <dt>Subtitles</dt>
+                  <dd>{story.subtitleLanguages.map((l) => l.name).join(", ")}</dd>
+                </div>
+              )}
               <div>
                 <dt>Length</dt>
                 <dd>About {formatDuration(story.duration)}</dd>
@@ -210,11 +212,17 @@ export default async function StoryPage({ params }: PageProps<"/stories/[slug]">
               <PlaceGlobe coordinates={story.coordinates} label={`${story.place}, ${story.country}`} />
             </Reveal>
 
-            <Reveal as="section" id="transcript" className={styles.section}>
-              <h2 className={styles.h}>Transcript</h2>
-              <p className={styles.sub}>In the storyteller’s own words, with translation alongside. Tap a time to hear that moment.</p>
-              <Transcript language={story.language} translations={story.subtitleLanguages} />
-            </Reveal>
+            {story.transcript.length ? (
+              <Reveal as="section" id="transcript" className={styles.section}>
+                <h2 className={styles.h}>Transcript</h2>
+                <p className={styles.sub}>
+                  {story.language.code === "en"
+                    ? "In the storyteller’s own words. Tap a time to hear that moment."
+                    : "In the storyteller’s own words, with translation alongside. Tap a time to hear that moment."}
+                </p>
+                <Transcript language={story.language} translations={story.subtitleLanguages} />
+              </Reveal>
+            ) : null}
 
             {story.culturalContext?.length ? (
               <Reveal as="section" id="context" className={styles.section}>

@@ -17,6 +17,7 @@ export const STORY_TYPES: { name: string; note: string }[] = [
   { name: "Story of Place", note: "Belonging to a river, hill or road" },
   { name: "Family Story", note: "Held within a family" },
   { name: "Historical Memory", note: "What a community remembers" },
+  { name: "Festival & Custom", note: "How a celebration is kept, and why" },
 ];
 
 export const REGION_ORDER = [

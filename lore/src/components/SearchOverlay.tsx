@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { go, sitePath } from "@/lib/preview";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { filterStories, type StorySummary } from "@/lib/stories";
 import styles from "./SearchOverlay.module.css";
@@ -9,7 +10,7 @@ import styles from "./SearchOverlay.module.css";
 let indexPromise: Promise<StorySummary[]> | null = null;
 /** The search index is fetched once, lazily, the first time search opens. */
 function loadIndex() {
-  indexPromise ??= fetch("/search-index.json").then((r) => r.json());
+  indexPromise ??= fetch(sitePath("/search-index.json")).then((r) => r.json());
   return indexPromise;
 }
 
@@ -47,7 +48,7 @@ export function SearchOverlay({ open, onClose }: { open: boolean; onClose: () =>
           role="search"
           onSubmit={(e) => {
             e.preventDefault();
-            router.push(`/explore?q=${encodeURIComponent(q.trim())}`);
+            go(`/explore?q=${encodeURIComponent(q.trim())}`, router.push);
             onClose();
           }}
         >

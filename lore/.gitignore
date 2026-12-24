@@ -3,3 +3,6 @@ node_modules/
 out/
 next-env.d.ts
 *.tsbuildinfo
+
+# Films are served from NEXT_PUBLIC_MEDIA_BASE in production; local copies stay out of git.
+/public/media/

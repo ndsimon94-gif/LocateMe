@@ -165,6 +165,8 @@ export function StoryPlayer({
             style={{ ["--pct" as string]: `${pct}%` }}
           />
           <span className={`${styles.time} ${styles.total}`}>{formatDuration(pb.duration, "clock")}</span>
+          {pb.segments.length > 0 && (
+            <>
           <label className={styles.cc}>
             <span className="sr-only">Subtitles</span>
             <span aria-hidden="true" className={styles.ccIcon}>
@@ -186,6 +188,8 @@ export function StoryPlayer({
           >
             Read along
           </button>
+            </>
+          )}
           <button type="button" className={`${styles.ctl} ${styles.fs}`} onClick={fullscreen} aria-label="Full screen">
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
               <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />

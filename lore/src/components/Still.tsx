@@ -33,6 +33,7 @@ export function Still({
           loading={priority ? "eager" : "lazy"}
           fetchPriority={priority ? "high" : undefined}
           className={styles.img}
+          style={image.position ? { objectPosition: image.position } : undefined}
         />
       </div>
     );
