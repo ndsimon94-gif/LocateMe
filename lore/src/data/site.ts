@@ -12,13 +12,14 @@ export const SITE = {
    * set NEXT_PUBLIC_SITE_URL before the production build.
    */
   url: (env(process.env.NEXT_PUBLIC_SITE_URL) ?? "http://localhost:3000").replace(/\/$/, ""),
-  /** Payment provider checkout (Zeffy, or Art of Mastery's page). Placeholder until connected. */
-  donateUrl: env(process.env.NEXT_PUBLIC_DONATE_URL) ?? "#donate-placeholder",
+  /** Art of Mastery's PayPal donate link (see src/lib/donate.ts). Until it's set, the site says giving opens soon. */
+  donateUrl: env(process.env.NEXT_PUBLIC_DONATE_URL),
   /** The public contact address shown on the site. Form messages go to FORMS_TO_EMAIL. */
   email: env(process.env.NEXT_PUBLIC_CONTACT_EMAIL) ?? "hello@lore.example",
   artOfMastery: "https://artofmastery.org",
   social: {
     youtube: env(process.env.NEXT_PUBLIC_YOUTUBE_URL) ?? "#",
-    instagram: env(process.env.NEXT_PUBLIC_INSTAGRAM_URL) ?? "#",
+    /** Left out of the footer until it exists. */
+    instagram: env(process.env.NEXT_PUBLIC_INSTAGRAM_URL),
   },
 };

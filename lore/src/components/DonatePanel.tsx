@@ -1,48 +1,57 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { SITE } from "@/data/site";
+import { donateLink } from "@/lib/donate";
 import styles from "./DonatePanel.module.css";
 
 const AMOUNTS = [25, 50, 100, 250];
 
 export function DonatePanel() {
-  const [freq, setFreq] = useState<"once" | "monthly">("once");
   const [amount, setAmount] = useState<number | "">(50);
-  const href = `${SITE.donateUrl}?amount=${amount || ""}&frequency=${freq}`;
+  const link = donateLink(SITE.donateUrl, amount || undefined);
+
+  if (!link) {
+    return (
+      <div className={styles.panel}>
+        <p className="meta">
+          Online giving opens soon. Until then, <Link href="/contact?topic=supporter">write to us</Link> and we’ll tell you how to give.
+        </p>
+      </div>
+    );
+  }
+
   return (
     <div className={styles.panel}>
-      <div className={styles.freq} role="group" aria-label="How often">
-        <button type="button" aria-pressed={freq === "once"} onClick={() => setFreq("once")}>
-          Once
-        </button>
-        <button type="button" aria-pressed={freq === "monthly"} onClick={() => setFreq("monthly")}>
-          Monthly
-        </button>
-      </div>
-      <div className={styles.amounts} role="group" aria-label="Amount">
-        {AMOUNTS.map((a) => (
-          <button key={a} type="button" aria-pressed={amount === a} onClick={() => setAmount(a)}>
-            ${a}
-          </button>
-        ))}
-        <label className={styles.other}>
-          <span className="sr-only">Another amount</span>
-          <span aria-hidden="true">$</span>
-          <input
-            type="number"
-            inputMode="numeric"
-            min={1}
-            placeholder="Other"
-            value={AMOUNTS.includes(amount as number) ? "" : amount}
-            onChange={(e) => setAmount(e.target.value ? Number(e.target.value) : "")}
-          />
-        </label>
-      </div>
-      <a href={href} className="btn btn-solid">
-        Give {amount ? `$${amount}` : ""} {freq === "monthly" ? "each month" : ""}
+      {link.presetsAmount && (
+        <div className={styles.amounts} role="group" aria-label="Amount in US dollars">
+          {AMOUNTS.map((a) => (
+            <button key={a} type="button" aria-pressed={amount === a} onClick={() => setAmount(a)}>
+              ${a}
+            </button>
+          ))}
+          <label className={styles.other}>
+            <span className="sr-only">Another amount</span>
+            <span aria-hidden="true">$</span>
+            <input
+              type="number"
+              inputMode="numeric"
+              min={1}
+              placeholder="Other"
+              value={AMOUNTS.includes(amount as number) ? "" : amount}
+              onChange={(e) => setAmount(e.target.value ? Math.max(1, Math.round(Number(e.target.value))) : "")}
+            />
+          </label>
+        </div>
+      )}
+      <a href={link.href} className="btn btn-solid" target="_blank" rel="noopener">
+        {link.presetsAmount && amount ? `Give $${amount} with PayPal` : "Give with PayPal"}
       </a>
-      <p className="meta">Placeholder — online giving will connect to a payment provider before launch.</p>
+      <p className="meta">
+        Gifts are received through the PayPal account of Art of Mastery, the nonprofit behind LORE. You can give with a card or a
+        PayPal account, once or every month.
+      </p>
     </div>
   );
 }

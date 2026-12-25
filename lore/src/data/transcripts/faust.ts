@@ -2,7 +2,8 @@
  * English transcript of The Legend of Faust’s House, told by Honza Petřišče.
  * Transcribed from the film’s audio with a speech-recognition model (Whisper),
  * with timings to the nearest half second; names were checked against
- * sources on the Mladota Palace. Check against the film before treating it as final.
+ * sources on the Mladota Palace. The opening is filmed at the Václav Havel bench
+ * in Lisbon (unveiled 2017), which matches what Honza says.
  */
 import type { TranscriptSegment } from "../types";
 

@@ -54,12 +54,16 @@ export function SiteFooter() {
             LORE is a nonprofit initiative. Stories remain under the stewardship of the people and communities who carry them.
           </p>
           <div className={styles.social}>
-            <a href={SITE.social.youtube} aria-label="LORE on YouTube (placeholder link)">
-              YouTube
-            </a>
-            <a href={SITE.social.instagram} aria-label="LORE on Instagram (placeholder link)">
-              Instagram
-            </a>
+            {SITE.social.youtube !== "#" && (
+              <a href={SITE.social.youtube} target="_blank" rel="noopener">
+                YouTube
+              </a>
+            )}
+            {SITE.social.instagram && (
+              <a href={SITE.social.instagram} target="_blank" rel="noopener">
+                Instagram
+              </a>
+            )}
             <Link href="/privacy">Privacy</Link>
             <span>© {new Date().getFullYear()} LORE</span>
           </div>
