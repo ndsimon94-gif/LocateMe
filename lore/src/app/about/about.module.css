@@ -47,3 +47,17 @@
     grid-template-columns: 1fr;
   }
 }
+
+.credits {
+  max-width: 62ch;
+  margin: 0 auto;
+  padding: 2.5rem 0 4rem;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  line-height: 1.6;
+  color: var(--ink-3, var(--ink-2));
+  text-align: center;
+}
+.credits a {
+  color: inherit;
+}

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { HERO_SLIDES } from "@/data/hero";
 import Link from "next/link";
 import p from "@/components/Page.module.css";
 import { Reveal } from "@/components/Reveal";
@@ -121,6 +122,21 @@ export default function AboutPage() {
             </a>
           </Reveal>
         </div>
+      </section>
+
+      <section className="wrap" aria-label="Photo credits">
+        <p className={styles.credits}>
+          The portraits that open the home page are stock photographs, not storytellers in the archive. With thanks to{" "}
+          {HERO_SLIDES.map((s, n) => (
+            <span key={s.credit.source}>
+              <a href={s.credit.source} target="_blank" rel="noopener">
+                {s.credit.photographer}
+              </a>
+              {n < HERO_SLIDES.length - 2 ? ", " : n === HERO_SLIDES.length - 2 ? " and " : ""}
+            </span>
+          ))}{" "}
+          on Pexels.
+        </p>
       </section>
     </>
   );

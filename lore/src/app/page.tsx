@@ -1,20 +1,18 @@
 import Link from "next/link";
 import { BrowseIndex } from "@/components/BrowseIndex";
-import { HeroMontage, type HeroScene } from "@/components/HeroMontage";
+import { HeroMontage } from "@/components/HeroMontage";
 import { Reveal } from "@/components/Reveal";
 import { Still } from "@/components/Still";
 import { StoryCard } from "@/components/StoryCard";
 import { WorldMap } from "@/components/WorldMap";
+import { HERO_SLIDES } from "@/data/hero";
 import { STORY_TYPES } from "@/data/taxonomy";
 import { findEchoes } from "@/lib/echoes";
-import { buildFacets, formatDuration, getAllStories, getFeaturedStory, getStorySummaries } from "@/lib/stories";
+import { buildFacets, formatDuration, getFeaturedStory, getStorySummaries } from "@/lib/stories";
 import styles from "./page.module.css";
 
 export default function Home() {
   const featured = getFeaturedStory();
-  const scenes: HeroScene[] = getAllStories()
-    .filter((s) => s.still?.src)
-    .map((s) => ({ image: { ...s.still!, alt: "" }, caption: `${s.storyteller} · ${s.place}` }));
   const all = getStorySummaries();
   const facets = buildFacets(all);
   const echoes = findEchoes(all);
@@ -23,7 +21,7 @@ export default function Home() {
 
   return (
     <>
-      <HeroMontage scenes={scenes} />
+      <HeroMontage slides={HERO_SLIDES} />
 
       {/* ───────── Introduction ───────── */}
       <section id="begin" className={`section ${styles.intro}`}>
