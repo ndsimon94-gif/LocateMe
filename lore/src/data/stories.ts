@@ -13,9 +13,15 @@ import { HEART_OF_THE_WORLD } from "./transcripts/heart";
 import { LEGEND_OF_FAUSTS_HOUSE } from "./transcripts/faust";
 import { INKWANO } from "./transcripts/inkwano";
 import { MAKARA_SANKRANTI } from "./transcripts/makara";
+import { WIFE_WHO_FOUGHT_A_GHOST } from "./transcripts/ghost";
+import { HARE_WHO_TOOK_OFF_HIS_SKIN } from "./transcripts/hare-skin";
+import { LION_WHO_POUNDED_BARK_CLOTH } from "./transcripts/lion";
 import { RAMA_AND_THE_SQUIRREL } from "./transcripts/rama";
 import { SEED_MOUNTAINS_MEMORY } from "./transcripts/seed";
+import { THREE_WIVES } from "./transcripts/three-wives";
 import { URUJANGU } from "./transcripts/urujangu";
+import { WIDOW_WHO_COULD_NOT_SAY_HIS_NAME } from "./transcripts/widow";
+import { THE_WORLD_IS_CRUEL } from "./transcripts/world-cruel";
 import type { Language, Story } from "./types";
 
 /**
@@ -30,6 +36,8 @@ const L = {
   en: { code: "en", name: "English" },
   rw: { code: "rw", name: "Kinyarwanda", endonym: "Ikinyarwanda" },
   arh: { code: "arh", name: "Ika (Arhuaco)", endonym: "Ikʉ" },
+  bem: { code: "bem", name: "Bemba", endonym: "Ichibemba" },
+  or: { code: "or", name: "Odia (Baleswari)", endonym: "ଓଡ଼ିଆ" },
   /** Not yet confirmed: hidden from cards, filters and the story page. */
   und: { code: "und", name: "To be confirmed" },
 } satisfies Record<string, Language>;
@@ -72,6 +80,37 @@ const CATHERINE = {
     steward: "LORE",
   },
   publicationDate: "2026-12-24",
+};
+
+/**
+ * Robert Cancel's 1989 recordings of Bemba-speaking storytellers in northern
+ * Zambia, published with his English translations in Storytelling in Northern
+ * Zambia (Open Book Publishers, 2013) under CC BY 3.0. LORE reframed the
+ * picture, revised the subtitles and added titles.
+ */
+const CANCEL_1989 = {
+  region: "Africa" as const,
+  country: "Zambia",
+  language: L.bem,
+  subtitleLanguages: [L.en],
+  storyType: ["Folktale", "Teaching Story"],
+  culturalProtocol: {
+    level: "open" as const,
+    summary:
+      "This recording is shared under an open licence: you may watch, share and adapt it, as long as you credit the storyteller, the person who recorded it and the original publication.",
+    notes: [],
+  },
+  source: {
+    credit: "Recorded by Robert Cancel, 1989, with his published English translation",
+    publication: {
+      title: "Storytelling in Northern Zambia: Theory, Method, Practice and Other Necessary Fictions (Open Book Publishers, 2013)",
+      url: "https://www.openbookpublishers.com/product/137",
+    },
+    license: { name: "Creative Commons Attribution 3.0", url: "https://creativecommons.org/licenses/by/3.0/" },
+    changes:
+      "Changes by LORE: picture reframed, subtitles revised, titles added, publisher cards replaced and audio level adjusted. No endorsement by the author or publisher is implied.",
+  },
+  publicationDate: "2026-12-25",
 };
 
 const images = (slug: string, portraitAlt: string, stillAlt: string) => ({
@@ -299,5 +338,176 @@ export const STORIES: Story[] = [
     transcript: URUJANGU,
     ...images("urujangu-the-wild-mouse", "An illustration of two mice on a country path", "An illustration of the house mouse and Urujangu, the wild mouse"),
     pullQuote: "They should not be greedy or act recklessly.",
+  },
+  {
+    ...CANCEL_1989,
+    id: "lore-0010",
+    slug: "the-three-wives-who-sang-a-man-back-to-life",
+    title: "The Three Wives Who Sang a Man Back to Life",
+    storyteller: "Elizabeth (Bana Chinondo)",
+    storytellerBio:
+      "Elizabeth, known as Bana Chinondo, told this song-story at Malole, in Zambia’s Northern Province, when Robert Cancel recorded storytellers there in 1989.",
+    community: "Bemba-speaking people of northern Zambia",
+    place: "Malole, Northern Province",
+    coordinates: [31.3, -10.1],
+    duration: 297,
+    description:
+      "Three wives go looking for a hunter who has not come home. One can gather, one can join, and one can give life.",
+    storyContext: [
+      "Three wives go looking for a hunter who has not come home. One can gather, one can join, and one can give life. A Bemba song-story about what is lost when one of them is cast aside.",
+      "The wives’ names carry their gifts: Ntoole means “pick up”, Nunde means “join”, and Mweo means “life”. Each one sings her part to bring their husband back.",
+    ],
+    themes: ["Marriage", "Jealousy", "Song", "Life and death", "Family"],
+    storyType: ["Folktale", "Teaching Story"],
+    transcript: THREE_WIVES,
+    ...images(
+      "the-three-wives-who-sang-a-man-back-to-life",
+      "Elizabeth (Bana Chinondo) telling the story",
+      "Elizabeth (Bana Chinondo) seated outdoors, telling the story",
+    ),
+    pullQuote: "Let me put back my husband’s life, yes, let me put it back.",
+  },
+  {
+    ...CANCEL_1989,
+    id: "lore-0011",
+    slug: "the-hare-who-took-off-his-skin",
+    title: "The Hare Who Took Off His Skin",
+    storyteller: "Henry Chakobe",
+    storytellerBio:
+      "Henry Chakobe was the village headman at Ilondola, in Zambia’s Northern Province, when he told this story to Robert Cancel in 1989.",
+    storytellerRole: "village headman",
+    community: "Bemba-speaking people of northern Zambia",
+    place: "Ilondola, Northern Province",
+    coordinates: [32.05, -10.58],
+    duration: 427,
+    description:
+      "In a time of famine, Kalulu the Hare finds a tree he cannot climb and a friend he can cheat.",
+    storyContext: [
+      "In a time of famine, Kalulu the Hare finds a tree he cannot climb and a friend he can cheat. His trick works again and again, until his friend begins to watch him. A Bemba trickster tale, told in 1989.",
+      "Kalulu the Hare is the great trickster of Bemba stories. Henry Chakobe calls the tale a mulumbe, the Bemba word for a told story, and opens with a proverb: “The roan antelope is clever, but its burden is on its back.”",
+    ],
+    themes: ["Trickery", "Friendship", "Famine", "Animals", "Consequences"],
+    storyType: ["Folktale", "Teaching Story"],
+    transcript: HARE_WHO_TOOK_OFF_HIS_SKIN,
+    ...images("the-hare-who-took-off-his-skin", "Henry Chakobe telling the story", "Henry Chakobe seated outdoors, telling the story"),
+    pullQuote: "If you deal cunningly with your friend, he will deal cunningly with you.",
+  },
+  {
+    ...CANCEL_1989,
+    id: "lore-0012",
+    slug: "the-wife-who-fought-a-ghost",
+    title: "The Wife Who Fought a Ghost",
+    storyteller: "Luva Kombe",
+    storytellerBio:
+      "Luva Kombe told this story at Mkomba Village, in Zambia’s Luapula Province, when Robert Cancel recorded storytellers there in 1989.",
+    community: "Bemba-speaking people of Luapula",
+    place: "Mkomba Village, Luapula Province",
+    coordinates: [28.95, -10.2],
+    duration: 590,
+    description:
+      "A jealous young wife goes to the graveyard to fight the wife who died before her. Then the dead decide to answer.",
+    storyContext: [
+      "A jealous young wife is so sure of her husband’s unfaithfulness that she goes to the graveyard to fight the wife who died before her. Then the dead decide to answer.",
+      "Told in 1989. The camera missed the opening moments, so the film begins after the story has started.",
+    ],
+    themes: ["Jealousy", "Marriage", "Ancestors", "Song", "Community"],
+    storyType: ["Folktale", "Teaching Story"],
+    transcript: WIFE_WHO_FOUGHT_A_GHOST,
+    ...images("the-wife-who-fought-a-ghost", "Luva Kombe telling the story", "Luva Kombe seated outdoors, telling the story"),
+    pullQuote: "I died long ago, yet you follow me.",
+  },
+  {
+    ...CANCEL_1989,
+    id: "lore-0013",
+    slug: "the-world-is-cruel",
+    title: "The World Is Cruel",
+    storyteller: "Paolo Kaoma",
+    storytellerBio:
+      "Paolo Kaoma told this story at Mbereshi, in Zambia’s Luapula Province, when Robert Cancel recorded storytellers there in 1989.",
+    community: "Bemba-speaking people of Luapula",
+    place: "Mbereshi, Luapula Province",
+    coordinates: [28.73, -9.73],
+    duration: 426,
+    description:
+      "A child is warned before his birth to stay silent, so that he may see how cruel the world is.",
+    storyContext: [
+      "A child is warned before his birth to stay silent, so that he may see how cruel the world is. He holds his tongue through theft and blame, until his mother’s life depends on a single word.",
+      "Paolo Kaoma tells it to explain a saying: “We Bemba-speaking people often say, ‘The world is cruel.’ Many do not know what we mean when we say it.”",
+    ],
+    themes: ["Silence", "Injustice", "Childhood", "Proverbs", "Family"],
+    storyType: ["Folktale", "Teaching Story"],
+    transcript: THE_WORLD_IS_CRUEL,
+    ...images("the-world-is-cruel", "Paolo Kaoma telling the story", "Paolo Kaoma seated outdoors, telling the story"),
+    pullQuote: "Truly, I was told that the world is cruel.",
+  },
+  {
+    ...CANCEL_1989,
+    id: "lore-0014",
+    slug: "the-lion-who-pounded-bark-cloth",
+    title: "The Lion Who Pounded Bark Cloth",
+    storyteller: "Stanley Kalumba",
+    storytellerBio:
+      "Stanley Kalumba told this Tabwa story at Kaputa, in northern Zambia, when Robert Cancel recorded storytellers there in 1989.",
+    community: "Tabwa people of northern Zambia",
+    place: "Kaputa, Northern Province",
+    coordinates: [29.67, -8.47],
+    duration: 398,
+    description:
+      "A stranger frightens the mighty lion into making him a fine bark cloth, and Kalulu the Hare needs someone else to be wearing it.",
+    storyContext: [
+      "A stranger frightens the mighty lion into making him a fine bark cloth. When the lion calls every animal together to find him, Kalulu the Hare needs someone else to be wearing it. A Tabwa trickster tale, told in 1989.",
+    ],
+    themes: ["Trickery", "Power", "Animals", "Pride", "Clothing"],
+    storyType: ["Folktale"],
+    transcript: LION_WHO_POUNDED_BARK_CLOTH,
+    ...images("the-lion-who-pounded-bark-cloth", "Stanley Kalumba telling the story", "Stanley Kalumba seated outdoors, telling the story"),
+    pullQuote: "A slave dies with his words in his mouth.",
+  },
+  {
+    id: "lore-0015",
+    slug: "the-widow-who-could-not-say-his-name",
+    title: "The Widow Who Could Not Say His Name",
+    storyteller: "Musamoni Panigrahi",
+    storytellerBio:
+      "Musamoni Panigrahi, who has since passed away, told stories in Baleswari, the northern dialect of Odia, in Odisha, India. Subhashish Panigrahi filmed her telling this one in 2014.",
+    community: "Odia families of northern Odisha",
+    place: "Odisha",
+    country: "India",
+    region: "Asia",
+    coordinates: [86.93, 21.49],
+    language: L.or,
+    subtitleLanguages: [L.en],
+    duration: 173,
+    description:
+      "Forbidden by custom to speak her husband’s name, a widow turns to a riddle to tell the magistrate who he was.",
+    storyContext: [
+      "When her husband dies, a widow finds herself with a child to raise and land taken from her. Forbidden by custom to speak her husband’s name, she turns to a riddle to tell the magistrate who he was.",
+      "Her riddle, “four multiplied by fourteen, and four more”, makes sixty, and her husband’s name, Sathia, means sixty.",
+    ],
+    themes: ["Widowhood", "Riddles", "Names", "Land", "Justice"],
+    storyType: ["Folktale", "Historical Memory"],
+    transcript: WIDOW_WHO_COULD_NOT_SAY_HIS_NAME,
+    culturalProtocol: {
+      level: "open",
+      summary:
+        "This recording is shared under an open licence: you may watch, share and adapt it, as long as you credit the storyteller and the filmmaker, and share what you make under the same licence.",
+      notes: [],
+    },
+    source: {
+      credit: "Filmed by Subhashish Panigrahi, 20 January 2014",
+      publication: {
+        title: "Oral history of Odisha – Storytelling (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:Oral_history_of_Odisha_-_Storytelling.webm",
+      },
+      license: {
+        name: "Creative Commons Attribution-ShareAlike 3.0 Unported",
+        url: "https://creativecommons.org/licenses/by-sa/3.0/",
+      },
+      changes:
+        "Adapted by LORE: English subtitles adapted from the Odia and English timed-text tracks, titles added, audio level adjusted.",
+    },
+    ...images("the-widow-who-could-not-say-his-name", "Musamoni Panigrahi telling the story", "Musamoni Panigrahi telling the story"),
+    pullQuote: "That is what my husband was called.",
+    publicationDate: "2026-12-25",
   },
 ];

@@ -244,7 +244,7 @@ export default async function StoryPage({ params }: PageProps<"/stories/[slug]">
               <h2 className={styles.h}>Care &amp; permissions</h2>
               <div className={styles.careCard} data-level={story.culturalProtocol.level}>
                 <p className={styles.careTitle}>{protocol.title}</p>
-                <p>{protocol.body}</p>
+                <p>{story.culturalProtocol.summary ?? protocol.body}</p>
                 {story.culturalProtocol.notes.length > 0 && (
                   <ul>
                     {story.culturalProtocol.notes.map((n, i) => (
@@ -254,6 +254,30 @@ export default async function StoryPage({ params }: PageProps<"/stories/[slug]">
                 )}
                 {story.culturalProtocol.steward && <p className="meta">{story.culturalProtocol.steward}</p>}
               </div>
+              {story.source && (
+                <div className={styles.source}>
+                  <p className={styles.careTitle}>Source &amp; licence</p>
+                  <p>
+                    {story.source.credit}. From{" "}
+                    {story.source.publication.url ? (
+                      <a href={story.source.publication.url} rel="noopener">
+                        {story.source.publication.title}
+                      </a>
+                    ) : (
+                      story.source.publication.title
+                    )}
+                    .
+                  </p>
+                  <p>
+                    Shared under the{" "}
+                    <a href={story.source.license.url} rel="license noopener">
+                      {story.source.license.name}
+                    </a>{" "}
+                    licence.
+                  </p>
+                  {story.source.changes && <p className="meta">{story.source.changes}</p>}
+                </div>
+              )}
               <p className={styles.careNote}>
                 Appearing online does not make a story free to take. It remains in the care of the people who carry it.
               </p>

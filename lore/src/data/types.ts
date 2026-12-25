@@ -48,6 +48,19 @@ export interface CulturalProtocol {
   notes: string[];
   /** Who to contact about this story (a community representative, or LORE). */
   steward?: string;
+  /** Replaces the standard wording for the level, e.g. for a recording shared under an open licence. */
+  summary?: string;
+}
+
+/** Where a recording LORE did not make comes from, and the licence it is shared under. */
+export interface StorySource {
+  /** Who recorded it, and when: "Recorded by Robert Cancel, 1989". */
+  credit: string;
+  /** Where it was first published. */
+  publication: { title: string; url?: string };
+  license: { name: string; url: string };
+  /** What LORE changed, as the licence asks. */
+  changes?: string;
 }
 
 export interface StoryMedia {
@@ -112,6 +125,8 @@ export interface Story {
 
   transcript: TranscriptSegment[];
   culturalProtocol: CulturalProtocol;
+  /** For an archival recording LORE did not make: its source and licence. */
+  source?: StorySource;
 
   video: StoryMedia;
   /** LORE's branded 16:9 thumbnail (title and storyteller set on the image): cards, map and the player before it starts. */

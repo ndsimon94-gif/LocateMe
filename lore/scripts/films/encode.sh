@@ -23,6 +23,12 @@ films=(
   "mountains-unseen-door.mp4:the-mountains-unseen-door"
   "catherine-inkwano.mp4:inkwano"
   "catherine-urujangu.m4v:urujangu-the-wild-mouse"
+  "elizabeth-three-wives.mp4:the-three-wives-who-sang-a-man-back-to-life"
+  "henry-hare.mp4:the-hare-who-took-off-his-skin"
+  "luva-ghost.mp4:the-wife-who-fought-a-ghost"
+  "musamoni-widow.mp4:the-widow-who-could-not-say-his-name"
+  "paolo-world-cruel.mp4:the-world-is-cruel"
+  "stanley-lion.mp4:the-lion-who-pounded-bark-cloth"
 )
 
 for pair in "${films[@]}"; do

@@ -14,7 +14,7 @@ function loadIndex() {
   return indexPromise;
 }
 
-const PROMPTS = ["Mother Earth", "mountains", "Rwanda", "festival", "animals", "Prague", "teaching story"];
+const PROMPTS = ["Mother Earth", "Zambia", "trickster", "Rwanda", "festival", "animals", "Prague"];
 
 export function SearchOverlay({ open, onClose }: { open: boolean; onClose: () => void }) {
   const [q, setQ] = useState("");
