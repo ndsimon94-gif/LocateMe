@@ -1,0 +1,3 @@
+# Files in public/ that must not be uploaded with the site.
+# The films are served from the R2 bucket (NEXT_PUBLIC_MEDIA_BASE); Workers assets are capped at 25 MiB a file.
+media/

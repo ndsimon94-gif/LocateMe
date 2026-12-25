@@ -1,0 +1,53 @@
+#!/usr/bin/env bash
+# Make web-sized copies of the original films for the website.
+#
+#   bash scripts/films/encode.sh <originals-folder> <output-folder>
+#
+# Output: one <slug>.mp4 per film, H.264 1080p (high profile, yuv420p) at
+# about 3.5 Mbps with a 5 Mbps cap, AAC 160 kbps stereo, and the index at the
+# front of the file ("faststart") so playback begins before the download ends.
+# Files that already meet that are copied without re-encoding. Upload the
+# output folder to the films bucket and point NEXT_PUBLIC_MEDIA_BASE at it.
+set -euo pipefail
+src=${1:?originals folder}; out=${2:?output folder}
+mkdir -p "$out"
+
+# original file name → site slug (see src/data/stories.ts)
+films=(
+  "kjsri-rama.mp4:rama-and-the-squirrel"
+  "kjsri-makara.mp4:the-meaning-of-makara-sankranti"
+  "honza-faust.mp4:the-legend-of-fausts-house"
+  "heart-of-the-world.mp4:the-heart-of-the-world"
+  "day-earth-remembered.mp4:the-day-the-earth-remembered"
+  "seed-mountains-memory.mp4:the-seed-that-carried-the-mountains-memory"
+  "mountains-unseen-door.mp4:the-mountains-unseen-door"
+  "catherine-inkwano.mp4:inkwano"
+  "catherine-urujangu.m4v:urujangu-the-wild-mouse"
+  "elizabeth-three-wives.mp4:the-three-wives-who-sang-a-man-back-to-life"
+  "henry-hare.mp4:the-hare-who-took-off-his-skin"
+  "luva-ghost.mp4:the-wife-who-fought-a-ghost"
+  "musamoni-widow.mp4:the-widow-who-could-not-say-his-name"
+  "paolo-world-cruel.mp4:the-world-is-cruel"
+  "stanley-lion.mp4:the-lion-who-pounded-bark-cloth"
+  "ademola.mp4:yeyemoolu-the-queen-who-became-a-well"
+)
+
+for pair in "${films[@]}"; do
+  in="$src/${pair%%:*}"; slug="${pair##*:}"; dest="$out/$slug.mp4"
+  [[ -s "$dest" ]] && { echo "skip $slug (exists)"; continue; }
+  [[ -f "$in" ]] || { echo "missing $in" >&2; continue; }
+  vbr=$(ffprobe -v error -select_streams v:0 -show_entries stream=bit_rate -of csv=p=0 "$in" || echo 0)
+  height=$(ffprobe -v error -select_streams v:0 -show_entries stream=height -of csv=p=0 "$in")
+  codec=$(ffprobe -v error -select_streams v:0 -show_entries stream=codec_name -of csv=p=0 "$in")
+  if [[ "$codec" == h264 && "${vbr:-0}" =~ ^[0-9]+$ && "$vbr" -gt 0 && "$vbr" -le 4000000 && "$height" -le 1080 ]]; then
+    echo "copy $slug"
+    ffmpeg -nostdin -loglevel error -y -i "$in" -map 0:v:0 -map 0:a:0 -c copy -movflags +faststart "$dest.part.mp4"
+  else
+    echo "encode $slug"
+    ffmpeg -nostdin -loglevel error -y -i "$in" -map 0:v:0 -map 0:a:0 \
+      -vf "scale=-2:'min(1080,ih)'" -c:v libx264 -preset faster -crf 22 -maxrate 5M -bufsize 10M \
+      -profile:v high -pix_fmt yuv420p -c:a aac -b:a 160k -ac 2 -movflags +faststart "$dest.part.mp4"
+  fi
+  mv "$dest.part.mp4" "$dest"
+done
+ls -la "$out"

@@ -1,0 +1,55 @@
+/**
+ * English transcript of Inkwano: The Traditional Rwandan Story of Bride Price, told by Catherine Mukandamage.
+ * Read from the English subtitles burned into the film, line by line, with
+ * their on-screen timings (to the nearest half second). Check against the
+ * film before treating it as final.
+ */
+import type { TranscriptSegment } from "../types";
+
+export const INKWANO: TranscriptSegment[] = [
+  { start: 21.5, end: 23.0, english: "Let me tell you a story" },
+  { start: 23.5, end: 26.0, english: "that was passed down to us by our ancestors." },
+  { start: 27.5, end: 30.0, english: "there was actually no such thing as bride price," },
+  { start: 32.0, end: 35.0, english: "When a man married a woman, that was simply it." },
+  { start: 35.0, end: 36.5, english: "There was no payment involved." },
+  { start: 36.5, end: 38.5, english: "Then one day, a terrible famine struck the land." },
+  { start: 38.5, end: 43.5, english: "Three men sat together and decided to travel to a place where it was raining," },
+  { start: 44.0, end: 46.5, english: "hoping to find food to take back to their families." },
+  { start: 47.5, end: 53.0, english: "Imagine they had travelled as far as Jali." },
+  { start: 53.5, end: 55.5, english: "They said to one another, “This famine is killing us.”" },
+  { start: 56.0, end: 57.5, english: "There is a type of hunger called Isari," },
+  { start: 57.5, end: 60.0, english: "and it is especially painful." },
+  { start: 60.5, end: 62.0, english: "One man said," },
+  { start: 62.0, end: 66.5, english: "“I am really struggling. My aunt lives over in Shyorongi.”" },
+  { start: 67.0, end: 70.0, english: "Another said, “I have a sister here in Gisozi.”" },
+  { start: 70.5, end: 74.0, english: "The third said, “My father-in-law lives in Kimisagara.”" },
+  { start: 74.0, end: 77.0, english: "So they each decided to visit one of these relatives, hoping to find something to eat." },
+  { start: 77.0, end: 85.5, english: "His aunt welcomed him with amavuta y’inka and food, helping him survive out of pity, not expectation of marriage." },
+  { start: 85.5, end: 90.0, english: "The man who visited his sister found her grinding sorghum on a grinding stone." },
+  { start: 90.0, end: 94.0, english: "She was preparing traditional food and making every effort to feed him." },
+  { start: 94.0, end: 97.5, english: "She was doing what she could to help him get something to eat." },
+  { start: 97.5, end: 100.5, english: "But the man who went to visit his father-in-law had a very different experience." },
+  { start: 101.0, end: 104.0, english: "As soon as his mother-in-law saw him, she went into hiding!" },
+  { start: 104.0, end: 108.0, english: "Instead, she called her son-in-law's brother-in-law to come and wash the herbs." },
+  { start: 108.0, end: 111.0, english: "The herbs were left to dry, and then they began preparing milk." },
+  { start: 111.0, end: 117.5, english: "They seated the visitor in a corner, behind the partition, where he could hear everything happening." },
+  { start: 117.5, end: 122.5, english: "He could hear them churning the milk, but whenever they lifted the churn, the milk had still not turned into butter." },
+  { start: 122.5, end: 124.5, english: "He waited and listened. Then, suddenly, he exclaimed:" },
+  { start: 124.5, end: 128.0, english: "“Oh, may this churning finally be over!”" },
+  { start: 128.0, end: 131.0, english: "The people inside heard him and became frightened." },
+  { start: 131.0, end: 137.5, english: "Meanwhile, the other two men had already agreed to meet again the following morning at a place called Gasanuruko." },
+  { start: 137.5, end: 141.5, english: "They planned to spend the night there, reunite the next day, and continue their journey southwards, towards the region where it was raining." },
+  { start: 141.5, end: 145.5, english: "But when they arrived at the meeting point, the third man was nowhere to be found." },
+  { start: 145.5, end: 150.5, english: "They went looking for him at his father-in-law's home and began asking around." },
+  { start: 150.5, end: 153.0, english: "Eventually, the family explained what had happened." },
+  { start: 153.0, end: 155.5, english: "They said, “We were still preparing food for him." },
+  { start: 155.5, end: 158.0, english: "The last words we heard him say were, ‘Oh, may this churning finally be over!’ Then he disappeared.”" },
+  { start: 158.0, end: 160.5, english: "They could not understand what had happened to him." },
+  { start: 160.5, end: 163.5, english: "The elders eventually gathered to discuss the matter." },
+  { start: 163.5, end: 166.5, english: "They concluded that visiting one's in-laws was not always an easy thing," },
+  { start: 166.5, end: 169.5, english: "especially when a person was treated so badly that they had to hide." },
+  { start: 169.5, end: 171.0, english: "And so they declared:" },
+  { start: 171.0, end: 175.5, english: "“Let the bride price that was paid for this woman be returned, so that it can be used to raise the children.”" },
+  { start: 175.5, end: 179.5, english: "And that, according to the story passed down by our ancestors, was how Inkwano came into existence." },
+  { start: 179.5, end: 181.0, english: "Before then, bride price did not exist." },
+];
