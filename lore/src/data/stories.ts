@@ -21,6 +21,7 @@ import { SEED_MOUNTAINS_MEMORY } from "./transcripts/seed";
 import { THREE_WIVES } from "./transcripts/three-wives";
 import { URUJANGU } from "./transcripts/urujangu";
 import { WIDOW_WHO_COULD_NOT_SAY_HIS_NAME } from "./transcripts/widow";
+import { YEYEMOOLU } from "./transcripts/yeyemoolu";
 import { THE_WORLD_IS_CRUEL } from "./transcripts/world-cruel";
 import type { Language, Story } from "./types";
 
@@ -38,6 +39,7 @@ const L = {
   arh: { code: "arh", name: "Ika (Arhuaco)", endonym: "Ikʉ" },
   bem: { code: "bem", name: "Bemba", endonym: "Ichibemba" },
   or: { code: "or", name: "Odia (Baleswari)", endonym: "ଓଡ଼ିଆ" },
+  yo: { code: "yo", name: "Yoruba", endonym: "Èdè Yorùbá" },
   /** Not yet confirmed: hidden from cards, filters and the story page. */
   und: { code: "und", name: "To be confirmed" },
 } satisfies Record<string, Language>;
@@ -508,6 +510,56 @@ export const STORIES: Story[] = [
     },
     ...images("the-widow-who-could-not-say-his-name", "Musamoni Panigrahi telling the story", "Musamoni Panigrahi telling the story"),
     pullQuote: "That is what my husband was called.",
+    publicationDate: "2026-12-25",
+  },
+  {
+    id: "lore-0016",
+    slug: "yeyemoolu-the-queen-who-became-a-well",
+    title: "Yeyemoolu, the Queen Who Became a Well",
+    storyteller: "Ademola Ayomide",
+    storytellerBio:
+      "Ademola Ayomide is a storyteller and stage actress from Lagos, in Nigeria. This telling was recorded before an audience in 2025, for the Yoruba Wikimedians User Group.",
+    storytellerRole: "storyteller and stage actress",
+    community: "Yoruba people",
+    place: "Lagos",
+    country: "Nigeria",
+    region: "Africa",
+    coordinates: [3.38, 6.52],
+    language: L.yo,
+    subtitleLanguages: [L.en],
+    duration: 543,
+    description:
+      "Yeyemoolu, the first queen of the Ooni of Ife, supports her husband with devotion, until that devotion is met with betrayal.",
+    storyContext: [
+      "Yeyemoolu, the first queen of the Ooni of Ife, supports her husband with devotion. Yet when that devotion is met with betrayal, she becomes a sacred well, her legacy enduring in Ile-Ife.",
+      "Ademola Ayomide plays out the voices of the story, then tells what it means: the well is still in the palace of the Ooni of Ife, and people say that when they draw water from it and pray, their prayers are answered.",
+      "The English subtitles are a machine-assisted translation that a Yoruba speaker has not yet reviewed, and they mark the passages they could not translate.",
+    ],
+    themes: ["Devotion", "Betrayal", "Children", "Marriage", "Sacred sites", "Water"],
+    storyType: ["Legend", "Sacred Story", "Story of Place"],
+    transcript: YEYEMOOLU,
+    culturalProtocol: {
+      level: "open",
+      summary:
+        "This recording is shared under an open licence: you may watch, share and adapt it, as long as you credit the storyteller and the filmmakers, and share what you make under the same licence.",
+      notes: [],
+    },
+    source: {
+      credit: "Directed and produced by Tunde Oladimeji for the Yoruba Wikimedians User Group, 22 April 2025",
+      publication: { title: "Itan Yeyemoolu ti Ile-Ife (Yoruba Wikimedians User Group, Wikimedia Commons)" },
+      license: {
+        name: "Creative Commons Attribution-ShareAlike 4.0 International",
+        url: "https://creativecommons.org/licenses/by-sa/4.0/",
+      },
+      changes:
+        "English subtitles: machine-assisted translation, review by a Yoruba speaker pending. Adapted by LORE: edited introduction, subtitles, titles and sound levels.",
+    },
+    ...images(
+      "yeyemoolu-the-queen-who-became-a-well",
+      "Ademola Ayomide telling the story",
+      "Ademola Ayomide telling the story before an audience",
+    ),
+    pullQuote: "I want to become something that will be of use to everyone.",
     publicationDate: "2026-12-25",
   },
 ];

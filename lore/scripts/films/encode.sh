@@ -29,6 +29,7 @@ films=(
   "musamoni-widow.mp4:the-widow-who-could-not-say-his-name"
   "paolo-world-cruel.mp4:the-world-is-cruel"
   "stanley-lion.mp4:the-lion-who-pounded-bark-cloth"
+  "ademola.mp4:yeyemoolu-the-queen-who-became-a-well"
 )
 
 for pair in "${films[@]}"; do
