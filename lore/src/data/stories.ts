@@ -20,7 +20,7 @@ import type { Language, Story } from "./types";
 
 /**
  * Where the films are served from. Set NEXT_PUBLIC_MEDIA_BASE to the storage
- * bucket or CDN that holds them (for example https://media.lore.org/films);
+ * bucket or CDN that holds them (for example https://media.lorestories.org);
  * locally, files in public/media/ are used.
  */
 const MEDIA_BASE = (process.env.NEXT_PUBLIC_MEDIA_BASE ?? "/media").replace(/\/$/, "");

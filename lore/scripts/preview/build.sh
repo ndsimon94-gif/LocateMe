@@ -21,6 +21,7 @@ const nextConfig: NextConfig = {
 };
 export default nextConfig;
 CFG
+rm -f "$work/.env.production"  # the preview serves its own copies of the films
 (cd "$work" && npx next build)
 mkdir -p "$out"
 mv "$work/out/_next" "$work/out/assets-next"

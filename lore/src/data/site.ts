@@ -7,7 +7,7 @@ const env = (v: string | undefined) => (v && v.trim() ? v.trim() : undefined);
 
 export const SITE = {
   /**
-   * The site's public address, with no trailing slash, e.g. https://lore.org.
+   * The site's public address, with no trailing slash, e.g. https://lorestories.org.
    * Link previews (the share image) and canonical links are built from it, so
    * set NEXT_PUBLIC_SITE_URL before the production build.
    */

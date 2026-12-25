@@ -44,16 +44,13 @@ Pages, filters, the map, search, "Echoes" and related stories are all **derived*
 
 ## Forms
 
-The Share a Story, Contact, Newsletter and Support forms post to `/api/*`, and `src/lib/intake.ts` checks and delivers each one:
+The Share a Story, Contact, Newsletter and Support forms post to `/api/*`, and `src/lib/intake.ts` checks each one and emails it to LORE's inbox (`FORMS_TO_EMAIL`) through Cloudflare Email Routing, from `forms@lorestories.org`. Hitting Reply answers the person who wrote in. The inbox must be a verified destination address in Email Routing. Newsletter sign-ups arrive in the inbox too, unless MailerLite keys are set, in which case they go straight onto the list. Resend can stand in for Cloudflare email if needed.
 
-- Story, contact and support messages are emailed to LORE's inbox through [Resend](https://resend.com). Hitting Reply answers the person who wrote in.
-- Newsletter sign-ups are added to a [MailerLite](https://www.mailerlite.com) group.
-
-Both are configured with server-side secrets (see `.env.example`). Until they are set, the live site answers "not connected yet" rather than dropping messages, and `npm run dev` just logs them. The privacy note is at `/privacy`.
+Until `FORMS_TO_EMAIL` is set, the live site answers "not connected yet" rather than dropping messages, and `npm run dev` just logs them. The privacy note is at `/privacy`.
 
 ## Settings
 
-Everything that differs between environments is an environment variable, listed in `.env.example`. `NEXT_PUBLIC_*` values are baked in at build time: set them in `.env.production` (not committed) or the build environment. The important ones:
+Everything that differs between environments is an environment variable, listed in `.env.example`. `NEXT_PUBLIC_*` values are baked in at build time: they live in `.env.production`, which is committed because none of them are secret. The important ones:
 
 | Variable | What it does |
 | --- | --- |
@@ -68,11 +65,11 @@ The site runs on Cloudflare Workers through the [OpenNext adapter](https://openn
 ```bash
 npm run preview          # build and run locally in the Workers runtime (http://localhost:8787)
 npx wrangler login       # once
-npx wrangler secret put RESEND_API_KEY      # and FORMS_FROM_EMAIL, FORMS_TO_EMAIL, MAILERLITE_API_KEY, MAILERLITE_GROUP_ID
+npx wrangler secret put FORMS_TO_EMAIL      # LORE's inbox, verified in Email Routing
 npm run deploy
 ```
 
-Add the domain under `routes` in `wrangler.jsonc` once it is on the Cloudflare account. For local secrets, put them in `.dev.vars`.
+The site answers on lorestories.org and www.lorestories.org (`routes` in `wrangler.jsonc`). For local secrets, put them in `.dev.vars`.
 
 ## Films
 

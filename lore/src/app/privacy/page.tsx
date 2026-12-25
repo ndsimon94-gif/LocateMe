@@ -42,8 +42,8 @@ export default function PrivacyPage() {
           </p>
           <h2>Who handles it for us</h2>
           <p>
-            The site runs on Cloudflare. Form messages are delivered by Resend, and the mailing list is kept with
-            MailerLite. Each handles your details only to provide that service to LORE.
+            The site runs on Cloudflare, which also delivers form messages to our inbox. If we later use a
+            separate service for the mailing list, it will handle your address only to send our letters.
           </p>
           <h2>What we don’t do</h2>
           <p>
