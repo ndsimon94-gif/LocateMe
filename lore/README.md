@@ -44,7 +44,45 @@ Pages, filters, the map, search, "Echoes" and related stories are all **derived*
 
 ## Forms
 
-The Share a Story, Contact, Newsletter and Support forms post to `/api/*`. `src/lib/intake.ts` validates each submission and logs it. **Connect a real destination there** (email, a CRM, Airtable, the archive database). The donate button points to `SITE.donateUrl` until a payment provider is connected.
+The Share a Story, Contact, Newsletter and Support forms post to `/api/*`, and `src/lib/intake.ts` checks and delivers each one:
+
+- Story, contact and support messages are emailed to LORE's inbox through [Resend](https://resend.com). Hitting Reply answers the person who wrote in.
+- Newsletter sign-ups are added to a [MailerLite](https://www.mailerlite.com) group.
+
+Both are configured with server-side secrets (see `.env.example`). Until they are set, the live site answers "not connected yet" rather than dropping messages, and `npm run dev` just logs them. The privacy note is at `/privacy`.
+
+## Settings
+
+Everything that differs between environments is an environment variable, listed in `.env.example`. `NEXT_PUBLIC_*` values are baked in at build time: set them in `.env.production` (not committed) or the build environment. The important ones:
+
+| Variable | What it does |
+| --- | --- |
+| `NEXT_PUBLIC_SITE_URL` | The public web address. Link previews (the share image) are built from it |
+| `NEXT_PUBLIC_MEDIA_BASE` | Where the films are served from (the R2 bucket's public address) |
+| `NEXT_PUBLIC_CONTACT_EMAIL`, `NEXT_PUBLIC_DONATE_URL`, `NEXT_PUBLIC_YOUTUBE_URL`, `NEXT_PUBLIC_INSTAGRAM_URL` | Public links |
+
+## Hosting on Cloudflare
+
+The site runs on Cloudflare Workers through the [OpenNext adapter](https://opennext.js.org/cloudflare). Pages are prerendered and served as static assets; only the form endpoints run code.
+
+```bash
+npm run preview          # build and run locally in the Workers runtime (http://localhost:8787)
+npx wrangler login       # once
+npx wrangler secret put RESEND_API_KEY      # and FORMS_FROM_EMAIL, FORMS_TO_EMAIL, MAILERLITE_API_KEY, MAILERLITE_GROUP_ID
+npm run deploy
+```
+
+Add the domain under `routes` in `wrangler.jsonc` once it is on the Cloudflare account. For local secrets, put them in `.dev.vars`.
+
+## Films
+
+The films are not in git and are not uploaded with the site (`public/.assetsignore`). Make web-sized copies with
+
+```bash
+bash scripts/films/encode.sh <folder of originals> <output folder>
+```
+
+(1080p H.264, about 3.5 Mbps, streams before it finishes downloading), upload the output to an R2 bucket with public access on a subdomain such as `media.`, and set `NEXT_PUBLIC_MEDIA_BASE` to that address. Each film is `<slug>.mp4`.
 
 ## Design notes
 

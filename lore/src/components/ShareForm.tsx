@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { submitForm } from "@/lib/submit";
 import styles from "./ShareForm.module.css";
@@ -167,7 +168,7 @@ export function ShareForm() {
         <button type="submit" className="btn btn-solid" disabled={state === "sending"}>
           {state === "sending" ? "Sending…" : "Send to LORE"}
         </button>
-        <p className="meta">Sending this doesn’t commit anyone to anything. It simply starts a conversation.</p>
+        <p className="meta">Sending this doesn’t commit anyone to anything. It simply starts a conversation. <Link href="/privacy">How we look after what you send</Link>.</p>
         {state === "error" && <p className={styles.err}>Something went wrong. Please try again, or write to us directly.</p>}
       </div>
     </form>

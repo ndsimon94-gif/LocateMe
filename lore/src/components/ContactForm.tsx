@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useState } from "react";
 import { submitForm } from "@/lib/submit";
@@ -87,6 +88,9 @@ export function ContactForm({ storyTitles }: { storyTitles: Record<string, strin
         <button type="submit" className="btn btn-solid" disabled={state === "sending"}>
           {state === "sending" ? "Sending…" : "Send"}
         </button>
+        <p className="meta">
+          We use your details only to reply. <Link href="/privacy">Privacy</Link>
+        </p>
         {state === "error" && <p className={styles.err}>Something went wrong. Please try again.</p>}
       </div>
     </form>

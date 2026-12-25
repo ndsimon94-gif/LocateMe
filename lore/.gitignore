@@ -6,3 +6,10 @@ next-env.d.ts
 
 # Films are served from NEXT_PUBLIC_MEDIA_BASE in production; local copies stay out of git.
 /public/media/
+
+# Cloudflare / OpenNext
+.open-next/
+.wrangler/
+.dev.vars
+.env*.local
+.env.production

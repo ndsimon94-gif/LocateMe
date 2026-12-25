@@ -1,3 +1,4 @@
+import { SITE } from "@/data/site";
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -27,13 +28,8 @@ const instrument = localFont({
   display: "swap",
 });
 
-/** The site's public address: set NEXT_PUBLIC_SITE_URL once a domain exists; Vercel's URL is used until then. */
-const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ??
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000");
-
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
+  metadataBase: new URL(SITE.url),
   title: {
     default: "LORE — Living Oral Record Exchange",
     template: "%s — LORE",

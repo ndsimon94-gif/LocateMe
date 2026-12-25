@@ -60,6 +60,7 @@ export function SiteFooter() {
             <a href={SITE.social.instagram} aria-label="LORE on Instagram (placeholder link)">
               Instagram
             </a>
+            <Link href="/privacy">Privacy</Link>
             <span>© {new Date().getFullYear()} LORE</span>
           </div>
         </div>
