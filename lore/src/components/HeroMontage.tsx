@@ -9,7 +9,7 @@ const HOLD = 6500;
 
 /**
  * The opening sequence: slow, silent portraits that drift and dissolve into
- * one another, with a line of text that builds across the slides. A thin bar
+ * one another, with a quote about stories, credited to its author,. A thin bar
  * for each slide shows where the sequence is. It holds still for people who
  * ask for reduced motion, and can be paused.
  */
@@ -51,11 +51,17 @@ export function HeroMontage({ slides }: { slides: HeroSlide[] }) {
       </div>
 
       <div className={styles.foot}>
-        <p className={styles.line} aria-live="off">
-          <span key={i} className={styles.lineText}>
-            {slides[i].line}
-          </span>
-        </p>
+        <figure className={styles.line} aria-live="off">
+          <div key={i} className={styles.lineText}>
+            <blockquote className={styles.quote}>
+              <p>“{slides[i].quote}”</p>
+            </blockquote>
+            <figcaption className={styles.cite}>
+              <span className={styles.author}>{slides[i].author}</span>
+              <cite>{slides[i].work}</cite>
+            </figcaption>
+          </div>
+        </figure>
         <a href="#begin" className={styles.begin}>
           <span>Begin</span>
           <span className={styles.drop} aria-hidden="true" />

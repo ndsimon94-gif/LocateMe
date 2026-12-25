@@ -126,7 +126,7 @@ export default function AboutPage() {
 
       <section className="wrap" aria-label="Photo credits">
         <p className={styles.credits}>
-          The portraits that open the home page are stock photographs, not storytellers in the archive. With thanks to{" "}
+          The portraits that open the home page are stock photographs, not storytellers in the archive, and the quotes beside them are from the writers named, not the people pictured. With thanks to{" "}
           {HERO_SLIDES.map((s, n) => (
             <span key={s.credit.source}>
               <a href={s.credit.source} target="_blank" rel="noopener">
