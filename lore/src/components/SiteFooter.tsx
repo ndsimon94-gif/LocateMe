@@ -9,6 +9,7 @@ const LINKS = [
   { href: "/map", label: "Map" },
   { href: "/share", label: "Share a Story" },
   { href: "/principles", label: "Our Principles" },
+  { href: "/blog", label: "Journal" },
   { href: "/about", label: "About" },
   { href: "/support", label: "Support" },
   { href: "/contact", label: "Contact" },

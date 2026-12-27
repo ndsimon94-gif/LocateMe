@@ -102,3 +102,7 @@ bash scripts/films/encode.sh <folder of originals> <output folder>
 - Palette: paper, ink, clay, ochre, moss and firelight, defined as tokens in `src/app/globals.css`.
 - Motion is slow and respects `prefers-reduced-motion`.
 - There are no view counts, likes, trending lists or "recommended for you". Related stories are linked by place, theme and kind of story.
+
+## The Journal (blog)
+
+`/blog` lists long-form articles, and `/blog/[slug]` renders each one. All of it comes from `src/data/blog.ts`: title, summary, author, photograph (with credit), body, sources and the LORE stories it links to. Articles are written by LORE under pen names, and the site says so; to credit a real collaborator, change the name in `AUTHORS` once they have agreed. Article photographs are Pexels stock images in `public/blog/`. `blogSitemapEntries()` in `src/lib/blog.ts` gives the sitemap entries.
