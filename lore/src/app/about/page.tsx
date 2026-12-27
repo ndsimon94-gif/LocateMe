@@ -11,6 +11,7 @@ import styles from "./about.module.css";
 export const metadata: Metadata = {
   title: "About",
   description: "LORE is a nonprofit home for stories passed between generations, told by the people who carry them.",
+  alternates: { canonical: "/about" },
 };
 
 /** Storytellers seen in the archive's films, each linking to their story. */

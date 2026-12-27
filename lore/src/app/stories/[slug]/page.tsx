@@ -11,6 +11,7 @@ import { StoryPlayer } from "@/components/story/StoryPlayer";
 import { Transcript } from "@/components/story/Transcript";
 import type { ProtocolLevel } from "@/data/types";
 import { formatDuration, getAllStories, getRelated, getStoryBySlug } from "@/lib/stories";
+import { SHARE_DEFAULTS, jsonLd, storyVideoLd } from "@/lib/seo";
 import styles from "./story.module.css";
 
 export function generateStaticParams() {
@@ -24,7 +25,15 @@ export async function generateMetadata({ params }: PageProps<"/stories/[slug]">)
   return {
     title: `${s.title} — told by ${s.storyteller}`,
     description: s.description,
+    alternates: { canonical: `/stories/${s.slug}` },
     robots: s.demo ? { index: false } : undefined,
+    // The story's own branded thumbnail (title and storyteller on the image) is its link preview.
+    openGraph: {
+      ...SHARE_DEFAULTS,
+      type: "video.other",
+      url: `/stories/${s.slug}`,
+      ...(s.thumbnail.src ? { images: [{ url: s.thumbnail.src, width: 1280, height: 720, alt: s.thumbnail.alt || `${s.title}, told by ${s.storyteller}` }] } : {}),
+    },
   };
 }
 
@@ -61,9 +70,12 @@ export default async function StoryPage({ params }: PageProps<"/stories/[slug]">
     { id: "care", label: "Care & permissions" },
   ];
 
+  const videoLd = storyVideoLd(story);
+
   return (
     <PlaybackProvider segments={story.transcript} duration={story.duration} hasVideo={!!story.video.src} hasAudio={!!story.video.audio} initialCaptions={story.video.burnedInSubtitles ? "off" : "en"}>
       <article>
+        {videoLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(videoLd) }} />}
         {/* ───────── The film ───────── */}
         <section className={`dark ${styles.film}`} id="film" aria-label="The film">
           <div className={styles.filmInner}>

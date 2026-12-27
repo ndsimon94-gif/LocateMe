@@ -8,6 +8,7 @@ import styles from "./share.module.css";
 export const metadata: Metadata = {
   title: "Share a Story",
   description: "Tell us about a story you carry, or someone whose stories should be heard. No filmmaking experience needed.",
+  alternates: { canonical: "/share" },
 };
 
 /**

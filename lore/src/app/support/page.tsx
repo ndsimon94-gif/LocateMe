@@ -10,6 +10,7 @@ import styles from "./support.module.css";
 export const metadata: Metadata = {
   title: "Support LORE",
   description: "LORE is a nonprofit. Your support helps record, translate and care for stories, and the people who tell them.",
+  alternates: { canonical: "/support" },
 };
 
 const HELPS = [

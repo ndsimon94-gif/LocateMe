@@ -9,6 +9,7 @@ import { getAllStories } from "@/lib/stories";
 export const metadata: Metadata = {
   title: "Contact",
   description: "Write to LORE — about a story, a storyteller, support or partnership.",
+  alternates: { canonical: "/contact" },
 };
 
 export default function ContactPage() {
