@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { SITE } from "@/data/site";
+import { blogSitemapEntries } from "@/lib/blog";
 import { getAllStories } from "@/lib/stories";
 
 /** Every public page, so search engines find each story. Placeholder (demo) stories are left out. */
@@ -31,5 +32,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
       images: s.thumbnail.src ? [`${SITE.url}${s.thumbnail.src}`] : undefined,
     })),
+    ...blogSitemapEntries(SITE.url),
   ];
 }

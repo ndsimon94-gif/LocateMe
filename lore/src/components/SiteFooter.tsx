@@ -65,6 +65,7 @@ export function SiteFooter() {
                 Instagram
               </a>
             )}
+            <Link href="/blog">Journal</Link>
             <Link href="/privacy">Privacy</Link>
             <span>© {new Date().getFullYear()} LORE</span>
           </div>
