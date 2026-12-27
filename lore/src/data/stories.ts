@@ -23,6 +23,17 @@ import { URUJANGU } from "./transcripts/urujangu";
 import { WIDOW_WHO_COULD_NOT_SAY_HIS_NAME } from "./transcripts/widow";
 import { YEYEMOOLU } from "./transcripts/yeyemoolu";
 import { THE_WORLD_IS_CRUEL } from "./transcripts/world-cruel";
+import { HAYNA } from "./transcripts/hayna";
+import { KURUNMI } from "./transcripts/kurunmi";
+import { FAIRIES } from "./transcripts/fairies";
+import { LA_TUNDA } from "./transcripts/la-tunda";
+import { LA_MONA } from "./transcripts/la-mona";
+import { KUKUFIA } from "./transcripts/kukufia";
+import { CHICKEN } from "./transcripts/chicken";
+import { BIRD } from "./transcripts/bird";
+import { CAPE } from "./transcripts/cape";
+import { CASSOWARY } from "./transcripts/cassowary";
+import { SHEPHERD } from "./transcripts/shepherd";
 import type { Language, Story } from "./types";
 
 /**
@@ -40,6 +51,15 @@ const L = {
   bem: { code: "bem", name: "Bemba", endonym: "Ichibemba" },
   or: { code: "or", name: "Odia (Baleswari)", endonym: "ଓଡ଼ିଆ" },
   yo: { code: "yo", name: "Yoruba", endonym: "Èdè Yorùbá" },
+  ary: { code: "ary", name: "Moroccan Arabic (Darija)", endonym: "الدارجة" },
+  it: { code: "it", name: "Italian", endonym: "Italiano" },
+  es: { code: "es", name: "Spanish", endonym: "Español" },
+  tci: { code: "tci", name: "Komnzo" },
+  erk: { code: "erk", name: "Nafsan (South Efate)" },
+  kac: { code: "kac", name: "Jinghpaw", endonym: "Jinghpaw ga" },
+  smw: { code: "smw", name: "Sumbawa", endonym: "Basa Samawa" },
+  kgv: { code: "kgv", name: "Kalamang" },
+  dar: { code: "dar", name: "Sanzhi Dargwa" },
   /** Not yet confirmed: hidden from cards, filters and the story page. */
   und: { code: "und", name: "To be confirmed" },
 } satisfies Record<string, Language>;
@@ -114,6 +134,34 @@ const CANCEL_1989 = {
   },
   publicationDate: "2026-12-25",
 };
+
+const BY_SA_4 = {
+  name: "Creative Commons Attribution-ShareAlike 4.0 International",
+  url: "https://creativecommons.org/licenses/by-sa/4.0/",
+};
+const BY_4 = {
+  name: "Creative Commons Attribution 4.0 International",
+  url: "https://creativecommons.org/licenses/by/4.0/",
+};
+const SHARE_ALIKE_SUMMARY =
+  "This recording is shared under an open licence: you may watch, share and adapt it, as long as you credit the storyteller and the people who recorded it, and share what you make under the same licence.";
+
+/** Spoken-language recordings from the Multi-CAST archive (University of Bamberg), told by speakers it names only by code. */
+const MULTI_CAST = {
+  storytellerRole: "storyteller (archive recording)",
+  subtitleLanguages: [L.en],
+  culturalProtocol: {
+    level: "open" as const,
+    summary:
+      "This archive recording is shared under an open licence: you may watch, share and adapt it, as long as you credit the storyteller, the researchers who recorded it and the Multi-CAST archive.",
+    notes: [],
+  },
+  publicationDate: "2026-12-27",
+};
+const MULTI_CAST_NOTE =
+  "The recording comes from the Multi-CAST archive of spoken language. The English follows the archive's own translation, lightly copyedited, and the film's pictures are AI-assisted illustrations, not documentary images.";
+const MULTI_CAST_CHANGES =
+  "Adapted by LORE: archive English captions copyedited, titles and AI-assisted illustrations (not documentary images). Archive translation checked.";
 
 const images = (slug: string, portraitAlt: string, stillAlt: string) => ({
   video: { src: film(slug), poster: `/stories/${slug}/thumbnail.jpg`, burnedInSubtitles: true },
@@ -561,5 +609,492 @@ export const STORIES: Story[] = [
     ),
     pullQuote: "I want to become something that will be of use to everyone.",
     publicationDate: "2026-12-25",
+  },
+  {
+    id: "lore-0017",
+    slug: "hayna-and-the-ghoul",
+    title: "Hayna and the Ghoul",
+    storyteller: "Ibtissam El Jaouhari",
+    storytellerBio:
+      "Ibtissam El Jaouhari tells folktales from Morocco in Moroccan Arabic. This telling was recorded in May 2023 and shared on Wikimedia Commons.",
+    storytellerRole: "storyteller",
+    community: "Moroccan storytellers",
+    place: "Morocco",
+    country: "Morocco",
+    region: "Africa",
+    coordinates: [-6.85, 33.97],
+    language: L.ary,
+    subtitleLanguages: [L.en],
+    duration: 924,
+    description:
+      "When Hayna is taken by a ghoul, her beloved sets out to find her. A tale of devotion, cunning, transformation and escape, told in the rich tradition of Moroccan folklore.",
+    storyContext: [
+      "When Hayna is taken by a ghoul, her beloved sets out to find her. A tale of devotion, cunning, transformation and escape, told in the rich tradition of Moroccan folklore.",
+      "Before the story begins, Ibtissam El Jaouhari explains what such tales meant: until the 1960s and 1970s, families gathered at night to hear grandmothers and mothers tell them, and the tales kept words and proverbs that have vanished from everyday speech.",
+      "The film's pictures are AI-assisted illustrations, not documentary images. The English subtitles are awaiting review by a Darija speaker.",
+    ],
+    themes: ["Devotion", "Cunning", "Transformation", "Escape", "Ghouls", "Marriage"],
+    storyType: ["Folktale", "Wonder Tale"],
+    transcript: HAYNA,
+    culturalProtocol: {
+      level: "open",
+      summary: SHARE_ALIKE_SUMMARY,
+      notes: [],
+    },
+    source: {
+      credit: "Recording credited to Ibtissam El Jaouhari, 30 May 2023",
+      publication: { title: "Hayna and the Ghoul (1).ogg (Wikimedia Commons)" },
+      license: BY_SA_4,
+      changes:
+        "Adapted by LORE: English subtitles, AI-assisted illustrations and sound levels. The translation is awaiting review by a Darija speaker.",
+    },
+    ...images(
+      "hayna-and-the-ghoul",
+      "An illustration of a Moroccan family gathered on cushions in a lamplit room",
+      "An illustration of girls carrying bundles of firewood along a hill path at sunset",
+    ),
+    pullQuote: "My tale has gone down this river, and I remain with you, good people.",
+    publicationDate: "2026-12-27",
+  },
+  {
+    id: "lore-0018",
+    slug: "kurunmi-the-warlord-who-would-not-bend",
+    title: "Kurunmi, the Warlord Who Would Not Bend",
+    storyteller: "Esuola Adeyemi Olubanjo",
+    storytellerBio:
+      "Esuola Adeyemi Olubanjo is a local chief of Ìjàyè, in Oyo State, Nigeria, and tells the history of Kurunmi as his descendants keep it. He was interviewed in Ìjàyè in November 2024.",
+    storytellerRole: "local chief of Ìjàyè",
+    community: "Yoruba people of Ìjàyè",
+    place: "Ìjàyè, Oyo State",
+    country: "Nigeria",
+    region: "Africa",
+    coordinates: [3.87, 7.6],
+    language: L.yo,
+    subtitleLanguages: [L.en],
+    duration: 599,
+    description:
+      "In nineteenth-century Yorubaland, the warrior Kurunmi defies a change in royal tradition. A struggle for power and honor divides his people, and the once-formidable town of Ìjàyè falls.",
+    storyContext: [
+      "In nineteenth-century Yorubaland, the warrior Kurunmi defies a change in royal tradition. A struggle for power and honor divides his people, and the once-formidable town of Ìjàyè falls.",
+      "Esuola Adeyemi Olubanjo tells it as family history: how Kurunmi's descendants changed their names to survive, and why so many people still regard Ìjàyè as their home.",
+      "This is a shortened edit of the interview. The English translation is awaiting review, and the subtitles mark the passages they could not make out.",
+    ],
+    themes: ["Power", "Honor", "War", "Tradition", "Kingship", "Family history"],
+    storyType: ["History", "Legend", "Story of Place"],
+    transcript: KURUNMI,
+    culturalProtocol: {
+      level: "open",
+      summary: SHARE_ALIKE_SUMMARY,
+      notes: [],
+    },
+    source: {
+      credit: "Interview recorded in Ìjàyè, 10 November 2024. Produced and directed by Tunde Oladimeji for the Yoruba Wikimedians User Group",
+      publication: { title: "Are Kunrunmi.webm (Wikimedia Commons)" },
+      license: BY_SA_4,
+      changes:
+        "Adapted by LORE: shortened edit, English subtitles, titles and sound levels. The English translation and the clearance of the soundtrack are awaiting review.",
+    },
+    ...images(
+      "kurunmi-the-warlord-who-would-not-bend",
+      "Esuola Adeyemi Olubanjo in a blue cap and patterned robe",
+      "Esuola Adeyemi Olubanjo seated before a weathered wall",
+    ),
+    pullQuote: "You cannot serve the father and then serve the son.",
+    publicationDate: "2026-12-27",
+  },
+  {
+    id: "lore-0019",
+    slug: "the-fairies-of-the-apuan-alps",
+    title: "The Fairies of the Apuan Alps",
+    storyteller: "Antonia Cerboncini",
+    storytellerBio:
+      "Antonia Cerboncini is a former schoolteacher in Forno, a village in the mountains above Massa, in Tuscany. She was interviewed at home in May 2010 for the Museo Italiano dell'Immaginario Folklorico.",
+    storytellerRole: "former schoolteacher",
+    community: "Forno, in the Apuan Alps",
+    place: "Forno, Massa, Tuscany",
+    country: "Italy",
+    region: "Europe",
+    coordinates: [10.18, 44.08],
+    language: L.it,
+    subtitleLanguages: [L.en],
+    duration: 218,
+    description:
+      "In the Apuan Alps, shimmering stones and moonlit caves inspired tales of fairies. Antonia recalls the gifts of their enchanted cloth, and how human greed drove them away forever.",
+    storyContext: [
+      "In the Apuan Alps, shimmering stones and moonlit caves inspired tales of fairies. Antonia recalls the gifts of their enchanted cloth, and how human greed drove them away forever.",
+      "In Forno's tradition, she explains, the fairies were not the usual sort: they were ordinary women who grew tired of men and went away to live in the onyx quarry.",
+      "The opening words are by the interviewer, Walter Fiani. The English subtitles are machine-assisted and awaiting review by an Italian speaker.",
+    ],
+    themes: ["Fairies", "Greed", "Gifts", "Mountains", "Moonlight"],
+    storyType: ["Legend", "Story of Place", "Memory"],
+    transcript: FAIRIES,
+    culturalProtocol: {
+      level: "open",
+      summary: SHARE_ALIKE_SUMMARY,
+      notes: [],
+    },
+    source: {
+      credit: "Interview recorded 9 May 2010 by Umbertobertolini, Museo Italiano dell'Immaginario Folklorico",
+      publication: { title: "Wikimedia Commons" },
+      license: BY_SA_4,
+      changes:
+        "Adapted by LORE: titles, English subtitles and sound levels; the interview footage is kept in full. Subtitles machine-assisted, review by an Italian speaker pending.",
+    },
+    ...images(
+      "the-fairies-of-the-apuan-alps",
+      "Antonia Cerboncini at home, in glasses and a brown jacket",
+      "Antonia Cerboncini seated in her sitting room",
+    ),
+    pullQuote: "They said the moon whitened it, making the cloth even more beautiful.",
+    publicationDate: "2026-12-27",
+  },
+  {
+    id: "lore-0020",
+    slug: "la-tunda",
+    title: "La Tunda",
+    storyteller: "Telmo Santiago Angulo Caicedo",
+    storytellerBio:
+      "Telmo Santiago Angulo Caicedo, known as Telmo el Decimero, is a poet from Tumaco, on Colombia's Pacific coast, who tells stories in décima verse. He was 28 when this was recorded in 2020 for Relatos Libres del Pacífico.",
+    storytellerRole: "décima poet",
+    community: "Afro-Colombian communities of the Pacific coast",
+    place: "Tumaco, Nariño",
+    country: "Colombia",
+    region: "South America",
+    coordinates: [-78.79, 1.8],
+    language: L.es,
+    subtitleLanguages: [L.en],
+    duration: 280,
+    description:
+      "In the mangroves of Colombia's Pacific coast, a shapeshifting spirit guards the forest and lures the unruly away in a familiar form. Telmo recounts her legend in décima cimarrona verse.",
+    storyContext: [
+      "In the mangroves of Colombia's Pacific coast, a shapeshifting spirit guards the forest and lures the unruly away in a familiar form. Telmo recounts her legend in décima cimarrona verse.",
+      "La Tunda punishes rude children and womanising men, but she is also a guardian of the forest. Telmo first speaks of oral literature on the Pacific coast, then gives his own version in verse.",
+      "The film's pictures are AI-assisted illustrations. The English subtitles are machine-assisted and awaiting review.",
+    ],
+    themes: ["Spirits", "Shapeshifting", "Mangroves", "Children", "Warnings", "Verse"],
+    storyType: ["Legend", "Poem", "Cautionary Tale"],
+    transcript: LA_TUNDA,
+    culturalProtocol: {
+      level: "open",
+      summary: SHARE_ALIKE_SUMMARY,
+      notes: [],
+    },
+    source: {
+      credit: "Relatos Libres del Pacífico, 2020. Audio by Vlahebo, with support from Cultura Viva, Nariño",
+      publication: { title: "Wikimedia Commons" },
+      license: BY_SA_4,
+      changes:
+        "Adapted by LORE: English subtitles (machine-assisted, review pending), titles and AI-assisted illustrations.",
+    },
+    ...images(
+      "la-tunda",
+      "An illustration of a shadowy figure among mangrove roots",
+      "An illustration of stilt houses over the water at sunset",
+    ),
+    pullQuote: "La Tunda is a spirit, respected and renowned.",
+    publicationDate: "2026-12-27",
+  },
+  {
+    id: "lore-0021",
+    slug: "la-mona-del-tigre",
+    title: "La Mona del Tigre",
+    storyteller: "Helmer Hernández Rosales",
+    storytellerBio:
+      "Helmer Hernández Rosales is a teacher and a lover of literature in Tumaco, on Colombia's Pacific coast. This was recorded in 2021 for Relatos Libres del Pacífico.",
+    storytellerRole: "teacher",
+    community: "Afro-Colombian communities of the Pacific coast",
+    place: "Tumaco, Nariño",
+    country: "Colombia",
+    region: "South America",
+    coordinates: [-78.76, 1.82],
+    language: L.es,
+    subtitleLanguages: [L.en],
+    duration: 289,
+    description:
+      "In Tumaco, a mysterious blonde woman appears by the roadside after dark, asking drivers for a ride. The men who stop for her discover that her destination is the local cemetery.",
+    storyContext: [
+      "In Tumaco, a mysterious blonde woman appears by the roadside after dark, asking drivers for a ride. The men who stop for her discover that her destination is the local cemetery. A legend from Colombia's Pacific coast.",
+      "She was called La Mona because she was blonde, and del Tigre after El Tigre, the place at the entrance to Tumaco where she appeared most often.",
+      "This is an excerpt: the programme's introduction and closing are left out. The film's pictures are AI-assisted illustrations, and the English captions are awaiting review by a fluent speaker.",
+    ],
+    themes: ["Ghosts", "Roads", "Night", "Warnings", "Cemeteries"],
+    storyType: ["Legend", "Urban Legend", "Cautionary Tale"],
+    transcript: LA_MONA,
+    culturalProtocol: {
+      level: "open",
+      summary: SHARE_ALIKE_SUMMARY,
+      notes: [],
+    },
+    source: {
+      credit: "Relatos Libres del Pacífico, 2021. Research, recording, editing and music by Vladimir Hernández Botina, with support from Cultura Viva, Nariño",
+      publication: { title: "Wikimedia Commons" },
+      license: BY_SA_4,
+      changes:
+        "LORE excerpt: the programme introduction and closing funding credit are omitted. English captions cross-checked against Spanish speech recognition, fluent review pending. AI-assisted illustrations.",
+    },
+    ...images(
+      "la-mona-del-tigre",
+      "An illustration of a blonde woman at a rainy roadside at night, waving down a taxi",
+      "An illustration of a cemetery at night, with a taxi passing on the road",
+    ),
+    pullQuote: "For every situation, every event, there is a story to tell, real or imagined.",
+    publicationDate: "2026-12-27",
+  },
+  {
+    id: "lore-0022",
+    slug: "the-tale-of-kukufia",
+    title: "The Tale of Kukufia",
+    storyteller: "Abia Bai",
+    storytellerBio:
+      "Abia Bai is from Rouku, a village in the Western Province of Papua New Guinea, and tells this story in Komnzo. It was recorded and translated by the linguist Christian Döhler in September 2010.",
+    storytellerRole: "storyteller",
+    community: "Komnzo speakers of Rouku",
+    place: "Rouku, Western Province",
+    country: "Papua New Guinea",
+    region: "Oceania",
+    coordinates: [141.6, -8.7],
+    language: L.tci,
+    subtitleLanguages: [L.en],
+    duration: 403,
+    description:
+      "A man named Kukufia takes two children fishing. When he harms the boy, their father must find out what happened and confront him. A traditional story from Rouku village.",
+    storyContext: [
+      "A man named Kukufia takes two children fishing. When he harms the boy, their father must find out what happened and confront him. A traditional story from Rouku village.",
+      "The places in the story, such as Masu, Mnzärfr and Zöfäthak, are named in Komnzo as the storyteller gives them.",
+      "The film's pictures are AI-assisted illustrations. The English follows Christian Döhler's translation.",
+    ],
+    themes: ["Children", "Fishing", "Justice", "Transformation", "Rivers"],
+    storyType: ["Folktale", "Traditional Story"],
+    transcript: KUKUFIA,
+    culturalProtocol: {
+      level: "attribution",
+      summary:
+        "This recording is shared under a noncommercial licence: you may watch, share and adapt it for noncommercial purposes, as long as you credit the storyteller and the researcher. It may not be used commercially.",
+      notes: [],
+    },
+    source: {
+      credit: "Recorded and translated by Christian Döhler, 5 September 2010",
+      publication: {
+        title: "Komnzo text corpus (2024), doi:10.5281/zenodo.11440671; original recording doi:10.5281/zenodo.11189889",
+        url: "https://doi.org/10.5281/zenodo.11440671",
+      },
+      license: {
+        name: "Creative Commons Attribution-NonCommercial 4.0 International",
+        url: "https://creativecommons.org/licenses/by-nc/4.0/",
+      },
+      changes: "Adapted by LORE: English subtitles from the corpus translation, titles and AI-assisted illustrations. Noncommercial use only.",
+    },
+    ...images(
+      "the-tale-of-kukufia",
+      "An illustration of a dugout canoe on a quiet river",
+      "An illustration of a river winding through grassland and palms",
+    ),
+    pullQuote: "He came up and shouted out his name: Kukufia!",
+    publicationDate: "2026-12-27",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0023",
+    slug: "the-chicken-and-the-swamphen",
+    title: "The Chicken and the Swamphen",
+    storyteller: "Archive speaker NF02",
+    storytellerBio:
+      "A speaker of Nafsan from Efate, in Vanuatu, recorded in 1998. The archive identifies the storyteller only by the code NF02.",
+    community: "Nafsan (South Efate) speakers",
+    place: "Efate",
+    country: "Vanuatu",
+    region: "Oceania",
+    coordinates: [168.33, -17.74],
+    language: L.erk,
+    duration: 172,
+    description:
+      "Two birds go swimming together. When one takes the other's comb, the forest and the village become their worlds.",
+    storyContext: [
+      "Two birds go swimming together. When one takes the other's comb, the forest and the village become their worlds.",
+      "It explains why the chicken stays around the house, and why the swamphen hides in the bush.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Animals", "Theft", "Shame", "Friendship", "Origins"],
+    storyType: ["Animal Tale", "Origin Story"],
+    transcript: CHICKEN,
+    source: {
+      credit: "Recorded by Nick Thieberger; corpus by Nick Thieberger and Timothy Brickell, 1998",
+      publication: {
+        title: "Multi-CAST Nafsan, text mc_nafsan_taapes (audio doi:10.48564/unibafd-jq8x6-d8p78)",
+        url: "https://doi.org/10.48564/unibafd-jq8x6-d8p78",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "the-chicken-and-the-swamphen",
+      "An illustration of a red-brown chicken outside a thatched hut",
+      "An illustration of a chicken and a blue swamphen at the edge of the sea",
+    ),
+    pullQuote: "Today the chicken stays around the house because it stole the swamphen’s comb.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0024",
+    slug: "the-man-who-became-a-bird",
+    title: "The Man Who Became a Bird",
+    storyteller: "Archive speaker JG01",
+    storytellerBio:
+      "A speaker of Jinghpaw from Kachin State, in Myanmar, recorded in 2017. The archive identifies the storyteller only by the code JG01.",
+    community: "Jinghpaw (Kachin) people",
+    place: "Kachin State",
+    country: "Myanmar",
+    region: "Asia",
+    coordinates: [97.4, 25.38],
+    language: L.kac,
+    duration: 249,
+    description:
+      "Two travelers spend the night in an abandoned village. When morning comes, one encounters a spirit and undergoes a mysterious transformation.",
+    storyContext: [
+      "Two travelers spend the night in an abandoned village. When morning comes, one encounters a spirit and undergoes a mysterious transformation.",
+      "The bird is called a mad eagle here, following the archive's English.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Spirits", "Journeys", "Transformation", "Birds", "Graves"],
+    storyType: ["Folktale", "Origin Story"],
+    transcript: BIRD,
+    source: {
+      credit: "Recorded by Keita Kurabe, 2017",
+      publication: {
+        title: "Multi-CAST Jinghpaw, text mc_jinghpaw_galang (audio doi:10.48564/unibafd-jav5f-paa07)",
+        url: "https://doi.org/10.48564/unibafd-jav5f-paa07",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "the-man-who-became-a-bird",
+      "An illustration of two travelers walking a forest path",
+      "An illustration of a ruined stilt house in the forest",
+    ),
+    pullQuote: "You sleep where you wish, and so will I.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0025",
+    slug: "the-cape-of-tears",
+    title: "The Cape of Tears",
+    storyteller: "Archive speaker SB03",
+    storytellerBio:
+      "A speaker of Sumbawa (Samawa) from the island of Sumbawa, in Indonesia, recorded in 1997. The archive identifies the storyteller only by the code SB03.",
+    community: "Samawa people of Sumbawa",
+    place: "Sumbawa",
+    country: "Indonesia",
+    region: "Asia",
+    coordinates: [117.42, -8.49],
+    language: L.smw,
+    duration: 428,
+    description:
+      "In this Sumbawa legend, a princess is healed by a stranger, but her father breaks a promise. A story of love, pride and the origin of a cape.",
+    storyContext: [
+      "In this Sumbawa legend, a princess is healed by a stranger, but her father breaks a promise. A story of love, pride and the origin of a cape.",
+      "The cape is Tanjung Menangis, the Weeping Cape. Part of the verse the stranger recites is untranslated in the archive.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Promises", "Love", "Pride", "Healing", "The sea"],
+    storyType: ["Legend", "Story of Place", "Origin Story"],
+    transcript: CAPE,
+    source: {
+      credit: "Recorded by Asako Shiohara, 1997",
+      publication: {
+        title: "Multi-CAST Sumbawa, text mc_sumbawa_menangis (audio doi:10.48564/unibafd-p63kx-vzd97)",
+        url: "https://doi.org/10.48564/unibafd-p63kx-vzd97",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "the-cape-of-tears",
+      "An illustration of a woman on the shore watching a sailing boat leave",
+      "An illustration of a bay below green mountains, with a village on the shore",
+    ),
+    pullQuote: "I hear your voice, my younger sister, at the tip of Tanjung Menangis.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0026",
+    slug: "the-cassowary-and-the-dog",
+    title: "The Cassowary and the Dog",
+    storyteller: "Archive speaker KL01",
+    storytellerBio:
+      "A speaker of Kalamang from the Karas Islands, in West Papua, Indonesia, recorded in 2018 with an audience listening in. The archive identifies the storyteller only by the code KL01.",
+    community: "Kalamang speakers of the Karas Islands",
+    place: "Karas Islands",
+    country: "Indonesia",
+    region: "Asia",
+    coordinates: [132.75, -3.55],
+    language: L.kgv,
+    duration: 307,
+    description:
+      "A dog chases a cassowary from the forest into the sea. Their journey becomes a legend of the islands, shoals and stones of Karas.",
+    storyContext: [
+      "A dog chases a cassowary from the forest into the sea. Their journey becomes a legend of the islands, shoals and stones of Karas.",
+      "The audience's voices are kept in the subtitles, and the storyteller ends with why the Buruwai people still keep away from that island.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Animals", "Islands", "The sea", "Taboo", "Landscape"],
+    storyType: ["Legend", "Story of Place", "Origin Story"],
+    transcript: CASSOWARY,
+    source: {
+      credit: "Recorded by Eline Visser, 2018",
+      publication: {
+        title: "Multi-CAST Kalamang, text mc_kalamang_kasuari (audio doi:10.48564/unibafd-z9wt8-jwd54)",
+        url: "https://doi.org/10.48564/unibafd-z9wt8-jwd54",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "the-cassowary-and-the-dog",
+      "An illustration of a dog on a rocky shore looking out to sea",
+      "An illustration of forested islands in a turquoise sea",
+    ),
+    pullQuote: "The two had become stone.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0027",
+    slug: "the-shepherd-and-bazhuk",
+    title: "The Shepherd and Bazhuk",
+    storyteller: "Archive speaker SD02",
+    storytellerBio:
+      "A speaker of Sanzhi Dargwa from Daghestan, in the Russian Caucasus, recorded in 2013. The archive identifies the storyteller only by the code SD02.",
+    community: "Sanzhi Dargwa speakers",
+    place: "Daghestan",
+    country: "Russia",
+    region: "Europe",
+    coordinates: [47.7, 42.15],
+    language: L.dar,
+    duration: 301,
+    description:
+      "A young shepherd is warned not to look at a certain grove of apple trees. His curiosity brings him face to face with Bazhuk.",
+    storyContext: [
+      "A young shepherd is warned not to look at a certain grove of apple trees. His curiosity brings him face to face with Bazhuk.",
+      "Bazhuk is a kind of witch. The boy escapes her by trickery, calling out from one hiding place after another.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Curiosity", "Witches", "Trickery", "Warnings", "Children"],
+    storyType: ["Folktale", "Wonder Tale"],
+    transcript: SHEPHERD,
+    source: {
+      credit: "Recorded by Diana Forker and Nils Norman Schiborr, 2013; translated by Diana Forker with Gadzhimurad Gadzhimuradov",
+      publication: {
+        title: "Multi-CAST Sanzhi Dargwa (audio doi:10.48564/unibafd-fahwc-1ha62)",
+        url: "https://doi.org/10.48564/unibafd-fahwc-1ha62",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "the-shepherd-and-bazhuk",
+      "An illustration of an apple tree heavy with red fruit",
+      "An illustration of sheep grazing below apple trees in a mountain valley",
+    ),
+    pullQuote: "Whatever happens, don’t look at them!",
   },
 ];

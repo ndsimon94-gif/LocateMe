@@ -30,6 +30,17 @@ films=(
   "paolo-world-cruel.mp4:the-world-is-cruel"
   "stanley-lion.mp4:the-lion-who-pounded-bark-cloth"
   "ademola.mp4:yeyemoolu-the-queen-who-became-a-well"
+  "hayna.mp4:hayna-and-the-ghoul"
+  "kurunmi.mp4:kurunmi-the-warlord-who-would-not-bend"
+  "fairies.mp4:the-fairies-of-the-apuan-alps"
+  "tunda.mp4:la-tunda"
+  "mona.mp4:la-mona-del-tigre"
+  "kukufia.mp4:the-tale-of-kukufia"
+  "chicken.mp4:the-chicken-and-the-swamphen"
+  "bird.mp4:the-man-who-became-a-bird"
+  "cape.mp4:the-cape-of-tears"
+  "cassowary.mp4:the-cassowary-and-the-dog"
+  "shepherd.mp4:the-shepherd-and-bazhuk"
 )
 
 for pair in "${films[@]}"; do
