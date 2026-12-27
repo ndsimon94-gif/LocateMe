@@ -12,6 +12,10 @@ import styles from "./StoryPlayer.module.css";
  * The film. Large, quiet, and uncluttered: a single play control, subtitles
  * set generously for reading, and an optional read-along transcript beside
  * (or, on phones, beneath) the picture.
+ *
+ * Every story can also be listened to: "Listen" swaps the film for its
+ * soundtrack alone, shows the English of each line as it is spoken over a
+ * still from the film, and keeps playing with the screen locked.
  */
 export function StoryPlayer({
   media,
@@ -21,9 +25,12 @@ export function StoryPlayer({
   language,
   subtitleLanguages,
   hasOriginalText,
+  listenImage,
 }: {
   media: StoryMedia;
   poster: StoryImage;
+  /** Shown behind the words while listening. */
+  listenImage?: StoryImage;
   title: string;
   storyteller: string;
   language: Language;
@@ -36,8 +43,31 @@ export function StoryPlayer({
   const idleTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const frame = useRef<HTMLDivElement>(null);
 
+  const listening = pb.mode === "listen";
   const seg = pb.activeIndex >= 0 ? pb.segments[pb.activeIndex] : undefined;
   const caption = seg ? lineFor(seg, pb.captionLang) : undefined;
+  // While listening, the words are the picture: always shown, in English unless another language is chosen.
+  const spokenLang = pb.captionLang === "off" ? "en" : pb.captionLang;
+  const spoken = seg ? (lineFor(seg, spokenLang) ?? seg.english) : undefined;
+
+  // Lock-screen and headphone controls, with the story's title and thumbnail.
+  useEffect(() => {
+    if (typeof navigator === "undefined" || !("mediaSession" in navigator) || !started) return;
+    const ms = navigator.mediaSession;
+    try {
+      ms.metadata = new MediaMetadata({
+        title,
+        artist: `Told by ${storyteller}`,
+        album: "LORE · Living Oral Record Exchange",
+        artwork: poster.src ? [{ src: new URL(sitePath(poster.src), window.location.href).href, sizes: "1280x720", type: "image/jpeg" }] : [],
+      });
+      ms.setActionHandler("play", () => pb.play());
+      ms.setActionHandler("pause", () => pb.pause());
+      ms.setActionHandler("seekbackward", () => pb.seek(pb.time - 10));
+      ms.setActionHandler("seekforward", () => pb.seek(pb.time + 10));
+      ms.setActionHandler("seekto", (d) => d.seekTime != null && pb.seek(d.seekTime));
+    } catch {}
+  }, [started, title, storyteller, poster.src, pb]);
 
   // Controls fade away while watching, and return on any movement.
   const wake = () => {
@@ -85,12 +115,15 @@ export function StoryPlayer({
     <div className={`${styles.stage} ${pb.readAlong ? styles.withPanel : ""}`}>
       <div
         ref={frame}
-        className={`${styles.frame} ${idle ? styles.idle : ""}`}
+        className={`${styles.frame} ${idle ? styles.idle : ""} ${listening ? styles.listening : ""}`}
         onPointerMove={wake}
         onKeyDown={onKey}
         role="region"
-        aria-label={`Film: ${title}, told by ${storyteller}`}
+        aria-label={`${listening ? "Listening to" : "Film:"} ${title}, told by ${storyteller}`}
       >
+        {pb.canListen && media.audio && (
+          <audio ref={pb.registerAudio} src={sitePath(media.audio)} preload="none" suppressHydrationWarning />
+        )}
         {media.src ? (
           <video
             ref={pb.registerVideo}
@@ -113,8 +146,61 @@ export function StoryPlayer({
           </button>
         )}
 
-        {!started && (
+        {listening && (
+          <div className={styles.listenView} onClick={toggle}>
+            {listenImage && <Still image={listenImage} className={`${styles.listenStill} ${pb.playing ? styles.listenDrift : ""}`} />}
+            <div className={styles.listenWords} aria-live="off">
+              {started && spoken ? (
+                <p key={pb.activeIndex + spokenLang} className={styles.spoken} lang={spokenLang === "original" ? language.code : spokenLang}>
+                  {spoken}
+                </p>
+              ) : (
+                <div className={styles.listenTitle}>
+                  <p className="label">{started ? (pb.playing ? "Listening" : "Paused") : "Listen to the story"}</p>
+                  <p className={styles.listenName}>{title}</p>
+                  <p className={styles.listenTeller}>Told by {storyteller}</p>
+                </div>
+              )}
+            </div>
+          </div>
+        )}
+
+        {pb.canListen && (
+          <div className={styles.modeSwitch} role="group" aria-label="Watch or listen">
+            <button type="button" aria-pressed={!listening} onClick={() => pb.setMode("watch")}>
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
+                <rect x="3" y="6" width="13" height="12" rx="1.5" />
+                <path d="M16 10.5l5-3v9l-5-3z" />
+              </svg>
+              Watch
+            </button>
+            <button type="button" aria-pressed={listening} onClick={() => pb.setMode("listen")}>
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
+                <path d="M4 15v-3a8 8 0 0 1 16 0v3" />
+                <rect x="3" y="14" width="4" height="6" rx="1.2" />
+                <rect x="17" y="14" width="4" height="6" rx="1.2" />
+              </svg>
+              Listen
+            </button>
+          </div>
+        )}
+
+        {!started && !listening && (
           <button type="button" className={styles.bigPlay} onClick={toggle} aria-label={`Play ${title}`}>
+            <span className={styles.bigPlayIcon} aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22">
+                <path d="M8 5.5v13l10-6.5z" fill="currentColor" />
+              </svg>
+            </span>
+            <span className={styles.bigPlayText}>
+              {media.src ? "Watch" : "Listen"}
+              <small>{formatDuration(pb.duration)}</small>
+            </span>
+          </button>
+        )}
+
+        {!started && listening && (
+          <button type="button" className={`${styles.bigPlay} ${styles.bigPlayListen}`} onClick={toggle} aria-label={`Listen to ${title}`}>
             <span className={styles.bigPlayIcon} aria-hidden="true">
               <svg viewBox="0 0 24 24" width="22" height="22">
                 <path d="M8 5.5v13l10-6.5z" fill="currentColor" />
@@ -134,7 +220,7 @@ export function StoryPlayer({
         )}
 
         <div className={styles.captions} aria-live="off">
-          {caption && (
+          {caption && !listening && (
             <p key={pb.activeIndex + pb.captionLang} className={styles.caption} lang={pb.captionLang === "original" ? language.code : pb.captionLang}>
               <span>{caption}</span>
             </p>
@@ -169,6 +255,7 @@ export function StoryPlayer({
           <span className={`${styles.time} ${styles.total}`}>{formatDuration(pb.duration, "clock")}</span>
           {pb.segments.length > 0 && (
             <>
+          {!(listening && !(hasOriginalText && language.code !== "en")) && (
           <label className={styles.cc}>
             <span className="sr-only">Subtitles</span>
             <span aria-hidden="true" className={styles.ccIcon}>
@@ -182,6 +269,7 @@ export function StoryPlayer({
               ))}
             </select>
           </label>
+          )}
           <button
             type="button"
             className={`${styles.ctl} ${styles.readBtn}`}
@@ -192,11 +280,13 @@ export function StoryPlayer({
           </button>
             </>
           )}
+          {!listening && (
           <button type="button" className={`${styles.ctl} ${styles.fs}`} onClick={fullscreen} aria-label="Full screen">
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
               <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
             </svg>
           </button>
+          )}
         </div>
       </div>
 

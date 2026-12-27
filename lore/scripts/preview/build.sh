@@ -28,6 +28,6 @@ mv "$work/out/_next" "$work/out/assets-next"
 mkdir -p "$work/out/assets" && mv "$work/out/assets-next" "$work/out/assets/_next"
 node "$here/scripts/preview/relativize.mjs" "$work/out"
 tar -C "$work/out" --exclude='*.txt' --exclude='./_not-found' -cf - . | tar -C "$out" -xf -
-if [ -d "$here/public/media" ]; then mkdir -p "$out/media" && cp "$here"/public/media/*.mp4 "$out/media/" 2>/dev/null || true; fi
+if [ -d "$here/public/media" ]; then mkdir -p "$out/media" && cp "$here"/public/media/*.mp4 "$here"/public/media/*.m4a "$out/media/" 2>/dev/null || true; fi
 rm -rf "$work"
 echo "preview written to $out"

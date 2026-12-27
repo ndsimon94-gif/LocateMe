@@ -68,6 +68,8 @@ export interface StoryMedia {
   src?: string;
   /** Poster frame for the player. */
   poster?: string;
+  /** The soundtrack alone (m4a), for listening without the picture. */
+  audio?: string;
   /** WebVTT subtitle tracks, keyed by language code. */
   subtitles?: Record<string, string>;
   /** The film already shows subtitles in the picture, so the site's own captions start switched off. */

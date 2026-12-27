@@ -47,6 +47,7 @@ import type { Language, Story } from "./types";
  */
 const MEDIA_BASE = (process.env.NEXT_PUBLIC_MEDIA_BASE ?? "/media").replace(/\/$/, "");
 const film = (slug: string) => `${MEDIA_BASE}/${slug}.mp4`;
+const sound = (slug: string) => `${MEDIA_BASE}/${slug}.m4a`;
 
 const L = {
   en: { code: "en", name: "English" },
@@ -172,7 +173,7 @@ const MULTI_CAST_CHANGES =
   "Adapted by LORE: archive English captions copyedited, titles and AI-assisted illustrations (not documentary images). Archive translation checked.";
 
 const images = (slug: string, portraitAlt: string, stillAlt: string) => ({
-  video: { src: film(slug), poster: `/stories/${slug}/thumbnail.jpg`, burnedInSubtitles: true },
+  video: { src: film(slug), audio: sound(slug), poster: `/stories/${slug}/thumbnail.jpg`, burnedInSubtitles: true },
   // The title is set on the thumbnail and repeated beside it, so it needs no alt text.
   thumbnail: { src: `/stories/${slug}/thumbnail.jpg`, alt: "" },
   portrait: { src: `/stories/${slug}/portrait.jpg`, alt: portraitAlt },
@@ -212,7 +213,7 @@ export const STORIES: Story[] = [
       notes: ["Please credit K. J. Sri and LORE when you share or quote this story."],
       steward: "LORE",
     },
-    video: { src: film("rama-and-the-squirrel"), poster: "/stories/rama-and-the-squirrel/thumbnail.jpg", burnedInSubtitles: true },
+    video: { src: film("rama-and-the-squirrel"), audio: sound("rama-and-the-squirrel"), poster: "/stories/rama-and-the-squirrel/thumbnail.jpg", burnedInSubtitles: true },
     thumbnail: { src: "/stories/rama-and-the-squirrel/thumbnail.jpg", alt: "" },
     portrait: { src: "/stories/rama-and-the-squirrel/portrait.jpg", alt: "K. J. Sri, in a red sari, seated in a carved wooden chair" },
     still: { src: "/stories/rama-and-the-squirrel/still.jpg", position: "50% 18%", alt: "K. J. Sri listening, seated against a pale wall" },
@@ -252,7 +253,7 @@ export const STORIES: Story[] = [
       notes: ["Please credit K. J. Sri and LORE when you share or quote this story."],
       steward: "LORE",
     },
-    video: { src: film("the-meaning-of-makara-sankranti"), poster: "/stories/the-meaning-of-makara-sankranti/thumbnail.jpg", burnedInSubtitles: true },
+    video: { src: film("the-meaning-of-makara-sankranti"), audio: sound("the-meaning-of-makara-sankranti"), poster: "/stories/the-meaning-of-makara-sankranti/thumbnail.jpg", burnedInSubtitles: true },
     thumbnail: { src: "/stories/the-meaning-of-makara-sankranti/thumbnail.jpg", alt: "" },
     portrait: { src: "/stories/the-meaning-of-makara-sankranti/portrait.jpg", alt: "K. J. Sri, in a lilac sari, seated in a wooden chair" },
     still: { src: "/stories/the-meaning-of-makara-sankranti/still.jpg", position: "50% 18%", alt: "K. J. Sri with palms pressed together in greeting" },
@@ -286,7 +287,7 @@ export const STORIES: Story[] = [
       notes: ["Please credit Honza Petřišče and LORE when you share or quote this story."],
       steward: "LORE",
     },
-    video: { src: film("the-legend-of-fausts-house"), poster: "/stories/the-legend-of-fausts-house/thumbnail.jpg" },
+    video: { src: film("the-legend-of-fausts-house"), audio: sound("the-legend-of-fausts-house"), poster: "/stories/the-legend-of-fausts-house/thumbnail.jpg" },
     thumbnail: { src: "/stories/the-legend-of-fausts-house/thumbnail.jpg", alt: "" },
     portrait: { src: "/stories/the-legend-of-fausts-house/portrait.jpg", alt: "Honza Petřišče, in a flat cap and leather jacket, under the trees" },
     still: { src: "/stories/the-legend-of-fausts-house/still.jpg", position: "50% 18%", alt: "Honza Petřišče telling the story outdoors in Prague" },

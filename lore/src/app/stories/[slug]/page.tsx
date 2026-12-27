@@ -61,7 +61,7 @@ export default async function StoryPage({ params }: PageProps<"/stories/[slug]">
   ];
 
   return (
-    <PlaybackProvider segments={story.transcript} duration={story.duration} hasVideo={!!story.video.src} initialCaptions={story.video.burnedInSubtitles ? "off" : "en"}>
+    <PlaybackProvider segments={story.transcript} duration={story.duration} hasVideo={!!story.video.src} hasAudio={!!story.video.audio} initialCaptions={story.video.burnedInSubtitles ? "off" : "en"}>
       <article>
         {/* ───────── The film ───────── */}
         <section className={`dark ${styles.film}`} id="film" aria-label="The film">
@@ -74,6 +74,7 @@ export default async function StoryPage({ params }: PageProps<"/stories/[slug]">
               language={story.language}
               subtitleLanguages={story.subtitleLanguages}
               hasOriginalText={hasOriginalText}
+              listenImage={story.still ?? story.portrait}
             />
           </div>
 

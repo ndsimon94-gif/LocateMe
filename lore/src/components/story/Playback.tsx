@@ -7,7 +7,9 @@ import type { TranscriptSegment } from "@/data/types";
  * Shared playback state for a story page, so the player, its subtitles,
  * the read-along panel and the full transcript all move together.
  *
- * When a story has a real video, the <video> element drives `time`.
+ * When a story has a real video, the <video> element drives `time`; in
+ * "listen" mode its soundtrack (a separate, much smaller audio file) does,
+ * so a story can be heard with the screen off or the phone in a pocket.
  * Until then (demo records) a gentle simulated clock does, so subtitles
  * and transcript sync can be experienced.
  */
@@ -24,9 +26,17 @@ interface PlaybackState {
   pause: () => void;
   seek: (t: number) => void;
   registerVideo: (v: HTMLVideoElement | null) => void;
+  registerAudio: (a: HTMLAudioElement | null) => void;
+  /** Watch the film, or listen to its soundtrack alone. */
+  mode: PlayMode;
+  setMode: (m: PlayMode) => void;
+  canListen: boolean;
   readAlong: boolean;
   setReadAlong: (v: boolean) => void;
 }
+
+export type PlayMode = "watch" | "listen";
+const MODE_KEY = "lore-play-mode";
 
 const Ctx = createContext<PlaybackState | null>(null);
 
@@ -47,12 +57,14 @@ export function PlaybackProvider({
   segments,
   duration,
   hasVideo,
+  hasAudio = false,
   initialCaptions = "en",
   children,
 }: {
   segments: TranscriptSegment[];
   duration: number;
   hasVideo: boolean;
+  hasAudio?: boolean;
   /** "off" for films whose subtitles are already in the picture. */
   initialCaptions?: string;
   children: ReactNode;
@@ -63,6 +75,30 @@ export function PlaybackProvider({
   const [readAlong, setReadAlong] = useState(false);
   const [dur, setDur] = useState(duration);
   const video = useRef<HTMLVideoElement | null>(null);
+  const audio = useRef<HTMLAudioElement | null>(null);
+  const [mode, setModeState] = useState<PlayMode>("watch");
+  const modeRef = useRef<PlayMode>("watch");
+  /** The element that is playing now: the soundtrack when listening, else the film. */
+  const media = useCallback(
+    (): HTMLMediaElement | null => (modeRef.current === "listen" && audio.current ? audio.current : video.current),
+    [],
+  );
+
+  // A listener who chose to listen keeps listening from story to story; ?listen opens a story that way.
+  useEffect(() => {
+    if (!hasAudio) return;
+    let m: PlayMode | null = null;
+    try {
+      const q = new URLSearchParams(window.location.search);
+      if (q.has("listen")) m = "listen";
+      else if (q.has("watch")) m = "watch";
+      else m = window.localStorage.getItem(MODE_KEY) === "listen" ? "listen" : null;
+    } catch {}
+    if (m) {
+      modeRef.current = m;
+      setModeState(m);
+    }
+  }, [hasAudio]);
 
   // Simulated clock for records without a recording.
   useEffect(() => {
@@ -86,31 +122,72 @@ export function PlaybackProvider({
     return () => cancelAnimationFrame(raf);
   }, [hasVideo, playing, dur]);
 
-  const registerVideo = useCallback((v: HTMLVideoElement | null) => {
-    video.current = v;
-    if (!v) return;
-    v.addEventListener("timeupdate", () => setTime(v.currentTime));
-    v.addEventListener("play", () => setPlaying(true));
-    v.addEventListener("pause", () => setPlaying(false));
-    v.addEventListener("loadedmetadata", () => Number.isFinite(v.duration) && setDur(v.duration));
-  }, []);
+  // Both elements report in, but only the one in use moves the shared clock.
+  const listen = useCallback((el: HTMLMediaElement) => {
+    const mine = () => media() === el;
+    el.addEventListener("timeupdate", () => mine() && setTime(el.currentTime));
+    el.addEventListener("play", () => mine() && setPlaying(true));
+    el.addEventListener("pause", () => mine() && setPlaying(false));
+    el.addEventListener("ended", () => mine() && setPlaying(false));
+    el.addEventListener("loadedmetadata", () => mine() && Number.isFinite(el.duration) && setDur(el.duration));
+  }, [media]);
+  const registerVideo = useCallback(
+    (v: HTMLVideoElement | null) => {
+      video.current = v;
+      if (v) listen(v);
+    },
+    [listen],
+  );
+  const registerAudio = useCallback(
+    (a: HTMLAudioElement | null) => {
+      audio.current = a;
+      if (a) listen(a);
+    },
+    [listen],
+  );
+
+  // Switching carries on from the same moment, still playing if it was.
+  const setMode = useCallback(
+    (m: PlayMode) => {
+      if (m === modeRef.current || (m === "listen" && !audio.current)) return;
+      const from = media();
+      const wasPlaying = !!from && !from.paused;
+      const at = from ? from.currentTime : 0;
+      from?.pause();
+      modeRef.current = m;
+      setModeState(m);
+      const to = media();
+      if (to) {
+        to.currentTime = at;
+        if (wasPlaying) void to.play();
+      }
+      setPlaying(wasPlaying);
+      try {
+        window.localStorage.setItem(MODE_KEY, m);
+      } catch {}
+    },
+    [media],
+  );
 
   const play = useCallback(() => {
-    if (video.current) void video.current.play();
+    const el = media();
+    if (el) void el.play();
     else setPlaying(true);
     setTime((t) => (t >= dur ? 0 : t));
-  }, [dur]);
+  }, [dur, media]);
   const pause = useCallback(() => {
-    if (video.current) video.current.pause();
+    const el = media();
+    if (el) el.pause();
     else setPlaying(false);
-  }, []);
+  }, [media]);
   const seek = useCallback(
     (t: number) => {
       const c = Math.max(0, Math.min(dur, t));
-      if (video.current) video.current.currentTime = c;
+      const el = media();
+      if (el) el.currentTime = c;
       setTime(c);
     },
-    [dur],
+    [dur, media],
   );
 
   const activeIndex = useMemo(() => segments.findIndex((s) => time >= s.start && time < s.end), [segments, time]);
@@ -129,10 +206,14 @@ export function PlaybackProvider({
       pause,
       seek,
       registerVideo,
+      registerAudio,
+      mode,
+      setMode,
+      canListen: hasAudio,
       readAlong,
       setReadAlong,
     }),
-    [time, dur, playing, hasVideo, segments, activeIndex, captionLang, play, pause, seek, registerVideo, readAlong],
+    [time, dur, playing, hasVideo, hasAudio, segments, activeIndex, captionLang, play, pause, seek, registerVideo, registerAudio, mode, setMode, readAlong],
   );
 
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
