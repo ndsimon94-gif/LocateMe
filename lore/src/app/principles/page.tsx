@@ -27,7 +27,7 @@ const PRINCIPLES: { title: string; body: string[] }[] = [
   {
     title: "Consent is ongoing.",
     body: [
-      "Before anything is recorded, we talk plainly about where a recording may appear and how it may be used.",
+      "When LORE records a story, we first talk plainly about where the recording may appear and how it may be used.",
       "Agreement given once is not agreement forever. Storytellers and community representatives can always come back to us — about a correction, some missing context, a change in permissions, or a wish for a story to be taken down. We will listen, and act.",
     ],
   },
