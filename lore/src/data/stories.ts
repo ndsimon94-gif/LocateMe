@@ -34,6 +34,10 @@ import { BIRD } from "./transcripts/bird";
 import { CAPE } from "./transcripts/cape";
 import { CASSOWARY } from "./transcripts/cassowary";
 import { SHEPHERD } from "./transcripts/shepherd";
+import { MOON } from "./transcripts/moon";
+import { MANGO } from "./transcripts/mango";
+import { LABUYU } from "./transcripts/labuyu";
+import { SILVER_BELT } from "./transcripts/silver-belt";
 import type { Language, Story } from "./types";
 
 /**
@@ -60,6 +64,10 @@ const L = {
   smw: { code: "smw", name: "Sumbawa", endonym: "Basa Samawa" },
   kgv: { code: "kgv", name: "Kalamang" },
   dar: { code: "dar", name: "Sanzhi Dargwa" },
+  boa: { code: "boa", name: "Bora" },
+  tio: { code: "tio", name: "Teop" },
+  atz: { code: "atz", name: "Arta" },
+  tab: { code: "tab", name: "Tabasaran" },
   /** Not yet confirmed: hidden from cards, filters and the story page. */
   und: { code: "und", name: "To be confirmed" },
 } satisfies Record<string, Language>;
@@ -1096,5 +1104,169 @@ export const STORIES: Story[] = [
       "An illustration of sheep grazing below apple trees in a mountain valley",
     ),
     pullQuote: "Whatever happens, don’t look at them!",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0028",
+    slug: "when-the-moon-was-born",
+    title: "When the Moon Was Born",
+    storyteller: "Archive speaker BR01",
+    storytellerBio:
+      "A speaker of Bora from the Amazon borderlands of Colombia and Peru, recorded in 2005. The archive identifies the storyteller only by the code BR01.",
+    community: "Bora people",
+    place: "Colombian and Peruvian Amazon",
+    country: "Peru",
+    region: "South America",
+    coordinates: [-72.0, -2.6],
+    language: L.boa,
+    duration: 370,
+    description:
+      "In the opening episode of a Bora creation narrative, a secret is revealed, a young man leaves his family, and the moon of the night comes into being.",
+    storyContext: [
+      "In the opening episode of a Bora creation narrative, a secret is revealed, a young man leaves his family, and the moon of the night comes into being.",
+      "This is an excerpt: the story continues beyond this self-contained opening episode. It touches on mature themes, including incest.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Creation", "The moon", "Family", "Shame", "Transformation"],
+    storyType: ["Creation Story", "Origin Story", "Myth"],
+    transcript: MOON,
+    source: {
+      credit: "Recorded and annotated by Frank Seifart, 2005; transcribed and translated with Clever Panduro. Corpus by Frank Seifart and Tai Hong",
+      publication: {
+        title: "Multi-CAST Bora, text mc_bora_ajyuwa, excerpt 00:13.45–05:39.25 (audio doi:10.48564/unibafd-zcyz8-x7f04)",
+        url: "https://doi.org/10.48564/unibafd-zcyz8-x7f04",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "when-the-moon-was-born",
+      "An illustration of a figure lying in a hammock in a dark thatched house",
+      "An illustration of rainforest and a misty river at dusk",
+    ),
+    pullQuote: "And he left, turning into what would become the moon of the night.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0029",
+    slug: "the-mango-and-the-giant",
+    title: "The Mango and the Giant",
+    storyteller: "Archive speaker TP02",
+    storytellerBio:
+      "A speaker of Teop from Bougainville Island, in Papua New Guinea, recorded in 2004. The archive identifies the storyteller only by the code TP02.",
+    community: "Teop speakers of Bougainville",
+    place: "Bougainville Island",
+    country: "Papua New Guinea",
+    region: "Oceania",
+    coordinates: [155.2, -5.6],
+    language: L.tio,
+    duration: 459,
+    description:
+      "A woman follows a rolling mango into a giant's cave. Years pass, until she finds a way to return home with her son.",
+    storyContext: [
+      "A woman follows a rolling mango into a giant's cave. Years pass, until she finds a way to return home with her son.",
+      "The words that open and shut the cave door are kept in Teop, and the boy's bird-call song names his home and the giant.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Giants", "Mothers and sons", "Escape", "Homecoming", "Cunning"],
+    storyType: ["Folktale", "Wonder Tale"],
+    transcript: MANGO,
+    source: {
+      credit: "Recording project by Ulrike Mosel and Enoch Horai Magum, 2004; annotations by Ulrike Mosel and Stefan Schnell",
+      publication: {
+        title: "Multi-CAST Teop, text mc_teop_mat (audio doi:10.48564/unibafd-03n2z-bm579)",
+        url: "https://doi.org/10.48564/unibafd-03n2z-bm579",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "the-mango-and-the-giant",
+      "An illustration of a mother and child at the mouth of a cave",
+      "An illustration of a mother and son walking home toward a village by the water",
+    ),
+    pullQuote: "Roll, mango, roll, mango, roll, mango.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0030",
+    slug: "after-labuyu",
+    title: "After Labuyu",
+    storyteller: "Archive speaker AR01",
+    storytellerBio:
+      "A woman who speaks Arta, from Quirino Province on Luzon, in the Philippines, recorded in 2018. The archive identifies her only by the code AR01.",
+    community: "Arta people of Quirino",
+    place: "Nagtipunan, Quirino, Luzon",
+    country: "Philippines",
+    region: "Asia",
+    coordinates: [121.6, 16.2],
+    language: L.atz,
+    duration: 398,
+    description:
+      "A woman remembers the typhoon they call Labuyu. In her own words: shelter, lost crops, wet rice and the difficult days that followed.",
+    storyContext: [
+      "A woman remembers the typhoon they call Labuyu. In her own words: shelter, lost crops, wet rice and the difficult days that followed.",
+      "This is a personal account rather than a traditional tale, with the interviewer's questions and the unclear passages kept.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Storms", "Survival", "Neighbors", "Food", "Memory"],
+    storyType: ["Personal Account", "Memory"],
+    transcript: LABUYU,
+    source: {
+      credit: "Recorded, transcribed and translated by Yukinori Kimoto, 2018",
+      publication: {
+        title: "Multi-CAST Arta, text mc_arta_typhoon (audio doi:10.48564/unibafd-c0jd0-7qt52)",
+        url: "https://doi.org/10.48564/unibafd-c0jd0-7qt52",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "after-labuyu",
+      "An illustration of a hut and a bowl of wet rice below the mountains",
+      "An illustration of a muddy road through the hills after a storm",
+    ),
+    pullQuote: "We are grateful: even though the road was destroyed, God did not forsake us.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0031",
+    slug: "the-silver-belt",
+    title: "The Silver Belt",
+    storyteller: "Archive speaker TS01",
+    storytellerBio:
+      "A speaker of Tabasaran from Dagestan, in the North Caucasus, recorded in 2010 with an audience responding. The archive identifies the storyteller only by the code TS01.",
+    community: "Tabasaran people of Dagestan",
+    place: "Dagestan, North Caucasus",
+    country: "Russia",
+    region: "Europe",
+    coordinates: [48.1, 41.95],
+    language: L.tab,
+    duration: 391,
+    description:
+      "In two villages, a stolen silver belt threatens a friendship. A trusted guard must choose how to restore what has been taken.",
+    storyContext: [
+      "In two villages, a stolen silver belt threatens a friendship. A trusted guard must choose how to restore what has been taken.",
+      "The story is set between the villages of Mezhgul and Qaratsan, and the audience's responses are kept in the subtitles.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Friendship", "Theft", "Justice", "Honor", "Villages"],
+    storyType: ["Traditional Story", "Moral Tale"],
+    transcript: SILVER_BELT,
+    source: {
+      credit: "Recorded by Natalia Bogomolova with Dmitry Ganenkov, 2010; translated by Natalia Bogomolova. Corpus by Bogomolova, Ganenkov and Nils Norman Schiborr",
+      publication: {
+        title: "Multi-CAST Tabasaran, text mc_tabasaran_belt (audio doi:10.48564/unibafd-vqjky-k8g84)",
+        url: "https://doi.org/10.48564/unibafd-vqjky-k8g84",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "the-silver-belt",
+      "An illustration of two men and an ox outside a stone house in the mountains",
+      "An illustration of a stone village on a mountainside",
+    ),
+    pullQuote: "Nurali showed this courage and responsibility among the people of Mezhgul.",
   },
 ];

@@ -41,6 +41,10 @@ films=(
   "cape.mp4:the-cape-of-tears"
   "cassowary.mp4:the-cassowary-and-the-dog"
   "shepherd.mp4:the-shepherd-and-bazhuk"
+  "moon.mp4:when-the-moon-was-born"
+  "mango.mp4:the-mango-and-the-giant"
+  "labuyu.mp4:after-labuyu"
+  "silver.mp4:the-silver-belt"
 )
 
 for pair in "${films[@]}"; do
