@@ -1,6 +1,7 @@
 import { SITE } from "@/data/site";
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
+import { AppRuntime } from "@/components/app/AppRuntime";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import "./globals.css";
@@ -40,6 +41,10 @@ export const metadata: Metadata = {
     description: "A home for the stories that outlive us.",
     type: "website",
   },
+  applicationName: "LORE",
+  // Opened from an iPhone's home screen: full screen, titled LORE, dark status bar to match the site.
+  appleWebApp: { capable: true, title: "LORE", statusBarStyle: "black" },
+  formatDetection: { telephone: false },
 };
 
 export const viewport: Viewport = {
@@ -59,6 +64,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteHeader />
         <main id="main">{children}</main>
         <SiteFooter />
+        <AppRuntime />
       </body>
     </html>
   );

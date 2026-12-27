@@ -5,6 +5,7 @@ import { Reveal } from "@/components/Reveal";
 import { Still } from "@/components/Still";
 import { StoryCard } from "@/components/StoryCard";
 import { PlaceGlobe } from "@/components/story/PlaceGlobe";
+import { SaveOffline } from "@/components/story/SaveOffline";
 import { PlaybackProvider } from "@/components/story/Playback";
 import { StoryPlayer } from "@/components/story/StoryPlayer";
 import { Transcript } from "@/components/story/Transcript";
@@ -91,6 +92,17 @@ export default async function StoryPage({ params }: PageProps<"/stories/[slug]">
                 Told by <strong>{story.storyteller}</strong>
                 {story.storytellerRole ? `, ${story.storytellerRole}` : ""}
               </p>
+              {story.video.audio && !story.demo && (
+                <SaveOffline
+                  slug={story.slug}
+                  title={story.title}
+                  storyteller={story.storyteller}
+                  place={`${story.place}, ${story.country}`}
+                  duration={story.duration}
+                  audio={story.video.audio}
+                  images={[story.thumbnail, story.still, story.portrait].filter((i) => !!i).map((i) => ({ src: i!.src, alt: i!.alt }))}
+                />
+              )}
               {story.demo && (
                 <p className={styles.demo}>
                   <span className="demo-tag">Demo record</span>
