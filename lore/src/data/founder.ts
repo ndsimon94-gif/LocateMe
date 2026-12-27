@@ -21,9 +21,8 @@ export const FOUNDER: {
   name: "Nick",
   role: "Founder",
   portrait: {
-    alt: "Portrait of Nick, founder of LORE",
-    // src: "/images/founder/nick.jpg",
-    placeholder: { kind: "portrait", tones: ["#1d1914", "#6b5a48", "#d9c3a0"], seed: 23 },
+    src: "/founder/nick-and-mom.jpg",
+    alt: "Nick, LORE’s founder, and their mother, smiling together on a snowy mountainside",
   },
   quote: "Story is a way of bridging generations, bridging culture, bridging the world.",
   bio: [
