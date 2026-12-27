@@ -191,8 +191,23 @@
 .voiceGrid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: clamp(1.2rem, 2.5vw, 2.4rem);
+  gap: clamp(2.4rem, 4vw, 4rem) clamp(1.2rem, 2.5vw, 2.4rem);
   align-items: start;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.pick {
+  display: grid;
+  gap: 0.9rem;
+}
+.why {
+  margin: 0;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--rule);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--ink-2);
 }
 .v1 {
   margin-top: 5rem;
