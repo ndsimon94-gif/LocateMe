@@ -1,0 +1,58 @@
+/**
+ * English transcript of The Smooth-billed Ani, told in Trumai. The English follows the Voices from Amazonia translation, lightly copyedited; its notes in brackets are kept.
+ * Read from the English subtitles burned into the film, line by line, with
+ * their on-screen timings (to the nearest half second). Check against the
+ * film before treating it as final.
+ */
+import type { TranscriptSegment } from "../types";
+
+export const SMOOTH_BILLED_ANI: TranscriptSegment[] = [
+  { start: 27.5, end: 31.0, english: "We are going to hear the story of the smooth-billed ani." },
+  { start: 31.0, end: 37.0, english: "They say his poor grandmother set off for her garden." },
+  { start: 37.0, end: 43.5, english: "She took a rope to tie firewood and left the house." },
+  { start: 43.5, end: 48.5, english: "She went away and disappeared into the distance." },
+  { start: 48.5, end: 51.5, english: "His poor grandmother walked away and disappeared." },
+  { start: 51.5, end: 57.0, english: "Then the smooth-billed ani went to her house and began to lie." },
+  { start: 57.0, end: 66.0, english: "He gathered his grandmother’s firewood and put it in a hammock." },
+  { start: 66.0, end: 75.0, english: "Very carefully, he put something resembling a human foot in the hammock, and something resembling a head." },
+  { start: 75.0, end: 80.0, english: "Then he tied the hammock." },
+  { start: 80.0, end: 85.0, english: "It looked just like a dead person lying there." },
+  { start: 85.0, end: 87.5, english: "He was pretending that his grandmother had died." },
+  { start: 87.5, end: 93.5, english: "Then he cried, “Why has my poor grandmother died?" },
+  { start: 93.5, end: 96.5, english: "Poor grandmother...”" },
+  { start: 96.5, end: 103.5, english: "Then he broke all of his grandmother’s things." },
+  { start: 103.5, end: 104.5, english: "[Sound of breaking: “Too!\"]" },
+  { start: 104.5, end: 115.0, english: "He broke her little clay pans, her red body paint and her basket for wax." },
+  { start: 115.0, end: 119.0, english: "He broke everything thoroughly." },
+  { start: 119.0, end: 122.5, english: "What a commotion!" },
+  { start: 122.5, end: 130.5, english: "He broke and burned all of his grandmother's things." },
+  { start: 130.5, end: 137.0, english: "He kept crying, “Why has Grandmother left me?" },
+  { start: 137.0, end: 140.0, english: "Oh, my poor grandmother...”" },
+  { start: 140.0, end: 145.5, english: "He kept crying, and his aunt heard him." },
+  { start: 145.5, end: 153.0, english: "“Wait, we will go and see her later. We will cry for her, poor woman,” his aunt said." },
+  { start: 153.0, end: 158.0, english: "“He is there, crying,” said his aunt. “You see, you poor thing?”" },
+  { start: 158.0, end: 163.0, english: "“You always complain about your grandmother, but now she is gone,” his aunt said." },
+  { start: 163.0, end: 165.5, english: "And then..." },
+  { start: 165.5, end: 173.0, english: "His grandmother was already coming home. There she was..." },
+  { start: 173.0, end: 180.0, english: "She was bringing firewood." },
+  { start: 180.0, end: 183.5, english: "She was coming back." },
+  { start: 183.5, end: 190.0, english: "Then she heard her grandson weeping." },
+  { start: 190.0, end: 195.5, english: "“Poor grandmother, poor grandmother...”" },
+  { start: 195.5, end: 200.0, english: "He was weeping with great concentration." },
+  { start: 200.0, end: 208.0, english: "That is how the Indigenous people of the Upper Xingu weep." },
+  { start: 208.0, end: 214.0, english: "They cry the way he cried." },
+  { start: 214.0, end: 216.0, english: "He was doing it very well." },
+  { start: 216.0, end: 221.0, english: "His grandmother was already approaching." },
+  { start: 221.0, end: 226.0, english: "“Is that wretch lying?” she said." },
+  { start: 226.0, end: 229.5, english: "“Pookal!” She threw her firewood on the floor." },
+  { start: 229.5, end: 236.0, english: "As soon as his grandmother came inside, he ran away." },
+  { start: 236.0, end: 239.0, english: "Crying, he went straight to an island in the river." },
+  { start: 239.0, end: 241.5, english: "“Okaa...aa...” He stayed there crying." },
+  { start: 241.5, end: 247.0, english: "“Will that wretch keep lying?” his grandmother said." },
+  { start: 247.0, end: 255.0, english: "Then his grandmother untied her hammock, took out the wood and put it on the floor." },
+  { start: 255.0, end: 258.0, english: "He had broken everything." },
+  { start: 258.0, end: 265.0, english: "Grandmother saw the broken pieces of her belongings, her little clay pans..." },
+  { start: 265.0, end: 268.5, english: "The wretch had broken everything." },
+  { start: 268.5, end: 272.0, english: "Then she lay down, sad." },
+  { start: 272.0, end: 275.0, english: "That is the end. It is a short myth." },
+];

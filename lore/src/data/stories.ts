@@ -38,6 +38,26 @@ import { MOON } from "./transcripts/moon";
 import { MANGO } from "./transcripts/mango";
 import { LABUYU } from "./transcripts/labuyu";
 import { SILVER_BELT } from "./transcripts/silver-belt";
+import { FIRST_CORN } from "./transcripts/the-first-corn";
+import { SMOOTH_BILLED_ANI } from "./transcripts/the-smooth-billed-ani";
+import { CHILDREN_OF_THE_CROCODILE } from "./transcripts/children-of-the-crocodile";
+import { WHERE_THE_SMOKE_ROSE } from "./transcripts/where-the-smoke-rose";
+import { SWEETNESS_OF_THE_PALM } from "./transcripts/the-sweetness-of-the-palm";
+import { A_CANOE_FROM_THE_FOREST } from "./transcripts/a-canoe-from-the-forest";
+import { LEVATOR } from "./transcripts/levator-the-river-dragon";
+import { SHEPHERDS_OF_STONE } from "./transcripts/the-shepherds-of-stone";
+import { MULONGO } from "./transcripts/mulongo-and-the-ogre";
+import { CHILDREN_OF_WAX } from "./transcripts/children-of-wax";
+import { WHEN_THE_FOREST_FED_US } from "./transcripts/when-the-forest-fed-us";
+import { A_LANGUAGE_IS_A_PEOPLE } from "./transcripts/a-language-is-a-people";
+import { REEF_THAT_CARRIED_HIM_HOME } from "./transcripts/the-reef-that-carried-him-home";
+import { PIIPIIANA } from "./transcripts/piipiiana-and-the-two-giants";
+import { PRAYERS_BEFORE_THE_BOATS } from "./transcripts/prayers-before-the-boats";
+import { THREE_LESSONS_IN_FORTUNE } from "./transcripts/three-lessons-in-fortune";
+import { ANANSI_AND_WISDOM } from "./transcripts/anansi-and-wisdom";
+import { HONEYGUIDES_REVENGE } from "./transcripts/the-honeyguides-revenge";
+import { WHY_THE_CROW_IS_BLACK } from "./transcripts/why-the-crow-is-black";
+import { TREE_TIED_TO_THE_SKY } from "./transcripts/the-tree-tied-to-the-sky";
 import type { Language, Story } from "./types";
 
 /**
@@ -71,6 +91,20 @@ const L = {
   tio: { code: "tio", name: "Teop" },
   atz: { code: "atz", name: "Arta" },
   tab: { code: "tab", name: "Tabasaran" },
+  skf: { code: "skf", name: "Sakurabiat" },
+  tpy: { code: "tpy", name: "Trumai" },
+  woi: { code: "woi", name: "Kamang" },
+  mjk: { code: "mjk", name: "Matukar Panau" },
+  tdn: { code: "tdn", name: "Tondano (Toulour)" },
+  urn: { code: "urn", name: "Uruangnirin" },
+  tlq: { code: "tlq", name: "Tulil" },
+  chirag: { code: "dar", name: "Chirag Dargwa" },
+  myx: { code: "myx", name: "Lumasaaba", endonym: "Lumasaaba" },
+  lg: { code: "lg", name: "Luganda", endonym: "Oluganda" },
+  vra: { code: "vra", name: "Vera'a" },
+  ryu: { code: "ryu", name: "Okinawan (Itoman)", endonym: "Uchinaaguchi" },
+  kmr: { code: "kmr", name: "Northern Kurdish (Kurmanji)", endonym: "Kurmancî" },
+  sw: { code: "sw", name: "Swahili", endonym: "Kiswahili" },
   /** Not yet confirmed: hidden from cards, filters and the story page. */
   und: { code: "und", name: "To be confirmed" },
 } satisfies Record<string, Language>;
@@ -173,6 +207,57 @@ const MULTI_CAST_NOTE =
   "The recording comes from the Multi-CAST archive of spoken language. The English follows the archive's own translation, lightly copyedited, and the film's pictures are AI-assisted illustrations, not documentary images.";
 const MULTI_CAST_CHANGES =
   "Adapted by LORE: archive English captions copyedited, titles and AI-assisted illustrations (not documentary images). Archive translation checked.";
+
+/** Recordings from the Voices from Amazonia collection, under CC BY 4.0. */
+const AMAZONIA = {
+  ...MULTI_CAST,
+  culturalProtocol: {
+    level: "open" as const,
+    summary:
+      "This recording is shared under an open licence: you may watch, share and adapt it, as long as you credit the storyteller, the researchers who recorded it and the Voices from Amazonia collection.",
+    notes: [],
+  },
+};
+const AMAZONIA_NOTE =
+  "The recording comes from the Voices from Amazonia collection. The English follows the collection’s own translation, lightly copyedited, and the film’s pictures are AI-assisted illustrations, not documentary images.";
+const AMAZONIA_CHANGES =
+  "Adapted by LORE: the collection's English translation copyedited, titles and AI-assisted illustrations (not documentary images).";
+
+const BY_3 = {
+  name: "Creative Commons Attribution 3.0",
+  url: "https://creativecommons.org/licenses/by/3.0/",
+};
+/** Readings of African Storybook Project books, from the Global African Storybook Project, under CC BY 3.0. */
+const STORYBOOK = {
+  storytellerRole: "reader",
+  subtitleLanguages: [L.en],
+  culturalProtocol: {
+    level: "open" as const,
+    summary:
+      "This storybook reading is shared under an open licence: you may watch, share and adapt it, as long as you credit the author, translator and reader and the African Storybook Project.",
+    notes: [],
+  },
+  publicationDate: "2026-12-27",
+};
+const STORYBOOK_NOTE =
+  "The reading comes from the Global African Storybook Project. The English subtitles are the storybook’s own parallel English text, aligned page by page with the reading: they follow the story, not the reader word for word. The film’s pictures are AI-assisted illustrations.";
+const STORYBOOK_CHANGES =
+  "Adapted by LORE: the storybook's parallel English used as subtitles, aligned page by page and lightly edited (not a word-for-word translation of the reading); titles and AI-assisted illustrations added.";
+
+/** Hideo Miyagi's account of Yukkanuhii in Itoman, recorded by Kanji Kato, under CC BY 4.0. */
+const ITOMAN = {
+  ...MULTI_CAST,
+  culturalProtocol: {
+    level: "open" as const,
+    summary:
+      "This recording is shared under an open licence: you may watch, share and adapt it, as long as you credit Hideo Miyagi and Kanji Kato, who recorded and translated it.",
+    notes: [],
+  },
+};
+const ITOMAN_NOTE =
+  "The English was adapted from Kanji Kato’s time-aligned Japanese translation and has not been checked independently against the Okinawan. The speaker refers to photographs that are not shown, and the film’s pictures are AI-assisted illustrations, not documentary images.";
+const ITOMAN_CHANGES =
+  "Adapted by LORE: English subtitles adapted from the Japanese translation (not independently reviewed against the Okinawan), titles and AI-assisted illustrations (not documentary images).";
 
 const images = (slug: string, portraitAlt: string, stillAlt: string) => ({
   video: { src: film(slug), audio: sound(slug), poster: `/stories/${slug}/thumbnail.jpg`, burnedInSubtitles: true },
@@ -1271,5 +1356,834 @@ export const STORIES: Story[] = [
       "An illustration of a stone village on a mountainside",
     ),
     pullQuote: "Nurali showed this courage and responsibility among the people of Mezhgul.",
+  },
+  {
+    ...AMAZONIA,
+    id: "lore-0032",
+    slug: "the-first-corn",
+    title: "The First Corn",
+    storyteller: "Mercedes Guaratira Sakyrabiar",
+    storytellerRole: "storyteller",
+    storytellerBio:
+      "Mercedes Guaratira Sakyrabiar is a Sakurabiat elder from Rondônia, in the Brazilian Amazon. She told this story in Sakurabiat for the Voices from Amazonia collection, recorded with the linguist Ana Vilacy Galucio.",
+    community: "Sakurabiat people of Rondônia",
+    place: "Rondônia, Brazilian Amazon",
+    country: "Brazil",
+    region: "South America",
+    coordinates: [-61.6, -12.6],
+    language: L.skf,
+    duration: 295,
+    description:
+      "A forest bird leads a man to the source of maize. With seeds and food from Kõtkõrã’s village, a new way of eating comes into being.",
+    storyContext: [
+      "A forest bird leads a man to the source of maize. With seeds and food from Kõtkõrã’s village, a new way of eating comes into being.",
+      "The story is a fragment of a longer Sakurabiat creation narrative. Kõtkõrã is the Cicada, and Arɨkʷajõ is the man who carries the first crops home; it also explains why children’s teeth fall out and grow back.",
+      AMAZONIA_NOTE,
+    ],
+    themes: ["Origins", "Food", "Corn", "Birds", "Family"],
+    storyType: ["Creation Story", "Origin Story"],
+    transcript: FIRST_CORN,
+    source: {
+      credit: "Told by Mercedes Guaratira Sakyrabiar with Manoel Ferreira, Rosalina Guaratira and Olimpia Ferreira Sakyrabiar; recorded by Ana Vilacy Galucio",
+      publication: {
+        title: "Voices from Amazonia, Sakurabiat: Kõtkõra asisi (doi:10.5281/zenodo.997447)",
+        url: "https://doi.org/10.5281/zenodo.997447",
+      },
+      license: BY_4,
+      changes: AMAZONIA_CHANGES,
+    },
+    ...images(
+      "the-first-corn",
+      "An illustration of a man walking through the forest under a black bird",
+      "An illustration of hands holding an ear of corn in a garden",
+    ),
+    pullQuote: "If it were not for Kõtkõrã, there would be nothing, no corn.",
+  },
+  {
+    ...AMAZONIA,
+    id: "lore-0033",
+    slug: "the-smooth-billed-ani",
+    title: "The Smooth-billed Ani",
+    storyteller: "Kumaru Trumai",
+    storytellerRole: "storyteller",
+    storytellerBio:
+      "Kumaru Trumai is a Trumai storyteller from the Upper Xingu, in Brazil. He learned this story from his father, a respected storyteller, and told it in 2000 to the linguist Raquel Guirardello-Damian.",
+    community: "Trumai people of the Upper Xingu",
+    place: "Upper Xingu, Mato Grosso",
+    country: "Brazil",
+    region: "South America",
+    coordinates: [-53.2, -12.0],
+    language: L.tpy,
+    duration: 294,
+    description:
+      "A bird pretends that his grandmother has died. A strange lament follows, in a story handed down from Kumaru’s father, a respected storyteller.",
+    storyContext: [
+      "A bird pretends that his grandmother has died. A strange lament follows, in a story handed down from Kumaru’s father, a respected storyteller.",
+      "The ani, a black bird of the Upper Xingu, fakes his grandmother’s death and weeps the way the people of the Xingu weep, until she walks home with her firewood.",
+      AMAZONIA_NOTE,
+    ],
+    themes: ["Birds", "Grandparents", "Mourning", "Trickery", "Family"],
+    storyType: ["Myth", "Animal Tale"],
+    transcript: SMOOTH_BILLED_ANI,
+    source: {
+      credit: "Told by Kumaru Trumai with Tarukuy Trumai; recorded and analysed by Raquel Guirardello-Damian, 2000",
+      publication: {
+        title: "Voices from Amazonia, Trumai: the myth of the Smooth-billed Ani (doi:10.5281/zenodo.997451)",
+        url: "https://doi.org/10.5281/zenodo.997451",
+      },
+      license: BY_4,
+      changes: AMAZONIA_CHANGES,
+    },
+    ...images(
+      "the-smooth-billed-ani",
+      "An illustration of a hammock inside a thatched house",
+      "An illustration of a black bird on a branch above a river at dusk",
+    ),
+    pullQuote: "That is how the Indigenous people of the Upper Xingu weep. They cry the way he cried.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0034",
+    slug: "children-of-the-crocodile",
+    title: "Children of the Crocodile",
+    storyteller: "Archive speaker KM01",
+    storytellerBio:
+      "A speaker of Kamang from Alor Island, in eastern Indonesia, telling the origin of their own family. The archive identifies the storyteller only by the code KM01.",
+    community: "Kamang people of Alor",
+    place: "Alor Island, East Nusa Tenggara",
+    country: "Indonesia",
+    region: "Asia",
+    coordinates: [124.8, -8.3],
+    language: L.woi,
+    duration: 280,
+    description:
+      "Kollau gives birth to twins: a human child and a crocodile. The storyteller recounts the origins of a family and its extraordinary connection to a pond.",
+    storyContext: [
+      "Kollau gives birth to twins: a human child and a crocodile. The storyteller recounts the origins of a family and its extraordinary connection to a pond.",
+      "This is a complete family origin story. The crocodile twin is placed in the pond called Gengbika, and the betel in Kollau’s hand becomes a gong. The opening seconds have no English in the archive.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Origins", "Family", "Twins", "Crocodiles", "Ancestors"],
+    storyType: ["Origin Story", "Family History"],
+    transcript: CHILDREN_OF_THE_CROCODILE,
+    source: {
+      credit: "Recorded and translated by Katherine Walker, George Saad, Antoinette Schapper and Clemens Mayer",
+      publication: {
+        title: "Multi-CAST Kamang (2026), text mc_kamang_crocodile (doi:10.48564/unibafd-ryx6m-gx868)",
+        url: "https://doi.org/10.48564/unibafd-ryx6m-gx868",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "children-of-the-crocodile",
+      "An illustration of a house on stilts under a stormy sky",
+      "An illustration of a hillside village above dry fields",
+    ),
+    pullQuote: "And so we are descended from crocodiles.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0035",
+    slug: "where-the-smoke-rose",
+    title: "Where the Smoke Rose",
+    storyteller: "Archive speaker MP04",
+    storytellerBio:
+      "A speaker of Matukar Panau from Madang Province, on the north coast of Papua New Guinea. The archive identifies the storyteller only by the code MP04.",
+    community: "Matukar Panau people of Madang",
+    place: "Madang Province",
+    country: "Papua New Guinea",
+    region: "Oceania",
+    coordinates: [145.78, -4.92],
+    language: L.mjk,
+    duration: 388,
+    description:
+      "Two brothers travel along the coast in their canoes. They find places to stay, and their descendants remember how their families came to live there.",
+    storyContext: [
+      "Two brothers travel along the coast in their canoes. They find places to stay, and their descendants remember how their families came to live there.",
+      "This is the community’s account of the brothers Manub and Kulbob. The younger brother follows the smoke of Dador’s fire to Kutur beach, and the older settles at the mouth of the Burar River.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Brothers", "Canoes", "Settlement", "Ancestors", "Coast"],
+    storyType: ["Origin Story", "Legend"],
+    transcript: WHERE_THE_SMOKE_ROSE,
+    source: {
+      credit: "Recorded by Danielle Barth, Kira Davey and Maria Matheas, with community translation support from Kadagoi Rawad Forepiso and Rudolf Raward",
+      publication: {
+        title: "Multi-CAST Matukar Panau, text mc_matukar_manub (doi:10.48564/unibafd-0sa31-g8r71)",
+        url: "https://doi.org/10.48564/unibafd-0sa31-g8r71",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "where-the-smoke-rose",
+      "An illustration of a thatched house with smoke rising among trees",
+      "An illustration of two men paddling a canoe along a forested coast",
+    ),
+    pullQuote: "Our legend from long ago, from our ancestors, our grandparents. They live on to this day.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0036",
+    slug: "the-sweetness-of-the-palm",
+    title: "The Sweetness of the Palm",
+    storyteller: "Archive speaker TN01",
+    storytellerBio:
+      "A speaker of Tondano (Toulour) from Minahasa, in North Sulawesi, Indonesia, describing palm-sugar making as it happens. The archive identifies the storyteller only by the code TN01.",
+    community: "Tondano (Toulour) people of Minahasa",
+    place: "Minahasa, North Sulawesi",
+    country: "Indonesia",
+    region: "Asia",
+    coordinates: [124.9, 1.3],
+    language: L.tdn,
+    duration: 659,
+    description:
+      "A speaker describes the work of collecting palm sap and boiling it into sugar, patiently transforming the sweetness of the forest into food.",
+    storyContext: [
+      "A speaker describes the work of collecting palm sap and boiling it into sugar, patiently transforming the sweetness of the forest into food.",
+      "This is a running commentary on men tapping a sugar palm and boiling the sap into palm sugar. The speaker slips briefly into Manado Malay and Indonesian, as people there do.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Food", "Craft", "Palm Sugar", "Work", "Forest"],
+    storyType: ["Customs and Knowledge"],
+    transcript: SWEETNESS_OF_THE_PALM,
+    source: {
+      credit: "Recorded, transcribed and translated by Timothy Brickell",
+      publication: {
+        title: "Multi-CAST Tondano (2016), text mc_tondano_gulamera (doi:10.48564/unibafd-1nkkj-f9352)",
+        url: "https://doi.org/10.48564/unibafd-1nkkj-f9352",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "the-sweetness-of-the-palm",
+      "An illustration of a man stirring a wok of palm sap over a fire",
+      "An illustration of forested hills and a small hut in North Sulawesi",
+    ),
+    pullQuote: "Oh! This palm sap is incredible, very sweet.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0037",
+    slug: "a-canoe-from-the-forest",
+    title: "A Canoe from the Forest",
+    storyteller: "Archive speaker UR02",
+    storytellerBio:
+      "A speaker of Uruangnirin from the Karas Islands, off the coast of West Papua, recorded between 2022 and 2023 with others joining in. The archive identifies the storyteller only by the code UR02.",
+    community: "Uruangnirin people of the Karas Islands",
+    place: "Karas Islands, West Papua",
+    country: "Indonesia",
+    region: "Asia",
+    coordinates: [132.7, -3.5],
+    language: L.urn,
+    duration: 520,
+    description:
+      "From choosing a tree to bringing a finished canoe to the sea, a speaker describes knowledge held in hands, tools, and the work of a whole community.",
+    storyContext: [
+      "From choosing a tree to bringing a finished canoe to the sea, a speaker describes knowledge held in hands, tools, and the work of a whole community.",
+      "The speaker explains how a dugout canoe is carved on the mainland, pushed through the forest to the sea and sold in Fakfak. The audience’s interjections are kept in the subtitles, marked with dashes.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Canoes", "Craft", "Community", "Work", "Sea"],
+    storyType: ["Customs and Knowledge"],
+    transcript: A_CANOE_FROM_THE_FOREST,
+    source: {
+      credit: "Recorded, documented and annotated in English by Eline Visser",
+      publication: {
+        title: "Multi-CAST Uruangnirin (2025), text mc_uruangnirin_perahu (doi:10.48564/unibafd-jyv7d-5hk35)",
+        url: "https://doi.org/10.48564/unibafd-jyv7d-5hk35",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "a-canoe-from-the-forest",
+      "An illustration of two men finishing a canoe on a beach below a village",
+      "An illustration of a finished canoe on the shore of a calm bay",
+    ),
+    pullQuote: "We go up and push the canoe through the forest.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0038",
+    slug: "levator-the-river-dragon",
+    title: "Levator, the River Dragon",
+    storyteller: "Augustine Rickie",
+    storytellerRole: "storyteller (archive recording)",
+    storytellerBio:
+      "Augustine Rickie is a Tulil speaker from East New Britain, in Papua New Guinea. He tells a story he learned from his grandfather.",
+    community: "Tulil people of East New Britain",
+    place: "East New Britain",
+    country: "Papua New Guinea",
+    region: "Oceania",
+    coordinates: [151.9, -4.6],
+    language: L.tlq,
+    duration: 365,
+    description:
+      "A hunter finds what seems to be a fallen tree across a flooded river. The log is not a log at all. Augustine tells the story he learned from his grandfather.",
+    storyContext: [
+      "A hunter finds what seems to be a fallen tree across a flooded river. The log is not a log at all. Augustine tells the story he learned from his grandfather.",
+      "Levator travels the Voi Bali and Vargoi rivers to the sea, and people in New Ireland are said to see her as a moving island. The story names Butam, the Pig River and the storyteller’s own family.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Rivers", "Dragons", "Floods", "Grandparents", "Kinship"],
+    storyType: ["Legend", "Traditional Story"],
+    transcript: LEVATOR,
+    source: {
+      credit: "Told by Augustine Rickie; recorded, transcribed and translated by Chenxi Meng",
+      publication: {
+        title: "Multi-CAST Tulil (2019), text mc_tulil_all1 (doi:10.48564/unibafd-h1wq5-wzh05)",
+        url: "https://doi.org/10.48564/unibafd-h1wq5-wzh05",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "levator-the-river-dragon",
+      "An illustration of a hunter beside a flooded jungle river",
+      "An illustration of an island with canoes under shafts of light",
+    ),
+    pullQuote: "If you were not my relative, I would have killed you today.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0039",
+    slug: "the-shepherds-of-stone",
+    title: "The Shepherds of Stone",
+    storyteller: "Archive speaker CH02",
+    storytellerBio:
+      "A speaker of Chirag Dargwa from the village of Chirag, in Dagestan, in the North Caucasus. The archive identifies the storyteller only by the code CH02.",
+    community: "Chirag village, Dagestan",
+    place: "Chirag, Dagestan",
+    country: "Russia",
+    region: "Europe",
+    coordinates: [47.55, 41.85],
+    language: L.chirag,
+    duration: 328,
+    description:
+      "Above the village, rocks resemble shepherds. The elders tell two versions of how they came to be, both reminding listeners to treat pregnant women with respect.",
+    storyContext: [
+      "Above the village, rocks resemble shepherds. The elders tell two versions of how they came to be, both reminding listeners to treat pregnant women with respect.",
+      "The speaker gives two traditional versions of how the rocks above Chuduqe came to be. In both, shepherds mock a pregnant woman and her curse turns them to stone.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Landscape", "Respect", "Curses", "Shepherds", "Elders"],
+    storyType: ["Legend", "Moral Tale"],
+    transcript: SHEPHERDS_OF_STONE,
+    source: {
+      credit: "Recorded, transcribed and translated by Dmitry Ganenkov; corpus by Ganenkov and Nils Norman Schiborr",
+      publication: {
+        title: "Multi-CAST Chirag (2025), text mc_chirag_curka (doi:10.48564/unibafd-gryr8-j8p15)",
+        url: "https://doi.org/10.48564/unibafd-gryr8-j8p15",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "the-shepherds-of-stone",
+      "An illustration of tall rock pillars on a mountainside",
+      "An illustration of a stone village below jagged mountains",
+    ),
+    pullQuote: "That is why we say a pregnant woman must never be disrespected.",
+  },
+  {
+    ...STORYBOOK,
+    id: "lore-0040",
+    slug: "mulongo-and-the-ogre",
+    title: "Mulongo and the Ogre",
+    storyteller: "Stella Maris Namae",
+    storytellerRole: "reader",
+    storytellerBio:
+      "Stella Maris Namae reads this story in Lumasaaba, the language of the Bamasaaba people of the Mount Elgon region of eastern Uganda, for the Global African Storybook Project.",
+    community: "Bamasaaba people of Mount Elgon",
+    place: "Mount Elgon region, eastern Uganda",
+    country: "Uganda",
+    region: "Africa",
+    coordinates: [34.4, 1.1],
+    language: L.myx,
+    duration: 498,
+    description:
+      "During a famine, a family finds refuge in a stranger’s garden. But their host is an ogre, and the family must rely on their ingenuity to escape.",
+    storyContext: [
+      "During a famine, a family finds refuge in a stranger’s garden. But their host is an ogre, and the family must rely on their ingenuity to escape.",
+      "Fabian Wakholi wrote the story and its English version for the African Storybook Project. Two lines of the reading differ from the English edition and are marked in the subtitles.",
+      STORYBOOK_NOTE,
+    ],
+    themes: ["Famine", "Family", "Ogres", "Cleverness", "Survival"],
+    storyType: ["Folktale", "Storybook Reading"],
+    transcript: MULONGO,
+    source: {
+      credit: "Story and English version by Fabian Wakholi; read in Lumasaaba by Stella Maris Namae",
+      publication: {
+        title: "African Storybook Project, story 0165 “Mulongo ni wanasilikhe”, Global African Storybook Project audio",
+        url: "https://global-asp.github.io/audio/asp/myx/0165_mulongo-ni-wanasilikhe_audio-slides.html",
+      },
+      license: BY_3,
+      changes: STORYBOOK_CHANGES,
+    },
+    ...images(
+      "mulongo-and-the-ogre",
+      "An illustration of a thatched house in a banana garden",
+      "An illustration of a family walking along a path in green hills",
+    ),
+    pullQuote: "Mulongo, his wife and children climbed down and took over the ogre’s home and belongings.",
+  },
+  {
+    ...STORYBOOK,
+    id: "lore-0041",
+    slug: "children-of-wax",
+    title: "Children of Wax",
+    storyteller: "Elizabeth Namazzi",
+    storytellerRole: "reader",
+    storytellerBio:
+      "Elizabeth Namazzi reads this Southern African folktale in Luganda, the language of the Baganda of central Uganda, for the Global African Storybook Project.",
+    community: "Luganda speakers of Uganda",
+    place: "Uganda",
+    country: "Uganda",
+    region: "Africa",
+    coordinates: [32.6, 0.35],
+    language: L.lg,
+    duration: 138,
+    description:
+      "Children made of wax work only at night. When a brother longs for sunlight, his siblings find a beautiful way to carry him into the dawn.",
+    storyContext: [
+      "Children made of wax work only at night. When a brother longs for sunlight, his siblings find a beautiful way to carry him into the dawn.",
+      "This is a traditional Southern African folktale from the African Storybook Project, translated into Luganda by Mwesigwa Joshua Waswa.",
+      STORYBOOK_NOTE,
+    ],
+    themes: ["Family", "Sunlight", "Loss", "Birds", "Transformation"],
+    storyType: ["Folktale", "Storybook Reading"],
+    transcript: CHILDREN_OF_WAX,
+    source: {
+      credit: "Traditional Southern African folktale; Luganda translation by Mwesigwa Joshua Waswa; read by Elizabeth Namazzi",
+      publication: {
+        title: "African Storybook Project, story 0337 “Abaana abaava mu nvumbo”, Global African Storybook Project audio",
+        url: "https://global-asp.github.io/audio/asp/lg/0337_abaana-abaava-mu-nvumbo_audio-slides.html",
+      },
+      license: BY_3,
+      changes: STORYBOOK_CHANGES,
+    },
+    ...images(
+      "children-of-wax",
+      "An illustration of a wax child at an open door looking into the sunlight",
+      "An illustration of a family working in moonlit fields",
+    ),
+    pullQuote: "When the sun rose, he flew away singing in the morning light.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0042",
+    slug: "when-the-forest-fed-us",
+    title: "When the Forest Fed Us",
+    storyteller: "Archive speaker AR03",
+    storytellerBio:
+      "An Arta speaker from Quirino Province, in the northern Philippines, remembering childhood in the mountains of Disubu. The archive identifies the storyteller only by the code AR03.",
+    community: "Arta people of Quirino",
+    place: "Quirino Province, Luzon",
+    country: "Philippines",
+    region: "Asia",
+    coordinates: [121.6, 16.3],
+    language: L.atz,
+    duration: 349,
+    description:
+      "An Arta speaker remembers the food of Disubu: the roots, fruits and seasonings of a forest that once sustained her community.",
+    storyContext: [
+      "An Arta speaker remembers the food of Disubu: the roots, fruits and seasonings of a forest that once sustained her community.",
+      "The speaker recalls life at Disubu, upriver from Aglipay, before settlers arrived, and the move to Nagtipunan. Giwat, ippet and kangpeppet are named in Arta.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Food", "Forest", "Memory", "Hunting", "Childhood"],
+    storyType: ["Life Story", "Customs and Knowledge"],
+    transcript: WHEN_THE_FOREST_FED_US,
+    source: {
+      credit: "Recorded, transcribed and translated by Yukinori Kimoto",
+      publication: {
+        title: "Multi-CAST Arta, text mc_arta_disubu (doi:10.48564/unibafd-c0jd0-7qt52)",
+        url: "https://doi.org/10.48564/unibafd-c0jd0-7qt52",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "when-the-forest-fed-us",
+      "An illustration of a cooking pot steaming in a hillside shelter",
+      "An illustration of a small house by a river among palms",
+    ),
+    pullQuote: "That was our life in Disubu in those days.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0043",
+    slug: "a-language-is-a-people",
+    title: "A Language Is a People",
+    storyteller: "Ismail",
+    storytellerRole: "storyteller (archive recording)",
+    storytellerBio:
+      "Ismail was born in 1951 and raised in Chirag, in Dagestan, by his grandmother Aysha. He worked in a shipbuilding factory and later taught in schools, and he tells his family’s history in Chirag Dargwa.",
+    community: "Chirag village, Dagestan",
+    place: "Chirag, Dagestan",
+    country: "Russia",
+    region: "Europe",
+    coordinates: [47.55, 41.85],
+    language: L.chirag,
+    duration: 746,
+    description:
+      "Ismail remembers his grandfather, a village blacksmith, his grandmother’s perseverance, and his own life. His final plea is to keep speaking their language.",
+    storyContext: [
+      "Ismail remembers his grandfather, a village blacksmith, his grandmother’s perseverance, and his own life. His final plea is to keep speaking their language.",
+      "This is a personal family history. Ismail tells of his grandfather Madjid, drowned crossing a river, his grandmother Aysha, who raised four children through hunger, and the uncles and father he lost or saw return.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Family", "Language", "Memory", "Hardship", "Identity"],
+    storyType: ["Life Story", "Family History"],
+    transcript: A_LANGUAGE_IS_A_PEOPLE,
+    source: {
+      credit: "Original recording and English translation by Dmitry Ganenkov; corpus by Ganenkov and Nils Norman Schiborr",
+      publication: {
+        title: "Multi-CAST Chirag, text mc_chirag_ismail (doi:10.48564/unibafd-gryr8-j8p15)",
+        url: "https://doi.org/10.48564/unibafd-gryr8-j8p15",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "a-language-is-a-people",
+      "An elderly man in front of a stone house in a mountain village",
+      "A stone village on a steep mountainside",
+    ),
+    pullQuote: "If young people tell each other the stories that we told, the stories of our people, they will learn our language.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0044",
+    slug: "the-reef-that-carried-him-home",
+    title: "The Reef That Carried Him Home",
+    storyteller: "Archive speaker VR06",
+    storytellerBio:
+      "A speaker of Vera'a from Vanua Lava, in the Banks Islands of Vanuatu. The archive identifies the storyteller only by the code VR06.",
+    community: "Vera'a people of Vanua Lava",
+    place: "Banks and Torres Islands",
+    country: "Vanuatu",
+    region: "Oceania",
+    coordinates: [167.5, -13.8],
+    language: L.vra,
+    duration: 488,
+    description:
+      "A man from Lēmērig ventures out to a reef. Carried far from home by an extraordinary companion, he returns with a story that lives in the coastal landscape.",
+    storyContext: [
+      "A man from Lēmērig ventures out to a reef. Carried far from home by an extraordinary companion, he returns with a story that lives in the coastal landscape.",
+      "This is a traditional story from Lēmērig. The reef carries the man to Hiw in the Torres Islands and back, and part of it remains offshore as the reef called Maltetrag.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Sea", "Reefs", "Journeys", "Spirits", "Homecoming"],
+    storyType: ["Legend", "Traditional Story"],
+    transcript: REEF_THAT_CARRIED_HIM_HOME,
+    source: {
+      credit: "Recorded and annotated in English by Stefan Schnell",
+      publication: {
+        title: "Multi-CAST Vera'a, text mc_veraa_isam (doi:10.48564/unibafd-es22h-1j872)",
+        url: "https://doi.org/10.48564/unibafd-es22h-1j872",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "the-reef-that-carried-him-home",
+      "An illustration of a man standing on a small reef in open sea",
+      "An illustration of a rocky shore and palms in the Banks Islands",
+    ),
+    pullQuote: "Friend, climb onto my back. Then we can go.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0045",
+    slug: "piipiiana-and-the-two-giants",
+    title: "Piipiiana and the Two Giants",
+    storyteller: "Archive speaker TP04",
+    storytellerBio:
+      "A speaker of Teop from Bougainville, in Papua New Guinea. The archive identifies the storyteller only by the code TP04.",
+    community: "Teop speakers of Bougainville",
+    place: "Bougainville Island",
+    country: "Papua New Guinea",
+    region: "Oceania",
+    coordinates: [155.2, -5.6],
+    language: L.tio,
+    duration: 390,
+    description:
+      "A boy who bathes each morning in the river is discovered by two giants. His cleverness becomes his only way to survive.",
+    storyContext: [
+      "A boy who bathes each morning in the river is discovered by two giants. His cleverness becomes his only way to survive.",
+      "Two giants, Rottennose and Blindeye, carry the boy off on a pole like a pig. It is a traditional Teop story, and its ending is violent.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Giants", "Cleverness", "Children", "Survival", "Rivers"],
+    storyType: ["Folktale", "Traditional Story"],
+    transcript: PIIPIIANA,
+    source: {
+      credit: "Recording project by Ulrike Mosel and Enoch Horai Magum; corpus by Mosel and Stefan Schnell",
+      publication: {
+        title: "Multi-CAST Teop, text mc_teop_viv (doi:10.48564/unibafd-03n2z-bm579)",
+        url: "https://doi.org/10.48564/unibafd-03n2z-bm579",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "piipiiana-and-the-two-giants",
+      "An illustration of a great tree with a small boy in its branches",
+      "An illustration of a figure carrying a pole along a forest stream",
+    ),
+    pullQuote: "The poor boy wondered what to do.",
+  },
+  {
+    ...ITOMAN,
+    id: "lore-0046",
+    slug: "prayers-before-the-boats",
+    title: "Prayers Before the Boats",
+    storyteller: "Hideo Miyagi",
+    storytellerRole: "storyteller (archive recording)",
+    storytellerBio:
+      "Hideo Miyagi is an elder of Itoman, on Okinawa, who describes the prayers of the 2019 Yukkanuhii boat races. The account was recorded and translated into Japanese by the linguist Kanji Kato.",
+    community: "Fishing families of Itoman",
+    place: "Itoman, Okinawa",
+    country: "Japan",
+    region: "Asia",
+    coordinates: [127.67, 26.12],
+    language: L.ryu,
+    duration: 897,
+    description:
+      "An elder recounts the prayers, races and rituals of Yukkanuhii in Itoman in 2019, a day rooted in the sea and the people who depend on it.",
+    storyContext: [
+      "An elder recounts the prayers, races and rituals of Yukkanuhii in Itoman in 2019, a day rooted in the sea and the people who depend on it.",
+      "Yukkanuhii falls on the fourth day of the fifth lunar month, when Itoman’s three communities race their Hārē boats. The speaker refers to photographs that are not shown in the film.",
+      ITOMAN_NOTE,
+    ],
+    themes: ["Sea", "Prayer", "Boat Races", "Fishing", "Community"],
+    storyType: ["Customs and Knowledge", "Ritual"],
+    transcript: PRAYERS_BEFORE_THE_BOATS,
+    source: {
+      credit: "Told by Hideo Miyagi; recorded and translated into Japanese by Kanji Kato, 2019",
+      publication: {
+        title: "Itoman Okinawan: Yukkanuhii ritual account (doi:10.5281/zenodo.12592977)",
+        url: "https://doi.org/10.5281/zenodo.12592977",
+      },
+      license: BY_4,
+      changes: ITOMAN_CHANGES,
+    },
+    ...images(
+      "prayers-before-the-boats",
+      "An illustration of rowers in Hārē boats with a red flag",
+      "An illustration of boats racing in a harbour below green hills",
+    ),
+    pullQuote: "Yukkanuhii is said to begin with prayers and end with prayers.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0047",
+    slug: "three-lessons-in-fortune",
+    title: "Three Lessons in Fortune",
+    storyteller: "Archive speaker NK01",
+    storytellerBio:
+      "A speaker of Northern Kurdish (Kurmanji) from the Erzurum and Muş oral tradition of eastern Anatolia. The archive identifies the storyteller only by the code NK01.",
+    community: "Kurmanji-speaking Kurds of Erzurum and Muş",
+    place: "Erzurum and Muş, eastern Anatolia",
+    country: "Turkey",
+    region: "Asia",
+    coordinates: [41.8, 39.3],
+    language: L.kmr,
+    duration: 1236,
+    description:
+      "A king of the fairies, a blacksmith and a beggar appear in three traditional tales about fortune, human choices and the consequences of greed.",
+    storyContext: [
+      "A king of the fairies, a blacksmith and a beggar appear in three traditional tales about fortune, human choices and the consequences of greed.",
+      "A pasha summons three strange men from the bazaar: a mullah who loved a fairy king’s daughter, a blacksmith haunted by ashes that were once gold, and a blind beggar who asks to be struck before he takes alms. Each tells his story.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Fortune", "Greed", "Fairies", "Love", "Regret"],
+    storyType: ["Folktale", "Traditional Story"],
+    transcript: THREE_LESSONS_IN_FORTUNE,
+    source: {
+      credit: "Recorded and translated by Geoffrey Haig, Maria Vollmer and Hanna Thiele",
+      publication: {
+        title: "Multi-CAST Northern Kurdish, text mc_nkurd_muserz03 (doi:10.48564/unibafd-6sbd4-r0868)",
+        url: "https://doi.org/10.48564/unibafd-6sbd4-r0868",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "three-lessons-in-fortune",
+      "An illustration of a blacksmith’s anvil with a cat beside it",
+      "An illustration of a traveller on a mountain road",
+    ),
+    pullQuote: "I deserve a blow; that is my reward.",
+  },
+  {
+    ...STORYBOOK,
+    id: "lore-0048",
+    slug: "anansi-and-wisdom",
+    title: "Anansi and Wisdom",
+    storyteller: "Lauwo George",
+    storytellerRole: "reader",
+    storytellerBio:
+      "Lauwo George reads this Ghanaian folktale in Swahili for Storybooks Tanzania, part of the Global African Storybook Project.",
+    community: "Swahili speakers of Tanzania",
+    place: "Tanzania",
+    country: "Tanzania",
+    region: "Africa",
+    coordinates: [35.7, -6.2],
+    language: L.sw,
+    duration: 184,
+    description:
+      "Anansi wishes to keep all the wisdom of the world inside a pot. But the simplest advice from his son reveals a truth no one can keep for themselves.",
+    storyContext: [
+      "Anansi wishes to keep all the wisdom of the world inside a pot. But the simplest advice from his son reveals a truth no one can keep for themselves.",
+      "This is a Ghanaian folktale about Anansi the spider and Nyame, the god in the sky, from the African Storybook Project, translated into Swahili by Mutugi Kamundi.",
+      STORYBOOK_NOTE,
+    ],
+    themes: ["Wisdom", "Greed", "Parents and Children", "Spiders", "Origins"],
+    storyType: ["Folktale", "Storybook Reading"],
+    transcript: ANANSI_AND_WISDOM,
+    source: {
+      credit: "Ghanaian folktale; Swahili translation by Mutugi Kamundi; read by Lauwo George",
+      publication: {
+        title: "African Storybook Project, Storybooks Tanzania 0006, Global African Storybook Project",
+        url: "https://global-asp.github.io/storybooks-tanzania/stories/sw/0006/",
+      },
+      license: BY_3,
+      changes: STORYBOOK_CHANGES,
+    },
+    ...images(
+      "anansi-and-wisdom",
+      "An illustration of a great tree in morning light",
+      "An illustration of a clay pot beneath a tree near a village",
+    ),
+    pullQuote: "Wisdom was now free for anyone to take.",
+  },
+  {
+    ...STORYBOOK,
+    id: "lore-0049",
+    slug: "the-honeyguides-revenge",
+    title: "The Honeyguide’s Revenge",
+    storyteller: "Lauwo George",
+    storytellerRole: "reader",
+    storytellerBio:
+      "Lauwo George reads this Zulu folktale in Swahili for Storybooks Tanzania, part of the Global African Storybook Project.",
+    community: "Swahili speakers of Tanzania",
+    place: "Tanzania",
+    country: "Tanzania",
+    region: "Africa",
+    coordinates: [35.7, -6.2],
+    language: L.sw,
+    duration: 434,
+    description:
+      "A honeyguide leads a hungry hunter to a hive. When the hunter refuses to share its reward, the bird teaches him a lesson in reciprocity.",
+    storyContext: [
+      "A honeyguide leads a hungry hunter to a hive. When the hunter refuses to share its reward, the bird teaches him a lesson in reciprocity.",
+      "This is a Zulu folktale about Ngede the honeyguide and the young man Gingile, from the African Storybook Project, translated into Swahili by Brigid Simiyu.",
+      STORYBOOK_NOTE,
+    ],
+    themes: ["Birds", "Honey", "Greed", "Reciprocity", "Revenge"],
+    storyType: ["Folktale", "Storybook Reading"],
+    transcript: HONEYGUIDES_REVENGE,
+    source: {
+      credit: "Zulu folktale; Swahili translation by Brigid Simiyu; read by Lauwo George",
+      publication: {
+        title: "African Storybook Project, Storybooks Tanzania 0072, Global African Storybook Project",
+        url: "https://global-asp.github.io/storybooks-tanzania/stories/sw/0072/",
+      },
+      license: BY_3,
+      changes: STORYBOOK_CHANGES,
+    },
+    ...images(
+      "the-honeyguides-revenge",
+      "An illustration of a honeycomb hanging in a tree",
+      "An illustration of a bird on a branch above a hunter crossing dry grassland",
+    ),
+    pullQuote: "When they gather honey, they make sure to leave the honeyguide a large share!",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0050",
+    slug: "why-the-crow-is-black",
+    title: "Why the Crow Is Black",
+    storyteller: "Archive speaker JG03",
+    storytellerBio:
+      "A speaker of Jinghpaw from the Kachin oral tradition of northern Myanmar. The archive identifies the storyteller only by the code JG03.",
+    community: "Kachin (Jinghpaw) people",
+    place: "Kachin State",
+    country: "Myanmar",
+    region: "Asia",
+    coordinates: [97.4, 25.4],
+    language: L.kac,
+    duration: 192,
+    description:
+      "Long ago, the birds gathered for the Manau festival. They lent their finest feathers to a bird who then forgot the kindness that had made him beautiful.",
+    storyContext: [
+      "Long ago, the birds gathered for the Manau festival. They lent their finest feathers to a bird who then forgot the kindness that had made him beautiful.",
+      "The Manau is the great Kachin dance festival. The proud bird is the Hkamhkam, which since that day calls only after dark.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Birds", "Pride", "Friendship", "Festivals", "Origins"],
+    storyType: ["Folktale", "Origin Story"],
+    transcript: WHY_THE_CROW_IS_BLACK,
+    source: {
+      credit: "Recorded, transcribed and annotated in English by Keita Kurabe",
+      publication: {
+        title: "Multi-CAST Jinghpaw, text mc_jinghpaw_manau (doi:10.48564/unibafd-jav5f-paa07)",
+        url: "https://doi.org/10.48564/unibafd-jav5f-paa07",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "why-the-crow-is-black",
+      "An illustration of a dark bird on a bare branch",
+      "An illustration of a festival hall with Manau posts below misty hills",
+    ),
+    pullQuote: "Because he became proud, his friends took back their feathers.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0051",
+    slug: "the-tree-tied-to-the-sky",
+    title: "The Tree Tied to the Sky",
+    storyteller: "Archive speaker BR02",
+    storytellerBio:
+      "A Bora grandmother from the Amazon of Colombia and Peru. The archive identifies the storyteller only by the code BR02.",
+    community: "Bora people",
+    place: "Colombian and Peruvian Amazon",
+    country: "Peru",
+    region: "South America",
+    coordinates: [-72.0, -2.5],
+    language: L.boa,
+    duration: 770,
+    description:
+      "A grandmother recounts the origins of warfare, two heroes, and a mysterious war tree. The surviving recording ends before the tale is finished.",
+    storyContext: [
+      "A grandmother recounts the origins of warfare, two heroes, and a mysterious war tree. The surviving recording ends before the tale is finished.",
+      "Two heroes, Páábɨhó lihyúné Tsíjcyátsotaáábe and Nómɨ́jtúcojééu, take on the war tree of the fishhook ants. The story includes people eating children who had been turned into animals, and the recording stops before the tale is finished.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Origins", "War", "Heroes", "Trees", "Grandparents"],
+    storyType: ["Myth", "Traditional Story"],
+    transcript: TREE_TIED_TO_THE_SKY,
+    source: {
+      credit: "Recorded by Frank Seifart and Tai Hong; original transcription and translation project by Clever Panduro",
+      publication: {
+        title: "Multi-CAST Bora, text mc_bora_meenujkatsi (doi:10.48564/unibafd-zcyz8-x7f04)",
+        url: "https://doi.org/10.48564/unibafd-zcyz8-x7f04",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "the-tree-tied-to-the-sky",
+      "An illustration of a forest path between great roots",
+      "An illustration of misty rainforest seen from above",
+    ),
+    pullQuote: "That is why our ancestors played flutes when they went to war.",
   },
 ];
