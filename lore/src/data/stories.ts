@@ -47,7 +47,9 @@ import type { Language, Story } from "./types";
  */
 const MEDIA_BASE = (process.env.NEXT_PUBLIC_MEDIA_BASE ?? "/media").replace(/\/$/, "");
 const film = (slug: string) => `${MEDIA_BASE}/${slug}.mp4`;
-const sound = (slug: string) => `${MEDIA_BASE}/${slug}.m4a`;
+/** The soundtrack alone, for Listen. The private preview can't host .m4a files, so it names them <slug>.audio.mp4. */
+const AUDIO_SUFFIX = process.env.NEXT_PUBLIC_AUDIO_SUFFIX ?? ".m4a";
+const sound = (slug: string) => `${MEDIA_BASE}/${slug}${AUDIO_SUFFIX}`;
 
 const L = {
   en: { code: "en", name: "English" },

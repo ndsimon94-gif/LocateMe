@@ -22,12 +22,13 @@ const nextConfig: NextConfig = {
 export default nextConfig;
 CFG
 rm -f "$work/.env.production"  # the preview serves its own copies of the films
+echo "NEXT_PUBLIC_AUDIO_SUFFIX=.audio.mp4" > "$work/.env.production"
 (cd "$work" && npx next build)
 mkdir -p "$out"
 mv "$work/out/_next" "$work/out/assets-next"
 mkdir -p "$work/out/assets" && mv "$work/out/assets-next" "$work/out/assets/_next"
 node "$here/scripts/preview/relativize.mjs" "$work/out"
 tar -C "$work/out" --exclude='*.txt' --exclude='./_not-found' -cf - . | tar -C "$out" -xf -
-if [ -d "$here/public/media" ]; then mkdir -p "$out/media" && cp "$here"/public/media/*.mp4 "$here"/public/media/*.m4a "$out/media/" 2>/dev/null || true; fi
+if [ -d "$here/public/media" ]; then mkdir -p "$out/media" && cp "$here"/public/media/*.mp4 "$out/media/" 2>/dev/null || true; for a in "$here"/public/media/*.m4a; do [ -e "$a" ] && cp "$a" "$out/media/$(basename "${a%.m4a}").audio.mp4"; done; fi
 rm -rf "$work"
 echo "preview written to $out"
