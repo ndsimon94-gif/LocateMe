@@ -11,7 +11,7 @@ import { StoryPlayer } from "@/components/story/StoryPlayer";
 import { Transcript } from "@/components/story/Transcript";
 import type { ProtocolLevel } from "@/data/types";
 import { formatDuration, getAllStories, getRelated, getStoryBySlug } from "@/lib/stories";
-import { SHARE_DEFAULTS, jsonLd, storyVideoLd } from "@/lib/seo";
+import { SHARE_DEFAULTS, jsonLd, storyBreadcrumbLd, storyVideoLd } from "@/lib/seo";
 import styles from "./story.module.css";
 
 export function generateStaticParams() {
@@ -23,7 +23,8 @@ export async function generateMetadata({ params }: PageProps<"/stories/[slug]">)
   const s = getStoryBySlug(slug);
   if (!s) return {};
   return {
-    title: `${s.title} — told by ${s.storyteller}`,
+    // Search results cut titles at about 60 characters, so the storyteller is named only when it fits.
+    title: `${s.title} — told by ${s.storyteller}`.length <= 55 ? `${s.title} — told by ${s.storyteller}` : s.title,
     description: s.description,
     alternates: { canonical: `/stories/${s.slug}` },
     robots: s.demo ? { index: false } : undefined,
@@ -71,10 +72,12 @@ export default async function StoryPage({ params }: PageProps<"/stories/[slug]">
   ];
 
   const videoLd = storyVideoLd(story);
+  const breadcrumbLd = storyBreadcrumbLd(story);
 
   return (
     <PlaybackProvider segments={story.transcript} duration={story.duration} hasVideo={!!story.video.src} hasAudio={!!story.video.audio} initialCaptions={story.video.burnedInSubtitles ? "off" : "en"}>
       <article>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(breadcrumbLd) }} />
         {videoLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(videoLd) }} />}
         {/* ───────── The film ───────── */}
         <section className={`dark ${styles.film}`} id="film" aria-label="The film">

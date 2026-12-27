@@ -82,3 +82,16 @@ export function storyVideoLd(story: Story) {
     publisher: { "@id": `${SITE.url}/#organization` },
   };
 }
+
+/** Home › Explore › story, so search results show where a story sits in the archive. */
+export function storyBreadcrumbLd(story: Story) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: SITE_NAME, item: SITE.url },
+      { "@type": "ListItem", position: 2, name: "Explore", item: absolute("/explore") },
+      { "@type": "ListItem", position: 3, name: story.title, item: absolute(`/stories/${story.slug}`) },
+    ],
+  };
+}
