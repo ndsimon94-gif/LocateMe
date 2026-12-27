@@ -3,6 +3,7 @@
  * directly, so swapping the demo array for a CMS or database later only
  * touches this file.
  */
+import { FEATURED_PICKS } from "@/data/featured";
 import { STORIES } from "@/data/stories";
 import { REGION_ORDER, STORY_TYPES } from "@/data/taxonomy";
 import type { Story, StoryImage } from "@/data/types";
@@ -69,6 +70,14 @@ export function getStoryBySlug(slug: string): Story | undefined {
 
 export function getFeaturedStory(): Story {
   return STORIES.find((s) => s.featured) ?? STORIES[0];
+}
+
+/** LORE's hand-chosen picks, in order, with the line on why each one. Unknown slugs are skipped. */
+export function getFeaturedPicks(): { story: StorySummary; why: string }[] {
+  return FEATURED_PICKS.flatMap(({ slug, why }) => {
+    const s = bySlug.get(slug);
+    return s ? [{ story: toSummary(s), why }] : [];
+  });
 }
 
 /* ───────────────────────── Facets ───────────────────────── */

@@ -8,7 +8,7 @@ import { WorldMap } from "@/components/WorldMap";
 import { HERO_SLIDES } from "@/data/hero";
 import { STORY_TYPES } from "@/data/taxonomy";
 import { findEchoes } from "@/lib/echoes";
-import { buildFacets, formatDuration, getFeaturedStory, getStorySummaries } from "@/lib/stories";
+import { buildFacets, formatDuration, getFeaturedPicks, getFeaturedStory, getStorySummaries } from "@/lib/stories";
 import styles from "./page.module.css";
 
 export default function Home() {
@@ -16,7 +16,7 @@ export default function Home() {
   const all = getStorySummaries();
   const facets = buildFacets(all);
   const echoes = findEchoes(all);
-  const voices = all.filter((s) => s.id !== featured.id).slice(0, 4);
+  const picks = getFeaturedPicks().filter((p) => p.story.id !== featured.id);
   const typeNotes = Object.fromEntries(STORY_TYPES.map((t) => [t.name, t.note]));
 
   return (
@@ -131,31 +131,35 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ───────── A few voices ───────── */}
-      <section className={`section ${styles.voices}`} aria-labelledby="voices-title">
-        <div className="wrap">
-          <div className={styles.split}>
-            <Reveal>
-              <p className="label label-rule">From the archive</p>
-              <h2 id="voices-title" className="display h2">
-                Some of the voices
-              </h2>
-            </Reveal>
-            <Reveal delay={200} className={styles.splitAside}>
-              <Link href="/explore" className="text-link">
-                All stories <span aria-hidden="true">→</span>
-              </Link>
-            </Reveal>
-          </div>
-          <div className={styles.voiceGrid}>
-            {voices.map((s, i) => (
-              <Reveal key={s.id} delay={i * 150} className={styles[`v${i}`]}>
-                <StoryCard story={s} />
+      {/* ───────── Chosen by LORE ───────── */}
+      {picks.length > 0 && (
+        <section className={`section ${styles.voices}`} aria-labelledby="voices-title">
+          <div className="wrap">
+            <div className={styles.split}>
+              <Reveal>
+                <p className="label label-rule">Chosen by LORE</p>
+                <h2 id="voices-title" className="display h2">
+                  Where to <em>begin</em>
+                </h2>
               </Reveal>
-            ))}
+              <Reveal delay={200} className={styles.splitAside}>
+                <p className="lede">A handful of stories we keep returning to, and would hand to anyone listening for the first time.</p>
+                <Link href="/explore" className="text-link">
+                  All stories <span aria-hidden="true">→</span>
+                </Link>
+              </Reveal>
+            </div>
+            <ul className={styles.voiceGrid}>
+              {picks.map(({ story, why }, i) => (
+                <Reveal as="li" key={story.id} delay={(i % 4) * 150} className={`${styles.pick} ${styles[`v${i % 4}`]}`}>
+                  <StoryCard story={story} />
+                  <p className={styles.why}>{why}</p>
+                </Reveal>
+              ))}
+            </ul>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       {/* ───────── Browse ───────── */}
       <section className={`section ${styles.browse}`} aria-labelledby="browse-title">
