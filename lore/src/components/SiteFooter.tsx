@@ -12,6 +12,7 @@ const LINKS = [
   { href: "/about", label: "About" },
   { href: "/support", label: "Support" },
   { href: "/contact", label: "Contact" },
+  { href: "/get-the-app", label: "Get the app" },
 ];
 
 export function SiteFooter() {

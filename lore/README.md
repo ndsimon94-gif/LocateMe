@@ -42,6 +42,21 @@ Pages, filters, the map, search, "Echoes" and related stories are all **derived*
 - Facets are sorted alphabetically or by the taxonomy, never by popularity.
 - Beyond a few thousand records, replace `filterStories` with a prebuilt index (MiniSearch, Pagefind) and paginate `getStorySummaries`.
 
+## The app (home screen and offline listening)
+
+LORE installs as an app from the browser, with no store: `/get-the-app` explains how on iPhone, Android and computers, and offers Chrome's one-step install where it can.
+
+| File | What it does |
+| --- | --- |
+| `src/app/manifest.ts` | Name, icons (`public/app/`), full-screen launch, home screen shortcuts |
+| `public/sw.js` | Service worker: keeps the last copy of each page, the site's scripts and pictures, and serves saved stories with no connection. Bump `VERSION` when the offline page changes |
+| `src/lib/offline.ts` | "Save to listen offline": stores a story's soundtrack, page and pictures on the device, and the list shown at `/saved` |
+| `src/components/app/AppRuntime.tsx` | Registers the worker (production builds only) |
+
+Saved soundtracks are downloaded from the media bucket, so the R2 bucket `lore-films` has a CORS rule allowing GET from lorestories.org (and localhost for testing). With no connection, a story opens in Listen mode.
+
+Later, the same site can go into Google Play as a Trusted Web Activity (Bubblewrap, plus `/.well-known/assetlinks.json`), and into the App Store wrapped with features of its own.
+
 ## Forms
 
 The Share a Story, Contact, Newsletter and Support forms post to `/api/*`, and `src/lib/intake.ts` checks each one and emails it to LORE's inbox (`FORMS_TO_EMAIL`) through Cloudflare Email Routing, from `forms@lorestories.org`. Hitting Reply answers the person who wrote in. The inbox must be a verified destination address in Email Routing. Newsletter sign-ups arrive in the inbox too, unless MailerLite keys are set, in which case they go straight onto the list. Resend can stand in for Cloudflare email if needed.

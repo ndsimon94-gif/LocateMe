@@ -1,0 +1,72 @@
+.wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1rem;
+  margin-top: 1.6rem;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 42px;
+  padding: 0 1.1rem;
+  border: 1px solid rgba(244, 236, 223, 0.3);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--night-ink);
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color 400ms var(--ease),
+    border-color 400ms var(--ease),
+    color 400ms var(--ease);
+}
+.btn:hover {
+  border-color: var(--night-ink);
+  background: var(--night-ink);
+  color: var(--night);
+}
+.busy {
+  cursor: default;
+  background: linear-gradient(90deg, rgba(217, 163, 106, 0.28) var(--pct, 0%), transparent var(--pct, 0%));
+  font-variant-numeric: tabular-nums;
+}
+.busy:hover {
+  background: linear-gradient(90deg, rgba(217, 163, 106, 0.28) var(--pct, 0%), transparent var(--pct, 0%));
+  border-color: rgba(244, 236, 223, 0.3);
+  color: var(--night-ink);
+}
+.done {
+  border-color: rgba(217, 163, 106, 0.55);
+  color: var(--ember);
+}
+.meta {
+  font-size: 0.8rem;
+  color: var(--night-ink-2);
+}
+.remove {
+  padding: 0.4rem 0;
+  border: 0;
+  background: none;
+  color: var(--night-ink-2);
+  font: inherit;
+  font-size: 0.8rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.remove:hover {
+  color: var(--night-ink);
+}
+.error {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--ember);
+}
