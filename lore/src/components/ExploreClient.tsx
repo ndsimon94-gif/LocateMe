@@ -95,6 +95,10 @@ export function ExploreClient({ stories }: { stories: StorySummary[] }) {
         <h1 className="display h1">Explore the stories</h1>
         <p className={styles.sub}>
           {stories.length} stories, told in {langs} languages, from {countries} countries. There is no right place to begin.
+          {" "}
+          <Link href="/voices" className="text-link">
+            Listen to the Voices too <span aria-hidden="true">→</span>
+          </Link>
         </p>
 
         <div className={styles.searchRow}>

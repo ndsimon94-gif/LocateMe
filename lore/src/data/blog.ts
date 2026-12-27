@@ -115,11 +115,11 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "In [Kurunmi, the Warlord Who Would Not Bend](/stories/kurunmi-the-warlord-who-would-not-bend), a local chief of Ìjàyè in Nigeria tells the nineteenth-century fall of the town not as distant history but as family history: how Kurunmi’s descendants changed their names to survive, and why so many people still call Ìjàyè home. A textbook might give you the dates of the war. It would not give you the names people quietly stopped using.",
+        text: "In [The World Is Cruel](/stories/the-world-is-cruel), recorded in northern Zambia in 1989, Paolo Kaoma tells a whole tale to explain three words. “We Bemba-speaking people often say, ‘The world is cruel,’” he begins. “Many do not know what we mean when we say it.” A dictionary could translate the saying. It could not tell you about the silent child, warned before his birth, who watches the world take what is his.",
       },
       {
         type: "p",
-        text: "In [Yeyemoolu, the Queen Who Became a Well](/stories/yeyemoolu-the-queen-who-became-a-well), the storyteller plays out the voices of the legend and then steps outside it, to explain that the well is still in the palace at Ile-Ife and that people draw water from it to pray. The story is not only about the past. It is an instruction for how to stand in a particular place today.",
+        text: "In [Inkwano: The Story of Bride Price](/stories/inkwano), Catherine Mukandamage explains a custom still practised in Rwanda by telling how it began: in a famine, three hungry men visit their relatives, and the one who goes to his in-laws never comes back. The story is not only about the past. It is the reason behind something families still do today.",
       },
       {
         type: "p",
@@ -148,8 +148,8 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
     stories: [
-      "kurunmi-the-warlord-who-would-not-bend",
-      "yeyemoolu-the-queen-who-became-a-well",
+      "the-world-is-cruel",
+      "inkwano",
       "the-widow-who-could-not-say-his-name",
       "the-hare-who-took-off-his-skin",
     ],

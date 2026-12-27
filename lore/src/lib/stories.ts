@@ -3,8 +3,9 @@
  * directly, so swapping the demo array for a CMS or database later only
  * touches this file.
  */
+import { HIDDEN, VOICES } from "@/data/curation";
 import { FEATURED_PICKS } from "@/data/featured";
-import { STORIES } from "@/data/stories";
+import { STORIES as ALL_RECORDS } from "@/data/stories";
 import { REGION_ORDER, STORY_TYPES } from "@/data/taxonomy";
 import type { Story, StoryImage } from "@/data/types";
 
@@ -28,6 +29,8 @@ export interface StorySummary {
   storyType: string[];
   thumbnail: StoryImage;
   demo?: boolean;
+  /** A first-person account shown under Voices, not a passed-down story. */
+  voice?: boolean;
 }
 
 export function toSummary(s: Story): StorySummary {
@@ -51,17 +54,37 @@ export function toSummary(s: Story): StorySummary {
     storyType: s.storyType,
     thumbnail: s.thumbnail,
     demo: s.demo,
+    voice: isVoice(s) || undefined,
   };
 }
 
+/** Everything on the site: the records minus the hidden ones (see src/data/curation.ts). */
+const STORIES = ALL_RECORDS.filter((s) => !(s.slug in HIDDEN));
+const VOICE_SLUGS = new Set(VOICES);
 const bySlug = new Map(STORIES.map((s) => [s.slug, s]));
 
+export function isVoice(s: { slug: string }): boolean {
+  return VOICE_SLUGS.has(s.slug);
+}
+
+/** Every published record, stories and voices alike: story pages, sitemap, map and search. */
 export function getAllStories(): Story[] {
   return STORIES;
 }
 
+/** Every published record, stories and voices alike, as summaries (map and search). */
 export function getStorySummaries(): StorySummary[] {
   return STORIES.map(toSummary);
+}
+
+/** The passed-down stories only, without Voices: the archive, home page and browsing. */
+export function getTraditionalStories(): StorySummary[] {
+  return STORIES.filter((s) => !isVoice(s)).map(toSummary);
+}
+
+/** First-person accounts of a language, a home or a life, shown on /voices. */
+export function getVoices(): StorySummary[] {
+  return STORIES.filter(isVoice).map(toSummary);
 }
 
 export function getStoryBySlug(slug: string): Story | undefined {
@@ -190,7 +213,8 @@ function distanceKm([lon1, lat1]: [number, number], [lon2, lat2]: [number, numbe
  * themes, shared kinds of story. A story can appear in only one group.
  */
 export function getRelated(story: Story, limit = 3): RelatedGroup[] {
-  const all = getStorySummaries().filter((s) => s.id !== story.id);
+  // Stay within the same shelf: stories lead to stories, voices to voices.
+  const all = (isVoice(story) ? getVoices() : getTraditionalStories()).filter((s) => s.id !== story.id);
   const used = new Set<string>();
   const take = (list: StorySummary[]) => {
     const picked = list.filter((s) => !used.has(s.id)).slice(0, limit);
@@ -209,10 +233,11 @@ export function getRelated(story: Story, limit = 3): RelatedGroup[] {
 
   const typed = take(all.filter((s) => s.storyType.some((t) => story.storyType.includes(t))));
 
+  const noun = isVoice(story) ? "Voices" : "Stories";
   const groups: RelatedGroup[] = [
-    { heading: `Stories from ${story.region}`, stories: nearby },
-    { heading: "Stories of a similar theme", stories: themed },
-    { heading: `Other ${story.storyType[0].toLowerCase()} stories`, stories: typed },
+    { heading: `${noun} from ${story.region}`, stories: nearby },
+    { heading: `${noun} of a similar theme`, stories: themed },
+    { heading: `Other ${story.storyType[0].toLowerCase()} ${noun.toLowerCase()}`, stories: typed },
   ];
   return groups.filter((g) => g.stories.length);
 }

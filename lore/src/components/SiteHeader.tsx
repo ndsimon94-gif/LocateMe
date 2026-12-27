@@ -10,6 +10,7 @@ import styles from "./SiteHeader.module.css";
 
 export const NAV = [
   { href: "/explore", label: "Explore" },
+  { href: "/voices", label: "Voices" },
   { href: "/map", label: "Map" },
   { href: "/share", label: "Share a Story" },
   { href: "/about", label: "About" },

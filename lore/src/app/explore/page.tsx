@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import { ExploreClient } from "@/components/ExploreClient";
 import styles from "@/components/ExploreClient.module.css";
 import { StoryCard } from "@/components/StoryCard";
-import { getStorySummaries } from "@/lib/stories";
+import { getTraditionalStories } from "@/lib/stories";
 
 export const metadata: Metadata = {
   title: "Explore",
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 };
 
 export default function ExplorePage() {
-  const stories = getStorySummaries();
+  const stories = getTraditionalStories();
   return (
     // The filters read the address bar, so they only run in the browser. Until they do,
     // and for search engines, the page is the whole archive as a plain list of links.

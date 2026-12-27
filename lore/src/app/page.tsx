@@ -9,7 +9,7 @@ import { WorldMap } from "@/components/WorldMap";
 import { HERO_SLIDES } from "@/data/hero";
 import { STORY_TYPES } from "@/data/taxonomy";
 import { findEchoes } from "@/lib/echoes";
-import { buildFacets, formatDuration, getFeaturedPicks, getFeaturedStory, getStorySummaries } from "@/lib/stories";
+import { buildFacets, formatDuration, getFeaturedPicks, getFeaturedStory, getStorySummaries, getTraditionalStories, getVoices } from "@/lib/stories";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
@@ -19,8 +19,10 @@ export const metadata: Metadata = {
 export default function Home() {
   const featured = getFeaturedStory();
   const all = getStorySummaries();
-  const facets = buildFacets(all);
-  const echoes = findEchoes(all);
+  const traditional = getTraditionalStories();
+  const facets = buildFacets(traditional);
+  const echoes = findEchoes(traditional);
+  const voices = getVoices().slice(0, 4);
   const picks = getFeaturedPicks().filter((p) => p.story.id !== featured.id);
   const typeNotes = Object.fromEntries(STORY_TYPES.map((t) => [t.name, t.note]));
 
@@ -159,6 +161,35 @@ export default function Home() {
                 <Reveal as="li" key={story.id} delay={(i % 4) * 150} className={`${styles.pick} ${styles[`v${i % 4}`]}`}>
                   <StoryCard story={story} />
                   <p className={styles.why}>{why}</p>
+                </Reveal>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
+      {/* ───────── Voices ───────── */}
+      {voices.length > 0 && (
+        <section className={`section ${styles.voicesStrip}`} aria-labelledby="voices-strip-title">
+          <div className="wrap">
+            <div className={styles.split}>
+              <Reveal>
+                <p className="label label-rule">Voices</p>
+                <h2 id="voices-strip-title" className="display h2">
+                  In their <em>own words</em>
+                </h2>
+              </Reveal>
+              <Reveal delay={200} className={styles.splitAside}>
+                <p className="lede">People speaking about the languages they carry, the homes they come from and what they hope to pass on.</p>
+                <Link href="/voices" className="text-link">
+                  All voices <span aria-hidden="true">→</span>
+                </Link>
+              </Reveal>
+            </div>
+            <ul className={styles.voiceGrid}>
+              {voices.map((s, i) => (
+                <Reveal as="li" key={s.id} delay={i * 150} className={styles[`v${i}`]}>
+                  <StoryCard story={s} />
                 </Reveal>
               ))}
             </ul>

@@ -34,8 +34,8 @@ export const FEATURED_PICKS: FeaturedPick[] = [
     why: "A family history from the mountains of Dagestan, told by a grandson, that ends with a plea to keep speaking.",
   },
   {
-    slug: "children-of-wax",
-    why: "Two minutes long, with one of the most tender endings in the archive.",
+    slug: "inkwano",
+    why: "In a time of famine, one hungry visit to the in-laws explains how the Rwandan bride price began.",
   },
   {
     slug: "the-smooth-billed-ani",

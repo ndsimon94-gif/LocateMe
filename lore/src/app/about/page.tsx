@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 /** Storytellers seen in the archive's films, each linking to their story. */
 const ABOUT_SLIDES = [
   "inkwano",
-  "kurunmi-the-warlord-who-would-not-bend",
+  "the-three-wives-who-sang-a-man-back-to-life",
   "rama-and-the-squirrel",
   "the-heart-of-the-world",
   "the-fairies-of-the-apuan-alps",
