@@ -22,7 +22,6 @@ const PRINCIPLES: { title: string; body: string[] }[] = [
     title: "The storyteller decides.",
     body: [
       "People choose what they want to tell, and what they don’t. They choose how they are introduced, and what is said about the story.",
-      "Nothing appears on LORE that the storyteller has not seen and agreed to.",
     ],
   },
   {
