@@ -14,6 +14,12 @@ export const SITE = {
   url: (env(process.env.NEXT_PUBLIC_SITE_URL) ?? "http://localhost:3000").replace(/\/$/, ""),
   /** Art of Mastery's PayPal donate link (see src/lib/donate.ts). Until it's set, the site says giving opens soon. */
   donateUrl: env(process.env.NEXT_PUBLIC_DONATE_URL),
+  /**
+   * Set NEXT_PUBLIC_DONATE_PROVIDER=stripe to take gifts through Stripe Checkout
+   * (one-time or monthly) via /api/donate. The secret STRIPE_SECRET_KEY must be
+   * set on the worker. Stripe takes precedence over the PayPal link.
+   */
+  donateProvider: env(process.env.NEXT_PUBLIC_DONATE_PROVIDER) === "stripe" ? ("stripe" as const) : undefined,
   /** The public contact address shown on the site. Form messages go to FORMS_TO_EMAIL. */
   email: env(process.env.NEXT_PUBLIC_CONTACT_EMAIL) ?? "hello@lore.example",
   artOfMastery: "https://artofmastery.org",
