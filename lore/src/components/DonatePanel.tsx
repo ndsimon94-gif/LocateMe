@@ -168,7 +168,13 @@ function LinksPanel() {
       )}
       <p className="meta">
         Payments are handled securely by Stripe. You can give by card, or by Apple Pay or Google Pay where your device offers them
-        {frequency === "monthly" ? ". A monthly gift can be cancelled at any time." : "."}
+        {frequency === "monthly" ? (
+          <>
+            . To change or stop a monthly gift at any time, <Link href="/contact?topic=supporter">write to us</Link>.
+          </>
+        ) : (
+          "."
+        )}
       </p>
     </div>
   );
