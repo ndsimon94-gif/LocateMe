@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { BrowseIndex } from "@/components/BrowseIndex";
 import { HeroMontage } from "@/components/HeroMontage";
@@ -10,6 +11,10 @@ import { STORY_TYPES } from "@/data/taxonomy";
 import { findEchoes } from "@/lib/echoes";
 import { buildFacets, formatDuration, getFeaturedPicks, getFeaturedStory, getStorySummaries } from "@/lib/stories";
 import styles from "./page.module.css";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
   const featured = getFeaturedStory();
