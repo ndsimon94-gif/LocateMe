@@ -7,6 +7,7 @@ import { SITE } from "@/data/site";
 export const metadata: Metadata = {
   title: "Privacy",
   description: "What LORE does with the details you send through this site.",
+  alternates: { canonical: "/privacy" },
 };
 
 export default function PrivacyPage() {

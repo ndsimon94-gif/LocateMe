@@ -6,6 +6,7 @@ import { InstallGuide } from "./InstallGuide";
 export const metadata: Metadata = {
   title: "Get the app",
   description: "Put LORE on your phone’s home screen: it opens full screen like any app, and keeps the stories you save to listen to offline.",
+  alternates: { canonical: "/get-the-app" },
 };
 
 export default function GetTheAppPage() {

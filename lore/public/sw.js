@@ -12,7 +12,7 @@
  *
  * Bump VERSION when the offline page or the precached files change.
  */
-const VERSION = "v1";
+const VERSION = "v2";
 const SHELL = `lore-shell-${VERSION}`;
 const PAGES = "lore-pages";
 const ASSETS = "lore-assets";
