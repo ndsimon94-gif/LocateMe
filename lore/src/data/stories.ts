@@ -77,6 +77,7 @@ import { VILLAGE_OF_THREE_WORLDS } from "./transcripts/a-village-of-three-worlds
 import { SMALL_WORLD_IN_YIDDISH } from "./transcripts/a-small-world-in-yiddish";
 import { FINDING_MY_WELSH_AGAIN } from "./transcripts/finding-my-welsh-again";
 import { HUMOR_OF_A_MOTHER_TONGUE } from "./transcripts/the-humor-of-a-mother-tongue";
+import { SO_THAT_OUR_SCRIPT_MAY_LIVE } from "./transcripts/so-that-our-script-may-live";
 import type { Language, Story } from "./types";
 
 /**
@@ -135,6 +136,7 @@ const L = {
   bgq: { code: "bgq", name: "Bagri" },
   yi: { code: "yi", name: "Yiddish", endonym: "ייִדיש" },
   cy: { code: "cy", name: "Welsh", endonym: "Cymraeg" },
+  vai: { code: "vai", name: "Vai", endonym: "ꕙꔤ" },
   henan: { code: "zh", name: "Henan Chinese (Central Plains Mandarin)", endonym: "河南话" },
   /** Not yet confirmed: hidden from cards, filters and the story page. */
   und: { code: "und", name: "To be confirmed" },
@@ -3025,5 +3027,47 @@ export const STORIES: Story[] = [
       "Ying Li gesturing while explaining a word",
     ),
     pullQuote: "Very tough but very funny.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0071",
+    slug: "so-that-our-script-may-live",
+    title: "So That Our Script May Live",
+    storyteller: "Varney Kamara and Omoru",
+    storytellerRole: "speakers",
+    storytellerBio:
+      "Varney Kamara was born in Wonde, Liberia, where grandparents who came from Sierra Leone as warriors settled generations ago. Omoru speaks alongside, adding to what Varney has said.",
+    community: "Vai people of Liberia",
+    place: "Wonde, Grand Cape Mount",
+    country: "Liberia",
+    region: "Africa",
+    coordinates: [-11.2, 7.0],
+    language: L.vai,
+    duration: 319,
+    description:
+      "Two Vai speakers hold up a book written entirely in the Vai script and ask the government and the wider world to help keep their language and its writing alive.",
+    storyContext: [
+      "Two Vai speakers hold up a book written entirely in the Vai script and ask the government and the wider world to help keep their language and its writing alive.",
+      "Varney Kamara remembers Peace Corps volunteers who learned Vai and helped make books in the script, and schools that once taught it. Omoru appeals to leaders abroad: “please help us so that this book will not die down.”",
+      WIKITONGUES_NOTE,
+    ],
+    themes: ["Language", "Writing", "Script", "Education", "Identity"],
+    storyType: ["Appeal", "Customs and Knowledge"],
+    transcript: SO_THAT_OUR_SCRIPT_MAY_LIVE,
+    source: {
+      credit: "Spoken by Varney Kamara and Omoru; recorded by Wikitongues. English from the translation published with the recording. Manuscript image “West Africa Vai Document”, British Library (CC0)",
+      publication: {
+        title: "WIKITONGUES: Varney and Omoru speaking Vai (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Varney_and_Omoru_speaking_Vai.webm",
+      },
+      license: BY_SA_4,
+      changes: WIKITONGUES_CHANGES,
+    },
+    ...images(
+      "so-that-our-script-may-live",
+      "Varney Kamara speaking on a veranda, a schoolhouse behind",
+      "Varney Kamara and Omoru seated together on a veranda",
+    ),
+    pullQuote: "Please help us so that this book will not die down.",
   },
 ];

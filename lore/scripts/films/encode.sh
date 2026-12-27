@@ -84,6 +84,7 @@ films=(
   "yiddish.mp4:a-small-world-in-yiddish"
   "welsh.mp4:finding-my-welsh-again"
   "humor.mp4:the-humor-of-a-mother-tongue"
+  "script.mp4:so-that-our-script-may-live"
 )
 
 for pair in "${films[@]}"; do
