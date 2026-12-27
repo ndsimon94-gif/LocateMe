@@ -5,11 +5,13 @@ import { Reveal } from "@/components/Reveal";
 import { Still } from "@/components/Still";
 import { StoryCard } from "@/components/StoryCard";
 import { PlaceGlobe } from "@/components/story/PlaceGlobe";
+import { SaveOffline } from "@/components/story/SaveOffline";
 import { PlaybackProvider } from "@/components/story/Playback";
 import { StoryPlayer } from "@/components/story/StoryPlayer";
 import { Transcript } from "@/components/story/Transcript";
 import type { ProtocolLevel } from "@/data/types";
 import { formatDuration, getAllStories, getRelated, getStoryBySlug } from "@/lib/stories";
+import { SHARE_DEFAULTS, jsonLd, storyBreadcrumbLd, storyVideoLd } from "@/lib/seo";
 import styles from "./story.module.css";
 
 export function generateStaticParams() {
@@ -21,9 +23,18 @@ export async function generateMetadata({ params }: PageProps<"/stories/[slug]">)
   const s = getStoryBySlug(slug);
   if (!s) return {};
   return {
-    title: `${s.title} — told by ${s.storyteller}`,
+    // Search results cut titles at about 60 characters, so the storyteller is named only when it fits.
+    title: `${s.title} — told by ${s.storyteller}`.length <= 55 ? `${s.title} — told by ${s.storyteller}` : s.title,
     description: s.description,
+    alternates: { canonical: `/stories/${s.slug}` },
     robots: s.demo ? { index: false } : undefined,
+    // The story's own branded thumbnail (title and storyteller on the image) is its link preview.
+    openGraph: {
+      ...SHARE_DEFAULTS,
+      type: "video.other",
+      url: `/stories/${s.slug}`,
+      ...(s.thumbnail.src ? { images: [{ url: s.thumbnail.src, width: 1280, height: 720, alt: s.thumbnail.alt || `${s.title}, told by ${s.storyteller}` }] } : {}),
+    },
   };
 }
 
@@ -60,9 +71,14 @@ export default async function StoryPage({ params }: PageProps<"/stories/[slug]">
     { id: "care", label: "Care & permissions" },
   ];
 
+  const videoLd = storyVideoLd(story);
+  const breadcrumbLd = storyBreadcrumbLd(story);
+
   return (
     <PlaybackProvider segments={story.transcript} duration={story.duration} hasVideo={!!story.video.src} hasAudio={!!story.video.audio} initialCaptions={story.video.burnedInSubtitles ? "off" : "en"}>
       <article>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(breadcrumbLd) }} />
+        {videoLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(videoLd) }} />}
         {/* ───────── The film ───────── */}
         <section className={`dark ${styles.film}`} id="film" aria-label="The film">
           <div className={styles.filmInner}>
@@ -91,6 +107,17 @@ export default async function StoryPage({ params }: PageProps<"/stories/[slug]">
                 Told by <strong>{story.storyteller}</strong>
                 {story.storytellerRole ? `, ${story.storytellerRole}` : ""}
               </p>
+              {story.video.audio && !story.demo && (
+                <SaveOffline
+                  slug={story.slug}
+                  title={story.title}
+                  storyteller={story.storyteller}
+                  place={`${story.place}, ${story.country}`}
+                  duration={story.duration}
+                  audio={story.video.audio}
+                  images={[story.thumbnail, story.still, story.portrait].filter((i) => !!i).map((i) => ({ src: i!.src, alt: i!.alt }))}
+                />
+              )}
               {story.demo && (
                 <p className={styles.demo}>
                   <span className="demo-tag">Demo record</span>

@@ -1,6 +1,8 @@
 import { SITE } from "@/data/site";
+import { ORGANIZATION_LD, SHARE_DEFAULTS, jsonLd } from "@/lib/seo";
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
+import { AppRuntime } from "@/components/app/AppRuntime";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import "./globals.css";
@@ -35,11 +37,14 @@ export const metadata: Metadata = {
     template: "%s — LORE",
   },
   description: "A home for the stories that outlive us. Stories passed between generations, told by the people who carry them.",
-  openGraph: {
-    title: "LORE — Living Oral Record Exchange",
-    description: "A home for the stories that outlive us.",
-    type: "website",
-  },
+  // No title or description here, so each page's own fill in its link preview.
+  openGraph: SHARE_DEFAULTS,
+  applicationName: "LORE",
+  // Opened from an iPhone's home screen: full screen, titled LORE, dark status bar to match the site.
+  appleWebApp: { capable: true, title: "LORE", statusBarStyle: "black" },
+  formatDetection: { telephone: false },
+  // Proves to Google Search Console that LORE owns the site. Set the code Search Console gives in the build environment.
+  ...(SITE.googleVerification ? { verification: { google: SITE.googleVerification } } : {}),
 };
 
 export const viewport: Viewport = {
@@ -53,12 +58,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${cormorant.variable} ${newsreader.variable} ${instrument.variable}`}>
       <body>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(ORGANIZATION_LD) }} />
         <a href="#main" className="skip-link">
           Skip to content
         </a>
         <SiteHeader />
         <main id="main">{children}</main>
         <SiteFooter />
+        <AppRuntime />
       </body>
     </html>
   );

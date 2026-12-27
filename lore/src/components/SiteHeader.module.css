@@ -90,6 +90,7 @@
   border: 0;
   cursor: pointer;
   border-radius: 999px;
+  color: inherit;
 }
 .menuBtn {
   display: none;

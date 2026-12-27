@@ -6,7 +6,8 @@ import { SITE } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Privacy",
-  description: "What LORE does with the details you send through this site.",
+  description: "What LORE does with the details you send through this site: we use them only to answer you, and never sell or share them for advertising.",
+  alternates: { canonical: "/privacy" },
 };
 
 export default function PrivacyPage() {
@@ -39,6 +40,12 @@ export default function PrivacyPage() {
           <p>
             Newsletter addresses are kept on our mailing list and used only for the occasional letter when new stories
             arrive. Every letter has a link to unsubscribe.
+          </p>
+          <h2>Stories you save</h2>
+          <p>
+            When you save a story to listen offline, it is kept in your own browser on your device, along with a list of
+            what you saved. None of it is sent to us. Remove a story from <Link href="/saved">Saved stories</Link>, or clear
+            the site’s data in your browser, and it is gone.
           </p>
           <h2>Who handles it for us</h2>
           <p>

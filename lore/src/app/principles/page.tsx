@@ -7,7 +7,8 @@ import { getArchiveSlides } from "@/lib/stories";
 
 export const metadata: Metadata = {
   title: "Our Principles",
-  description: "How LORE cares for the stories it is trusted with.",
+  description: "How LORE cares for the stories it is trusted with. The storyteller decides, consent is ongoing, and some stories are not meant for everyone.",
+  alternates: { canonical: "/principles" },
 };
 
 const PRINCIPLES: { title: string; body: string[] }[] = [

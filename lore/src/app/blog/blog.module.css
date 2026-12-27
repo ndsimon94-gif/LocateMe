@@ -1,0 +1,208 @@
+/* The LORE Journal: the index at /blog and each article. */
+
+.note {
+  font-family: var(--font-sans) !important;
+  font-size: 0.9rem !important;
+  color: var(--ink-3) !important;
+}
+
+/* ── Index ── */
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 clamp(5rem, 10vw, 9rem);
+}
+.item {
+  border-top: 1px solid var(--rule);
+}
+.card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: clamp(1.5rem, 5vw, 5rem);
+  align-items: center;
+  padding-block: clamp(2.5rem, 5vw, 4.5rem);
+  text-decoration: none;
+}
+.frame {
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  border-radius: 2px;
+}
+.img {
+  width: 100%;
+  height: 100%;
+  transition: transform 1200ms var(--ease);
+}
+.card:hover .img {
+  transform: scale(1.03);
+}
+.cardTitle {
+  font-size: clamp(2rem, 3.6vw, 3.2rem);
+  margin-top: 0.9rem;
+  transition: color 400ms var(--ease);
+}
+.card:hover .cardTitle {
+  color: var(--clay);
+}
+.dek {
+  font-size: 1.1rem;
+  color: var(--ink-2);
+  margin: 1rem 0 1.2rem;
+  max-width: 36rem;
+}
+@media (max-width: 760px) {
+  .card {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Article ── */
+.head {
+  padding-top: calc(var(--header-h) + clamp(3.5rem, 9vw, 7rem));
+  padding-bottom: clamp(2rem, 5vw, 3.5rem);
+  max-width: 62rem;
+}
+.title {
+  font-size: clamp(2.6rem, 6.4vw, 5.6rem);
+  line-height: 1;
+  margin-top: 1.4rem;
+}
+.lede {
+  margin-top: 1.6rem;
+  max-width: 46rem;
+}
+.byline {
+  margin-top: 1.8rem;
+}
+.hero {
+  margin: 0 auto;
+}
+.heroImg {
+  aspect-ratio: 16 / 8;
+  width: 100%;
+  border-radius: 2px;
+  overflow: hidden;
+}
+.heroImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.caption {
+  margin-top: 0.7rem;
+}
+.caption a {
+  color: inherit;
+}
+@media (max-width: 760px) {
+  .heroImg {
+    aspect-ratio: 4 / 3;
+  }
+}
+
+.body {
+  max-width: var(--measure);
+  margin: clamp(3rem, 7vw, 5.5rem) auto 0;
+  font-size: 1.14rem;
+  line-height: 1.7;
+}
+.body p,
+.body ul,
+.body ol {
+  margin: 0 0 1.3em;
+}
+.body li {
+  margin-bottom: 0.6em;
+}
+.body h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  line-height: 1.1;
+  margin: 2.4em 0 0.8em;
+}
+.body a {
+  text-decoration-color: var(--clay);
+}
+.body a:hover {
+  color: var(--clay);
+}
+.body > p:first-child::first-letter {
+  font-family: var(--font-display);
+  float: left;
+  font-size: 4.4em;
+  line-height: 0.8;
+  padding: 0.08em 0.1em 0 0;
+  color: var(--clay);
+}
+.quote {
+  margin: 2em 0;
+  padding-left: 1.4rem;
+  border-left: 2px solid var(--clay);
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  line-height: 1.35;
+}
+.quote cite {
+  display: block;
+  margin-top: 0.6rem;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-style: normal;
+  color: var(--ink-3);
+}
+
+.endnotes {
+  max-width: var(--measure);
+  margin: clamp(3rem, 6vw, 4.5rem) auto 0;
+  padding-top: 2rem;
+  border-top: 1px solid var(--rule);
+}
+.sources {
+  margin: 1rem 0 0;
+  padding-left: 1.2rem;
+  font-size: 0.92rem;
+  color: var(--ink-2);
+}
+.sources li {
+  margin-bottom: 0.5rem;
+}
+.endnotes .note {
+  margin-top: 1.6rem;
+}
+
+.related {
+  padding-block: clamp(4rem, 9vw, 7rem);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+  margin-top: 2rem;
+}
+.more {
+  list-style: none;
+  margin: 2rem 0 0;
+  padding: 0;
+}
+.more li {
+  border-top: 1px solid var(--rule);
+}
+.more a {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  align-items: baseline;
+  padding: 1.4rem 0;
+  text-decoration: none;
+}
+.more a:hover h3 {
+  color: var(--clay);
+}
+.more h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  margin: 0;
+  transition: color 400ms var(--ease);
+}

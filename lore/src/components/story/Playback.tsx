@@ -90,7 +90,8 @@ export function PlaybackProvider({
     let m: PlayMode | null = null;
     try {
       const q = new URLSearchParams(window.location.search);
-      if (q.has("listen")) m = "listen";
+      // With no connection the film can't play, but a saved soundtrack can.
+      if (q.has("listen") || !navigator.onLine) m = "listen";
       else if (q.has("watch")) m = "watch";
       else m = window.localStorage.getItem(MODE_KEY) === "listen" ? "listen" : null;
     } catch {}

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import { useSavedStories, useStandalone } from "@/lib/offline";
 import { Logo } from "./Logo";
 import { SearchOverlay } from "./SearchOverlay";
 import styles from "./SiteHeader.module.css";
@@ -26,6 +27,10 @@ export function SiteHeader() {
   const [scrolled, setScrolled] = useState(false);
   const [menu, setMenu] = useState(false);
   const [search, setSearch] = useState(false);
+  const savedCount = useSavedStories().length;
+  const standalone = useStandalone();
+  // Saved stories get a place in the header once there are some, or whenever LORE is opened as an app.
+  const showSaved = savedCount > 0 || standalone;
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40);
@@ -70,6 +75,13 @@ export function SiteHeader() {
             ))}
           </nav>
           <div className={styles.actions}>
+            {showSaved && (
+              <Link href="/saved" className={styles.iconBtn} aria-label={`Saved stories${savedCount ? ` (${savedCount})` : ""}`} aria-current={path === "/saved" ? "page" : undefined}>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill={path === "/saved" ? "currentColor" : "none"} stroke="currentColor" strokeWidth="1.4" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M6.5 3.5h11v17l-5.5-4-5.5 4z" />
+                </svg>
+              </Link>
+            )}
             <button type="button" className={styles.iconBtn} onClick={() => setSearch(true)} aria-label="Search the archive">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" aria-hidden="true">
                 <circle cx="10.5" cy="10.5" r="6.5" />
@@ -97,6 +109,11 @@ export function SiteHeader() {
               {n.label}
             </Link>
           ))}
+          {showSaved && (
+            <Link href="/saved" className={styles.mobileLink} style={{ transitionDelay: menu ? `${120 + NAV.length * 60}ms` : "0ms" }}>
+              Saved stories
+            </Link>
+          )}
         </nav>
         <p className={styles.mobileFoot}>A home for the stories that outlive us.</p>
       </div>

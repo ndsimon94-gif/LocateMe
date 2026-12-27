@@ -5,7 +5,8 @@ import styles from "./map.module.css";
 
 export const metadata: Metadata = {
   title: "Map",
-  description: "Every story in the LORE archive, placed where it comes from.",
+  description: "Every story in the LORE archive, placed on a map of the world where it comes from. Find the stories told near you, or far away.",
+  alternates: { canonical: "/map" },
 };
 
 export default function MapPage() {
