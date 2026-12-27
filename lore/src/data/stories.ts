@@ -322,9 +322,9 @@ const ITOMAN = {
   },
 };
 const ITOMAN_NOTE =
-  "The English was adapted from Kanji Kato’s time-aligned Japanese translation and has not been checked independently against the Okinawan. The speaker refers to photographs that are not shown, and the film’s pictures are AI-assisted illustrations, not documentary images.";
+  "The English is LORE’s best interpretation, adapted from Kanji Kato’s time-aligned Japanese translation. If you speak Itoman Okinawan and spot something we got wrong, we’d be glad to hear from you. The speaker refers to photographs that are not shown, and the film’s pictures are AI-assisted illustrations, not documentary images.";
 const ITOMAN_CHANGES =
-  "Adapted by LORE: English subtitles adapted from the Japanese translation (not independently reviewed against the Okinawan), titles and AI-assisted illustrations (not documentary images).";
+  "Adapted by LORE: English subtitles adapted from the Japanese translation (LORE’s best interpretation; corrections welcome), titles and AI-assisted illustrations (not documentary images).";
 
 /** Speakers recorded by Wikitongues and shared on Wikimedia Commons, under CC BY-SA 4.0. */
 const WIKITONGUES = {
@@ -773,7 +773,7 @@ export const STORIES: Story[] = [
     storyContext: [
       "Yeyemoolu, the first queen of the Ooni of Ife, supports her husband with devotion. Yet when that devotion is met with betrayal, she becomes a sacred well, her legacy enduring in Ile-Ife.",
       "Ademola Ayomide plays out the voices of the story, then tells what it means: the well is still in the palace of the Ooni of Ife, and people say that when they draw water from it and pray, their prayers are answered.",
-      "The English subtitles are a machine-assisted translation that a Yoruba speaker has not yet reviewed, and they mark the passages they could not translate.",
+      "The English subtitles are LORE's best interpretation of the Yoruba. If you speak Yoruba and spot something we got wrong, we'd be glad to hear from you.",
     ],
     themes: ["Devotion", "Betrayal", "Children", "Marriage", "Sacred sites", "Water"],
     storyType: ["Legend", "Sacred Story", "Story of Place"],
@@ -792,7 +792,7 @@ export const STORIES: Story[] = [
         url: "https://creativecommons.org/licenses/by-sa/4.0/",
       },
       changes:
-        "English subtitles: machine-assisted translation, review by a Yoruba speaker pending. Adapted by LORE: edited introduction, subtitles, titles and sound levels.",
+        "Adapted by LORE: edited introduction, English subtitles, titles and sound levels. The English is LORE's best interpretation, made with machine help; corrections are welcome.",
     },
     ...images(
       "yeyemoolu-the-queen-who-became-a-well",
@@ -823,7 +823,7 @@ export const STORIES: Story[] = [
     storyContext: [
       "When Hayna is taken by a ghoul, her beloved sets out to find her. A tale of devotion, cunning, transformation and escape, told in the rich tradition of Moroccan folklore.",
       "Before the story begins, Ibtissam El Jaouhari explains what such tales meant: until the 1960s and 1970s, families gathered at night to hear grandmothers and mothers tell them, and the tales kept words and proverbs that have vanished from everyday speech.",
-      "The film's pictures are AI-assisted illustrations, not documentary images. The English subtitles are awaiting review by a Darija speaker.",
+      "The film's pictures are AI-assisted illustrations, not documentary images. The English subtitles are LORE's best interpretation of the Darija. If you speak it and spot something we got wrong, we'd be glad to hear from you.",
     ],
     themes: ["Devotion", "Cunning", "Transformation", "Escape", "Ghouls", "Marriage"],
     storyType: ["Folktale", "Wonder Tale"],
@@ -838,7 +838,7 @@ export const STORIES: Story[] = [
       publication: { title: "Hayna and the Ghoul (1).ogg (Wikimedia Commons)" },
       license: BY_SA_4,
       changes:
-        "Adapted by LORE: English subtitles, AI-assisted illustrations and sound levels. The translation is awaiting review by a Darija speaker.",
+        "Adapted by LORE: English subtitles, AI-assisted illustrations and sound levels. The English is LORE's best interpretation; corrections are welcome.",
     },
     ...images(
       "hayna-and-the-ghoul",
@@ -869,7 +869,7 @@ export const STORIES: Story[] = [
     storyContext: [
       "In nineteenth-century Yorubaland, the warrior Kurunmi defies a change in royal tradition. A struggle for power and honor divides his people, and the once-formidable town of Ìjàyè falls.",
       "Esuola Adeyemi Olubanjo tells it as family history: how Kurunmi's descendants changed their names to survive, and why so many people still regard Ìjàyè as their home.",
-      "This is a shortened edit of the interview. LORE took out the background music of the original film, so you hear only his voice. The English translation has not yet been reviewed by a Yoruba speaker, and the subtitles mark the passages they could not make out.",
+      "This is a shortened edit of the interview. LORE took out the background music of the original film, so you hear only his voice. The English subtitles are LORE's best interpretation of the Yoruba. If you speak Yoruba and spot something we got wrong, we'd be glad to hear from you.",
     ],
     themes: ["Power", "Honor", "War", "Tradition", "Kingship", "Family history"],
     storyType: ["History", "Legend", "Story of Place"],
@@ -884,7 +884,7 @@ export const STORIES: Story[] = [
       publication: { title: "Are Kunrunmi.webm (Wikimedia Commons)" },
       license: BY_SA_4,
       changes:
-        "Adapted by LORE: shortened edit, English subtitles, titles and sound levels. The original film's background music was removed, leaving only the storyteller's voice. The English translation is awaiting review by a Yoruba speaker.",
+        "Adapted by LORE: shortened edit, English subtitles, titles and sound levels. The original film's background music was removed, leaving only the storyteller's voice. The English is LORE's best interpretation, made with machine help; corrections are welcome.",
     },
     ...images(
       "kurunmi-the-warlord-who-would-not-bend",
@@ -915,7 +915,7 @@ export const STORIES: Story[] = [
     storyContext: [
       "In the Apuan Alps, shimmering stones and moonlit caves inspired tales of fairies. Antonia recalls the gifts of their enchanted cloth, and how human greed drove them away forever.",
       "In Forno's tradition, she explains, the fairies were not the usual sort: they were ordinary women who grew tired of men and went away to live in the onyx quarry.",
-      "The opening words are by the interviewer, Walter Fiani. The English subtitles are machine-assisted and awaiting review by an Italian speaker.",
+      "The opening words are by the interviewer, Walter Fiani. The English subtitles are LORE's best interpretation of the Italian. If you spot something we got wrong, we'd be glad to hear from you.",
     ],
     themes: ["Fairies", "Greed", "Gifts", "Mountains", "Moonlight"],
     storyType: ["Legend", "Story of Place", "Memory"],
@@ -930,7 +930,7 @@ export const STORIES: Story[] = [
       publication: { title: "Wikimedia Commons" },
       license: BY_SA_4,
       changes:
-        "Adapted by LORE: titles, English subtitles and sound levels; the interview footage is kept in full. Subtitles machine-assisted, review by an Italian speaker pending.",
+        "Adapted by LORE: titles, English subtitles and sound levels; the interview footage is kept in full. The English is LORE's best interpretation, made with machine help; corrections are welcome.",
     },
     ...images(
       "the-fairies-of-the-apuan-alps",
@@ -961,7 +961,7 @@ export const STORIES: Story[] = [
     storyContext: [
       "In the mangroves of Colombia's Pacific coast, a shapeshifting spirit guards the forest and lures the unruly away in a familiar form. Telmo recounts her legend in décima cimarrona verse.",
       "La Tunda punishes rude children and womanising men, but she is also a guardian of the forest. Telmo first speaks of oral literature on the Pacific coast, then gives his own version in verse.",
-      "The film's pictures are AI-assisted illustrations. The English subtitles are machine-assisted and awaiting review.",
+      "The film's pictures are AI-assisted illustrations. The English subtitles are LORE's best interpretation of the Spanish verse. If you spot something we got wrong, we'd be glad to hear from you.",
     ],
     themes: ["Spirits", "Shapeshifting", "Mangroves", "Children", "Warnings", "Verse"],
     storyType: ["Legend", "Poem", "Cautionary Tale"],
@@ -976,7 +976,7 @@ export const STORIES: Story[] = [
       publication: { title: "Wikimedia Commons" },
       license: BY_SA_4,
       changes:
-        "Adapted by LORE: English subtitles (machine-assisted, review pending), titles and AI-assisted illustrations.",
+        "Adapted by LORE: English subtitles, titles and AI-assisted illustrations. The English is LORE's best interpretation, made with machine help; corrections are welcome.",
     },
     ...images(
       "la-tunda",
@@ -1007,7 +1007,7 @@ export const STORIES: Story[] = [
     storyContext: [
       "In Tumaco, a mysterious blonde woman appears by the roadside after dark, asking drivers for a ride. The men who stop for her discover that her destination is the local cemetery. A legend from Colombia's Pacific coast.",
       "She was called La Mona because she was blonde, and del Tigre after El Tigre, the place at the entrance to Tumaco where she appeared most often.",
-      "This is an excerpt: the programme's introduction and closing are left out. The film's pictures are AI-assisted illustrations, and the English captions are awaiting review by a fluent speaker.",
+      "This is an excerpt: the programme's introduction and closing are left out. The film's pictures are AI-assisted illustrations. The English captions are LORE's best interpretation of the Spanish. If you spot something we got wrong, we'd be glad to hear from you.",
     ],
     themes: ["Ghosts", "Roads", "Night", "Warnings", "Cemeteries"],
     storyType: ["Legend", "Urban Legend", "Cautionary Tale"],
@@ -1022,7 +1022,7 @@ export const STORIES: Story[] = [
       publication: { title: "Wikimedia Commons" },
       license: BY_SA_4,
       changes:
-        "LORE excerpt: the programme introduction and closing funding credit are omitted. English captions cross-checked against Spanish speech recognition, fluent review pending. AI-assisted illustrations.",
+        "LORE excerpt: the programme introduction and closing funding credit are omitted. English captions cross-checked against Spanish speech recognition; they are LORE's best interpretation, and corrections are welcome. AI-assisted illustrations.",
     },
     ...images(
       "la-mona-del-tigre",

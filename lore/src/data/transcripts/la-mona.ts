@@ -1,5 +1,5 @@
 /**
- * English transcript of La Mona del Tigre, told by Helmer Hernández Rosales in Spanish (an excerpt). The English captions were cross-checked against Spanish speech recognition and are awaiting review by a fluent speaker.
+ * English transcript of La Mona del Tigre, told by Helmer Hernández Rosales in Spanish (an excerpt). The English is LORE's best interpretation, checked against Spanish speech recognition; corrections are welcome.
  * Read from the English subtitles burned into the film, line by line, with
  * their on-screen timings (to the nearest half second). Check against the
  * film before treating it as final.

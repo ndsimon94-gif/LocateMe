@@ -22,8 +22,6 @@ export const HIDDEN: Record<string, string> = {
   "the-garden-that-raised-us": "Too slight.",
   "when-the-elders-made-peace": "Too slight: a short fragment with unclear passages.",
 
-  // Hidden until fixed
-  "yeyemoolu-the-queen-who-became-a-well": "Until fixed: the English has many gaps and needs review by a Yoruba speaker.",
 };
 
 export const VOICES: string[] = [
