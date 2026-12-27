@@ -5,6 +5,7 @@ import { plainText, RichText } from "@/components/blog/RichText";
 import { StoryCard } from "@/components/StoryCard";
 import { Still } from "@/components/Still";
 import { SITE } from "@/data/site";
+import { SHARE_DEFAULTS } from "@/lib/seo";
 import { authorOf, formatPostDate, getBlogPost, getBlogPosts, PEN_NAME_NOTE, readingMinutes } from "@/lib/blog";
 import { getStoryBySlug, toSummary } from "@/lib/stories";
 import styles from "../blog.module.css";
@@ -27,8 +28,8 @@ export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): P
     authors: [{ name: author }],
     alternates: { canonical: `/blog/${post.slug}` },
     openGraph: {
+      ...SHARE_DEFAULTS,
       type: "article",
-      siteName: "LORE",
       title: post.title,
       description: post.dek,
       publishedTime: post.date,
