@@ -9,7 +9,6 @@ const LINKS = [
   { href: "/map", label: "Map" },
   { href: "/share", label: "Share a Story" },
   { href: "/principles", label: "Our Principles" },
-  { href: "/blog", label: "Journal" },
   { href: "/about", label: "About" },
   { href: "/support", label: "Support" },
   { href: "/contact", label: "Contact" },
@@ -66,6 +65,7 @@ export function SiteFooter() {
                 Instagram
               </a>
             )}
+            <Link href="/blog">Journal</Link>
             <Link href="/privacy">Privacy</Link>
             <span>© {new Date().getFullYear()} LORE</span>
           </div>
