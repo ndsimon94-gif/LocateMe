@@ -94,3 +94,11 @@
 .countries a:hover {
   border-color: currentColor;
 }
+@media (max-width: 700px) {
+  /* The tabs scroll sideways on a phone: fade the right edge to show there is more. */
+  .tabs {
+    mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent);
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent);
+    padding-right: 2rem;
+  }
+}

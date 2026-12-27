@@ -379,6 +379,18 @@
   }
 }
 @media (max-width: 520px) {
+  /* One person. One camera. One story. — stacked, so no line breaks mid-phrase */
+  .triptych {
+    flex-direction: column;
+    gap: 0.5rem;
+    border-left: 1px solid var(--rule-strong);
+    padding-left: 1rem;
+  }
+  .triptych span,
+  .triptych span:first-child {
+    border-left: 0;
+    padding: 0;
+  }
   .voiceGrid {
     gap: 2.5rem 1rem;
   }

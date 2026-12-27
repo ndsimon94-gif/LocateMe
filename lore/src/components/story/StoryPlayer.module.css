@@ -552,3 +552,184 @@ li[data-active="true"] .line {
     aspect-ratio: 1 / 1;
   }
 }
+
+/* ───────── Phones ─────────
+   At phone width a 16:9 film is only ~210px tall, too small to carry the
+   title card, the play button, Watch/Listen, subtitles, Read along and the
+   scrubber all at once. So the picture keeps the screen to itself and every
+   control sits in a bar beneath it: one row to play and scrub, one row to
+   switch Watch/Listen, choose subtitles and open Read along. */
+@media (max-width: 640px) {
+  .stage {
+    container-type: inline-size;
+  }
+  .frame {
+    --screen-h: calc(100cqw * 9 / 16);
+    aspect-ratio: auto;
+    max-height: none;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 0.4rem;
+    row-gap: 0.35rem;
+    padding: calc(var(--screen-h) + 0.35rem) 0.75rem 0.7rem;
+  }
+  .frame.listening {
+    aspect-ratio: auto;
+    --screen-h: calc(100cqw * 4 / 5);
+  }
+  .frame:fullscreen {
+    padding: 0;
+    display: block;
+  }
+
+  /* Everything drawn on the picture is held to the picture. */
+  .video,
+  .posterBtn,
+  .listenView {
+    inset: 0 0 auto 0;
+    height: var(--screen-h);
+  }
+  .captions,
+  .idle .captions {
+    top: 0;
+    bottom: auto;
+    left: 4%;
+    right: 4%;
+    height: var(--screen-h);
+    align-items: flex-end;
+    padding-bottom: 0.6rem;
+  }
+  .caption {
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  /* A single, centred play button. The word beside it repeated the
+     Watch/Listen switch and ran into the title on the film's poster. */
+  .bigPlay,
+  .bigPlayListen {
+    top: calc(var(--screen-h) / 2);
+    bottom: auto;
+    transform: translate(-50%, -50%);
+    padding: 0;
+  }
+  .bigPlayText {
+    display: none;
+  }
+  .bigPlayIcon {
+    width: 64px;
+    height: 64px;
+  }
+  .bigPlay:hover .bigPlayIcon {
+    transform: none;
+  }
+  .listenWords {
+    margin-bottom: 0;
+    width: 86%;
+  }
+  .frame.listening:not(:has(.spoken)) .listenWords {
+    /* lift the title clear of the play button below it */
+    margin-bottom: 4.5rem;
+  }
+  .bigPlayListen {
+    top: calc(var(--screen-h) * 0.74);
+  }
+
+  /* The bar: its pieces flow as one wrapping row of the frame. */
+  .controls {
+    display: contents;
+  }
+  .ctl {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .controls > .ctl:first-child {
+    order: 1;
+    margin-left: -0.6rem;
+  }
+  .time {
+    display: block;
+    order: 2;
+    min-width: 0;
+    font-size: 0.75rem;
+  }
+  .scrub {
+    order: 3;
+    height: 44px;
+  }
+  .total {
+    order: 4;
+  }
+  .frame::after {
+    /* line break between the scrubber row and the options row */
+    content: "";
+    order: 5;
+    flex-basis: 100%;
+    height: 0;
+  }
+  .modeSwitch {
+    position: static;
+    order: 6;
+    margin-right: auto;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    background: rgba(244, 236, 223, 0.06);
+  }
+  .modeSwitch button {
+    min-height: 38px;
+    padding: 0 0.7rem;
+    gap: 0.35rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.06em;
+  }
+  /* Subtitles become a compact CC button; tapping it opens the phone's own
+     language picker. It fills in while subtitles are on. */
+  .cc {
+    order: 7;
+    min-height: 40px;
+    min-width: 44px;
+    padding: 0;
+    justify-content: center;
+    border-radius: 999px;
+  }
+  .cc:not(:has(option[value="off"]:checked)) {
+    background: var(--night-ink);
+    color: var(--night);
+    border-color: var(--night-ink);
+  }
+  .ccIcon {
+    font-size: 0.68rem;
+  }
+  .cc select {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    max-width: none;
+    opacity: 0;
+    /* 16px stops iOS zooming the page when the menu is tapped */
+    font-size: 16px;
+  }
+  .readBtn {
+    order: 8;
+    min-height: 40px;
+    min-width: 0;
+    padding: 0 0.7rem;
+    letter-spacing: 0.08em;
+  }
+  .idle .controls,
+  .idle .modeSwitch {
+    opacity: 1;
+  }
+  .demoNote {
+    top: 0.6rem;
+  }
+}
+@media (max-width: 360px) {
+  /* the smallest phones: the switch shows its icons alone */
+  .modeSwitch button {
+    padding: 0 0.75rem;
+    font-size: 0;
+    gap: 0;
+  }
+}

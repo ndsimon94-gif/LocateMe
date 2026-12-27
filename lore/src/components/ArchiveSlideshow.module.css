@@ -176,3 +176,11 @@
     display: none;
   }
 }
+/* Comfortable thumb-sized buttons on touch screens */
+@media (max-width: 700px) {
+  .controls button {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0.45rem 0.9rem;
+  }
+}

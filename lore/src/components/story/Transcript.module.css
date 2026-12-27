@@ -120,3 +120,12 @@
     font-size: 1.2rem;
   }
 }
+@media (max-width: 700px) {
+  /* A bigger target for the thumb, without moving the timestamp itself */
+  .time {
+    justify-self: start;
+    min-height: 32px;
+    padding: 0.5rem 0.9rem 0.5rem 0;
+    margin: -0.5rem 0;
+  }
+}
