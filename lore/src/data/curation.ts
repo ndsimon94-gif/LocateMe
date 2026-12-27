@@ -23,7 +23,6 @@ export const HIDDEN: Record<string, string> = {
   "when-the-elders-made-peace": "Too slight: a short fragment with unclear passages.",
 
   // Hidden until fixed
-  "kurunmi-the-warlord-who-would-not-bend": "Until fixed: the music clearance and the English translation are awaiting review.",
   "yeyemoolu-the-queen-who-became-a-well": "Until fixed: the English has many gaps and needs review by a Yoruba speaker.",
 };
 
