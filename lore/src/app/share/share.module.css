@@ -85,7 +85,11 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(19, 16, 13, 0.9) 10%, rgba(19, 16, 13, 0.2) 70%);
+  background:
+    radial-gradient(ellipse 45% 30% at 100% 0%, rgba(19, 16, 13, 0.6), rgba(19, 16, 13, 0)),
+    linear-gradient(to right, rgba(19, 16, 13, 0.6), rgba(19, 16, 13, 0) 65%),
+    linear-gradient(to top, rgba(19, 16, 13, 0.92) 10%, rgba(19, 16, 13, 0.3) 70%);
+  pointer-events: none;
 }
 .oneText {
   position: relative;
@@ -202,5 +206,10 @@
 @media (max-width: 600px) {
   .notes {
     grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 700px) {
+  .oneText {
+    padding-top: 8rem;
   }
 }

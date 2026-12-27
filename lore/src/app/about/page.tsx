@@ -4,13 +4,28 @@ import { HERO_SLIDES } from "@/data/hero";
 import Link from "next/link";
 import p from "@/components/Page.module.css";
 import { Reveal } from "@/components/Reveal";
-import { Still } from "@/components/Still";
+import { ArchiveSlideshow } from "@/components/ArchiveSlideshow";
+import { getArchiveSlides } from "@/lib/stories";
 import styles from "./about.module.css";
 
 export const metadata: Metadata = {
   title: "About",
   description: "LORE is a nonprofit home for stories passed between generations, told by the people who carry them.",
 };
+
+/** Storytellers seen in the archive's films, each linking to their story. */
+const ABOUT_SLIDES = [
+  "inkwano",
+  "kurunmi-the-warlord-who-would-not-bend",
+  "rama-and-the-squirrel",
+  "the-heart-of-the-world",
+  "the-fairies-of-the-apuan-alps",
+  "so-that-our-script-may-live",
+  "the-legend-of-fausts-house",
+  "the-widow-who-could-not-say-his-name",
+  "the-seed-that-carried-the-mountains-memory",
+  "the-humor-of-a-mother-tongue",
+];
 
 export default function AboutPage() {
   return (
@@ -39,8 +54,8 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className={styles.imageBand} aria-hidden="true">
-        <Still image={{ alt: "", placeholder: { kind: "landscape", tones: ["#191612", "#5d4a38", "#d9b889"], seed: 71 } }} className={styles.bandStill} />
+      <section className={styles.imageBand}>
+        <ArchiveSlideshow slides={getArchiveSlides(ABOUT_SLIDES)} label="Storytellers in the archive" />
       </section>
 
       <section className="section">

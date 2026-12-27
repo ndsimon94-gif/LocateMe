@@ -180,3 +180,14 @@
 .prose a {
   color: inherit;
 }
+
+/* A picture band between sections, with a few lines above it */
+.placesBand {
+  border-top: 1px solid var(--rule);
+}
+.placesBand h2 em {
+  color: var(--clay);
+}
+.placesShow {
+  margin-top: clamp(3rem, 7vw, 5rem);
+}

@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { ArchiveSlideshow } from "@/components/ArchiveSlideshow";
 import { Reveal } from "@/components/Reveal";
 import { ShareForm } from "@/components/ShareForm";
-import { Still } from "@/components/Still";
+import { getArchiveSlides } from "@/lib/stories";
 import styles from "./share.module.css";
 
 export const metadata: Metadata = {
@@ -20,6 +21,16 @@ const GUIDANCE = [
   { title: "Listen to the sound", body: "Clear audio matters more than a sharp picture. Get the phone or microphone close, and do a short test first." },
   { title: "Turn the phone sideways", body: "Record in landscape — the long way — so the film fills a screen." },
   { title: "Then, simply listen", body: "Let the story be told the way it is usually told. Don’t interrupt unless you need to. Pauses belong to the story too." },
+];
+
+/** Films in the archive made just this way: one person, speaking to one camera. */
+const ONE_CAMERA_SLIDES = [
+  "finding-my-welsh-again",
+  "the-living-culture-of-asante",
+  "the-taste-of-home",
+  "the-meaning-of-makara-sankranti",
+  "a-small-world-in-yiddish",
+  "the-voice-of-the-great-river",
 ];
 
 export default function SharePage() {
@@ -78,8 +89,8 @@ export default function SharePage() {
       </section>
 
       <section className={`dark ${styles.one}`} aria-labelledby="one-title">
-        <div className={styles.oneImg} aria-hidden="true">
-          <Still image={{ alt: "", placeholder: { kind: "portrait", tones: ["#16140f", "#5e4630", "#e6b87c"], seed: 61 } }} />
+        <div className={styles.oneImg}>
+          <ArchiveSlideshow slides={getArchiveSlides(ONE_CAMERA_SLIDES)} label="Storytellers speaking to the camera, from films in the archive" variant="backdrop" />
         </div>
         <div className={`wrap ${styles.oneText}`}>
           <p className="label label-rule">How LORE films are made</p>

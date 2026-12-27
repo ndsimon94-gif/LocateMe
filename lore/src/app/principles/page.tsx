@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import p from "@/components/Page.module.css";
+import { ArchiveSlideshow } from "@/components/ArchiveSlideshow";
 import { Reveal } from "@/components/Reveal";
+import { getArchiveSlides } from "@/lib/stories";
 
 export const metadata: Metadata = {
   title: "Our Principles",
@@ -67,6 +69,17 @@ const PRINCIPLES: { title: string; body: string[] }[] = [
   },
 ];
 
+/** Places the stories come from, as pictured on their story pages. */
+const PLACES = [
+  "the-shepherds-of-stone",
+  "where-the-smoke-rose",
+  "the-reef-that-carried-him-home",
+  "when-the-forest-fed-us",
+  "the-tale-of-kukufia",
+  "the-sweetness-of-the-palm",
+  "three-lessons-in-fortune",
+];
+
 const NUMERALS = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x"];
 
 export default function PrinciplesPage() {
@@ -101,6 +114,25 @@ export default function PrinciplesPage() {
             </Reveal>
           ))}
         </ol>
+      </section>
+
+      <section className={`section ${p.placesBand}`} aria-labelledby="places-title">
+        <div className={`wrap ${p.bandGrid}`}>
+          <Reveal>
+            <p className="label label-rule">Where the stories live</p>
+            <h2 id="places-title" className="display h2">
+              Every story comes <em>from somewhere.</em>
+            </h2>
+          </Reveal>
+          <Reveal delay={200} className={p.bandText}>
+            <p>
+              A river, a mountain village, a harbour, a field at the edge of the forest. Each story on LORE is shown with the place it comes from, the people who told and recorded it and, wherever it is known, the language it was told in, so that it is never cut loose from the people who carry it.
+            </p>
+          </Reveal>
+        </div>
+        <div className={p.placesShow}>
+          <ArchiveSlideshow slides={getArchiveSlides(PLACES)} label="Places the stories come from" />
+        </div>
       </section>
 
       <section className={`dark ${p.band}`}>

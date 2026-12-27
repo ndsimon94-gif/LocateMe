@@ -229,3 +229,29 @@ export function formatDuration(seconds: number, style: "clock" | "words" = "word
   if (m < 1) return "under a minute";
   return `${m} min`;
 }
+
+/* ───────────────────────── Slideshows ───────────────────────── */
+
+/** One frame of an archive slideshow: a film still, and the story it comes from. */
+export interface ArchiveSlide {
+  slug: string;
+  title: string;
+  storyteller: string;
+  place: string;
+  image: StoryImage;
+}
+
+/**
+ * Stills from the named stories, in the order given, for the slideshows on
+ * the quieter pages. Captions come from the story records, so they stay
+ * right when a record changes; each links to the story page, which carries
+ * the recording's full credit and licence. Unknown slugs and stories without
+ * a still are skipped.
+ */
+export function getArchiveSlides(slugs: string[]): ArchiveSlide[] {
+  return slugs.flatMap((slug) => {
+    const s = bySlug.get(slug);
+    if (!s?.still?.src) return [];
+    return [{ slug, title: s.title, storyteller: s.storyteller, place: `${s.place}, ${s.country}`, image: s.still }];
+  });
+}

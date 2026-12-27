@@ -3,11 +3,7 @@
 }
 .imageBand {
   position: relative;
-  height: clamp(280px, 55vw, 640px);
-}
-.bandStill {
-  position: absolute;
-  inset: 0;
+  padding-bottom: clamp(1rem, 3vw, 2rem);
 }
 .listening {
   background: var(--paper-2);
