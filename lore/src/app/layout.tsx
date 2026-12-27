@@ -43,6 +43,8 @@ export const metadata: Metadata = {
   // Opened from an iPhone's home screen: full screen, titled LORE, dark status bar to match the site.
   appleWebApp: { capable: true, title: "LORE", statusBarStyle: "black" },
   formatDetection: { telephone: false },
+  // Proves to Google Search Console that LORE owns the site. Set the code Search Console gives in the build environment.
+  ...(SITE.googleVerification ? { verification: { google: SITE.googleVerification } } : {}),
 };
 
 export const viewport: Viewport = {

@@ -22,6 +22,8 @@ export const SITE = {
   donateProvider: env(process.env.NEXT_PUBLIC_DONATE_PROVIDER) === "stripe" ? ("stripe" as const) : undefined,
   /** The public contact address shown on the site. Form messages go to FORMS_TO_EMAIL. */
   email: env(process.env.NEXT_PUBLIC_CONTACT_EMAIL) ?? "hello@lore.example",
+  /** The "HTML tag" verification code from Google Search Console (only the content="..." value). */
+  googleVerification: env(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION),
   artOfMastery: "https://artofmastery.org",
   social: {
     youtube: env(process.env.NEXT_PUBLIC_YOUTUBE_URL) ?? "#",
