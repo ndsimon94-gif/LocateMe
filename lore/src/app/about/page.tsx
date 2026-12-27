@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { FounderSection } from "./FounderSection";
 import { HERO_SLIDES } from "@/data/hero";
 import Link from "next/link";
 import p from "@/components/Page.module.css";
@@ -101,6 +102,8 @@ export default function AboutPage() {
           </Reveal>
         </div>
       </section>
+
+      <FounderSection />
 
       <section className={styles.aom} aria-labelledby="aom-title">
         <div className={`wrap ${styles.aomInner}`}>
