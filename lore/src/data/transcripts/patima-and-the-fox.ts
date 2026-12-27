@@ -1,0 +1,52 @@
+/**
+ * English transcript of Patima and the Fox, spoken in Sanzhi Dargwa. The English follows the Multi-CAST archive’s own translation, lightly copyedited.
+ * Taken from the English subtitle file supplied with the film, with its timings.
+ * Check against the film before treating it as final.
+ */
+import type { TranscriptSegment } from "../types";
+
+export const PATIMA_AND_THE_FOX: TranscriptSegment[] = [
+  { start: 13.0, end: 19.9, english: "Now I will tell a story." },
+  { start: 19.9, end: 24.06, english: "Once upon a time there was a girl called scab Patima." },
+  { start: 24.06, end: 27.81, english: "She was the oldest within her family." },
+  { start: 27.81, end: 36.09, english: "Once after the rain (she) went up to sweep in front of the house." },
+  { start: 36.09, end: 40.67, english: "When she was sweeping, she found a walnut." },
+  { start: 40.67, end: 46.23, english: "She did not eat the nut herself, but threw it through the chimney into the house." },
+  { start: 46.23, end: 55.0, english: "Then after she finished working, when she came down, her sisters were at home, arguing because of the nut. “I want it.” said one, “I" },
+  { start: 55.0, end: 56.66, english: "want it.” said the other." },
+  { start: 56.66, end: 66.71, english: "She says, “Calm down, I will go into the forest and gather walnuts, do not cry, do not argue!”" },
+  { start: 66.71, end: 71.14, english: "And then they were happy and calmed down." },
+  { start: 71.14, end: 82.82, english: "Patima took a sack and went into the forest and on the way she met a wolf." },
+  { start: 82.82, end: 87.16, english: "“Ey, Patima,” says the wolf, “where are you up to, where are you going?”" },
+  { start: 87.16, end: 95.05, english: "She answered like this, “My sisters want walnuts; I going out for nuts.”" },
+  { start: 95.05, end: 99.1, english: "Then Patima said, “Where are you going, wolf?”" },
+  { start: 99.1, end: 106.45, english: "“Me, too,” it said, “I went outside, whatever happens. Maybe [I come across] a rotten galosh, maybe across another thing.”" },
+  { start: 106.45, end: 121.22, english: "Like this they went apart. Patima went into the forest, and the wolf went to her house where nobody was at home." },
+  { start: 121.22, end: 127.39, english: "He entered the house and swallowed and ate all her sisters." },
+  { start: 127.39, end: 136.04, english: "Then when Patima came home with the nuts, with the sack, she looks around, the door is open and nobody is at home." },
+  { start: 136.04, end: 140.41, english: "She suspected that the wolf had eaten (the sisters)." },
+  { start: 140.41, end: 151.31, english: "Then she sat down at the entrance of the house and was crying; as soon as she sat down, a fox that was passing by saw her." },
+  { start: 151.31, end: 156.96, english: "“Wah Patima“, said the fox, “why are you crying, what happened?“" },
+  { start: 156.96, end: 164.96, english: "And Patima told the story, “Such and such happened“, she said, “I do not know what to do.“" },
+  { start: 164.96, end: 169.28, english: "The fox says, “I will help you.“" },
+  { start: 169.28, end: 184.83, english: "“Do not cry! I know, I suspect“, says the fox, “whose work this was. Now I will go to find the wolf.“" },
+  { start: 184.83, end: 193.18, english: "“And I will shout ‘fork, spade, qixunaj’! When you hear this sound, come fast!“ it says." },
+  { start: 193.18, end: 196.67, english: "“Good“, says Patima and was happy." },
+  { start: 196.67, end: 202.78, english: "The fox went into the forest, found the wolf, and said to the wolf:" },
+  { start: 202.78, end: 208.02, english: "“Dawaj, we will go skating, I know a good place.“" },
+  { start: 208.02, end: 219.06, english: "The wolf agreed, “We will go“, it said, and they go to this place, to the skating place." },
+  { start: 219.06, end: 229.01, english: "The fox said, “First I sit down in front and you behind, one time, then we will change.“" },
+  { start: 229.01, end: 237.14, english: "The wolf agreed, “Good“, and the fox sat down in front like this, and the wolf behind, and they skated one time." },
+  { start: 237.14, end: 245.15, english: "Then, the second time, “Now“, the fox says to the wolf, “you sit down in front, and I behind.“" },
+  { start: 245.15, end: 249.83, english: "“Good“, says the wolf, and like this they skated a bit." },
+  { start: 249.83, end: 262.01, english: "Then the fox peed behind the wolf and the wolf was glued onto the ice." },
+  { start: 262.01, end: 267.67, english: "Then when the wolf was attached to the ice, the fox began to shout." },
+  { start: 267.67, end: 278.58, english: "“Fork, spade, qixunaj! Fork, spade, qixunaj!“, then, running down there, Patima arrived carrying a fork and a spade." },
+  { start: 278.58, end: 289.79, english: "And both began to beat the wolf and killed him, the cut the wolf's belly and took (the sisters) outside." },
+  { start: 289.79, end: 295.46, english: "They were happy, and embraced each other, and kissed." },
+  { start: 295.46, end: 302.14, english: "and went home, took the fox with them, and fed him well." },
+  { start: 302.14, end: 309.09, english: "Then in the evening they made a bed for it in the barn." },
+  { start: 309.09, end: 318.63, english: "Then when they laid down to sleep, the fox said, “For me they made a bed from herbs and grass, and for themselves they probably took" },
+  { start: 318.63, end: 319.65, english: "cotton wool.''" },
+  { start: 319.65, end: 326.25, english: "Like this it ended; thanks to the listeners." },
+];

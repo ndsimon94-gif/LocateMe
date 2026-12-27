@@ -78,6 +78,26 @@ import { SMALL_WORLD_IN_YIDDISH } from "./transcripts/a-small-world-in-yiddish";
 import { FINDING_MY_WELSH_AGAIN } from "./transcripts/finding-my-welsh-again";
 import { HUMOR_OF_A_MOTHER_TONGUE } from "./transcripts/the-humor-of-a-mother-tongue";
 import { SO_THAT_OUR_SCRIPT_MAY_LIVE } from "./transcripts/so-that-our-script-may-live";
+import { WHEN_WORDS_BECOME_PICTURES } from "./transcripts/when-words-become-pictures";
+import { THE_LANGUAGE_I_RETURN_TO } from "./transcripts/the-language-i-return-to";
+import { A_VOICE_FOR_MADAGASCAR } from "./transcripts/a-voice-for-madagascar";
+import { A_LANGUAGE_CARRIED_THROUGH_SNOW } from "./transcripts/a-language-carried-through-snow";
+import { TWO_WORDS_FOR_WATER } from "./transcripts/two-words-for-water";
+import { THE_WORDS_WE_HEARD_AT_HOME } from "./transcripts/the-words-we-heard-at-home";
+import { THE_HOUSE_OF_BELONGING } from "./transcripts/the-house-of-belonging";
+import { GIVING_GAELIC_A_FUTURE } from "./transcripts/giving-gaelic-a-future";
+import { SEEING_HOME_FROM_FAR_AWAY } from "./transcripts/seeing-home-from-far-away";
+import { A_LIFE_IN_THE_CAMERON_HIGHLANDS } from "./transcripts/a-life-in-the-cameron-highlands";
+import { A_HORSEMANS_CHILDHOOD } from "./transcripts/a-horsemans-childhood";
+import { MULAN_IN_THE_STORYTELLERS_WORDS } from "./transcripts/mulan-in-the-storytellers-words";
+import { PATIMA_AND_THE_FOX } from "./transcripts/patima-and-the-fox";
+import { THE_OWL_WHO_FLEW_LOW } from "./transcripts/the-owl-who-flew-low";
+import { THE_GARDEN_THAT_RAISED_US } from "./transcripts/the-garden-that-raised-us";
+import { WHY_THE_WALLABY_LEAPS } from "./transcripts/why-the-wallaby-leaps";
+import { THE_HARVEST_OF_NUTMEG } from "./transcripts/the-harvest-of-nutmeg";
+import { LANANGMATES_CURIOUS_BARGAINS } from "./transcripts/lanangmates-curious-bargains";
+import { WHEN_THE_ELDERS_MADE_PEACE } from "./transcripts/when-the-elders-made-peace";
+import { A_LANGUAGE_WITHOUT_BARRIERS } from "./transcripts/a-language-without-barriers";
 import type { Language, Story } from "./types";
 
 /**
@@ -138,6 +158,18 @@ const L = {
   cy: { code: "cy", name: "Welsh", endonym: "Cymraeg" },
   vai: { code: "vai", name: "Vai", endonym: "ꕙꔤ" },
   henan: { code: "zh", name: "Henan Chinese (Central Plains Mandarin)", endonym: "河南话" },
+  jam: { code: "jam", name: "Jamaican Patois and English", endonym: "Patwa" },
+  pt: { code: "pt", name: "Portuguese (Brazil)", endonym: "Português" },
+  mg: { code: "mg", name: "Malagasy", endonym: "Malagasy" },
+  ks: { code: "ks", name: "Kashmiri", endonym: "कॉशुर" },
+  wuu: { code: "wuu", name: "Shanghainese", endonym: "上海话" },
+  ca: { code: "ca", name: "Catalan", endonym: "Català" },
+  gd: { code: "gd", name: "Scottish Gaelic", endonym: "Gàidhlig" },
+  nl: { code: "nl", name: "Dutch", endonym: "Nederlands" },
+  ta: { code: "ta", name: "Tamil", endonym: "தமிழ்" },
+  kent: { code: "en", name: "English (Kent)" },
+  cmn: { code: "cmn", name: "Mandarin Chinese", endonym: "普通话" },
+  fse: { code: "fse", name: "Finnish Sign Language", endonym: "Suomalainen viittomakieli" },
   /** Not yet confirmed: hidden from cards, filters and the story page. */
   und: { code: "und", name: "To be confirmed" },
 } satisfies Record<string, Language>;
@@ -309,6 +341,19 @@ const WIKITONGUES_NOTE =
   "The recording comes from Wikitongues and is shared on Wikimedia Commons. The English follows the translation published with it, lightly edited. The speaker’s own video is kept; the film adds titles and a few credited contextual images.";
 const WIKITONGUES_CHANGES =
   "Adapted by LORE: framing, English caption edits, titles, contextual cutaways and sound levelling. Original voice retained; no music or synthesized speech. The adapted film is shared under CC BY-SA 4.0.";
+
+const WIKITONGUES_ILLUSTRATED_NOTE =
+  "The recording comes from Wikitongues and is shared on Wikimedia Commons. The English follows the translation published with it, lightly edited. The speaker’s own video is kept; the film adds titles, credited contextual photographs and AI-assisted illustrations, which are not documentary images.";
+const WIKITONGUES_ILLUSTRATED_CHANGES =
+  "Adapted by LORE: framing, English caption edits, titles, credited contextual photographs, AI-assisted illustrations (not documentary images) and sound levelling. Original voice retained; no synthesized speech. The adapted film is shared under CC BY-SA 4.0.";
+const WIKITONGUES_SIGNED_NOTE =
+  "The recording comes from Wikitongues and is shared on Wikimedia Commons. The English follows the translation published with it, lightly edited. The signing stays on screen throughout, including beside the few credited contextual images and AI-assisted illustrations.";
+const WIKITONGUES_SIGNED_CHANGES =
+  "Adapted by LORE: framing, English subtitles, titles, credited contextual images and AI-assisted illustrations (not documentary images) shown beside the signing. Original signing retained in full. The adapted film is shared under CC BY-SA 4.0.";
+const PUBLIC_DOMAIN = {
+  name: "Public domain",
+  url: "https://creativecommons.org/publicdomain/mark/1.0/",
+};
 
 const images = (slug: string, portraitAlt: string, stillAlt: string) => ({
   video: { src: film(slug), audio: sound(slug), poster: `/stories/${slug}/thumbnail.jpg`, burnedInSubtitles: true },
@@ -3069,5 +3114,839 @@ export const STORIES: Story[] = [
       "Varney Kamara and Omoru seated together on a veranda",
     ),
     pullQuote: "Please help us so that this book will not die down.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0072",
+    slug: "when-words-become-pictures",
+    title: "When Words Become Pictures",
+    storyteller: "Omar",
+    storytellerRole: "speaker",
+    storytellerBio:
+      "Omar is from Jamaica and speaks Jamaican Patois with family and English, in a Jamaican accent, with almost everyone else.",
+    community: "Jamaican Patois speakers",
+    place: "Jamaica",
+    country: "Jamaica",
+    region: "North America",
+    coordinates: [-77.3, 18.11],
+    language: L.jam,
+    duration: 269,
+    description:
+      "Omar talks about Jamaican Patois as a family heritage: a language spoken freely back home, kept for the people who understand it, and switched off and on everywhere else.",
+    storyContext: [
+      "Omar talks about Jamaican Patois as a family heritage: a language spoken freely back home, kept for the people who understand it, and switched off and on everywhere else.",
+      "When Omar speaks deep Patois, even people from other islands tell Omar to “speak English”. With family, a few words are enough: “I’m showing them a picture, but I’m using words.”",
+      WIKITONGUES_ILLUSTRATED_NOTE,
+    ],
+    themes: ["Language", "Family", "Identity", "Home", "Code-switching"],
+    storyType: ["Personal Account", "Reflection"],
+    transcript: WHEN_WORDS_BECOME_PICTURES,
+    source: {
+      credit: "Spoken by Omar; recorded by Wikitongues. English from the translation published with the recording",
+      publication: {
+        title: "WIKITONGUES: Omar speaking English and Jamaican Patois (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Omar_Speaking_English_and_Jamaican_Patois.webm",
+      },
+      license: BY_3,
+      changes: WIKITONGUES_ILLUSTRATED_CHANGES,
+    },
+    ...images(
+      "when-words-become-pictures",
+      "Omar in a grey knitted cap, smiling",
+      "Omar speaking to the camera indoors",
+    ),
+    pullQuote: "I’m showing them a picture, but I’m using words.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0073",
+    slug: "the-language-i-return-to",
+    title: "The Language I Return To",
+    storyteller: "Frederico (Freddie)",
+    storytellerRole: "speaker",
+    storytellerBio:
+      "Frederico, known as Freddie, was born and raised in São Paulo and learned Portuguese and English at the same time. Freddie now lives in New York, while family and friends remain in São Paulo.",
+    community: "Paulistas (people of São Paulo)",
+    place: "São Paulo",
+    country: "Brazil",
+    region: "South America",
+    coordinates: [-46.63, -23.55],
+    language: L.pt,
+    duration: 276,
+    description:
+      "Living in New York, Frederico speaks Portuguese only a few times a week, yet a week or two in São Paulo brings back the vocabulary, the accent and the logic of the language.",
+    storyContext: [
+      "Living in New York, Frederico speaks Portuguese only a few times a week, yet a week or two in São Paulo brings back the vocabulary, the accent and the logic of the language.",
+      "Frederico describes how Portuguese holds a meaning that English does not: a clearer sense of roots, of Brazilian food and of a kind of human contact “unique in the world”.",
+      WIKITONGUES_ILLUSTRATED_NOTE,
+    ],
+    themes: ["Language", "Bilingualism", "Migration", "Identity", "Home"],
+    storyType: ["Personal Account", "Reflection"],
+    transcript: THE_LANGUAGE_I_RETURN_TO,
+    source: {
+      credit: "Spoken by Frederico; recorded by Wikitongues. English from the translation published with the recording",
+      publication: {
+        title: "WIKITONGUES: Freddie speaking Portuguese (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Freddie_speaking_Portuguese.webm",
+      },
+      license: BY_3,
+      changes: WIKITONGUES_ILLUSTRATED_CHANGES,
+    },
+    ...images(
+      "the-language-i-return-to",
+      "Frederico speaking in a dimly lit room",
+      "Frederico speaking, bookshelves behind",
+    ),
+    pullQuote: "Every place has its identity, Brazil has its own — ours.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0074",
+    slug: "a-voice-for-madagascar",
+    title: "A Voice for Madagascar",
+    storyteller: "Candy",
+    storytellerRole: "speaker",
+    storytellerBio:
+      "Candy is from Madagascar, studies multimedia and works as a translator for Global Voices. Candy recorded this at the Global Voices Summit in the Philippines.",
+    community: "Malagasy speakers",
+    place: "Madagascar",
+    country: "Madagascar",
+    region: "Africa",
+    coordinates: [47.52, -18.91],
+    language: L.mg,
+    duration: 125,
+    description:
+      "Candy introduces the Malagasy language: its many dialects, from Betsileo to Antandroy, and the Merina variety that became the official language.",
+    storyContext: [
+      "Candy introduces the Malagasy language: its many dialects, from Betsileo to Antandroy, and the Merina variety that became the official language.",
+      "Candy speaks Malagasy, French and English, and came to the Global Voices Summit to represent Malagasy people and promote their language.",
+      WIKITONGUES_ILLUSTRATED_NOTE,
+    ],
+    themes: ["Language", "Dialects", "Youth", "Media", "Identity"],
+    storyType: ["Personal Account"],
+    transcript: A_VOICE_FOR_MADAGASCAR,
+    source: {
+      credit: "Spoken by Candy; recorded by Wikitongues. English from the translation published with the recording. Contextual photograph “Rice terraces, Madagascar” by Hardscarf (CC BY-SA 3.0)",
+      publication: {
+        title: "WIKITONGUES: Candy speaking Malagasy (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Candy_speaking_Malagasy.webm",
+      },
+      license: BY_3,
+      changes: WIKITONGUES_ILLUSTRATED_CHANGES,
+    },
+    ...images(
+      "a-voice-for-madagascar",
+      "Candy, wearing a red hair bow, speaking to the camera",
+      "Candy speaking against a pale wall",
+    ),
+    pullQuote: "I am in the Philippines now to represent Malagasy people and to promote the Malagasy language.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0075",
+    slug: "a-language-carried-through-snow",
+    title: "A Language Carried Through Snow",
+    storyteller: "Anass Sedrati",
+    storytellerRole: "speaker",
+    storytellerBio:
+      "Anass Sedrati is a speaker of Moroccan Arabic (Darija) living in Sweden. Anass filmed this beside a frozen sea near Stockholm.",
+    community: "Moroccan Arabic (Darija) speakers",
+    place: "Morocco (recorded in Stockholm, Sweden)",
+    country: "Morocco",
+    region: "Africa",
+    coordinates: [-6.84, 34.02],
+    language: L.ary,
+    duration: 304,
+    description:
+      "Standing in the snow beside a frozen sea, Anass explains Darija: a mix of Arabic, Tamazight, Spanish and French, spoken far beyond any border drawn on a map.",
+    storyContext: [
+      "Standing in the snow beside a frozen sea, Anass explains Darija: a mix of Arabic, Tamazight, Spanish and French, spoken far beyond any border drawn on a map.",
+      "Anass describes the older town dialects and the countryside dialects brought by the Hilalian tribes, and asks every listener to take care of their language, “because it is part of your identity”.",
+      WIKITONGUES_ILLUSTRATED_NOTE,
+    ],
+    themes: ["Language", "Migration", "History", "Borders", "Identity"],
+    storyType: ["Personal Account", "Customs and Knowledge"],
+    transcript: A_LANGUAGE_CARRIED_THROUGH_SNOW,
+    source: {
+      credit: "Spoken by Anass Sedrati; recorded by Wikitongues and Anass Sedrati. English from the translation published with the recording",
+      publication: {
+        title: "WIKITONGUES: Anass speaking Moroccan Arabic (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Anass_speaking_Moroccan_Arabic.webm",
+      },
+      license: BY_SA_4,
+      changes: WIKITONGUES_ILLUSTRATED_CHANGES,
+    },
+    ...images(
+      "a-language-carried-through-snow",
+      "Anass in a winter coat in front of a snowy shore",
+      "Anass beside a frozen sea under a cloudy sky",
+    ),
+    pullQuote: "I hope that you take care of your languages, because it is part of your identity, whether you like it or not!",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0076",
+    slug: "two-words-for-water",
+    title: "Two Words for Water",
+    storyteller: "Aakriti Khaibri",
+    storytellerRole: "speaker",
+    storytellerBio:
+      "Aakriti Khaibri was born into a Kashmiri family in Jammu and lives in Delhi. Kashmiri is Aakriti’s mother tongue.",
+    community: "Kashmiri speakers",
+    place: "Jammu and Kashmir",
+    country: "India",
+    region: "Asia",
+    coordinates: [74.86, 32.73],
+    language: L.ks,
+    duration: 160,
+    description:
+      "Aakriti explains how one word can divide and connect: Kashmiri Muslims say “aab” for water, from Persian, while Kashmiri Hindus say “poen”.",
+    storyContext: [
+      "Aakriti explains how one word can divide and connect: Kashmiri Muslims say “aab” for water, from Persian, while Kashmiri Hindus say “poen”.",
+      "Aakriti describes the Persian, Sanskrit and Dardic roots of Kashmiri, its scripts, Nastaliq, Sharada and now Devanagari, and asks for older languages and scripts to be passed on.",
+      WIKITONGUES_ILLUSTRATED_NOTE,
+    ],
+    themes: ["Language", "Writing", "Script", "Religion", "Heritage"],
+    storyType: ["Personal Account", "Customs and Knowledge"],
+    transcript: TWO_WORDS_FOR_WATER,
+    source: {
+      credit: "Spoken by Aakriti Khaibri; recorded by Wikitongues and Tushar Rakheja. English from the translation published with the recording. Contextual photograph “Dal Lake” by Beboo1710 (CC0)",
+      publication: {
+        title: "WIKITONGUES: Aakriti speaking Kashmiri (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Aakriti_speaking_Kashmiri.webm",
+      },
+      license: BY_SA_4,
+      changes: WIKITONGUES_ILLUSTRATED_CHANGES,
+    },
+    ...images(
+      "two-words-for-water",
+      "Aakriti speaking to the camera beside a doorway",
+      "Aakriti speaking, a door and wall behind",
+    ),
+    pullQuote: "I feel we should work towards preserving our older languages, scripts, cultures.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0077",
+    slug: "the-words-we-heard-at-home",
+    title: "The Words We Heard at Home",
+    storyteller: "Ivy",
+    storytellerRole: "speaker",
+    storytellerBio:
+      "Ivy is a Shanghai native who grew up speaking Shanghainese at home and Putonghua (Mandarin) at school and at work.",
+    community: "Shanghainese speakers",
+    place: "Shanghai",
+    country: "China",
+    region: "Asia",
+    coordinates: [121.47, 31.23],
+    language: L.wuu,
+    duration: 177,
+    description:
+      "Ivy remembers Shanghainese at home and Mandarin at school, and worries that many children in Shanghai, nieces and nephews among them, can no longer speak the language at all.",
+    storyContext: [
+      "Ivy remembers Shanghainese at home and Mandarin at school, and worries that many children in Shanghai, nieces and nephews among them, can no longer speak the language at all.",
+      "In a city of immigrants, Ivy’s family also spoke the dialects of Ningbo and Suzhou. Shanghainese, Ivy says, is a pretty language “with a lot of music that you can sing”.",
+      WIKITONGUES_ILLUSTRATED_NOTE,
+    ],
+    themes: ["Language", "Family", "Schooling", "City Life", "Generations"],
+    storyType: ["Personal Account", "Reflection"],
+    transcript: THE_WORDS_WE_HEARD_AT_HOME,
+    source: {
+      credit: "Spoken by Ivy; recorded by Wikitongues. English from the translation published with the recording. Contextual photograph of Shanghai shikumen by Gerd Eichmann (CC BY-SA 4.0)",
+      publication: {
+        title: "WIKITONGUES: Ivy speaking Shanghainese (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Ivy_speaking_Shanghainese.webm",
+      },
+      license: BY_3,
+      changes: WIKITONGUES_ILLUSTRATED_CHANGES,
+    },
+    ...images(
+      "the-words-we-heard-at-home",
+      "Ivy speaking in front of a red banner",
+      "A shikumen lane in Shanghai",
+    ),
+    pullQuote: "Shanghainese is actually a very pretty language with a lot of music that you can sing.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0078",
+    slug: "the-house-of-belonging",
+    title: "The House of Belonging",
+    storyteller: "Ona",
+    storytellerRole: "speaker",
+    storytellerBio:
+      "Ona grew up in Alcúdia, on Mallorca, in a Catalan-speaking family, and has dreamed of New York since childhood.",
+    community: "Catalan speakers of Mallorca",
+    place: "Alcúdia, Mallorca",
+    country: "Spain",
+    region: "Europe",
+    coordinates: [3.12, 39.85],
+    language: L.ca,
+    duration: 202,
+    description:
+      "Ona imagines home as a house that grows: the first floor is Mallorca and the lands where Catalan is spoken, and the floors above are still to be built.",
+    storyContext: [
+      "Ona imagines home as a house that grows: the first floor is Mallorca and the lands where Catalan is spoken, and the floors above are still to be built.",
+      "For Ona, Catalan is more than a language. It carries history and values, and it is the language in which Ona learned to fight, to defend, to love and to hate.",
+      WIKITONGUES_ILLUSTRATED_NOTE,
+    ],
+    themes: ["Language", "Home", "Belonging", "Identity", "Youth"],
+    storyType: ["Personal Account", "Reflection"],
+    transcript: THE_HOUSE_OF_BELONGING,
+    source: {
+      credit: "Spoken by Ona; recorded by Wikitongues. English from the translation published with the recording. Contextual photograph of the old town of Alcúdia by Sergiy Galyonkin (CC BY-SA 2.0)",
+      publication: {
+        title: "WIKITONGUES: Ona speaking Catalan (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Ona_speaking_Catalan.webm",
+      },
+      license: BY_3,
+      changes: WIKITONGUES_ILLUSTRATED_CHANGES,
+    },
+    ...images(
+      "the-house-of-belonging",
+      "Ona speaking beside a window",
+      "The old town of Alcúdia, Mallorca",
+    ),
+    pullQuote: "My name is Ona and I’m still not sure where home is.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0079",
+    slug: "giving-gaelic-a-future",
+    title: "Giving Gaelic a Future",
+    storyteller: "Rosemary",
+    storytellerRole: "speaker",
+    storytellerBio:
+      "Rosemary grew up in Garrynamonie, South Uist, in a home where English was spoken, and learned Gaelic at school. Rosemary taught in Gaelic-medium education and now leads the Gaelic Book Council in Glasgow.",
+    community: "Scottish Gaelic speakers",
+    place: "South Uist, Outer Hebrides",
+    country: "United Kingdom",
+    region: "Europe",
+    coordinates: [-7.39, 57.15],
+    language: L.gd,
+    duration: 97,
+    description:
+      "Rosemary’s father spoke Gaelic and Rosemary’s mother did not. Rosemary learned it at school and has spent a working life giving it a future.",
+    storyContext: [
+      "Rosemary’s father spoke Gaelic and Rosemary’s mother did not. Rosemary learned it at school and has spent a working life giving it a future.",
+      "From Gaelic-medium classrooms to Gaelic centres across Scotland and now the Gaelic Book Council, Rosemary works to put more Gaelic books into the world and to help new writers live from their writing.",
+      WIKITONGUES_ILLUSTRATED_NOTE,
+    ],
+    themes: ["Language", "Education", "Books", "Writing", "Revival"],
+    storyType: ["Personal Account"],
+    transcript: GIVING_GAELIC_A_FUTURE,
+    source: {
+      credit: "Spoken by Rosemary; recorded by Wikitongues. English from the translation published with the recording",
+      publication: {
+        title: "WIKITONGUES: Rosemary speaking Scottish Gaelic (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Rosemary_speaking_Scottish_Gaelic.webm",
+      },
+      license: BY_3,
+      changes: WIKITONGUES_ILLUSTRATED_CHANGES,
+    },
+    ...images(
+      "giving-gaelic-a-future",
+      "Rosemary speaking in front of bookshelves",
+      "An illustrated croft on South Uist",
+    ),
+    pullQuote: "We are involved in supporting Gaelic writers and Gaelic publishers.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0080",
+    slug: "seeing-home-from-far-away",
+    title: "Seeing Home from Far Away",
+    storyteller: "Eva",
+    storytellerRole: "speaker",
+    storytellerBio:
+      "Eva is from the Netherlands and recorded this while spending a month in the United States.",
+    community: "Dutch speakers",
+    place: "Netherlands",
+    country: "Netherlands",
+    region: "Europe",
+    coordinates: [4.9, 52.37],
+    language: L.nl,
+    duration: 125,
+    description:
+      "Eva never thought the Netherlands had much of a culture. A month in America changed that.",
+    storyContext: [
+      "Eva never thought the Netherlands had much of a culture. A month in America changed that.",
+      "Far from home, Eva began to miss things and to hear how pretty Dutch is. Dutch people, Eva decides, are calm and “don’t long for much more than they have”.",
+      WIKITONGUES_ILLUSTRATED_NOTE,
+    ],
+    themes: ["Language", "Home", "Travel", "Identity", "Humour"],
+    storyType: ["Personal Account", "Reflection"],
+    transcript: SEEING_HOME_FROM_FAR_AWAY,
+    source: {
+      credit: "Spoken by Eva; recorded by Wikitongues. English from the translation published with the recording. Contextual images of Amsterdam by Oncewerecolours (CC BY-SA 4.0) and Quahadi (CC0)",
+      publication: {
+        title: "WIKITONGUES: Eva speaking Dutch (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Eva_speaking_Dutch.webm",
+      },
+      license: BY_3,
+      changes: WIKITONGUES_ILLUSTRATED_CHANGES,
+    },
+    ...images(
+      "seeing-home-from-far-away",
+      "Eva smiling against a pale wall",
+      "An Amsterdam canal under a blue sky",
+    ),
+    pullQuote: "I think it’s a pretty nice little country after all.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0081",
+    slug: "a-life-in-the-cameron-highlands",
+    title: "A Life in the Cameron Highlands",
+    storyteller: "Marapun",
+    storytellerRole: "speaker",
+    storytellerBio:
+      "Marapun (also written Marrappan) was born, raised and schooled in the Cameron Highlands of Malaysia. Marapun’s parents came from Namakkal in Tamil Nadu.",
+    community: "Tamil Malaysians",
+    place: "Cameron Highlands, Pahang",
+    country: "Malaysia",
+    region: "Asia",
+    coordinates: [101.38, 4.47],
+    language: L.ta,
+    duration: 179,
+    description:
+      "Speaking in Tamil, Marapun invites the world to the Cameron Highlands, where Marapun has lived for all 57 years.",
+    storyContext: [
+      "Speaking in Tamil, Marapun invites the world to the Cameron Highlands, where Marapun has lived for all 57 years.",
+      "Marapun names the family home at Guruvelli Thottam, the religions of Malaysia, the Subramaniam temple and the mossy forest that every visitor should see.",
+      WIKITONGUES_ILLUSTRATED_NOTE,
+    ],
+    themes: ["Home", "Migration", "Religion", "Place", "Hospitality"],
+    storyType: ["Personal Account"],
+    transcript: A_LIFE_IN_THE_CAMERON_HIGHLANDS,
+    source: {
+      credit: "Spoken by Marapun; recorded by Wikitongues and Kristen Tcherneshoff. English from the translation published with the recording. Contextual photograph of a Cameron Highlands tea plantation by Peter Gronemann (CC BY 2.0)",
+      publication: {
+        title: "WIKITONGUES: Marapun speaking Tamil (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Marapun_speaking_Tamil.webm",
+      },
+      license: BY_SA_4,
+      changes: WIKITONGUES_ILLUSTRATED_CHANGES,
+    },
+    ...images(
+      "a-life-in-the-cameron-highlands",
+      "Marapun in a patterned shirt in front of a stone wall",
+      "A tea picker on a Cameron Highlands plantation",
+    ),
+    pullQuote: "Please come and visit Cameron Highlands.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0082",
+    slug: "a-horsemans-childhood",
+    title: "A Horseman’s Childhood",
+    storyteller: "Alistair Crown",
+    storytellerRole: "storyteller (archive recording)",
+    storytellerBio:
+      "Alistair Crown was born at Selling, Kent, in 1887 and was 88 when this was recorded. Alistair grew up in Molash, where the family kept the village shop and post office.",
+    community: "Kent villagers",
+    place: "Molash, Kent",
+    country: "United Kingdom",
+    region: "Europe",
+    coordinates: [0.88, 51.23],
+    language: L.kent,
+    duration: 186,
+    description:
+      "Alistair Crown remembers a father who dealt in horses and earned a good name for genuine business, and the boys who rode every pony to see if it was safe.",
+    storyContext: [
+      "Alistair Crown remembers a father who dealt in horses and earned a good name for genuine business, and the boys who rode every pony to see if it was safe.",
+      "Tradespeople came from Faversham and Canterbury for a pony to pull their carts. One that shied at a scrap of paper went to a man at Folkestone the boys called Slippery Joe.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Childhood", "Horses", "Trade", "Trust", "Village Life"],
+    storyType: ["Personal Account", "Memoir"],
+    transcript: A_HORSEMANS_CHILDHOOD,
+    source: {
+      credit: "Told by Alistair Crown, recorded in the 1970s. Multi-CAST English corpus, compiled by Nils Norman Schiborr",
+      publication: {
+        title: "Multi-CAST English, text mc_english_kent01 (doi:10.48564/unibafd-4nays-jwa80)",
+        url: "https://doi.org/10.48564/unibafd-4nays-jwa80",
+      },
+      license: PUBLIC_DOMAIN,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "a-horsemans-childhood",
+      "Illustration of two boys leading a horse down a country lane",
+      "Illustration of a horse and cart in the Kent countryside",
+    ),
+    pullQuote: "He gradually got a good name for genuine business.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0083",
+    slug: "mulan-in-the-storytellers-words",
+    title: "Mulan, in the Storyteller’s Words",
+    storyteller: "Archive speaker MD01",
+    storytellerBio:
+      "A Mandarin speaker from Xi’an, China. The archive identifies the storyteller only by the code MD01.",
+    community: "Mandarin speakers of Xi’an",
+    place: "Xi’an, Shaanxi",
+    country: "China",
+    region: "Asia",
+    coordinates: [108.94, 34.34],
+    language: L.cmn,
+    duration: 638,
+    description:
+      "A storyteller in Xi’an retells the old legend of Hua Mulan, who took her father’s place in the army, and asks what it says about the equality of women and men.",
+    storyContext: [
+      "A storyteller in Xi’an retells the old legend of Hua Mulan, who took her father’s place in the army, and asks what it says about the equality of women and men.",
+      "The telling follows Mulan through battles, a ruse in the night and the marshal who wished her to marry his daughter, until she returns home to her family. It is an oral retelling, distinct from modern screen versions.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Courage", "Women", "Duty", "Family", "War"],
+    storyType: ["Legend", "Folktale"],
+    transcript: MULAN_IN_THE_STORYTELLERS_WORDS,
+    source: {
+      credit: "Multi-CAST Mandarin corpus by Maria Vollmer",
+      publication: {
+        title: "Multi-CAST Mandarin, text mc_mandarin_hml (doi:10.48564/unibafd-bxcvm-m9e27)",
+        url: "https://doi.org/10.48564/unibafd-bxcvm-m9e27",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "mulan-in-the-storytellers-words",
+      "Illustration of a young woman in green beside her elderly father",
+      "Illustration of riders setting out below misty mountains",
+    ),
+    pullQuote: "I took my father’s place for my country, not for fame.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0084",
+    slug: "patima-and-the-fox",
+    title: "Patima and the Fox",
+    storyteller: "Archive speaker SD02",
+    storytellerBio:
+      "A speaker of Sanzhi Dargwa from Daghestan, in the Russian Caucasus. The archive identifies the storyteller only by the code SD02.",
+    community: "Sanzhi Dargwa speakers",
+    place: "Daghestan",
+    country: "Russia",
+    region: "Europe",
+    coordinates: [47.8, 42.05],
+    language: L.dar,
+    duration: 346,
+    description:
+      "While Patima gathers walnuts in the forest, a wolf swallows her sisters. A passing fox has a plan.",
+    storyContext: [
+      "While Patima gathers walnuts in the forest, a wolf swallows her sisters. A passing fox has a plan.",
+      "The fox lures the wolf onto the ice, freezes him fast and calls “Fork, spade, qixunaj!” for Patima to come running. The sisters are saved, and the fox, fed and given a bed of grass, grumbles that the family surely kept the cotton wool for themselves.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Sisters", "Cleverness", "Animals", "Rescue", "Humour"],
+    storyType: ["Folktale", "Animal Tale"],
+    transcript: PATIMA_AND_THE_FOX,
+    source: {
+      credit: "Multi-CAST Sanzhi Dargwa corpus by Diana Forker and Nils Norman Schiborr",
+      publication: {
+        title: "Multi-CAST Sanzhi Dargwa, text mc_sanzhi_patima (doi:10.48564/unibafd-fahwc-1ha62)",
+        url: "https://doi.org/10.48564/unibafd-fahwc-1ha62",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "patima-and-the-fox",
+      "Illustration of a girl with a sack walking into a forest",
+      "Illustration of a fox crossing a frozen lake",
+    ),
+    pullQuote: "Fork, spade, qixunaj!",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0085",
+    slug: "the-owl-who-flew-low",
+    title: "The Owl Who Flew Low",
+    storyteller: "Archive speaker NF03",
+    storytellerBio:
+      "A speaker of Nafsan from Efate, Vanuatu. The archive identifies the storyteller only by the code NF03.",
+    community: "Nafsan speakers of South Efate",
+    place: "Efate",
+    country: "Vanuatu",
+    region: "Oceania",
+    coordinates: [168.4, -17.68],
+    language: L.erk,
+    duration: 222,
+    description:
+      "The hawk has an herb that lets a bird fly high. When the owl’s share is drunk by another bird, the mlapuas, the owl is left to fly low.",
+    storyContext: [
+      "The hawk has an herb that lets a bird fly high. When the owl’s share is drunk by another bird, the mlapuas, the owl is left to fly low.",
+      "The mlapuas drinks the owl’s herbs and gives the owl plain water. When the birds fly, the mlapuas beats even the hawk, and the owl stays below. The film keeps the Nafsan bird name rather than guessing the species.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Birds", "Trickery", "Origins", "Nature"],
+    storyType: ["Animal Tale", "Origin Story"],
+    transcript: THE_OWL_WHO_FLEW_LOW,
+    source: {
+      credit: "Multi-CAST Nafsan corpus by Nick Thieberger and Timothy Brickell",
+      publication: {
+        title: "Multi-CAST Nafsan, text mc_nafsan_maal (doi:10.48564/unibafd-jq8x6-d8p78)",
+        url: "https://doi.org/10.48564/unibafd-jq8x6-d8p78",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "the-owl-who-flew-low",
+      "Illustration of an owl beside a bowl of herbs",
+      "Illustration of a hawk over a Vanuatu coast",
+    ),
+    pullQuote: "The owl can’t fly high because it did not drink the herbs.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0086",
+    slug: "the-garden-that-raised-us",
+    title: "The Garden That Raised Us",
+    storyteller: "Archive speaker MP03",
+    storytellerBio:
+      "A speaker of Matukar Panau from Madang Province, Papua New Guinea. The archive identifies the storyteller only by the code MP03.",
+    community: "Matukar Panau speakers",
+    place: "Madang Province",
+    country: "Papua New Guinea",
+    region: "Oceania",
+    coordinates: [145.82, -4.95],
+    language: L.mjk,
+    duration: 162,
+    description:
+      "A woman tells her family’s story: a Matugar mother and a Kudag father, a marriage, a new village, and children raised on gardens, sago and fish.",
+    storyContext: [
+      "A woman tells her family’s story: a Matugar mother and a Kudag father, a marriage, a new village, and children raised on gardens, sago and fish.",
+      "Her husband plants betel nut and cocoa, and the money buys the children’s clothes for school. The house is getting old and has no light, but the family has lived this way until today.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Family", "Gardens", "Food", "Children", "Hardship"],
+    storyType: ["Personal Account", "Life Story"],
+    transcript: THE_GARDEN_THAT_RAISED_US,
+    source: {
+      credit: "Multi-CAST Matukar Panau corpus by Danielle Barth, Kira Davey and Maria Matheas",
+      publication: {
+        title: "Multi-CAST Matukar Panau, text mc_matukar_kadagoi (doi:10.48564/unibafd-0sa31-g8r71)",
+        url: "https://doi.org/10.48564/unibafd-0sa31-g8r71",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "the-garden-that-raised-us",
+      "Illustration of a garden among palms",
+      "Illustration of fish drying on a mat beside a canoe",
+    ),
+    pullQuote: "We made gardens, we made sago.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0087",
+    slug: "why-the-wallaby-leaps",
+    title: "Why the Wallaby Leaps",
+    storyteller: "Archive speaker TL04",
+    storytellerBio:
+      "A speaker of Tulil from East New Britain, Papua New Guinea. The archive identifies the storyteller only by the code TL04.",
+    community: "Tulil speakers",
+    place: "East New Britain",
+    country: "Papua New Guinea",
+    region: "Oceania",
+    coordinates: [151.95, -4.5],
+    language: L.tlq,
+    duration: 517,
+    description:
+      "Dog and Wallaby once walked on four legs and were good friends, until Dog invited Wallaby to swim across the sea.",
+    storyContext: [
+      "Dog and Wallaby once walked on four legs and were good friends, until Dog invited Wallaby to swim across the sea.",
+      "Halfway across, Dog tells Wallaby to hold on by putting both hands in his mouth, and bites them short. Ever since, the wallaby leaps on long legs and tail, and the dog can never catch it.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Animals", "Friendship", "Betrayal", "Origins", "The Sea"],
+    storyType: ["Animal Tale", "Origin Story"],
+    transcript: WHY_THE_WALLABY_LEAPS,
+    source: {
+      credit: "Multi-CAST Tulil corpus by Chenxi Meng",
+      publication: {
+        title: "Multi-CAST Tulil, text mc_tulil_lrdw (doi:10.48564/unibafd-h1wq5-wzh05)",
+        url: "https://doi.org/10.48564/unibafd-h1wq5-wzh05",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "why-the-wallaby-leaps",
+      "Illustration of a wallaby holding greens",
+      "Illustration of a dog and a wallaby swimming",
+    ),
+    pullQuote: "Until today, the dog cannot catch the wallaby.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0088",
+    slug: "the-harvest-of-nutmeg",
+    title: "The Harvest of Nutmeg",
+    storyteller: "Archive speaker UR04",
+    storytellerBio:
+      "A speaker of Uruangnirin from the Karas Islands, West Papua, Indonesia. The archive identifies the speaker only by the code UR04.",
+    community: "Uruangnirin speakers",
+    place: "Karas Islands, West Papua",
+    country: "Indonesia",
+    region: "Asia",
+    coordinates: [132.75, -3.45],
+    language: L.urn,
+    duration: 155,
+    description:
+      "Four sacks of nutmeg, peeled, dried over the fire and sold in Fakfak for six million rupiah, become the stock for a little shop.",
+    storyContext: [
+      "Four sacks of nutmeg, peeled, dried over the fire and sold in Fakfak for six million rupiah, become the stock for a little shop.",
+      "Twice a year the nutmeg harvest comes in, and it is the main income in Papua: sugar, onions, noodles and shrimp paste bought with its yield.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Work", "Harvest", "Trade", "Family", "Livelihood"],
+    storyType: ["Personal Account", "Customs and Knowledge"],
+    transcript: THE_HARVEST_OF_NUTMEG,
+    source: {
+      credit: "Multi-CAST Uruangnirin corpus by Eline Visser. Contextual photograph “Nutmeg fruit with kernel and mace” by Slashme (CC BY-SA 4.0)",
+      publication: {
+        title: "Multi-CAST Uruangnirin, text mc_uruangnirin_nutmeg2 (doi:10.48564/unibafd-jyv7d-5hk35)",
+        url: "https://doi.org/10.48564/unibafd-jyv7d-5hk35",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "the-harvest-of-nutmeg",
+      "A hand holding an opened nutmeg fruit with red mace",
+      "Illustration of nutmeg drying under a thatched shelter",
+    ),
+    pullQuote: "That’s our income, our main income in Papua.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0089",
+    slug: "lanangmates-curious-bargains",
+    title: "Lanangmate’s Curious Bargains",
+    storyteller: "Archive speaker SB04",
+    storytellerBio:
+      "A speaker of Samawa (Sumbawa) from the island of Sumbawa, Indonesia. The archive identifies the storyteller only by the code SB04.",
+    community: "Samawa people",
+    place: "Sumbawa",
+    country: "Indonesia",
+    region: "Asia",
+    coordinates: [117.5, -8.55],
+    language: L.smw,
+    duration: 320,
+    description:
+      "Lanangmate sets an eel trap in the middle of a field, and catches termites. Every loss after that becomes a bargain.",
+    storyContext: [
+      "Lanangmate sets an eel trap in the middle of a field, and catches termites. Every loss after that becomes a bargain.",
+      "Termites for a fowl, a fowl for a pounding stick, the stick for a buffalo, the buffalo for jackfruit, the jackfruit for seven girls, and in the end, a stone that is no use at all.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Trickery", "Exchange", "Humour", "Journeys"],
+    storyType: ["Folktale", "Trickster Tale"],
+    transcript: LANANGMATES_CURIOUS_BARGAINS,
+    source: {
+      credit: "Multi-CAST Sumbawa corpus by Asako Shiohara",
+      publication: {
+        title: "Multi-CAST Sumbawa, text mc_sumbawa_nuntut (doi:10.48564/unibafd-p63kx-vzd97)",
+        url: "https://doi.org/10.48564/unibafd-p63kx-vzd97",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "lanangmates-curious-bargains",
+      "Illustration of a hen on a wooden beam",
+      "Illustration of a buffalo resting under a jackfruit tree",
+    ),
+    pullQuote: "There was no use for the stone.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0090",
+    slug: "when-the-elders-made-peace",
+    title: "When the Elders Made Peace",
+    storyteller: "Archive speaker AR02",
+    storytellerBio:
+      "An Arta speaker from Quirino Province, Luzon, in the Philippines, retelling a father’s account. The archive identifies the storyteller only by the code AR02.",
+    community: "Arta people",
+    place: "Quirino Province, Luzon",
+    country: "Philippines",
+    region: "Asia",
+    coordinates: [121.55, 16.25],
+    language: L.atz,
+    duration: 188,
+    description:
+      "After the war, the Arta and the Bugkalot fought for years. Then their elders agreed to shake hands, and each carried the promise home.",
+    storyContext: [
+      "After the war, the Arta and the Bugkalot fought for years. Then their elders agreed to shake hands, and each carried the promise home.",
+      "This film is a closing excerpt of a longer recording that also holds painful memories of wartime violence; it keeps only the account of reconciliation. It is one person’s inherited testimony, not a complete history.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Peace", "Elders", "Conflict", "Memory", "Community"],
+    storyType: ["Personal Account", "Oral History"],
+    transcript: WHEN_THE_ELDERS_MADE_PEACE,
+    source: {
+      credit: "Multi-CAST Arta corpus by Yukinori Kimoto",
+      publication: {
+        title: "Multi-CAST Arta, text mc_arta_hapon (doi:10.48564/unibafd-c0jd0-7qt52)",
+        url: "https://doi.org/10.48564/unibafd-c0jd0-7qt52",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "when-the-elders-made-peace",
+      "Illustration of two hands clasped in a handshake",
+      "Illustration of a river valley in the hills of Luzon",
+    ),
+    pullQuote: "You tell your Bugkalot friends; I will tell my Arta friends. We are no longer fighting.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0091",
+    slug: "a-language-without-barriers",
+    title: "A Language Without Barriers",
+    storyteller: "Eetu",
+    storytellerRole: "signer",
+    storytellerBio:
+      "Eetu is a Finnish Sign Language user who works at Viparo, an interpreting company in Finland.",
+    community: "Finnish Deaf community",
+    place: "Helsinki",
+    country: "Finland",
+    region: "Europe",
+    coordinates: [24.94, 60.17],
+    language: L.fse,
+    duration: 166,
+    description:
+      "In Finnish Sign Language, Eetu tells how Viparo began: a deaf interpreter, Markus Aro, was told no company would hire him, so he founded his own.",
+    storyContext: [
+      "In Finnish Sign Language, Eetu tells how Viparo began: a deaf interpreter, Markus Aro, was told no company would hire him, so he founded his own.",
+      "Viparo grew from Markus and four interpreters to about fifty people, eight of them deaf. Every meeting there is bilingual, in signed and spoken language. The recording is silent: the story is told in sign, with English subtitles.",
+      WIKITONGUES_SIGNED_NOTE,
+    ],
+    themes: ["Sign Language", "Work", "Access", "Deaf Community", "Equality"],
+    storyType: ["Personal Account"],
+    transcript: A_LANGUAGE_WITHOUT_BARRIERS,
+    source: {
+      credit: "Signed by Eetu; recorded by Kristen Tcherneshoff for Wikitongues. English from the translation published with the recording. Contextual photograph of Helsinki harbour by Az90210 (CC BY-SA 4.0)",
+      publication: {
+        title: "WIKITONGUES: Eetu signing Finnish Sign Language (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Eetu_signing_Finnish_Sign_Language.webm",
+      },
+      license: BY_SA_4,
+      changes: WIKITONGUES_SIGNED_CHANGES,
+    },
+    ...images(
+      "a-language-without-barriers",
+      "Eetu signing in a navy shirt",
+      "Eetu signing against a pale wall",
+    ),
+    // Signed, with no soundtrack: no Listen mode.
+    video: { src: film("a-language-without-barriers"), poster: "/stories/a-language-without-barriers/thumbnail.jpg", burnedInSubtitles: true },
+    pullQuote: "Our strength is bilingualism.",
   },
 ];

@@ -1,0 +1,50 @@
+/**
+ * English transcript of The Language I Return To, spoken in Portuguese. The English follows the translation published with the Wikitongues recording, lightly edited.
+ * Taken from the English subtitle file supplied with the film, with its timings.
+ * Check against the film before treating it as final.
+ */
+import type { TranscriptSegment } from "../types";
+
+export const THE_LANGUAGE_I_RETURN_TO: TranscriptSegment[] = [
+  { start: 14.92, end: 18.92, english: "My name is Frederico, I'm Brazilian, I'm Paulista [from São Paulo]." },
+  { start: 19.67, end: 23.91, english: "And... I was born in São Paulo, I was raised in São Paulo," },
+  { start: 25.26, end: 30.94, english: "I learnt Portuguese at an early age, along with English." },
+  { start: 31.2, end: 35.2, english: "I learnt both at the same time" },
+  { start: 35.62, end: 43.58, english: "and developed different relationships within each of the languages, with different people," },
+  { start: 43.58, end: 46.83, english: "given the context... the contexts." },
+  { start: 47.53, end: 55.19, english: "Now I live in New York, and therefore speak English more frequently," },
+  { start: 55.9, end: 62.13, english: "however my family remains in São Paulo, and my contact with them is in Portuguese." },
+  { start: 62.5, end: 67.81, english: "My friends stayed there too. I speak with them in Portuguese," },
+  { start: 67.81, end: 72.01, english: "and at least once a year I meet them." },
+  { start: 72.01, end: 74.6, english: "And then it's all Portuguese as well." },
+  { start: 74.95, end: 82.33, english: "But I think it's important to say that the language itself has a..." },
+  { start: 82.33, end: 86.05, english: "meaning for me that is different from English, right," },
+  { start: 86.05, end: 89.52, english: "which is what I use most today." },
+  { start: 90.41, end: 95.0, english: "I recall my roots," },
+  { start: 95.0, end: 102.8, english: "I have a clearer awareness of what my culture is," },
+  { start: 102.8, end: 106.34, english: "of what composes my identity." },
+  { start: 106.34, end: 111.06, english: "There are aspects that are not... that are Brazilian," },
+  { start: 111.06, end: 121.93, english: "that are culturally specific, such as the food and go as far as..." },
+  { start: 122.58, end: 126.16, english: "the human contact, which is also different, and unique in the world." },
+  { start: 126.74, end: 130.74, english: "Every place has its identity, Brazil has its own — ours." },
+  { start: 131.56, end: 136.48, english: "And I think that this is very valuable." },
+  { start: 136.87, end: 139.91, english: "At the same time, since I speak English more frequently," },
+  { start: 139.91, end: 142.55, english: "and speak Portuguese less often," },
+  { start: 144.26, end: 150.44, english: "my fluency suffers. My fluency ends up suffering a little." },
+  { start: 150.44, end: 156.31, english: "I've been here for 3 years now, and I use Portuguese at least 3 times a week," },
+  { start: 157.63, end: 160.6, english: "for short periods, that is, speaking only with my family." },
+  { start: 161.24, end: 171.58, english: "And therefore, I can't... it's complicated to maintain a strong level." },
+  { start: 172.79, end: 180.23, english: "At the same time, when I go back, spending one or two weeks in São Paulo," },
+  { start: 180.23, end: 190.82, english: "or traveling through Brazil, I recover the vocabulary very quickly," },
+  { start: 191.9, end: 199.29, english: "the accent, the logic. The logic is an aspect that is different" },
+  { start: 202.14, end: 204.93, english: "based on the language that's spoken." },
+  { start: 207.84, end: 214.64, english: "I think this is the most important aspect of my language for me," },
+  { start: 215.61, end: 218.53, english: "of my languages." },
+  { start: 219.07, end: 225.27, english: "And other people who speak two languages end up mixing the two frequently," },
+  { start: 225.27, end: 232.01, english: "but given the fact that my use of Portuguese in São Paulo is exclusively..." },
+  { start: 232.67, end: 238.86, english: "with people who aren’t bilingual, when I speak Portuguese, I speak only in Portuguese," },
+  { start: 239.31, end: 243.31, english: "when I speak in English, I speak only in English. It's very difficult to mix them." },
+  { start: 243.31, end: 246.85, english: "At the same time, there are many other people who..." },
+  { start: 246.85, end: 249.63, english: "are bilingual and who mix very frequently." },
+  { start: 252.33, end: 254.0, english: "Not me." },
+];
