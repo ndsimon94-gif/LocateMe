@@ -58,6 +58,16 @@ import { ANANSI_AND_WISDOM } from "./transcripts/anansi-and-wisdom";
 import { HONEYGUIDES_REVENGE } from "./transcripts/the-honeyguides-revenge";
 import { WHY_THE_CROW_IS_BLACK } from "./transcripts/why-the-crow-is-black";
 import { TREE_TIED_TO_THE_SKY } from "./transcripts/the-tree-tied-to-the-sky";
+import { MILL_AT_NOON_SUMMIT } from "./transcripts/the-mill-at-noon-summit";
+import { HOT_SPRINGS_OF_TUTTAA } from "./transcripts/the-hot-springs-of-tuttaa";
+import { DOE_LOST_HER_ANTLERS } from "./transcripts/how-the-doe-lost-her-antlers";
+import { VOICE_OF_THE_CONCH } from "./transcripts/the-voice-of-the-conch";
+import { STRENGTH_OF_WORKING_TOGETHER } from "./transcripts/the-strength-of-working-together";
+import { UNTIL_WE_GROW_OLD } from "./transcripts/until-we-grow-old";
+import { RIDDLE_OF_THE_RICE_FIELDS } from "./transcripts/the-riddle-of-the-rice-fields";
+import { WHY_HIPPOS_HAVE_NO_HAIR } from "./transcripts/why-hippos-have-no-hair";
+import { HEN_AND_EAGLE } from "./transcripts/hen-and-eagle";
+import { NOZIBELE } from "./transcripts/nozibele-and-the-three-hairs";
 import type { Language, Story } from "./types";
 
 /**
@@ -105,6 +115,9 @@ const L = {
   ryu: { code: "ryu", name: "Okinawan (Itoman)", endonym: "Uchinaaguchi" },
   kmr: { code: "kmr", name: "Northern Kurdish (Kurmanji)", endonym: "Kurmancî" },
   sw: { code: "sw", name: "Swahili", endonym: "Kiswahili" },
+  ar: { code: "ar", name: "Arabic", endonym: "العربية" },
+  am: { code: "am", name: "Amharic", endonym: "አማርኛ" },
+  so: { code: "so", name: "Somali", endonym: "Soomaali" },
   /** Not yet confirmed: hidden from cards, filters and the story page. */
   und: { code: "und", name: "To be confirmed" },
 } satisfies Record<string, Language>;
@@ -241,6 +254,8 @@ const STORYBOOK = {
 };
 const STORYBOOK_NOTE =
   "The reading comes from the Global African Storybook Project. The English subtitles are the storybook’s own parallel English text, aligned page by page with the reading: they follow the story, not the reader word for word. The film’s pictures are AI-assisted illustrations.";
+const STORYBOOKS_CANADA_NOTE =
+  "The reading comes from Storybooks Canada, which publishes African Storybook Project books in many languages. The English subtitles are the storybook’s own English text, aligned page by page with the reading: they follow the story, not the reader word for word. The film’s pictures are AI-assisted illustrations.";
 const STORYBOOK_CHANGES =
   "Adapted by LORE: the storybook's parallel English used as subtitles, aligned page by page and lightly edited (not a word-for-word translation of the reading); titles and AI-assisted illustrations added.";
 
@@ -2185,5 +2200,418 @@ export const STORIES: Story[] = [
       "An illustration of misty rainforest seen from above",
     ),
     pullQuote: "That is why our ancestors played flutes when they went to war.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0052",
+    slug: "the-mill-at-noon-summit",
+    title: "The Mill at Noon Summit",
+    storyteller: "Archive speaker, Sanzhi",
+    storytellerBio:
+      "A speaker of Sanzhi Dargwa from Dagestan, in the North Caucasus, telling a story of the Sanzhi people. The film does not give the archive’s code for the storyteller.",
+    community: "Sanzhi Dargwa speakers",
+    place: "Dagestan, North Caucasus",
+    country: "Russia",
+    region: "Europe",
+    coordinates: [47.4, 42.3],
+    language: L.dar,
+    duration: 367,
+    description:
+      "A village builds a watermill, but the art of harnessing the river teaches its people unexpected lessons in ingenuity and listening.",
+    storyContext: [
+      "A village builds a watermill, but the art of harnessing the river teaches its people unexpected lessons in ingenuity and listening.",
+      "The Noon Summit is the peak where the sun stands at midday, when the Sanzhi pray. The opening shot is a licensed photograph, “Faraway peak” by M. S. Gorbunova (CC BY-SA 4.0, Wikimedia Commons), framed and animated for the film.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Mills", "Water", "Ingenuity", "Village Life", "Humour"],
+    storyType: ["Folktale", "Traditional Story"],
+    transcript: MILL_AT_NOON_SUMMIT,
+    source: {
+      credit: "Multi-CAST Sanzhi Dargwa corpus by Diana Forker and Nils Norman Schiborr. Opening photograph “Faraway peak” by M. S. Gorbunova (CC BY-SA 4.0)",
+      publication: {
+        title: "Multi-CAST Sanzhi Dargwa (doi:10.48564/unibafd-fahwc-1ha62)",
+        url: "https://doi.org/10.48564/unibafd-fahwc-1ha62",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "the-mill-at-noon-summit",
+      "An illustration of a millstone beside a sack of grain",
+      "An illustration of a wooden watermill on a mountain river",
+    ),
+    pullQuote: "You should know there can be no mill where there is no water.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0053",
+    slug: "the-hot-springs-of-tuttaa",
+    title: "The Hot Springs of Tuttaa",
+    storyteller: "Archive speaker KM01",
+    storytellerBio:
+      "A speaker of Kamang from Alor Island, in eastern Indonesia. The archive identifies the storyteller only by the code KM01.",
+    community: "Kamang people of Alor",
+    place: "Alor Island, East Nusa Tenggara",
+    country: "Indonesia",
+    region: "Asia",
+    coordinates: [124.8, -8.3],
+    language: L.woi,
+    duration: 422,
+    description:
+      "Old Aribei knows a secret path to the coast. When her neighbours discover it, the landscape is changed forever. An origin story of Tuttaa.",
+    storyContext: [
+      "Old Aribei knows a secret path to the coast. When her neighbours discover it, the landscape is changed forever. An origin story of Tuttaa.",
+      "Aribei of Sutamaang Maremaang travels underground to the coastal market, until her neighbours block the holes. Her death, told plainly, gives the hot springs their name. A few passages are untranslated in the archive and are marked.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Origins", "Landscape", "Hot Springs", "Secrets", "Markets"],
+    storyType: ["Origin Story", "Legend"],
+    transcript: HOT_SPRINGS_OF_TUTTAA,
+    source: {
+      credit: "Recorded and translated by Katherine Walker, George Saad, Antoinette Schapper and Clemens Mayer",
+      publication: {
+        title: "Multi-CAST Kamang (2026), text mc_kamang_aribei (doi:10.48564/unibafd-ryx6m-gx868)",
+        url: "https://doi.org/10.48564/unibafd-ryx6m-gx868",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "the-hot-springs-of-tuttaa",
+      "An illustration of an old woman sitting on a beach with baskets",
+      "An illustration of a path below a great tree above a bay",
+    ),
+    pullQuote: "To this day the hot water is still there. It is called Tuttaa.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0054",
+    slug: "how-the-doe-lost-her-antlers",
+    title: "How the Doe Lost Her Antlers",
+    storyteller: "Archive speaker JG01",
+    storytellerBio:
+      "A speaker of Jinghpaw from the Kachin oral tradition of northern Myanmar. The archive identifies the storyteller only by the code JG01.",
+    community: "Kachin (Jinghpaw) people",
+    place: "Kachin State",
+    country: "Myanmar",
+    region: "Asia",
+    coordinates: [97.4, 25.4],
+    language: L.kac,
+    duration: 198,
+    description:
+      "A young deer ignores her father’s warning and ventures into the forest. A Kachin tale about curiosity, danger and the shape of the world.",
+    storyContext: [
+      "A young deer ignores her father’s warning and ventures into the forest. A Kachin tale about curiosity, danger and the shape of the world.",
+      "Long ago, the story says, female and male deer both had long antlers. A hunter’s bullet changed that.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Deer", "Disobedience", "Family", "Hunters", "Origins"],
+    storyType: ["Folktale", "Origin Story"],
+    transcript: DOE_LOST_HER_ANTLERS,
+    source: {
+      credit: "Recorded, transcribed and annotated in English by Keita Kurabe",
+      publication: {
+        title: "Multi-CAST Jinghpaw, text mc_jinghpaw_shanngayi (doi:10.48564/unibafd-jav5f-paa07)",
+        url: "https://doi.org/10.48564/unibafd-jav5f-paa07",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "how-the-doe-lost-her-antlers",
+      "An illustration of two young deer in a misty forest",
+      "An illustration of a stag, a doe and a fawn among tall pines",
+    ),
+    pullQuote: "Now, the story goes, only male deer have long antlers.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0055",
+    slug: "the-voice-of-the-conch",
+    title: "The Voice of the Conch",
+    storyteller: "Archive speaker TL03",
+    storytellerBio:
+      "A speaker of Tulil from East New Britain, in Papua New Guinea. The archive identifies the storyteller only by the code TL03.",
+    community: "Tulil people of East New Britain",
+    place: "East New Britain",
+    country: "Papua New Guinea",
+    region: "Oceania",
+    coordinates: [151.9, -4.6],
+    language: L.tlq,
+    duration: 426,
+    description:
+      "A lizard and a turtle each claim a conch shell as a friend. The teller explains how it came to live in the sea, and demonstrates its calls.",
+    storyContext: [
+      "A lizard and a turtle each claim a conch shell as a friend. The teller explains how it came to live in the sea, and demonstrates its calls.",
+      "After the story, the teller blows the conch as it is blown for church events, for arranging a marriage and to begin a dance. The opening seconds have no English in the archive.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Shells", "Sea", "Friendship", "Music", "Custom"],
+    storyType: ["Origin Story", "Customs and Knowledge"],
+    transcript: VOICE_OF_THE_CONCH,
+    source: {
+      credit: "Recorded, transcribed and translated by Chenxi Meng",
+      publication: {
+        title: "Multi-CAST Tulil (2019), text mc_tulil_lnsl (doi:10.48564/unibafd-h1wq5-wzh05)",
+        url: "https://doi.org/10.48564/unibafd-h1wq5-wzh05",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "the-voice-of-the-conch",
+      "An illustration of a conch shell on a woven mat by the sea",
+      "An illustration of a turtle swimming beside a shell",
+    ),
+    pullQuote: "Today you’ll find her among the rocks under the sea, not on land, because of that struggle.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0056",
+    slug: "the-strength-of-working-together",
+    title: "The Strength of Working Together",
+    storyteller: "Archive speaker, Tondano",
+    storytellerBio:
+      "A Tondano woman from Minahasa, in North Sulawesi, Indonesia, remembering her youth. The film does not give the archive’s code for the speaker.",
+    community: "Tondano (Toulour) people of Minahasa",
+    place: "Minahasa, North Sulawesi",
+    country: "Indonesia",
+    region: "Asia",
+    coordinates: [124.9, 1.3],
+    language: L.tdn,
+    duration: 463,
+    description:
+      "An elder remembers mapalus, collective work, and how community sustained her through the uncertainty of the Permesta years.",
+    storyContext: [
+      "An elder remembers mapalus, collective work, and how community sustained her through the uncertainty of the Permesta years.",
+      "She recalls the curfews and checkpoints when army troops came during the Permesta rebellion, an officer who pursued her though he was married, and the fields where thirty-seven people worked together. The rice-field scene is a licensed photograph, “Bagan di Danau Tondano” by Mardiansyah Nugraha (CC BY-SA 4.0, Wikimedia Commons).",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Community", "Work", "War", "Memory", "Youth"],
+    storyType: ["Life Story", "Customs and Knowledge"],
+    transcript: STRENGTH_OF_WORKING_TOGETHER,
+    source: {
+      credit: "Multi-CAST Tondano corpus by Timothy Brickell. Photograph “Bagan di Danau Tondano” by Mardiansyah Nugraha (CC BY-SA 4.0)",
+      publication: {
+        title: "Multi-CAST Tondano (doi:10.48564/unibafd-1nkkj-f9352)",
+        url: "https://doi.org/10.48564/unibafd-1nkkj-f9352",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "the-strength-of-working-together",
+      "An illustration of a ripe pineapple at the edge of a field",
+      "An illustration of hands working the soil with a hoe",
+    ),
+    pullQuote: "We all worked together in the fields.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0057",
+    slug: "until-we-grow-old",
+    title: "Until We Grow Old",
+    storyteller: "Archive speaker AR02",
+    storytellerBio:
+      "An Arta elder from Quirino Province, in the northern Philippines. The archive identifies the speaker only by the code AR02.",
+    community: "Arta people of Quirino",
+    place: "Quirino Province, Luzon",
+    country: "Philippines",
+    region: "Asia",
+    coordinates: [121.6, 16.3],
+    language: L.atz,
+    duration: 254,
+    description:
+      "An Arta elder is invited to offer wedding advice. He passes on lessons about commitment, reconciliation and growing old together.",
+    storyContext: [
+      "An Arta elder is invited to offer wedding advice. He passes on lessons about commitment, reconciliation and growing old together.",
+      "This is a wedding blessing given at an interviewer’s request, not a recording of a wedding. The interviewer’s pauses are noted in brackets.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Marriage", "Love", "Elders", "Advice", "Family"],
+    storyType: ["Blessing", "Customs and Knowledge"],
+    transcript: UNTIL_WE_GROW_OLD,
+    source: {
+      credit: "Recorded, transcribed and translated by Yukinori Kimoto",
+      publication: {
+        title: "Multi-CAST Arta, text mc_arta_marry (doi:10.48564/unibafd-c0jd0-7qt52)",
+        url: "https://doi.org/10.48564/unibafd-c0jd0-7qt52",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "until-we-grow-old",
+      "An illustration of a river village among forested hills",
+      "An illustration of a thatched house beside a river in the forest",
+    ),
+    pullQuote: "Even when we are old men and women, she will love only you, until we die.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0058",
+    slug: "the-riddle-of-the-rice-fields",
+    title: "The Riddle of the Rice Fields",
+    storyteller: "Archive speaker SB01",
+    storytellerBio:
+      "A speaker of Sumbawa (Samawa) from the island of Sumbawa, in Indonesia. The archive identifies the storyteller only by the code SB01.",
+    community: "Sumbawa (Samawa) people",
+    place: "Sumbawa Island, West Nusa Tenggara",
+    country: "Indonesia",
+    region: "Asia",
+    coordinates: [117.4, -8.5],
+    language: L.smw,
+    duration: 406,
+    description:
+      "A poor family is held down by debt. A child’s riddle about his parents and the rice fields changes their fortune.",
+    storyContext: [
+      "A poor family is held down by debt. A child’s riddle about his parents and the rice fields changes their fortune.",
+      "The story opens with the traditional rhyming formula of a Sumbawa storyteller. The boy’s riddle turns on pulling and planting rice seedlings, and on the river that floods between the fields and the village.",
+      MULTI_CAST_NOTE,
+    ],
+    themes: ["Riddles", "Debt", "Children", "Rice", "Cleverness"],
+    storyType: ["Folktale", "Riddle Tale"],
+    transcript: RIDDLE_OF_THE_RICE_FIELDS,
+    source: {
+      credit: "Recorded and translated by Asako Shiohara",
+      publication: {
+        title: "Multi-CAST Sumbawa, text mc_sumbawa_flood (doi:10.48564/unibafd-p63kx-vzd97)",
+        url: "https://doi.org/10.48564/unibafd-p63kx-vzd97",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_CHANGES,
+    },
+    ...images(
+      "the-riddle-of-the-rice-fields",
+      "An illustration of hands planting rice seedlings",
+      "An illustration of a village beside green rice fields",
+    ),
+    pullQuote: "My father went to kill someone alive. My mother went to bring a dead person back to life.",
+  },
+  {
+    ...STORYBOOK,
+    id: "lore-0059",
+    slug: "why-hippos-have-no-hair",
+    title: "Why Hippos Have No Hair",
+    storyteller: "Mashael Muhanna",
+    storytellerRole: "reader",
+    storytellerBio:
+      "Mashael Muhanna reads this African Storybook tale in Arabic for Storybooks Canada.",
+    community: "Arabic readers of Storybooks Canada",
+    place: "Storybooks Canada",
+    country: "Canada",
+    region: "North America",
+    coordinates: [-75.7, 45.4],
+    language: L.ar,
+    duration: 158,
+    description:
+      "A hippo accidentally steps on a rabbit’s foot. The rabbit refuses her apology, and its revenge explains why hippos stay near the water.",
+    storyContext: [
+      "A hippo accidentally steps on a rabbit’s foot. The rabbit refuses her apology, and its revenge explains why hippos stay near the water.",
+      "The story is by Basilio Gimo and David Ker for the African Storybook Project, translated into Arabic by Heba Tesheh and Maaouia Haj Mabrouk.",
+      STORYBOOKS_CANADA_NOTE,
+    ],
+    themes: ["Animals", "Revenge", "Fire", "Forgiveness", "Origins"],
+    storyType: ["Folktale", "Storybook Reading"],
+    transcript: WHY_HIPPOS_HAVE_NO_HAIR,
+    source: {
+      credit: "Story by Basilio Gimo and David Ker; Arabic translation by Heba Tesheh and Maaouia Haj Mabrouk; read by Mashael Muhanna",
+      publication: {
+        title: "African Storybook Project, Storybooks Canada 0111 (Arabic)",
+        url: "https://storybookscanada.ca/stories/ar/0111/",
+      },
+      license: BY_3,
+      changes: STORYBOOK_CHANGES,
+    },
+    ...images(
+      "why-hippos-have-no-hair",
+      "An illustration of a hippo in the water at sunset",
+      "An illustration of a hippo in tall grass by a river",
+    ),
+    pullQuote: "And to this day, for fear of fire, the hippo never goes far from the water.",
+  },
+  {
+    ...STORYBOOK,
+    id: "lore-0060",
+    slug: "hen-and-eagle",
+    title: "Hen and Eagle",
+    storyteller: "Abenezer Chane",
+    storytellerRole: "reader",
+    storytellerBio:
+      "Abenezer Chane reads this African Storybook tale in Amharic for Storybooks Canada.",
+    community: "Amharic readers of Storybooks Canada",
+    place: "Storybooks Canada",
+    country: "Canada",
+    region: "North America",
+    coordinates: [-75.7, 45.4],
+    language: L.am,
+    duration: 217,
+    description:
+      "The birds once walked everywhere. A clever plan gives them wings, but a borrowed sewing needle explains the rivalry between Hen and Eagle.",
+    storyContext: [
+      "The birds once walked everywhere. A clever plan gives them wings, but a borrowed sewing needle explains the rivalry between Hen and Eagle.",
+      "The story is by Ann Nduku for the African Storybook Project, translated into Amharic by Dawit Girma.",
+      STORYBOOKS_CANADA_NOTE,
+    ],
+    themes: ["Birds", "Friendship", "Debt", "Flight", "Origins"],
+    storyType: ["Folktale", "Storybook Reading"],
+    transcript: HEN_AND_EAGLE,
+    source: {
+      credit: "Story by Ann Nduku; Amharic translation by Dawit Girma; read by Abenezer Chane",
+      publication: {
+        title: "African Storybook Project, Storybooks Canada 0158 (Amharic)",
+        url: "https://storybookscanada.ca/stories/am/0158/",
+      },
+      license: BY_3,
+      changes: STORYBOOK_CHANGES,
+    },
+    ...images(
+      "hen-and-eagle",
+      "An illustration of an eagle flying over a village",
+      "An illustration of feathers and a needle under a tree",
+    ),
+    pullQuote: "Forever after that, whenever Eagle appears, she finds Hen scratching in the sand for the needle.",
+  },
+  {
+    ...STORYBOOK,
+    id: "lore-0061",
+    slug: "nozibele-and-the-three-hairs",
+    title: "Nozibele and the Three Hairs",
+    storyteller: "Ibrahim Ahmed",
+    storytellerRole: "reader",
+    storytellerBio:
+      "Ibrahim Ahmed reads this African Storybook tale in Somali for Storybooks Canada.",
+    community: "Somali readers of Storybooks Canada",
+    place: "Storybooks Canada",
+    country: "Canada",
+    region: "North America",
+    coordinates: [-75.7, 45.4],
+    language: L.so,
+    duration: 250,
+    description:
+      "Nozibele loses her way after visiting the river. A talking dog holds her in his home, but three magical hairs help her find her way back.",
+    storyContext: [
+      "Nozibele loses her way after visiting the river. A talking dog holds her in his home, but three magical hairs help her find her way back.",
+      "The story is by Tessa Welch for the African Storybook Project, translated into Somali by Abdi Muse.",
+      STORYBOOKS_CANADA_NOTE,
+    ],
+    themes: ["Cleverness", "Escape", "Dogs", "Girls", "Magic"],
+    storyType: ["Folktale", "Storybook Reading"],
+    transcript: NOZIBELE,
+    source: {
+      credit: "Story by Tessa Welch; Somali translation by Abdi Muse; read by Ibrahim Ahmed",
+      publication: {
+        title: "African Storybook Project, Storybooks Canada 0066 (Somali)",
+        url: "https://storybookscanada.ca/stories/so/0066/",
+      },
+      license: BY_3,
+      changes: STORYBOOK_CHANGES,
+    },
+    ...images(
+      "nozibele-and-the-three-hairs",
+      "An illustration of two girls walking toward a river valley",
+      "An illustration of a child walking home along a road at sunrise",
+    ),
+    pullQuote: "“I’m here, under the bed,” said the first hair.",
   },
 ];

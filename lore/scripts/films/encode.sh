@@ -65,6 +65,16 @@ films=(
   "honeyguide.mp4:the-honeyguides-revenge"
   "crow.mp4:why-the-crow-is-black"
   "tree.mp4:the-tree-tied-to-the-sky"
+  "mill.mp4:the-mill-at-noon-summit"
+  "springs.mp4:the-hot-springs-of-tuttaa"
+  "doe.mp4:how-the-doe-lost-her-antlers"
+  "conch.mp4:the-voice-of-the-conch"
+  "together.mp4:the-strength-of-working-together"
+  "old.mp4:until-we-grow-old"
+  "rice.mp4:the-riddle-of-the-rice-fields"
+  "hippo.mp4:why-hippos-have-no-hair"
+  "hen.mp4:hen-and-eagle"
+  "nozibele.mp4:nozibele-and-the-three-hairs"
 )
 
 for pair in "${films[@]}"; do
