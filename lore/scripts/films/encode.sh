@@ -75,6 +75,15 @@ films=(
   "hippo.mp4:why-hippos-have-no-hair"
   "hen.mp4:hen-and-eagle"
   "nozibele.mp4:nozibele-and-the-three-hairs"
+  "monster.mp4:the-monster-and-the-basket-of-stones"
+  "fox.mp4:the-fox-who-came-before-dawn"
+  "asante.mp4:the-living-culture-of-asante"
+  "river.mp4:the-voice-of-the-great-river"
+  "taste.mp4:the-taste-of-home"
+  "village.mp4:a-village-of-three-worlds"
+  "yiddish.mp4:a-small-world-in-yiddish"
+  "welsh.mp4:finding-my-welsh-again"
+  "humor.mp4:the-humor-of-a-mother-tongue"
 )
 
 for pair in "${films[@]}"; do

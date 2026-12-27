@@ -68,6 +68,15 @@ import { RIDDLE_OF_THE_RICE_FIELDS } from "./transcripts/the-riddle-of-the-rice-
 import { WHY_HIPPOS_HAVE_NO_HAIR } from "./transcripts/why-hippos-have-no-hair";
 import { HEN_AND_EAGLE } from "./transcripts/hen-and-eagle";
 import { NOZIBELE } from "./transcripts/nozibele-and-the-three-hairs";
+import { MONSTER_AND_THE_BASKET_OF_STONES } from "./transcripts/the-monster-and-the-basket-of-stones";
+import { FOX_WHO_CAME_BEFORE_DAWN } from "./transcripts/the-fox-who-came-before-dawn";
+import { LIVING_CULTURE_OF_ASANTE } from "./transcripts/the-living-culture-of-asante";
+import { VOICE_OF_THE_GREAT_RIVER } from "./transcripts/the-voice-of-the-great-river";
+import { TASTE_OF_HOME } from "./transcripts/the-taste-of-home";
+import { VILLAGE_OF_THREE_WORLDS } from "./transcripts/a-village-of-three-worlds";
+import { SMALL_WORLD_IN_YIDDISH } from "./transcripts/a-small-world-in-yiddish";
+import { FINDING_MY_WELSH_AGAIN } from "./transcripts/finding-my-welsh-again";
+import { HUMOR_OF_A_MOTHER_TONGUE } from "./transcripts/the-humor-of-a-mother-tongue";
 import type { Language, Story } from "./types";
 
 /**
@@ -118,6 +127,15 @@ const L = {
   ar: { code: "ar", name: "Arabic", endonym: "العربية" },
   am: { code: "am", name: "Amharic", endonym: "አማርኛ" },
   so: { code: "so", name: "Somali", endonym: "Soomaali" },
+  suy: { code: "suy", name: "Kĩsêdjê" },
+  tba: { code: "tba", name: "Aikanã" },
+  tw: { code: "tw", name: "Twi (Asante)", endonym: "Asante Twi" },
+  tyv: { code: "tyv", name: "Tuvan", endonym: "Тыва дыл" },
+  gn: { code: "gn", name: "Guarani", endonym: "Avañe’ẽ" },
+  bgq: { code: "bgq", name: "Bagri" },
+  yi: { code: "yi", name: "Yiddish", endonym: "ייִדיש" },
+  cy: { code: "cy", name: "Welsh", endonym: "Cymraeg" },
+  henan: { code: "zh", name: "Henan Chinese (Central Plains Mandarin)", endonym: "河南话" },
   /** Not yet confirmed: hidden from cards, filters and the story page. */
   und: { code: "und", name: "To be confirmed" },
 } satisfies Record<string, Language>;
@@ -273,6 +291,22 @@ const ITOMAN_NOTE =
   "The English was adapted from Kanji Kato’s time-aligned Japanese translation and has not been checked independently against the Okinawan. The speaker refers to photographs that are not shown, and the film’s pictures are AI-assisted illustrations, not documentary images.";
 const ITOMAN_CHANGES =
   "Adapted by LORE: English subtitles adapted from the Japanese translation (not independently reviewed against the Okinawan), titles and AI-assisted illustrations (not documentary images).";
+
+/** Speakers recorded by Wikitongues and shared on Wikimedia Commons, under CC BY-SA 4.0. */
+const WIKITONGUES = {
+  storytellerRole: "speaker",
+  subtitleLanguages: [L.en],
+  culturalProtocol: {
+    level: "open" as const,
+    summary: SHARE_ALIKE_SUMMARY,
+    notes: [],
+  },
+  publicationDate: "2026-12-27",
+};
+const WIKITONGUES_NOTE =
+  "The recording comes from Wikitongues and is shared on Wikimedia Commons. The English follows the translation published with it, lightly edited. The speaker’s own video is kept; the film adds titles and a few credited contextual images.";
+const WIKITONGUES_CHANGES =
+  "Adapted by LORE: framing, English caption edits, titles, contextual cutaways and sound levelling. Original voice retained; no music or synthesized speech. The adapted film is shared under CC BY-SA 4.0.";
 
 const images = (slug: string, portraitAlt: string, stillAlt: string) => ({
   video: { src: film(slug), audio: sound(slug), poster: `/stories/${slug}/thumbnail.jpg`, burnedInSubtitles: true },
@@ -2613,5 +2647,383 @@ export const STORIES: Story[] = [
       "An illustration of a child walking home along a road at sunrise",
     ),
     pullQuote: "“I’m here, under the bed,” said the first hair.",
+  },
+  {
+    ...AMAZONIA,
+    id: "lore-0062",
+    slug: "the-monster-and-the-basket-of-stones",
+    title: "The Monster and the Basket of Stones",
+    storyteller: "Chief Kujussi Suyá",
+    storytellerRole: "storyteller",
+    storytellerBio:
+      "Kujussi Suyá is a chief of the Kĩsêdjê people of the Xingu, in Mato Grosso, Brazil. This telling, in Kĩsêdjê, was recorded for the Voices from Amazonia collection, as Kujussi’s father used to tell it.",
+    community: "Kĩsêdjê people of the Xingu",
+    place: "Xingu, Mato Grosso",
+    country: "Brazil",
+    region: "South America",
+    coordinates: [-52.4, -11.9],
+    language: L.suy,
+    duration: 583,
+    description:
+      "An ancestor goes into the forest and is captured by the monster Khátpy. His ingenuity offers him a way to escape, just as Kujussi’s father once told it.",
+    storyContext: [
+      "An ancestor goes into the forest and is captured by the monster Khátpy. His ingenuity offers him a way to escape, just as Kujussi’s father once told it.",
+      "Knocked senseless while hunting monkeys, the forefather wakes inside the monster’s basket, waits for his moment and fills it with stones. The monster carries the rocks all the way home to his hungry children.",
+      AMAZONIA_NOTE,
+    ],
+    themes: ["Monsters", "Cleverness", "Escape", "Hunting", "Forest"],
+    storyType: ["Folktale", "Traditional Story"],
+    transcript: MONSTER_AND_THE_BASKET_OF_STONES,
+    source: {
+      credit: "Told by Kujusi Suyá with Jamthô Suyá and Kawiri Suyá; recorded and translated by Rafael Nonato. On this and other worlds: Voices from Amazonia (2017), chapter 9",
+      publication: {
+        title: "Voices from Amazonia, Kĩsêdjê (doi:10.5281/zenodo.997437)",
+        url: "https://doi.org/10.5281/zenodo.997437",
+      },
+      license: BY_4,
+      changes: AMAZONIA_CHANGES,
+    },
+    ...images(
+      "the-monster-and-the-basket-of-stones",
+      "An illustration of a man walking alone down a forest path",
+      "An illustration of tall trees in a misty forest",
+    ),
+    pullQuote: "“A big beast that is well dead is supposed to be light!”",
+  },
+  {
+    ...AMAZONIA,
+    id: "lore-0063",
+    slug: "the-fox-who-came-before-dawn",
+    title: "The Fox Who Came Before Dawn",
+    storyteller: "Luiz Aikanã",
+    storytellerRole: "storyteller",
+    storytellerBio:
+      "Luiz Aikanã is an Aikanã storyteller from Rondônia, in the southwestern Amazon of Brazil. This is the story Luiz’s grandmother Kwã’ĩ used to tell, recorded for the Voices from Amazonia collection.",
+    community: "Aikanã people of Rondônia",
+    place: "Rondônia, southwestern Amazon",
+    country: "Brazil",
+    region: "South America",
+    coordinates: [-60.4, -12.7],
+    language: L.tba,
+    duration: 741,
+    description:
+      "Luiz tells a story from grandmother Kwã’ĩ: a fox impersonates a cousin and leads two girls away. Their return is a story of danger, compassion and healing.",
+    storyContext: [
+      "Luiz tells a story from grandmother Kwã’ĩ: a fox impersonates a cousin and leads two girls away. Their return is a story of danger, compassion and healing.",
+      "Fox’s own mother takes pity on the hungry girls and leads them home, but they have begun to turn into foxes, and a shaman must cure them. The film shows the telling from 00:55 to 12:32 of the original recording.",
+      AMAZONIA_NOTE,
+    ],
+    themes: ["Foxes", "Deception", "Family", "Healing", "Shamans"],
+    storyType: ["Folktale", "Cautionary Tale"],
+    transcript: FOX_WHO_CAME_BEFORE_DAWN,
+    source: {
+      credit: "Told by Luiz Aikanã with Cândida Aikanã; recorded and translated by Joshua Birchall and Hein van der Voort. On this and other worlds: Voices from Amazonia (2017), chapter 11. River footage “Rio Madeira Amazônia Brasil” by Brasil Silvaaa (CC BY 3.0)",
+      publication: {
+        title: "Voices from Amazonia, Aikanã (doi:10.5281/zenodo.885240)",
+        url: "https://doi.org/10.5281/zenodo.885240",
+      },
+      license: BY_4,
+      changes: AMAZONIA_CHANGES,
+    },
+    ...images(
+      "the-fox-who-came-before-dawn",
+      "An illustration of a fox on a forest path at dawn",
+      "An illustration of sunlight through broad jungle leaves",
+    ),
+    pullQuote: "“You can’t talk like that with people,” my grandmother used to say.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0064",
+    slug: "the-living-culture-of-asante",
+    title: "The Living Culture of Asante",
+    storyteller: "Kwadwo Brekyi (Raphael)",
+    storytellerRole: "speaker",
+    storytellerBio:
+      "Kwadwo Brekyi, also known as Raphael, comes from Adanwomase in the Kwabre District of the Ashanti Region, Ghana. Kwadwo makes cheese from cow’s milk and contributes to Wikipedia.",
+    community: "Asante (Ashanti) people",
+    place: "Adanwomase, Ashanti Region",
+    country: "Ghana",
+    region: "Africa",
+    coordinates: [-1.57, 6.82],
+    language: L.tw,
+    duration: 132,
+    description:
+      "Kwadwo Brekyi speaks in Twi about Asante culture: the Adowa dance, the Adae festival, Kente cloth, and the Asantehene, whose authority reaches beyond the Asante.",
+    storyContext: [
+      "Kwadwo Brekyi speaks in Twi about Asante culture: the Adowa dance, the Adae festival, Kente cloth, and the Asantehene, whose authority reaches beyond the Asante.",
+      "Kwadwo explains why the Asantehene is called Otumfuo, “the Mighty”: even non-Asante peoples such as the Bono accept his rule, and village chiefs swear fealty to him.",
+      WIKITONGUES_NOTE,
+    ],
+    themes: ["Kingship", "Festivals", "Dance", "Cloth", "Food", "Identity"],
+    storyType: ["Customs and Knowledge", "Personal Account"],
+    transcript: LIVING_CULTURE_OF_ASANTE,
+    source: {
+      credit: "Spoken by Kwadwo Brekyi (Raphael); recorded by Wikitongues. English from the translation published with the recording. Kente weaving footage by MohammedT10 (CC BY-SA 4.0)",
+      publication: {
+        title: "WIKITONGUES: Raphael speaking Twi (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Raphael_speaking_Twi.webm",
+      },
+      license: BY_SA_4,
+      changes: WIKITONGUES_CHANGES,
+    },
+    ...images(
+      "the-living-culture-of-asante",
+      "Kwadwo Brekyi speaking in front of a stone wall",
+      "Kwadwo Brekyi speaking to the camera",
+    ),
+    pullQuote: "There is so much beauty in our culture.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0065",
+    slug: "the-voice-of-the-great-river",
+    title: "The Voice of the Great River",
+    storyteller: "Aydyn",
+    storytellerRole: "speaker",
+    storytellerBio:
+      "Aydyn is a speaker of Tuvan from Tuva, in southern Siberia. Aydyn recorded this greeting on the eve of the day of the Tuvan language, from the bank of the Yenisey.",
+    community: "Tuvan people",
+    place: "Tuva, southern Siberia",
+    country: "Russia",
+    region: "Asia",
+    coordinates: [94.45, 51.72],
+    language: L.tyv,
+    duration: 213,
+    description:
+      "On the eve of Tuvan Language Day, Aydyn speaks from the bank of the Yenisey, the great river, in praise of the Tuvan mother tongue.",
+    storyContext: [
+      "On the eve of Tuvan Language Day, Aydyn speaks from the bank of the Yenisey, the great river, in praise of the Tuvan mother tongue.",
+      "Aydyn recalls the poet Anton Uyerzhaa, who heard Tuvan in the forest, the stream and the wind, and likens the language to the jaw harp and the shoor flute.",
+      WIKITONGUES_NOTE,
+    ],
+    themes: ["Language", "Rivers", "Mountains", "Poetry", "Blessing", "Identity"],
+    storyType: ["Blessing", "Personal Account"],
+    transcript: VOICE_OF_THE_GREAT_RIVER,
+    source: {
+      credit: "Spoken by Aydyn; recorded by Wikitongues. English from the translation published with the recording",
+      publication: {
+        title: "WIKITONGUES: Aydyn speaking Tuvan (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Aydyn_speaking_Tuvan.webm",
+      },
+      license: BY_SA_4,
+      changes: WIKITONGUES_CHANGES,
+    },
+    ...images(
+      "the-voice-of-the-great-river",
+      "Aydyn in a green Tuvan robe on a riverbank",
+      "Aydyn speaking beside the river under a cloudy sky",
+    ),
+    pullQuote: "Like the boundless blue sky, my Tuvan language will endure forever.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0066",
+    slug: "the-taste-of-home",
+    title: "The Taste of Home",
+    storyteller: "María",
+    storytellerRole: "speaker",
+    storytellerBio:
+      "María is a Guarani speaker from the Paraguayan countryside who moved to Argentina to build a better life. María’s family still lives in Paraguay.",
+    community: "Guarani speakers of Paraguay",
+    place: "Paraguay, recorded in Argentina",
+    country: "Paraguay",
+    region: "South America",
+    coordinates: [-57.3, -25.3],
+    language: L.gn,
+    duration: 199,
+    description:
+      "María left Paraguay for Argentina in search of a better life. In Guarani, María tells what is missed most: family, language and a mother’s cooking.",
+    storyContext: [
+      "María left Paraguay for Argentina in search of a better life. In Guarani, María tells what is missed most: family, language and a mother’s cooking.",
+      "María longs for a mother’s sopa and chipa and fresh milk, finds Spanish hard, and keeps Guarani for the relatives who visit, who in turn find Argentina cold and cramped.",
+      WIKITONGUES_NOTE,
+    ],
+    themes: ["Migration", "Home", "Food", "Family", "Language"],
+    storyType: ["Life Story", "Personal Account"],
+    transcript: TASTE_OF_HOME,
+    source: {
+      credit: "Spoken by María; recorded by Wikitongues. English from the translation published with the recording. Photograph “Chipa” by Cmasi (CC BY-SA 4.0)",
+      publication: {
+        title: "WIKITONGUES: María speaking Guarani (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_María_speaking_Guarani.webm",
+      },
+      license: BY_SA_4,
+      changes: WIKITONGUES_CHANGES,
+    },
+    ...images(
+      "the-taste-of-home",
+      "María speaking in front of a pink wall with a hanging plant",
+      "María talking to the camera at home",
+    ),
+    pullQuote: "What I really miss is my mother’s cooking.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0067",
+    slug: "a-village-of-three-worlds",
+    title: "A Village of Three Worlds",
+    storyteller: "Raj Kamal",
+    storytellerRole: "speaker",
+    storytellerBio:
+      "Raj Kamal is a Bagri speaker from a village in the Abohar area, on the border of Punjab, Rajasthan and Haryana. A former teacher, Raj Kamal was studying for an M.Phil. in Punjabi at Punjabi University, Patiala, when this was recorded.",
+    community: "Bagri speakers",
+    place: "Abohar, on the Punjab, Rajasthan and Haryana border",
+    country: "India",
+    region: "Asia",
+    coordinates: [74.2, 30.1],
+    language: L.bgq,
+    duration: 186,
+    description:
+      "Raj Kamal’s village sits where Punjab, Rajasthan and Haryana meet, and it mixes all three cultures. In Bagri, Raj Kamal describes its clothes, food, festivals and pilgrimages.",
+    storyContext: [
+      "Raj Kamal’s village sits where Punjab, Rajasthan and Haryana meet, and it mixes all three cultures. In Bagri, Raj Kamal describes its clothes, food, festivals and pilgrimages.",
+      "The family came from Jaisalmer by way of Hanumangarh some eighty or ninety years ago. Kadhi and seera are cooked when someone dies, and pilgrims go to Salasar, Runechha and Deshnok.",
+      WIKITONGUES_NOTE,
+    ],
+    themes: ["Village Life", "Borders", "Food", "Clothing", "Festivals", "Family history"],
+    storyType: ["Customs and Knowledge", "Life Story"],
+    transcript: VILLAGE_OF_THREE_WORLDS,
+    source: {
+      credit: "Spoken by Raj Kamal; recorded by Wikitongues. English from the translation published with the recording. Footage from “A Punjab Village” (1925), British Instructional Films (public domain)",
+      publication: {
+        title: "WIKITONGUES: Raj speaking Bagri (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Raj_speaking_Bagri.webm",
+      },
+      license: BY_SA_4,
+      changes: WIKITONGUES_CHANGES,
+    },
+    ...images(
+      "a-village-of-three-worlds",
+      "Raj Kamal standing outside a white university building",
+      "Raj Kamal speaking to the camera outdoors",
+    ),
+    pullQuote: "My village has a mix of the cultures of these states.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0068",
+    slug: "a-small-world-in-yiddish",
+    title: "A Small World in Yiddish",
+    storyteller: "Suri",
+    storytellerRole: "speaker",
+    storytellerBio:
+      "Suri grew up speaking Yiddish in Williamsburg, Brooklyn, and still speaks it with family. Suri learned English only on starting school.",
+    community: "Yiddish speakers of Williamsburg",
+    place: "Williamsburg, Brooklyn",
+    country: "United States",
+    region: "North America",
+    coordinates: [-73.96, 40.71],
+    language: L.yi,
+    duration: 413,
+    description:
+      "In Williamsburg, speak rich Satmar Yiddish and strangers will soon work out who your family is. Suri tells three stories of a very small world.",
+    storyContext: [
+      "In Williamsburg, speak rich Satmar Yiddish and strangers will soon work out who your family is. Suri tells three stories of a very small world.",
+      "A shopkeeper was at camp with Suri’s father forty-five years ago; a teenage boy announces they are cousins; and a baker on Second Avenue turns out to be family, and calls before every holiday.",
+      WIKITONGUES_NOTE,
+    ],
+    themes: ["Language", "Family", "Community", "Identity", "Humour"],
+    storyType: ["Personal Account", "Anecdote"],
+    transcript: SMALL_WORLD_IN_YIDDISH,
+    source: {
+      credit: "Spoken by Suri; recorded by Wikitongues. English from the translation published with the recording",
+      publication: {
+        title: "WIKITONGUES: Suri speaking Yiddish (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Suri_speaking_Yiddish.webm",
+      },
+      license: BY_SA_4,
+      changes: WIKITONGUES_CHANGES,
+    },
+    ...images(
+      "a-small-world-in-yiddish",
+      "Suri talking at home, in a room with a white door",
+      "Suri gesturing while speaking at home",
+    ),
+    pullQuote: "It is a small world when you walk through Williamsburg.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0069",
+    slug: "finding-my-welsh-again",
+    title: "Finding My Welsh Again",
+    storyteller: "Sandra Wyn",
+    storytellerRole: "speaker",
+    storytellerBio:
+      "Sandra Wyn was born in North Wales and lives in Ffynnongroyw. Sandra’s parents spoke Welsh but did not teach it to their children, so Sandra learned it as an adult.",
+    community: "Welsh speakers of North Wales",
+    place: "Ffynnongroyw, North Wales",
+    country: "United Kingdom",
+    region: "Europe",
+    coordinates: [-3.3, 53.33],
+    language: L.cy,
+    duration: 130,
+    description:
+      "Sandra Wyn grew up hearing Welsh but not speaking it. After years working in England and Scotland, Sandra came home and learned it, to help it last.",
+    storyContext: [
+      "Sandra Wyn grew up hearing Welsh but not speaking it. After years working in England and Scotland, Sandra came home and learned it, to help it last.",
+      "Sandra remembers poems learned for the Urdd Eisteddfod in the sixties, then night classes as an adult. The poem recited in the original recording is left out of this film.",
+      WIKITONGUES_NOTE,
+    ],
+    themes: ["Language", "Learning", "Home", "Memory", "Identity"],
+    storyType: ["Life Story", "Personal Account"],
+    transcript: FINDING_MY_WELSH_AGAIN,
+    source: {
+      credit: "Spoken by Sandra Wyn; recorded by Wikitongues. English from the translation published with the recording. Footage of Rhaeadr Ewynnol, Betws-y-Coed, by Llywelyn2000 (CC BY-SA 4.0)",
+      publication: {
+        title: "WIKITONGUES: Sandra speaking Welsh (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Sandra_speaking_Welsh.webm",
+      },
+      license: BY_SA_4,
+      changes: WIKITONGUES_CHANGES,
+    },
+    ...images(
+      "finding-my-welsh-again",
+      "Sandra Wyn smiling by a bright window",
+      "Sandra Wyn speaking to the camera",
+    ),
+    pullQuote: "I want to do my part to make sure the Welsh language survives for years to come.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0070",
+    slug: "the-humor-of-a-mother-tongue",
+    title: "The Humor of a Mother Tongue",
+    storyteller: "Ying Li",
+    storytellerRole: "speaker",
+    storytellerBio:
+      "Ying Li comes from Tanghe County, Nanyang, in Henan Province, China, on the border with Hubei, and speaks the Tanghe variety of Henan Chinese.",
+    community: "Henan Chinese speakers of Tanghe",
+    place: "Tanghe County, Henan",
+    country: "China",
+    region: "Asia",
+    coordinates: [112.81, 32.69],
+    language: L.henan,
+    duration: 246,
+    description:
+      "Ying Li shows how Henan Chinese differs from standard Mandarin: its own words for times of day, for animals, and a teacher’s unforgettable sayings.",
+    storyContext: [
+      "Ying Li shows how Henan Chinese differs from standard Mandarin: its own words for times of day, for animals, and a teacher’s unforgettable sayings.",
+      "“Zhong” means okay; a snake is a “chang chong” and a cow is “ou”. Ying Li’s elementary maths teacher compared slow pupils to a turtle in a pot: the longer you stay, the worse you get.",
+      WIKITONGUES_NOTE,
+    ],
+    themes: ["Language", "Humour", "Dialect", "School", "Animals"],
+    storyType: ["Customs and Knowledge", "Personal Account"],
+    transcript: HUMOR_OF_A_MOTHER_TONGUE,
+    source: {
+      credit: "Spoken by Ying Li; recorded by Wikitongues. English from the translation published with the recording",
+      publication: {
+        title: "WIKITONGUES: Ying speaking Henan Chinese (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Ying_speaking_Henan_Chinese.webm",
+      },
+      license: BY_SA_4,
+      changes: WIKITONGUES_CHANGES,
+    },
+    ...images(
+      "the-humor-of-a-mother-tongue",
+      "Ying Li speaking in front of a guzheng",
+      "Ying Li gesturing while explaining a word",
+    ),
+    pullQuote: "Very tough but very funny.",
   },
 ];
