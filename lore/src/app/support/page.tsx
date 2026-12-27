@@ -31,7 +31,7 @@ const PLACES = [
   "the-cape-of-tears",
   "the-mill-at-noon-summit",
   "levator-the-river-dragon",
-  "the-tree-tied-to-the-sky",
+  "the-reef-that-carried-him-home",
 ];
 
 /** Counted from the story records, so the figures stay true as the archive grows. */
