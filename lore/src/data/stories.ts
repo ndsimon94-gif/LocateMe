@@ -869,7 +869,7 @@ export const STORIES: Story[] = [
     storyContext: [
       "In nineteenth-century Yorubaland, the warrior Kurunmi defies a change in royal tradition. A struggle for power and honor divides his people, and the once-formidable town of Ìjàyè falls.",
       "Esuola Adeyemi Olubanjo tells it as family history: how Kurunmi's descendants changed their names to survive, and why so many people still regard Ìjàyè as their home.",
-      "This is a shortened edit of the interview. The English translation is awaiting review, and the subtitles mark the passages they could not make out.",
+      "This is a shortened edit of the interview. LORE took out the background music of the original film, so you hear only his voice. The English translation has not yet been reviewed by a Yoruba speaker, and the subtitles mark the passages they could not make out.",
     ],
     themes: ["Power", "Honor", "War", "Tradition", "Kingship", "Family history"],
     storyType: ["History", "Legend", "Story of Place"],
@@ -884,7 +884,7 @@ export const STORIES: Story[] = [
       publication: { title: "Are Kunrunmi.webm (Wikimedia Commons)" },
       license: BY_SA_4,
       changes:
-        "Adapted by LORE: shortened edit, English subtitles, titles and sound levels. The English translation and the clearance of the soundtrack are awaiting review.",
+        "Adapted by LORE: shortened edit, English subtitles, titles and sound levels. The original film's background music was removed, leaving only the storyteller's voice. The English translation is awaiting review by a Yoruba speaker.",
     },
     ...images(
       "kurunmi-the-warlord-who-would-not-bend",
