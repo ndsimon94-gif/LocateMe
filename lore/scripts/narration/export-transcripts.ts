@@ -9,6 +9,10 @@ const out = STORIES.filter((s) => !(s.slug in HIDDEN) && s.language.code !== "en
   slug: s.slug,
   title: s.title,
   language: s.language.code,
+  languageName: s.language.name,
+  storyteller: s.storyteller,
+  storytellerRole: s.storytellerRole,
+  description: s.description,
   segments: s.transcript.map(({ start, end, english }) => ({ start, end, english })),
 }));
 process.stdout.write(JSON.stringify(out, null, 1));
