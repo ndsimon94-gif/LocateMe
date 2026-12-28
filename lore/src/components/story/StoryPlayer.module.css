@@ -736,21 +736,25 @@ li[data-active="true"] .line {
   }
 }
 
-/* "English voice": hear the story read in English by an AI voice. */
+/* "English voice": hear the story read in English by an AI voice.
+   It sits top right, under Watch / Listen, so it never covers the LORE
+   wordmark and title printed at the top left of every thumbnail. */
 .englishSwitch {
   position: absolute;
   top: clamp(0.6rem, 2vw, 1.2rem);
-  left: clamp(0.6rem, 2vw, 1.2rem);
+  right: clamp(0.6rem, 2vw, 1.2rem);
   z-index: 3;
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: flex-end;
+  text-align: right;
   gap: 0.4rem;
-  max-width: min(17rem, 45%);
+  max-width: min(17rem, 60%);
   transition: opacity 600ms var(--ease);
 }
 .englishSwitch button {
   display: inline-flex;
+  white-space: nowrap;
   align-items: center;
   gap: 0.45rem;
   min-height: 40px;
@@ -818,6 +822,15 @@ li[data-active="true"] .line {
   }
   .englishNote {
     display: none;
+  }
+}
+.modeSwitch + .englishSwitch {
+  top: calc(clamp(0.6rem, 2vw, 1.2rem) + 50px);
+}
+@media (max-width: 640px) {
+  /* Watch / Listen moves down into the controls row on phones */
+  .modeSwitch + .englishSwitch {
+    top: clamp(0.6rem, 2vw, 1.2rem);
   }
 }
 .listening.idle .englishSwitch {
