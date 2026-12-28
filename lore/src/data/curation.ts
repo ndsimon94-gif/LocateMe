@@ -47,4 +47,10 @@ export const VOICES: string[] = [
   "seeing-home-from-far-away",
   "a-life-in-the-cameron-highlands",
   "a-language-without-barriers",
+  "the-boy-who-collected-languages",
+  "the-joke-in-the-shop",
+  "the-promise-to-help-my-children",
+  "the-languages-that-open-doors",
+  "ile-ife-where-memory-becomes-art",
+  "finding-my-voice-again",
 ];

@@ -105,6 +105,21 @@ films=(
   "bargains.mp4:lanangmates-curious-bargains"
   "peace.mp4:when-the-elders-made-peace"
   "viparo.mp4:a-language-without-barriers"
+  "butter.mp4:the-butter-in-the-middle"
+  "mother.mp4:a-mothers-love"
+  "collector.mp4:the-boy-who-collected-languages"
+  "builder.mp4:the-man-who-built-with-his-hands"
+  "joke.mp4:the-joke-in-the-shop"
+  "swam.mp4:the-mother-who-swam-away"
+  "butterfly.mp4:the-butterfly-lovers"
+  "whale.mp4:the-whale-around-efate"
+  "stone.mp4:the-stone-that-grew-to-the-sky"
+  "promise.mp4:the-promise-to-help-my-children"
+  "pigeon.mp4:the-pigeon-the-rat-and-the-turtle"
+  "fatik.mp4:fatik-and-the-speaking-bones"
+  "doors.mp4:the-languages-that-open-doors"
+  "ife.mp4:ile-ife-where-memory-becomes-art"
+  "voice.mp4:finding-my-voice-again"
 )
 
 for pair in "${films[@]}"; do

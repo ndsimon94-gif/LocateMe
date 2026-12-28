@@ -98,6 +98,21 @@ import { THE_HARVEST_OF_NUTMEG } from "./transcripts/the-harvest-of-nutmeg";
 import { LANANGMATES_CURIOUS_BARGAINS } from "./transcripts/lanangmates-curious-bargains";
 import { WHEN_THE_ELDERS_MADE_PEACE } from "./transcripts/when-the-elders-made-peace";
 import { A_LANGUAGE_WITHOUT_BARRIERS } from "./transcripts/a-language-without-barriers";
+import { THE_BUTTER_IN_THE_MIDDLE } from "./transcripts/the-butter-in-the-middle";
+import { A_MOTHERS_LOVE } from "./transcripts/a-mothers-love";
+import { THE_BOY_WHO_COLLECTED_LANGUAGES } from "./transcripts/the-boy-who-collected-languages";
+import { THE_MAN_WHO_BUILT_WITH_HIS_HANDS } from "./transcripts/the-man-who-built-with-his-hands";
+import { THE_JOKE_IN_THE_SHOP } from "./transcripts/the-joke-in-the-shop";
+import { THE_MOTHER_WHO_SWAM_AWAY } from "./transcripts/the-mother-who-swam-away";
+import { THE_BUTTERFLY_LOVERS } from "./transcripts/the-butterfly-lovers";
+import { THE_WHALE_AROUND_EFATE } from "./transcripts/the-whale-around-efate";
+import { THE_STONE_THAT_GREW_TO_THE_SKY } from "./transcripts/the-stone-that-grew-to-the-sky";
+import { THE_PROMISE_TO_HELP_MY_CHILDREN } from "./transcripts/the-promise-to-help-my-children";
+import { THE_PIGEON_THE_RAT_AND_THE_TURTLE } from "./transcripts/the-pigeon-the-rat-and-the-turtle";
+import { FATIK_AND_THE_SPEAKING_BONES } from "./transcripts/fatik-and-the-speaking-bones";
+import { THE_LANGUAGES_THAT_OPEN_DOORS } from "./transcripts/the-languages-that-open-doors";
+import { ILE_IFE_WHERE_MEMORY_BECOMES_ART } from "./transcripts/ile-ife-where-memory-becomes-art";
+import { FINDING_MY_VOICE_AGAIN } from "./transcripts/finding-my-voice-again";
 import type { Language, Story } from "./types";
 
 /**
@@ -170,6 +185,9 @@ const L = {
   kent: { code: "en", name: "English (Kent)" },
   cmn: { code: "cmn", name: "Mandarin Chinese", endonym: "普通话" },
   fse: { code: "fse", name: "Finnish Sign Language", endonym: "Suomalainen viittomakieli" },
+  frca: { code: "fr-CA", name: "Québécois French", endonym: "Français québécois" },
+  yoife: { code: "yo", name: "Yoruba (Ife dialect)", endonym: "Yorùbá" },
+  ht: { code: "ht", name: "Haitian Creole", endonym: "Kreyòl ayisyen" },
   /** Not yet confirmed: hidden from cards, filters and the story page. */
   und: { code: "und", name: "To be confirmed" },
 } satisfies Record<string, Language>;
@@ -354,6 +372,17 @@ const PUBLIC_DOMAIN = {
   name: "Public domain",
   url: "https://creativecommons.org/publicdomain/mark/1.0/",
 };
+
+const MULTI_CAST_FILM_NOTE =
+  "The recording comes from the Multi-CAST archive of spoken language. The English follows the archive’s own translation, lightly copyedited. The film’s illustrations are AI-assisted interpretation, not documentary images; any real photographs are credited contextual images, not pictures of the storyteller or the events told.";
+const MULTI_CAST_FILM_CHANGES =
+  "Adapted by LORE: archive English captions copyedited and timed, titles, AI-assisted illustrations and animation (not documentary images) and credited contextual photographs. Original voice retained; no music or synthesized speech.";
+const MULTI_CAST_VIDEO_NOTE =
+  "The recording comes from the Multi-CAST archive of spoken language. The English follows the archive’s own translation, lightly copyedited. The speaker’s own video is kept; the film adds titles, a credited contextual photograph and AI-assisted illustrations, which are not documentary images.";
+const MULTI_CAST_VIDEO_CHANGES =
+  "Adapted by LORE: archive English captions copyedited and timed, titles, AI-assisted illustrations (not documentary images) and a credited contextual photograph. Original video and voice retained; no music or synthesized speech. The adapted film is shared under CC BY-SA 4.0.";
+const WIKIMEDIA_NIGERIA_NOTE =
+  "The recording was made for the Wikimedia Nigeria Foundation and is shared on Wikimedia Commons. The English follows the translation published with it, lightly edited, and has not yet been reviewed by an Ife Yoruba speaker. The speaker’s own video is kept; the film adds titles, credited contextual photographs and AI-assisted illustrations.";
 
 const images = (slug: string, portraitAlt: string, stillAlt: string) => ({
   video: { src: film(slug), audio: sound(slug), poster: `/stories/${slug}/thumbnail.jpg`, burnedInSubtitles: true },
@@ -3948,5 +3977,622 @@ export const STORIES: Story[] = [
     // Signed, with no soundtrack: no Listen mode.
     video: { src: film("a-language-without-barriers"), poster: "/stories/a-language-without-barriers/thumbnail.jpg", burnedInSubtitles: true },
     pullQuote: "Our strength is bilingualism.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0092",
+    slug: "the-butter-in-the-middle",
+    title: "The Butter in the Middle",
+    storyteller: "Archive speaker CH02",
+    storytellerBio:
+      "A speaker of Chirag Dargwa from Dagestan, in the Russian Caucasus, recorded in 2014. The archive identifies the storyteller only by the code CH02.",
+    community: "Chirag Dargwa speakers",
+    place: "Chirag, Dagestan",
+    country: "Russia",
+    region: "Europe",
+    coordinates: [47.5, 41.8],
+    language: L.chirag,
+    duration: 276,
+    description:
+      "Kujche and Harataj long for a taste of their neighbours’ bartishan, so they stage a noisy quarrel to get themselves invited in.",
+    storyContext: [
+      "Kujche and Harataj long for a taste of their neighbours’ bartishan, so they stage a noisy quarrel to get themselves invited in.",
+      "Seated at the neighbours’ tray, the couple keep up their pretend fight while quietly turning the dish so the melted butter runs their way. Ever since, people say of a couple who work well together: “They live like Kujche and Harataj.”",
+      MULTI_CAST_FILM_NOTE,
+    ],
+    themes: ["Food", "Marriage", "Trickery", "Humour", "Neighbours"],
+    storyType: ["Folktale", "Trickster Tale"],
+    transcript: THE_BUTTER_IN_THE_MIDDLE,
+    source: {
+      credit: "Multi-CAST Chirag Dargwa corpus by Dmitry Ganenkov and Nils Norman Schiborr. Contextual photograph of the village of Grah, Dagestan (CC0)",
+      publication: {
+        title: "Multi-CAST Chirag Dargwa, text mc_chirag_bartishan (doi:10.48564/unibafd-gryr8-j8p15)",
+        url: "https://doi.org/10.48564/unibafd-gryr8-j8p15",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_FILM_CHANGES,
+    },
+    ...images(
+      "the-butter-in-the-middle",
+      "Illustration of an old man in a stone kitchen",
+      "Illustration of a couple serving bartishan in a stone kitchen",
+    ),
+    pullQuote: "One cuts, the other sews.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0093",
+    slug: "a-mothers-love",
+    title: "A Mother’s Love",
+    storyteller: "Archive speaker JG02",
+    storytellerBio:
+      "A speaker of Jinghpaw from the Kachin region of Myanmar, recorded in 2017. The archive identifies the storyteller only by the code JG02.",
+    community: "Jinghpaw (Kachin) people",
+    place: "Kachin State",
+    country: "Myanmar",
+    region: "Asia",
+    coordinates: [97.5, 25.3],
+    language: L.kac,
+    duration: 234,
+    description:
+      "At the village fish-pond festival, a poor widow’s son is ashamed of his mother’s torn basket, and gives his best fish to others.",
+    storyContext: [
+      "At the village fish-pond festival, a poor widow’s son is ashamed of his mother’s torn basket, and gives his best fish to others.",
+      "When the day is over and the rich families turn him away, the young man finds that only his mother has kept food for him. He apologises, and the storyteller draws the lesson: “Mother is a mother with no substitute.”",
+      MULTI_CAST_FILM_NOTE,
+    ],
+    themes: ["Mothers", "Love", "Gratitude", "Poverty", "Shame"],
+    storyType: ["Folktale", "Moral Tale"],
+    transcript: A_MOTHERS_LOVE,
+    source: {
+      credit: "Multi-CAST Jinghpaw corpus by Keita Kurabe",
+      publication: {
+        title: "Multi-CAST Jinghpaw, text mc_jinghpaw_ganu (doi:10.48564/unibafd-jav5f-paa07)",
+        url: "https://doi.org/10.48564/unibafd-jav5f-paa07",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_FILM_CHANGES,
+    },
+    ...images(
+      "a-mothers-love",
+      "Illustration of a mother and son outside a bamboo house",
+      "Illustration of villagers catching fish in a drained pond",
+    ),
+    pullQuote: "Mother is a mother with no substitute.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0094",
+    slug: "the-boy-who-collected-languages",
+    title: "The Boy Who Collected Languages",
+    storyteller: "Archive speaker KM02",
+    storytellerBio:
+      "A speaker of Kamang from Alor Island, Indonesia, recorded in 2020. The archive identifies the speaker only by the code KM02.",
+    community: "Kamang speakers",
+    place: "Alor Island, East Nusa Tenggara",
+    country: "Indonesia",
+    region: "Asia",
+    coordinates: [124.85, -8.25],
+    language: L.woi,
+    duration: 305,
+    description:
+      "As a child on Alor, KM02 would sit wherever another village’s language was spoken, just to learn it, and went to school without asking permission.",
+    storyContext: [
+      "As a child on Alor, KM02 would sit wherever another village’s language was spoken, just to learn it, and went to school without asking permission.",
+      "From school in Apui and Kalabahi to government work and years alongside linguists, the speaker tells a life led by curiosity, and ends by explaining Kamang’s paired words: “its words cannot stand alone.”",
+      MULTI_CAST_VIDEO_NOTE,
+    ],
+    themes: ["Language", "Childhood", "Education", "Curiosity", "Life Story"],
+    storyType: ["Personal Account", "Life Story"],
+    transcript: THE_BOY_WHO_COLLECTED_LANGUAGES,
+    source: {
+      credit: "Multi-CAST Kamang corpus by Katherine Walker, George Saad, Antoinette Schapper and Clemens Mayer. Contextual photograph of the Bay of Kalabahi, Alor, by Herman Darnel Ibrahim (CC BY-SA 3.0)",
+      publication: {
+        title: "Multi-CAST Kamang, text mc_kamang_childhood (doi:10.48564/unibafd-ryx6m-gx868)",
+        url: "https://doi.org/10.48564/unibafd-ryx6m-gx868",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_VIDEO_CHANGES,
+    },
+    ...images(
+      "the-boy-who-collected-languages",
+      "The Kamang speaker smiling, seated on a carved chair",
+      "The Kamang speaker seated in a room with green curtains",
+    ),
+    pullQuote: "Kamang, its words cannot stand alone.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0095",
+    slug: "the-man-who-built-with-his-hands",
+    title: "The Man Who Built with His Hands",
+    storyteller: "Archive speaker TS01",
+    storytellerBio:
+      "A speaker of Tabasaran from Dagestan, in the Russian Caucasus, recorded in 2010. The archive identifies the storyteller only by the code TS01.",
+    community: "Tabasaran people",
+    place: "Dagestan, North Caucasus",
+    country: "Russia",
+    region: "Europe",
+    coordinates: [48.15, 41.9],
+    language: L.tab,
+    duration: 390,
+    description:
+      "Orphaned as a boy, Nuradin, born in 1887, had no land, no cattle and no home, so he taught himself to build.",
+    storyContext: [
+      "Orphaned as a boy, Nuradin, born in 1887, had no land, no cattle and no home, so he taught himself to build.",
+      "Nuradin learned masonry and carpentry job by job, then worked out how to cut and sew clothes from an old pair of trousers, measuring only with his hands. The houses and sheepskin coats he made are still in the village.",
+      MULTI_CAST_FILM_NOTE,
+    ],
+    themes: ["Work", "Craft", "Orphans", "Ingenuity", "Memory"],
+    storyType: ["Oral History", "Life Story"],
+    transcript: THE_MAN_WHO_BUILT_WITH_HIS_HANDS,
+    source: {
+      credit: "Multi-CAST Tabasaran corpus by Natalia Bogomolova, Dmitry Ganenkov and Nils Norman Schiborr. Contextual photograph of Luchek, Dagestan, by Supercube (CC BY-SA 4.0)",
+      publication: {
+        title: "Multi-CAST Tabasaran, text mc_tabasaran_nuradin (doi:10.48564/unibafd-vqjky-k8g84)",
+        url: "https://doi.org/10.48564/unibafd-vqjky-k8g84",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_FILM_CHANGES,
+    },
+    ...images(
+      "the-man-who-built-with-his-hands",
+      "Illustration of hands shaping a stone wall",
+      "Illustration of a mason at a window above a mountain village",
+    ),
+    pullQuote: "He built houses in our village with his own hands.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0096",
+    slug: "the-joke-in-the-shop",
+    title: "The Joke in the Shop",
+    storyteller: "Archive speaker SD03",
+    storytellerBio:
+      "A speaker of Sanzhi Dargwa from Dagestan, in the Russian Caucasus, recorded in 2011. The archive identifies the speaker only by the code SD03.",
+    community: "Sanzhi Dargwa speakers",
+    place: "Dagestan",
+    country: "Russia",
+    region: "Europe",
+    coordinates: [47.6, 42.25],
+    language: L.dar,
+    duration: 139,
+    description:
+      "Two friends trade jokes in Dargwa about a roll of sticky tape, sure the shop assistant cannot understand them.",
+    storyContext: [
+      "Two friends trade jokes in Dargwa about a roll of sticky tape, sure the shop assistant cannot understand them.",
+      "One tells the other to tape his mouth shut when he is drunk; the other answers that he chatters only when drunk, but his friend chatters when sober. Then it turns out the woman behind the counter is Dargwa too, and she cannot stop laughing.",
+      MULTI_CAST_FILM_NOTE,
+    ],
+    themes: ["Humour", "Friendship", "Language", "Work", "Everyday Life"],
+    storyType: ["Personal Account", "Anecdote"],
+    transcript: THE_JOKE_IN_THE_SHOP,
+    source: {
+      credit: "Multi-CAST Sanzhi Dargwa corpus by Diana Forker and Nils Norman Schiborr. Contextual photograph of the mountains of Dagestan by Liudmila Abramova (CC BY 4.0)",
+      publication: {
+        title: "Multi-CAST Sanzhi Dargwa, text mc_sanzhi_tape (doi:10.48564/unibafd-fahwc-1ha62)",
+        url: "https://doi.org/10.48564/unibafd-fahwc-1ha62",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_FILM_CHANGES,
+    },
+    ...images(
+      "the-joke-in-the-shop",
+      "Illustration of a shop assistant laughing",
+      "Illustration of rolls of coloured tape on a shop shelf",
+    ),
+    pullQuote: "By God, that woman laughed very much.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0097",
+    slug: "the-mother-who-swam-away",
+    title: "The Mother Who Swam Away",
+    storyteller: "Archive speaker KL01",
+    storytellerBio:
+      "A speaker of Kalamang from the Karas Islands, West Papua, Indonesia, recorded in 2018. The archive identifies the storyteller only by the code KL01.",
+    community: "Kalamang speakers",
+    place: "Karas Islands, West Papua",
+    country: "Indonesia",
+    region: "Asia",
+    coordinates: [132.8, -3.6],
+    language: L.kgv,
+    duration: 366,
+    description:
+      "A mother leaves one crab to be roasted and warns her children not to eat it. When the little one is given a single claw, she walks into the sea.",
+    storyContext: [
+      "A mother leaves one crab to be roasted and warns her children not to eat it. When the little one is given a single claw, she walks into the sea.",
+      "The children paddle out after her, asking the fish of the deep where their mother has gone. They bring her up long enough to feed the baby, and then she jumps back into the sea and sinks.",
+      MULTI_CAST_FILM_NOTE,
+    ],
+    themes: ["Mothers", "Children", "The Sea", "Loss", "Food"],
+    storyType: ["Folktale"],
+    transcript: THE_MOTHER_WHO_SWAM_AWAY,
+    source: {
+      credit: "Multi-CAST Kalamang corpus by Eline Visser",
+      publication: {
+        title: "Multi-CAST Kalamang, text mc_kalamang_keluer (doi:10.48564/unibafd-z9wt8-jwd54)",
+        url: "https://doi.org/10.48564/unibafd-z9wt8-jwd54",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_FILM_CHANGES,
+    },
+    ...images(
+      "the-mother-who-swam-away",
+      "Illustration of a mother and two children with a basket",
+      "Illustration of children on the shore watching their mother swim out to sea",
+    ),
+    pullQuote: "Bake that crab, but don’t you eat it, my crab!",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0098",
+    slug: "the-butterfly-lovers",
+    title: "The Butterfly Lovers",
+    storyteller: "Archive speaker MD03",
+    storytellerBio:
+      "A Mandarin speaker from China, recorded in 2015. The archive identifies the storyteller only by the code MD03.",
+    community: "Mandarin speakers",
+    place: "China",
+    country: "China",
+    region: "Asia",
+    coordinates: [110.5, 33.5],
+    language: L.cmn,
+    duration: 486,
+    description:
+      "Zhu Yingtai dresses as a boy to study, and comes to love her schoolmate Liang Shanbo. The storyteller calls it “our Chinese Romeo and Juliet.”",
+    storyContext: [
+      "Zhu Yingtai dresses as a boy to study, and comes to love her schoolmate Liang Shanbo. The storyteller calls it “our Chinese Romeo and Juliet.”",
+      "Zhu’s father promises her to another man, and Liang dies of grief. On her wedding day, Zhu stops at his grave; it opens, she joins him, and two butterflies fly out into the sunlight.",
+      MULTI_CAST_FILM_NOTE,
+    ],
+    themes: ["Love", "Education", "Women", "Family", "Loss"],
+    storyType: ["Legend"],
+    transcript: THE_BUTTERFLY_LOVERS,
+    source: {
+      credit: "Multi-CAST Mandarin corpus by Maria Vollmer",
+      publication: {
+        title: "Multi-CAST Mandarin, text mc_mandarin_lzh (doi:10.48564/unibafd-bxcvm-m9e27)",
+        url: "https://doi.org/10.48564/unibafd-bxcvm-m9e27",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_FILM_CHANGES,
+    },
+    ...images(
+      "the-butterfly-lovers",
+      "Illustration of Zhu Yingtai and Liang Shanbo in a courtyard",
+      "Illustration of two butterflies over a misty garden",
+    ),
+    pullQuote: "Two beautiful butterflies flew out of the grave mound.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0099",
+    slug: "the-whale-around-efate",
+    title: "The Whale Around Efate",
+    storyteller: "Archive speaker NF03",
+    storytellerBio:
+      "A speaker of Nafsan from Efate, Vanuatu, recorded in 1997. The archive identifies the storyteller only by the code NF03.",
+    community: "Nafsan speakers of South Efate",
+    place: "Efate",
+    country: "Vanuatu",
+    region: "Oceania",
+    coordinates: [168.25, -17.8],
+    language: L.erk,
+    duration: 292,
+    description:
+      "On a visit in 1956, an elder answers the guests with a riddle about small fish and a whale, and then explains it.",
+    storyContext: [
+      "On a visit in 1956, an elder answers the guests with a riddle about small fish and a whale, and then explains it.",
+      "The small fish feed on the rising tide, but the greedy whale waits, thrashing at sea, and comes in when the tide is out. The rings of rock around Efate’s points, the storyteller says, are still called whale dung: “a story from the old people.”",
+      MULTI_CAST_FILM_NOTE,
+    ],
+    themes: ["The Sea", "Greed", "Elders", "Place", "Riddles"],
+    storyType: ["Oral Tradition", "Origin Story"],
+    transcript: THE_WHALE_AROUND_EFATE,
+    source: {
+      credit: "Multi-CAST Nafsan corpus by Nick Thieberger and Timothy Brickell. Contextual images: Efate beach by HutheMeow and whale footage by Hughesdarren (both CC BY-SA 4.0)",
+      publication: {
+        title: "Multi-CAST Nafsan, text mc_nafsan_tafra (doi:10.48564/unibafd-jq8x6-d8p78)",
+        url: "https://doi.org/10.48564/unibafd-jq8x6-d8p78",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_FILM_CHANGES,
+    },
+    ...images(
+      "the-whale-around-efate",
+      "Illustration of an elder’s hands gesturing by the shore",
+      "Illustration of the coast of Efate",
+    ),
+    pullQuote: "A story from the old people.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0100",
+    slug: "the-stone-that-grew-to-the-sky",
+    title: "The Stone That Grew to the Sky",
+    storyteller: "Archive speaker SB02",
+    storytellerBio:
+      "A speaker of Samawa (Sumbawa) from the island of Sumbawa, Indonesia, recorded in 1997. The archive identifies the storyteller only by the code SB02.",
+    community: "Samawa people",
+    place: "Sumbawa",
+    country: "Indonesia",
+    region: "Asia",
+    coordinates: [117.35, -8.45],
+    language: L.smw,
+    duration: 472,
+    description:
+      "Two hungry children play on the Langléló stone while their mother pounds rice. “Mother, give us rice before the stone grows too high!”",
+    storyContext: [
+      "Two hungry children play on the Langléló stone while their mother pounds rice. “Mother, give us rice before the stone grows too high!”",
+      "The mother keeps working, pounding, winnowing, cooking, while the stone carries the children up out of reach. She calls on the birds, from the crow and the parrot to two little quails, to bring them down.",
+      MULTI_CAST_FILM_NOTE,
+    ],
+    themes: ["Mothers", "Children", "Hunger", "Birds", "Wonder"],
+    storyType: ["Folktale", "Wonder Tale"],
+    transcript: THE_STONE_THAT_GREW_TO_THE_SKY,
+    source: {
+      credit: "Multi-CAST Sumbawa corpus by Asako Shiohara. Contextual photograph of Sumbawa paddy fields by Torbenbrinker (CC BY-SA 3.0)",
+      publication: {
+        title: "Multi-CAST Sumbawa, text mc_sumbawa_langlelo (doi:10.48564/unibafd-p63kx-vzd97)",
+        url: "https://doi.org/10.48564/unibafd-p63kx-vzd97",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_FILM_CHANGES,
+    },
+    ...images(
+      "the-stone-that-grew-to-the-sky",
+      "Illustration of two children on a flat stone in the rice fields",
+      "Illustration of a mother and children below a towering stone, a parrot overhead",
+    ),
+    pullQuote: "Mother, Mother, please give us rice, before the Langléló stone grows too high.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0101",
+    slug: "the-promise-to-help-my-children",
+    title: "The Promise to Help My Children",
+    storyteller: "Archive speaker AR01",
+    storytellerBio:
+      "An Arta speaker from Quirino Province, Luzon, in the Philippines, recorded in 2018. The archive identifies the speaker only by the code AR01.",
+    community: "Arta people",
+    place: "Quirino Province, Luzon",
+    country: "Philippines",
+    region: "Asia",
+    coordinates: [121.65, 16.15],
+    language: L.atz,
+    duration: 200,
+    description:
+      "A woman remembers falling ill as a child after sitting on an anthill, and the long sickness that left her with a disability.",
+    storyContext: [
+      "A woman remembers falling ill as a child after sitting on an anthill, and the long sickness that left her with a disability.",
+      "Doctors could not cure her; at home, the neighbours said a small spirit had slapped her back. She recovered, gives thanks for her life, and ends with a promise to help her children and other Arta people. The film does not present the belief as a medical explanation.",
+      MULTI_CAST_FILM_NOTE,
+    ],
+    themes: ["Illness", "Disability", "Family", "Belief", "Gratitude"],
+    storyType: ["Personal Account", "Life Story"],
+    transcript: THE_PROMISE_TO_HELP_MY_CHILDREN,
+    source: {
+      credit: "Multi-CAST Arta corpus by Yukinori Kimoto. Contextual images: a road in Aritao, Quirino, by Judgefloro (public domain) and rice harvest footage by Yawrei (CC BY-SA 4.0)",
+      publication: {
+        title: "Multi-CAST Arta, text mc_arta_alisiya (doi:10.48564/unibafd-c0jd0-7qt52)",
+        url: "https://doi.org/10.48564/unibafd-c0jd0-7qt52",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_FILM_CHANGES,
+    },
+    ...images(
+      "the-promise-to-help-my-children",
+      "Illustration of hands folding a cloth",
+      "Illustration of rice fields in the hills of Luzon",
+    ),
+    pullQuote: "I promised to help my children and other Arta people.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0102",
+    slug: "the-pigeon-the-rat-and-the-turtle",
+    title: "The Pigeon, the Rat and the Turtle",
+    storyteller: "Archive speaker VR04",
+    storytellerBio:
+      "A speaker of Vera’a from Vanua Lava, in Vanuatu’s Banks Islands, recorded in 2007. The archive identifies the storyteller only by the code VR04.",
+    community: "Vera’a speakers",
+    place: "Vanua Lava, Banks Islands",
+    country: "Vanuatu",
+    region: "Oceania",
+    coordinates: [167.45, -13.85],
+    language: L.vra,
+    duration: 564,
+    description:
+      "A pigeon in a tree and a rat in a log become friends. That night a flood carries the rat’s log out to sea.",
+    storyContext: [
+      "A pigeon in a tree and a rat in a log become friends. That night a flood carries the rat’s log out to sea.",
+      "A turtle brings the rat back to shore, but is then caught by people to be baked. The rat and the pigeon find a clever way to free their rescuer.",
+      MULTI_CAST_FILM_NOTE,
+    ],
+    themes: ["Friendship", "Animals", "Rescue", "Gratitude", "The Sea"],
+    storyType: ["Animal Tale", "Folktale"],
+    transcript: THE_PIGEON_THE_RAT_AND_THE_TURTLE,
+    source: {
+      credit: "Multi-CAST Vera’a corpus by Stefan Schnell. Contextual footage: clownfish off Vanuatu by Nickj (CC BY-SA 3.0) and a sea turtle by Lady01v (CC BY-SA 4.0)",
+      publication: {
+        title: "Multi-CAST Vera’a, text mc_veraa_gaqg (doi:10.48564/unibafd-es22h-1j872)",
+        url: "https://doi.org/10.48564/unibafd-es22h-1j872",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_FILM_CHANGES,
+    },
+    ...images(
+      "the-pigeon-the-rat-and-the-turtle",
+      "Illustration of a pigeon, a rat and a turtle in the forest",
+      "Illustration of a rat on a log at sea beside a turtle",
+    ),
+    pullQuote: "Hey, friend, now we’ll become friends.",
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0103",
+    slug: "fatik-and-the-speaking-bones",
+    title: "Fatik and the Speaking Bones",
+    storyteller: "Archive speaker NK02",
+    storytellerBio:
+      "A speaker of Northern Kurdish (Kurmanji) from eastern Türkiye, recorded in 2002. The archive identifies the storyteller only by the code NK02.",
+    community: "Kurmanji-speaking Kurds",
+    place: "Eastern Anatolia",
+    country: "Turkey",
+    region: "Asia",
+    coordinates: [41.6, 39.1],
+    language: L.kmr,
+    duration: 741,
+    description:
+      "The orphan Fatik is mistreated by her stepmother and stepsister, but the bones of her mother’s cow can speak, and they help her.",
+    storyContext: [
+      "The orphan Fatik is mistreated by her stepmother and stepsister, but the bones of her mother’s cow can speak, and they help her.",
+      "A silver slipper, a wedding, a girl hidden in a bread oven, and a bride who becomes roses, a foal, a tree and a golden needle before she wins her place again. A tale akin to Cinderella with a life of its own; like many old folktales, it ends harshly for the stepmother.",
+      MULTI_CAST_FILM_NOTE,
+    ],
+    themes: ["Orphans", "Stepfamily", "Magic", "Transformation", "Justice"],
+    storyType: ["Folktale", "Wonder Tale"],
+    transcript: FATIK_AND_THE_SPEAKING_BONES,
+    source: {
+      credit: "Multi-CAST Northern Kurdish corpus by Geoffrey Haig, Maria Vollmer and Hanna Thiele",
+      publication: {
+        title: "Multi-CAST Northern Kurdish, text mc_nkurd_muserz02 (doi:10.48564/unibafd-6sbd4-r0868)",
+        url: "https://doi.org/10.48564/unibafd-6sbd4-r0868",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_FILM_CHANGES,
+    },
+    ...images(
+      "fatik-and-the-speaking-bones",
+      "Illustration of Fatik seated outside a stone house",
+      "Illustration of the Pasha’s son fitting the slipper on Fatik",
+    ),
+    pullQuote: "Through the Creator of the World, the cow’s bones gained the power of speech.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0104",
+    slug: "the-languages-that-open-doors",
+    title: "The Languages That Open Doors",
+    storyteller: "Maxime Rioux",
+    storytellerRole: "speaker",
+    storytellerBio:
+      "Maxime Rioux is a Québécois French speaker who spent a year travelling in 2015. Maxime recorded this for Wikitongues in Ljubljana, Slovenia.",
+    community: "Québécois French speakers",
+    place: "Québec",
+    country: "Canada",
+    region: "North America",
+    coordinates: [-71.21, 46.81],
+    language: L.frca,
+    duration: 387,
+    description:
+      "In a café in Estonia, Maxime overhears a student say she is from Georgia, the country Maxime most longs to visit, and finds a way in through a game of Scrabble.",
+    storyContext: [
+      "In a café in Estonia, Maxime overhears a student say she is from Georgia, the country Maxime most longs to visit, and finds a way in through a game of Scrabble.",
+      "A few words of Georgian learned the night before start a friendship, and the student, Natalia, turns Maxime’s journey to Georgia into an unforgettable one.",
+      WIKITONGUES_ILLUSTRATED_NOTE,
+    ],
+    themes: ["Language", "Travel", "Friendship", "Chance", "Curiosity"],
+    storyType: ["Personal Account"],
+    transcript: THE_LANGUAGES_THAT_OPEN_DOORS,
+    source: {
+      credit: "Spoken by Maxime Rioux; recorded by Wikitongues. English from the translation published with the recording. Contextual photographs of Ushguli, Georgia, by Alen Ištoković (CC BY 3.0) and Rkoster (CC BY-SA 4.0)",
+      publication: {
+        title: "WIKITONGUES: Maxime speaking Québécois French (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Maxime_speaking_Qu%C3%A9becois_French.webm",
+      },
+      license: BY_SA_4,
+      changes: WIKITONGUES_ILLUSTRATED_CHANGES,
+    },
+    ...images(
+      "the-languages-that-open-doors",
+      "Maxime laughing, in a patterned sweater",
+      "Illustration of hands playing Scrabble in a café",
+    ),
+    pullQuote: "It was a pleasure! I hope I successfully shared with you a passion for Georgia.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0105",
+    slug: "ile-ife-where-memory-becomes-art",
+    title: "Ile-Ife: Where Memory Becomes Art",
+    storyteller: "Tunde Odunlade",
+    storytellerBio:
+      "Tunde Odunlade is a Nigerian artist and dancer from Ile-Ife. Tunde was recorded speaking the Ife dialect of Yoruba in a gallery in Ibadan in 2021.",
+    community: "Ife Yoruba",
+    place: "Ile-Ife, Osun State",
+    country: "Nigeria",
+    region: "Africa",
+    coordinates: [4.56, 7.48],
+    language: L.yoife,
+    duration: 241,
+    description:
+      "Tunde Odunlade speaks of Ile-Ife as the place all Yoruba people come from, and as a town that sings about everything.",
+    storyContext: [
+      "Tunde Odunlade speaks of Ile-Ife as the place all Yoruba people come from, and as a town that sings about everything.",
+      "Tunde names Ife’s bronze casting, wood carving and iron smelting, its festivals and its many shrines, and its own foods: jaloke pounded yam with worowo soup.",
+      WIKIMEDIA_NIGERIA_NOTE,
+    ],
+    themes: ["Origins", "Art", "Food", "Festivals", "Identity"],
+    storyType: ["Personal Account", "Oral History"],
+    transcript: ILE_IFE_WHERE_MEMORY_BECOMES_ART,
+    source: {
+      credit: "Spoken by Tunde Odunlade; recorded by Tunde Oladimeji for the Wikimedia Nigeria Foundation. Contextual photographs: Ile-Ife palace by BOGA101, an Ife bronze head by CloudyMyst and yams by Antoshananarivo (all CC BY-SA 4.0)",
+      publication: {
+        title: "Short oral history of Ile-Ife in Ile-Ife language by a native speaker (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:Short_oral_history_of_Ile_Ife_in_Ile-Ife_language_by_a_native_speaker.webm",
+      },
+      license: BY_SA_4,
+      changes: WIKITONGUES_ILLUSTRATED_CHANGES,
+    },
+    ...images(
+      "ile-ife-where-memory-becomes-art",
+      "Tunde Odunlade in a beaded cap, in a gallery",
+      "Tunde Odunlade speaking in front of paintings",
+    ),
+    pullQuote: "There’s nothing happening in Ife that the people won’t sing about.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0106",
+    slug: "finding-my-voice-again",
+    title: "Finding My Voice Again",
+    storyteller: "Castelline Tilus",
+    storytellerRole: "speaker",
+    storytellerBio:
+      "Castelline Tilus grew up in Jean-Rabel, Haiti, where both parents taught at the high school, and was sent to live with relatives in Florida as a young child. Castelline now studies in California.",
+    community: "Haitian Creole speakers",
+    place: "Jean-Rabel",
+    country: "Haiti",
+    region: "North America",
+    coordinates: [-73.19, 19.85],
+    language: L.ht,
+    duration: 270,
+    description:
+      "Castelline thought the trip to Miami was a two-week family visit. Then the door closed, and Castelline did not see their father again for ten years.",
+    storyContext: [
+      "Castelline thought the trip to Miami was a two-week family visit. Then the door closed, and Castelline did not see their father again for ten years.",
+      "Back in Haiti years later, Castelline found Creole and French tangled together and English the easiest language of all, and resolved to master both and return to help the country.",
+      WIKITONGUES_ILLUSTRATED_NOTE,
+    ],
+    themes: ["Language", "Migration", "Family", "Childhood", "Home"],
+    storyType: ["Personal Account", "Life Story"],
+    transcript: FINDING_MY_VOICE_AGAIN,
+    source: {
+      credit: "Spoken by Castelline Tilus; recorded by William Giller for Wikitongues. English adapted from the Haitian Creole and French captions published with the recording. Contextual photographs of Haiti by oaurelien (CC BY-SA 3.0), Michelle Walz Eriksson (CC BY 2.0) and Coolsarahs (public domain)",
+      publication: {
+        title: "WIKITONGUES: Castelline speaking Haitian Creole (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Castelline_speaking_Haitian_Creole.webm",
+      },
+      license: BY_SA_4,
+      changes: WIKITONGUES_ILLUSTRATED_CHANGES,
+    },
+    ...images(
+      "finding-my-voice-again",
+      "Castelline Tilus smiling, a garden window behind",
+      "Illustration of a Haitian coastal village",
+    ),
+    pullQuote: "I want to return to Haiti to help my people, to help my country.",
   },
 ];
