@@ -12,10 +12,11 @@
  *
  * Bump VERSION when the offline page or the precached files change.
  */
-const VERSION = "v2";
+const VERSION = "v3";
 const SHELL = `lore-shell-${VERSION}`;
 const PAGES = "lore-pages";
-const ASSETS = "lore-assets";
+// Versioned, so pictures that change in place (a re-made thumbnail) are fetched again after an update.
+const ASSETS = `lore-assets-${VERSION}`;
 const SAVED = "lore-saved";
 const KEEP = [SHELL, PAGES, ASSETS, SAVED];
 

@@ -186,9 +186,12 @@ export default async function StoryPage({ params }: PageProps<"/stories/[slug]">
               <h2 className={styles.h}>About this story</h2>
               <p className={styles.lead}>{story.description}</p>
               <div className="prose">
-                {story.storyContext.map((p, i) => (
-                  <p key={i}>{p}</p>
-                ))}
+                {/* Many records open their context with the description itself; show it once. */}
+                {story.storyContext
+                  .filter((p, i) => !(i === 0 && p.trim() === story.description.trim()))
+                  .map((p, i) => (
+                    <p key={i}>{p}</p>
+                  ))}
               </div>
               <ul className={styles.themes} aria-label="Themes">
                 {story.themes.map((t) => (
