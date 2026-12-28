@@ -1,0 +1,55 @@
+/**
+ * English transcript of The Reef That Carried Him Home, told in Vera'a. The English follows the archive's own translation, lightly copyedited; its notes in brackets are kept.
+ * Read from the English subtitles burned into the film, line by line, with
+ * their on-screen timings (to the nearest half second). Check against the
+ * film before treating it as final.
+ */
+import type { TranscriptSegment } from "../types";
+
+export const REEF_THAT_CARRIED_HIM_HOME: TranscriptSegment[] = [
+  { start: 25.0, end: 39.0, english: "This story comes from over there, from Lēmērig." },
+  { start: 39.0, end: 43.0, english: "One day, there were the people of Lēmērig." },
+  { start: 43.0, end: 49.0, english: "They often went fishing and gathering shellfish at a reef near their village." },
+  { start: 49.0, end: 64.5, english: "After fishing and gathering shellfish, they took their catch home and ate it: fish, hermit crabs, crabs and shellfish." },
+  { start: 64.5, end: 67.5, english: "They did this all the time." },
+  { start: 67.5, end: 74.0, english: "One day there was a couple who had just married." },
+  { start: 74.0, end: 82.5, english: "They went fishing at the reef. When they finished, they returned home." },
+  { start: 82.5, end: 89.0, english: "One man came out of his house, probably in the middle of the night." },
+  { start: 89.0, end: 97.0, english: "He lit a light at home and went down to the reef." },
+  { start: 97.0, end: 110.0, english: "He began looking around. To his astonishment, the reef rose up and began moving toward deep water." },
+  { start: 110.0, end: 115.0, english: "When he saw what was happening, he cried out in fright." },
+  { start: 115.0, end: 126.0, english: "He wanted to jump into the sea, but he knew he would drown. So he stayed standing on the reef." },
+  { start: 126.0, end: 136.5, english: "As it moved out into deeper water, the reef became like a person." },
+  { start: 136.5, end: 150.5, english: "One end rose from the sea like a neck. It said, “Friend, climb onto my back. Then we can go.”" },
+  { start: 150.5, end: 154.5, english: "“We are in the middle of the sea now.”" },
+  { start: 154.5, end: 165.0, english: "“We are going downwind to the Torres Islands.”" },
+  { start: 165.0, end: 176.5, english: "“When the waves rise, stand up so they do not sweep you away. When the sea subsides, sit down again.”" },
+  { start: 176.5, end: 185.0, english: "They travelled like this through day and night. At dawn they reached a harbour." },
+  { start: 185.0, end: 199.5, english: "They arrived and landed on Hiw, one of the Torres Islands." },
+  { start: 199.5, end: 214.5, english: "The spirit in the reef said, “Friend, we'll rest here for a few days, then return to where we came from.”" },
+  { start: 214.5, end: 229.0, english: "The reef moved well inside the bay. “I'll stay here. Friend, jump onto the dry shore.”" },
+  { start: 229.0, end: 240.0, english: "“Go ashore and wait. Find whatever food you can eat. When I tell you it's time to go home, we'll leave.”" },
+  { start: 240.0, end: 248.5, english: "“Find a place to sleep, too. Rest there until I call you again to go home.”" },
+  { start: 248.5, end: 258.0, english: "He jumped onto the shore and stayed there for a long time. The reef lay in the bay." },
+  { start: 258.0, end: 267.5, english: "One night he fell into a deep sleep. The reef appeared in a dream. “We're going home today." },
+  { start: 267.5, end: 270.0, english: "Get up and come down!”" },
+  { start: 270.0, end: 283.0, english: "He got up, followed his dream and went down to the sea. The reef had already risen to the surface." },
+  { start: 283.0, end: 290.5, english: "It was waiting. “Climb onto my back.” He climbed aboard. “Good. We're leaving.”" },
+  { start: 290.5, end: 298.5, english: "“Do as you did on the way here: when the waves rise, stand up; when they fall, sit down.”" },
+  { start: 298.5, end: 315.0, english: "He jumped onto its back, and they set off. After perhaps two days, they reached the harbour again. [Part of the wording is unclear.]" },
+  { start: 315.0, end: 331.0, english: "The reef split in two. The larger part stayed there; the smaller part carried the man toward the shore." },
+  { start: 331.0, end: 342.5, english: "When they entered the harbour, the reef said, “Jump ashore. Everyone up there is preparing food for your fifth-day ceremony.”" },
+  { start: 342.5, end: 347.0, english: "“In the morning, jump down and run up to the village.” [Part of the wording is unclear.]" },
+  { start: 347.0, end: 352.0, english: "“But don't show yourself yet. Come out this evening, when the dances begin.”" },
+  { start: 352.0, end: 364.0, english: "He went ashore. The reef headed out to sea, far away from Vanua Lava, when the roosters crowed." },
+  { start: 364.0, end: 375.0, english: "It was stuck there forever. This reef is now called Maltetrag. A person is stuck there." },
+  { start: 375.0, end: 385.0, english: "The man went quietly inland. They had taken the food out of the stone oven and eaten until nearly afternoon, when the dances began." },
+  { start: 385.0, end: 393.0, english: "While he waited, he sewed leaves together to make his customary decorations." },
+  { start: 393.0, end: 414.0, english: "When the dancing began, he came out. They performed the Nangae leaves brooming dance, a spirit dance. He danced with them." },
+  { start: 414.0, end: 419.0, english: "The second time, they did not recognize him. Nor the third time." },
+  { start: 419.0, end: 435.5, english: "They wondered if he was a spirit or a living person. They caught him and removed his decorations." },
+  { start: 435.5, end: 440.0, english: "“He's a human being! He's the one we prepared this evening's meal for.”" },
+  { start: 440.0, end: 452.0, english: "They asked him about it. He told them how he went to the Torres Islands, how he lived there and how he returned." },
+  { start: 452.0, end: 463.0, english: "Five more days passed; they held his fifth-day ceremony. He had come back to his family and descendants in Lēmērig." },
+  { start: 463.0, end: 466.5, english: "I think that is the end of the story." },
+];

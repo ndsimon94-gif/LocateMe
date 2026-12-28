@@ -1,0 +1,186 @@
+.show {
+  position: relative;
+  margin: 0;
+}
+.frames {
+  position: relative;
+  overflow: hidden;
+  background: var(--night);
+}
+.band .frames {
+  height: clamp(300px, 52vw, 680px);
+}
+.backdrop,
+.backdrop .frames {
+  position: absolute;
+  inset: 0;
+}
+.frame {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 1800ms var(--ease);
+}
+.frame[data-on="true"] {
+  opacity: 1;
+}
+.still {
+  position: absolute;
+  inset: -3%;
+  transform: scale(1.04);
+  filter: saturate(0.88) contrast(1.03);
+}
+/* slow camera moves, a different one on each picture */
+.frame[data-on="true"] .still,
+.frame[data-prev="true"] .still {
+  animation: push 8.5s cubic-bezier(0.25, 0.1, 0.35, 1) forwards;
+}
+.frame[data-dir="1"][data-on="true"] .still,
+.frame[data-dir="1"][data-prev="true"] .still {
+  animation-name: pull;
+}
+.frame[data-dir="2"][data-on="true"] .still,
+.frame[data-dir="2"][data-prev="true"] .still {
+  animation-name: pan;
+}
+.show[data-running="false"] .still {
+  animation-play-state: paused;
+}
+@keyframes push {
+  from {
+    transform: scale(1.04) translate3d(0.6%, 0.3%, 0);
+  }
+  to {
+    transform: scale(1.12) translate3d(-0.8%, -0.6%, 0);
+  }
+}
+@keyframes pull {
+  from {
+    transform: scale(1.13) translate3d(0, -0.8%, 0);
+  }
+  to {
+    transform: scale(1.05) translate3d(0, 0.3%, 0);
+  }
+}
+@keyframes pan {
+  from {
+    transform: scale(1.09) translate3d(-1.2%, 0, 0);
+  }
+  to {
+    transform: scale(1.09) translate3d(1.2%, -0.3%, 0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .frame {
+    transition: none;
+  }
+  .still {
+    animation: none !important;
+  }
+}
+.shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(19, 16, 13, 0.18), rgba(19, 16, 13, 0) 30%, rgba(19, 16, 13, 0) 70%, rgba(19, 16, 13, 0.25));
+  pointer-events: none;
+}
+
+/* Caption: the story the picture comes from, and the controls */
+.caption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.6rem 2rem;
+  font-family: var(--font-sans);
+}
+.band .caption {
+  max-width: var(--max);
+  margin-inline: auto;
+  padding: 1rem var(--gutter) 0;
+}
+.backdrop .caption {
+  position: absolute;
+  z-index: 2;
+  top: clamp(1rem, 3vw, 2rem);
+  right: var(--gutter);
+  justify-content: flex-end;
+  max-width: min(26rem, 80%);
+  text-align: right;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.6);
+}
+.story {
+  display: grid;
+  gap: 0.2rem;
+  text-decoration: none;
+  color: inherit;
+  animation: appear 1200ms var(--ease) both;
+}
+.title {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.15rem;
+  line-height: 1.25;
+}
+.story:hover .title,
+.story:focus-visible .title {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+}
+.meta {
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: var(--ink-3);
+}
+.controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.count {
+  margin-right: 0.6rem;
+  font-variant-numeric: tabular-nums;
+}
+.controls button {
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  color: var(--ink-2);
+  background: none;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 0.45rem 0.8rem;
+  cursor: pointer;
+  transition: border-color 300ms var(--ease), color 300ms var(--ease);
+}
+.controls button:hover,
+.controls button:focus-visible {
+  border-color: currentColor;
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+/* On a phone the backdrop caption stays short, out of the way of the text over it */
+@media (max-width: 700px) {
+  .backdrop .meta,
+  .backdrop .count,
+  .backdrop .controls button:not([aria-pressed]) {
+    display: none;
+  }
+}
+/* Comfortable thumb-sized buttons on touch screens */
+@media (max-width: 700px) {
+  .controls button {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0.45rem 0.9rem;
+  }
+}

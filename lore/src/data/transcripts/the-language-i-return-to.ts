@@ -1,0 +1,50 @@
+/**
+ * English transcript of The Language I Return To, spoken in Portuguese. The English follows the translation published with the Wikitongues recording, lightly edited.
+ * Taken from the English subtitle file supplied with the film, with its timings.
+ * Check against the film before treating it as final.
+ */
+import type { TranscriptSegment } from "../types";
+
+export const THE_LANGUAGE_I_RETURN_TO: TranscriptSegment[] = [
+  { start: 14.92, end: 18.92, english: "My name is Frederico. I’m Brazilian, a Paulista, from São Paulo." },
+  { start: 19.67, end: 23.91, english: "I was born and raised in São Paulo." },
+  { start: 25.26, end: 30.94, english: "I learned Portuguese at an early age, along with English." },
+  { start: 31.2, end: 35.2, english: "I learned both at the same time." },
+  { start: 35.62, end: 43.58, english: "I developed different relationships in each language, with different people," },
+  { start: 43.58, end: 46.83, english: "depending on the context." },
+  { start: 47.53, end: 55.19, english: "Now I live in New York, so I speak English more often." },
+  { start: 55.9, end: 62.13, english: "But my family is still in São Paulo, and I speak Portuguese with them." },
+  { start: 62.5, end: 67.81, english: "My friends stayed there too. I speak Portuguese with them," },
+  { start: 67.81, end: 72.01, english: "and at least once a year, I see them." },
+  { start: 72.01, end: 74.6, english: "Then it’s all Portuguese too." },
+  { start: 74.95, end: 82.33, english: "But I think it’s important to say that the language itself has…" },
+  { start: 82.33, end: 86.05, english: "a different meaning for me than English," },
+  { start: 86.05, end: 89.52, english: "which is what I use most today." },
+  { start: 90.41, end: 95.0, english: "It reminds me of my roots." },
+  { start: 95.0, end: 102.8, english: "It gives me a clearer sense of my culture," },
+  { start: 102.8, end: 106.34, english: "of what makes up my identity." },
+  { start: 106.34, end: 111.06, english: "There are things that are distinctly Brazilian," },
+  { start: 111.06, end: 121.93, english: "aspects of our culture that range from the food we eat all the way to…" },
+  { start: 122.58, end: 126.16, english: "the way we interact, which is unique in the world." },
+  { start: 126.74, end: 130.74, english: "Every place has its own identity. Brazil has ours." },
+  { start: 131.56, end: 136.48, english: "And I think that’s very valuable." },
+  { start: 136.87, end: 139.91, english: "At the same time, I speak English more often" },
+  { start: 139.91, end: 142.55, english: "and Portuguese less often," },
+  { start: 144.26, end: 150.44, english: "so my fluency suffers. It suffers a little." },
+  { start: 150.44, end: 156.31, english: "I’ve been here three years now. I speak Portuguese at least three times a week," },
+  { start: 157.63, end: 160.6, english: "just briefly, with my family." },
+  { start: 161.24, end: 171.58, english: "So I can’t… It’s difficult to keep up that level of fluency." },
+  { start: 172.79, end: 180.23, english: "But when I go back and spend a week or two in São Paulo," },
+  { start: 180.23, end: 190.82, english: "or travel around Brazil, the vocabulary comes back very quickly," },
+  { start: 191.9, end: 199.29, english: "and so do the accent and the logic. The logic is different" },
+  { start: 202.14, end: 204.93, english: "depending on the language you speak." },
+  { start: 207.84, end: 214.64, english: "I think that’s what matters most to me about my language…" },
+  { start: 215.61, end: 218.53, english: "about my languages." },
+  { start: 219.07, end: 225.27, english: "Other people who speak two languages often mix them." },
+  { start: 225.27, end: 232.01, english: "But in São Paulo, I speak Portuguese exclusively…" },
+  { start: 232.67, end: 238.86, english: "with people who aren’t bilingual. So when I speak Portuguese, I speak only Portuguese." },
+  { start: 239.31, end: 243.31, english: "When I speak English, it’s only English. It’s hard to mix them." },
+  { start: 243.31, end: 246.85, english: "At the same time, there are many other people who…" },
+  { start: 246.85, end: 249.63, english: "are bilingual and often mix the two." },
+  { start: 252.33, end: 254.0, english: "Not me." },
+];

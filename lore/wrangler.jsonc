@@ -1,0 +1,33 @@
+{
+  // Cloudflare Workers config for the LORE website (built with OpenNext).
+  //   npm run preview   → build and run it locally in the Workers runtime
+  //   npm run deploy    → build and deploy (needs `wrangler login` first)
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "lore",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    // Self-reference, required by OpenNext. Must match "name" above.
+    { "binding": "WORKER_SELF_REFERENCE", "service": "lore" }
+  ],
+  "routes": [
+    { "pattern": "lorestories.org", "custom_domain": true },
+    { "pattern": "www.lorestories.org", "custom_domain": true }
+  ],
+  // Only the routes above serve the site: no public *.workers.dev address.
+  "workers_dev": false,
+  "preview_urls": false,
+  // Form messages are emailed through Cloudflare Email Routing. The inbox
+  // (FORMS_TO_EMAIL, a secret) must be a verified destination address.
+  "send_email": [{ "name": "SEND_EMAIL" }],
+  "vars": { "FORMS_FROM_EMAIL": "forms@lorestories.org" },
+  "observability": { "enabled": true }
+  // Secrets, set with `npx wrangler secret put <NAME>`:
+  //   FORMS_TO_EMAIL (required), and optionally MAILERLITE_API_KEY and
+  //   MAILERLITE_GROUP_ID to send newsletter sign-ups straight to MailerLite
+}

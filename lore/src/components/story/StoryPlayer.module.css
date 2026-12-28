@@ -1,0 +1,826 @@
+.stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  background: #0c0a08;
+}
+.withPanel {
+  grid-template-columns: minmax(0, 1fr) minmax(18rem, 24rem);
+}
+
+.frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  max-height: calc(100svh - var(--header-h) - 1rem);
+  width: 100%;
+  overflow: hidden;
+  background: #0c0a08;
+  color: var(--night-ink);
+}
+.frame:fullscreen {
+  max-height: none;
+  aspect-ratio: auto;
+}
+.video,
+.posterBtn {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border: 0;
+  padding: 0;
+  background: none;
+  cursor: pointer;
+}
+.poster {
+  position: absolute;
+  inset: 0;
+  transition:
+    filter 2s var(--ease),
+    transform 30s linear;
+}
+.posterPlaying {
+  transform: scale(1.06);
+  filter: brightness(1.05);
+}
+.frame:not(.idle) .poster {
+  filter: brightness(0.9);
+}
+
+.bigPlay {
+  position: absolute;
+  /* low and centred, clear of the title set on the left of each thumbnail */
+  left: 50%;
+  bottom: 15%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  background: none;
+  border: 0;
+  color: var(--night-ink);
+  cursor: pointer;
+  padding: 1rem;
+}
+.bigPlayIcon {
+  width: clamp(64px, 9vw, 92px);
+  height: clamp(64px, 9vw, 92px);
+  border-radius: 50%;
+  border: 1px solid rgba(239, 230, 214, 0.55);
+  background: rgba(19, 16, 13, 0.25);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: grid;
+  place-items: center;
+  padding-left: 4px;
+  transition:
+    transform 700ms var(--ease),
+    background 700ms var(--ease),
+    color 700ms var(--ease);
+}
+.bigPlay:hover .bigPlayIcon {
+  transform: scale(1.06);
+  background: var(--night-ink);
+  color: var(--night);
+}
+.bigPlayText {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  text-align: left;
+  line-height: 1;
+}
+.bigPlayText small {
+  display: block;
+  margin-top: 0.4rem;
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+.demoNote {
+  position: absolute;
+  top: 0.8rem;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  padding: 0.35rem 0.8rem;
+  border: 1px dashed rgba(239, 230, 214, 0.35);
+  border-radius: 3px;
+  font-family: var(--font-sans);
+  font-size: 0.64rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(239, 230, 214, 0.75);
+  white-space: nowrap;
+  transition: opacity 800ms var(--ease);
+}
+.idle .demoNote {
+  opacity: 0.35;
+}
+
+/* Subtitles: large, calm, and always legible. */
+.captions {
+  position: absolute;
+  left: 6%;
+  right: 6%;
+  bottom: clamp(4.2rem, 11%, 6rem);
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+  transition: bottom 800ms var(--ease);
+}
+.idle .captions {
+  bottom: clamp(1.4rem, 6%, 3rem);
+}
+.caption {
+  margin: 0;
+  max-width: 44rem;
+  text-align: center;
+  font-family: var(--font-serif);
+  font-size: clamp(1rem, 2.1vw, 1.55rem);
+  line-height: 1.45;
+  animation: cap 500ms var(--ease);
+}
+.caption span {
+  background: rgba(12, 10, 8, 0.62);
+  padding: 0.14em 0.5em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  border-radius: 2px;
+}
+@keyframes cap {
+  from {
+    opacity: 0;
+  }
+}
+
+.controls {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 2.4rem clamp(0.6rem, 2vw, 1.4rem) clamp(0.5rem, 1.5vw, 1rem);
+  background: linear-gradient(to top, rgba(12, 10, 8, 0.8), rgba(12, 10, 8, 0));
+  transition: opacity 800ms var(--ease);
+}
+.idle .controls {
+  opacity: 0;
+}
+.idle {
+  cursor: none;
+}
+.ctl {
+  min-width: 40px;
+  min-height: 40px;
+  display: grid;
+  place-items: center;
+  background: none;
+  border: 0;
+  color: var(--night-ink);
+  cursor: pointer;
+  border-radius: 999px;
+}
+.time {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--night-ink-2);
+  min-width: 2.8rem;
+}
+.total {
+  text-align: right;
+}
+.scrub {
+  flex: 1;
+  -webkit-appearance: none;
+  appearance: none;
+  height: 28px;
+  background: transparent;
+  cursor: pointer;
+  min-width: 60px;
+}
+.scrub::-webkit-slider-runnable-track {
+  height: 2px;
+  background: linear-gradient(to right, var(--ember) var(--pct), rgba(239, 230, 214, 0.25) var(--pct));
+}
+.scrub::-moz-range-track {
+  height: 2px;
+  background: linear-gradient(to right, var(--ember) var(--pct), rgba(239, 230, 214, 0.25) var(--pct));
+}
+.scrub::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 12px;
+  height: 12px;
+  margin-top: -5px;
+  border-radius: 50%;
+  background: var(--night-ink);
+  border: 0;
+}
+.scrub::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--night-ink);
+  border: 0;
+}
+.cc {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 1px solid rgba(239, 230, 214, 0.3);
+  border-radius: 3px;
+  padding: 0 0.4rem;
+  min-height: 32px;
+}
+.ccIcon {
+  font-family: var(--font-sans);
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+.cc select {
+  background: transparent;
+  border: 0;
+  color: var(--night-ink);
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  max-width: 9rem;
+  cursor: pointer;
+}
+.cc select option {
+  color: var(--ink);
+}
+.readBtn {
+  font-family: var(--font-sans);
+  font-size: 0.66rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0 0.8rem;
+  border: 1px solid rgba(239, 230, 214, 0.3);
+  border-radius: 999px;
+  min-height: 32px;
+  white-space: nowrap;
+}
+.readBtn[aria-pressed="true"] {
+  background: var(--night-ink);
+  color: var(--night);
+}
+
+/* Read-along panel */
+.panel {
+  background: var(--night-2);
+  color: var(--night-ink);
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  max-height: calc(100svh - var(--header-h) - 1rem);
+  border-left: 1px solid var(--night-rule);
+}
+.panelHead {
+  margin: 0;
+  padding: 1rem 1.2rem;
+  border-bottom: 1px solid var(--night-rule);
+}
+.lines {
+  list-style: none;
+  margin: 0;
+  padding: 0.6rem 0 40%;
+  overflow-y: auto;
+  flex: 1;
+  position: relative;
+  scrollbar-width: thin;
+}
+.line {
+  display: grid;
+  gap: 0.25rem;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: 0;
+  padding: 0.8rem 1.2rem;
+  cursor: pointer;
+  color: var(--night-ink-2);
+  opacity: 0.55;
+  transition: opacity 600ms var(--ease), color 600ms var(--ease);
+  border-left: 2px solid transparent;
+}
+.line:hover {
+  opacity: 0.85;
+}
+li[data-active="true"] .line {
+  opacity: 1;
+  color: var(--night-ink);
+  border-left-color: var(--ember);
+}
+.lineTime {
+  font-family: var(--font-sans);
+  font-size: 0.62rem;
+  letter-spacing: 0.1em;
+  color: #8f8270;
+}
+.lineOrig {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  line-height: 1.35;
+}
+.lineTrans {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .withPanel {
+    grid-template-columns: 1fr;
+  }
+  .panel {
+    max-height: 42svh;
+    border-left: 0;
+    border-top: 1px solid var(--night-rule);
+  }
+}
+@media (max-width: 640px) {
+  .time {
+    display: none;
+  }
+  .fs {
+    display: none;
+  }
+  .controls {
+    gap: 0.4rem;
+    padding-top: 1.6rem;
+  }
+  .cc select {
+    max-width: 5.5rem;
+  }
+  .readBtn {
+    padding: 0 0.6rem;
+  }
+  .captions {
+    bottom: 3.6rem;
+  }
+  .caption {
+    font-size: 0.95rem;
+  }
+  .demoNote {
+    font-size: 0.55rem;
+    white-space: normal;
+    text-align: center;
+    width: max-content;
+    max-width: 90%;
+  }
+  .bigPlayText small {
+    display: none;
+  }
+}
+
+/* The panel takes the film's height rather than setting it. */
+@media (min-width: 901px) {
+  .withPanel .panel {
+    contain: size;
+    max-height: none;
+  }
+}
+@media (max-width: 900px) {
+  .withPanel .panel {
+    height: 42svh;
+  }
+}
+
+/* ───────── Watch / Listen ───────── */
+.modeSwitch {
+  position: absolute;
+  top: clamp(0.6rem, 2vw, 1.2rem);
+  right: clamp(0.6rem, 2vw, 1.2rem);
+  z-index: 3;
+  display: flex;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(12, 10, 8, 0.55);
+  border: 1px solid rgba(244, 236, 223, 0.18);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: opacity 600ms var(--ease);
+}
+.modeSwitch button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 34px;
+  padding: 0 0.95rem;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: rgba(244, 236, 223, 0.72);
+  font: inherit;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 300ms var(--ease), color 300ms var(--ease);
+}
+.modeSwitch button:hover {
+  color: var(--night-ink);
+}
+.modeSwitch button[aria-pressed="true"] {
+  background: var(--night-ink);
+  color: var(--night);
+}
+.modeSwitch button:focus-visible {
+  outline: 2px solid var(--night-ink);
+  outline-offset: 2px;
+}
+.idle .modeSwitch {
+  opacity: 0;
+}
+
+.listenView {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #0c0a08;
+  cursor: pointer;
+}
+.listenStill {
+  position: absolute;
+  inset: -4%;
+  width: 108%;
+  height: 108%;
+  opacity: 0.42;
+  filter: saturate(0.85) blur(1px);
+  transform: scale(1);
+  transition: opacity 1.2s var(--ease);
+}
+.listenDrift {
+  animation: drift 40s ease-in-out infinite alternate;
+}
+@keyframes drift {
+  from {
+    transform: scale(1) translate(0, 0);
+  }
+  to {
+    transform: scale(1.08) translate(-1.5%, -1%);
+  }
+}
+.listenView::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, rgba(12, 10, 8, 0.25) 0%, rgba(12, 10, 8, 0.8) 75%);
+  pointer-events: none;
+}
+.listenWords {
+  position: relative;
+  z-index: 1;
+  width: min(46rem, 84%);
+  margin-bottom: clamp(2.5rem, 8%, 4.5rem);
+  text-align: center;
+}
+.spoken {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1.25rem, 3.2vw, 2.7rem);
+  line-height: 1.3;
+  color: var(--night-ink);
+  text-wrap: balance;
+  animation: cap 700ms var(--ease);
+}
+.listenTitle {
+  display: grid;
+  gap: 0.5rem;
+  justify-items: center;
+}
+.listenTitle :global(.label) {
+  color: #c8964f;
+  margin: 0;
+}
+.listenName {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 4.4vw, 3.8rem);
+  line-height: 1.1;
+  color: var(--night-ink);
+  text-wrap: balance;
+}
+.listenTeller {
+  margin: 0;
+  color: rgba(244, 236, 223, 0.7);
+  font-size: clamp(0.85rem, 1.6vw, 1.15rem);
+}
+.bigPlayListen {
+  z-index: 2;
+  bottom: 12%;
+}
+.listening .controls {
+  z-index: 2;
+}
+.listening.idle {
+  cursor: default;
+}
+.listening.idle .controls,
+.listening.idle .modeSwitch {
+  opacity: 1;
+}
+@media (max-width: 640px) {
+  .listenTitle :global(.label) {
+    display: none;
+  }
+  .listenWords {
+    margin-bottom: 3rem;
+  }
+  .bigPlayListen {
+    bottom: 22%;
+  }
+  .modeSwitch button {
+    padding: 0 0.7rem;
+    min-height: 30px;
+  }
+}
+@media (max-width: 640px) {
+  .frame.listening {
+    aspect-ratio: 1 / 1;
+  }
+}
+
+/* ───────── Phones ─────────
+   At phone width a 16:9 film is only ~210px tall, too small to carry the
+   title card, the play button, Watch/Listen, subtitles, Read along and the
+   scrubber all at once. So the picture keeps the screen to itself and every
+   control sits in a bar beneath it: one row to play and scrub, one row to
+   switch Watch/Listen, choose subtitles and open Read along. */
+@media (max-width: 640px) {
+  .stage {
+    container-type: inline-size;
+  }
+  .frame {
+    --screen-h: calc(100cqw * 9 / 16);
+    aspect-ratio: auto;
+    max-height: none;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 0.4rem;
+    row-gap: 0.35rem;
+    padding: calc(var(--screen-h) + 0.35rem) 0.75rem 0.7rem;
+  }
+  .frame.listening {
+    aspect-ratio: auto;
+    --screen-h: calc(100cqw * 4 / 5);
+  }
+  .frame:fullscreen {
+    padding: 0;
+    display: block;
+  }
+
+  /* Everything drawn on the picture is held to the picture. */
+  .video,
+  .posterBtn,
+  .listenView {
+    inset: 0 0 auto 0;
+    height: var(--screen-h);
+  }
+  .captions,
+  .idle .captions {
+    top: 0;
+    bottom: auto;
+    left: 4%;
+    right: 4%;
+    height: var(--screen-h);
+    align-items: flex-end;
+    padding-bottom: 0.6rem;
+  }
+  .caption {
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  /* A single, centred play button. The word beside it repeated the
+     Watch/Listen switch and ran into the title on the film's poster. */
+  .bigPlay,
+  .bigPlayListen {
+    top: calc(var(--screen-h) / 2);
+    bottom: auto;
+    transform: translate(-50%, -50%);
+    padding: 0;
+  }
+  .bigPlayText {
+    display: none;
+  }
+  .bigPlayIcon {
+    width: 64px;
+    height: 64px;
+  }
+  .bigPlay:hover .bigPlayIcon {
+    transform: none;
+  }
+  .listenWords {
+    margin-bottom: 0;
+    width: 86%;
+  }
+  .frame.listening:not(:has(.spoken)) .listenWords {
+    /* lift the title clear of the play button below it */
+    margin-bottom: 4.5rem;
+  }
+  .bigPlayListen {
+    top: calc(var(--screen-h) * 0.74);
+  }
+
+  /* The bar: its pieces flow as one wrapping row of the frame. */
+  .controls {
+    display: contents;
+  }
+  .ctl {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .controls > .ctl:first-child {
+    order: 1;
+    margin-left: -0.6rem;
+  }
+  .time {
+    display: block;
+    order: 2;
+    min-width: 0;
+    font-size: 0.75rem;
+  }
+  .scrub {
+    order: 3;
+    height: 44px;
+  }
+  .total {
+    order: 4;
+  }
+  .frame::after {
+    /* line break between the scrubber row and the options row */
+    content: "";
+    order: 5;
+    flex-basis: 100%;
+    height: 0;
+  }
+  .modeSwitch {
+    position: static;
+    order: 6;
+    margin-right: auto;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    background: rgba(244, 236, 223, 0.06);
+  }
+  .modeSwitch button {
+    min-height: 38px;
+    padding: 0 0.7rem;
+    gap: 0.35rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.06em;
+  }
+  /* Subtitles become a compact CC button; tapping it opens the phone's own
+     language picker. It fills in while subtitles are on. */
+  .cc {
+    order: 7;
+    min-height: 40px;
+    min-width: 44px;
+    padding: 0;
+    justify-content: center;
+    border-radius: 999px;
+  }
+  .cc:not(:has(option[value="off"]:checked)) {
+    background: var(--night-ink);
+    color: var(--night);
+    border-color: var(--night-ink);
+  }
+  .ccIcon {
+    font-size: 0.68rem;
+  }
+  .cc select {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    max-width: none;
+    opacity: 0;
+    /* 16px stops iOS zooming the page when the menu is tapped */
+    font-size: 16px;
+  }
+  .readBtn {
+    order: 8;
+    min-height: 40px;
+    min-width: 0;
+    padding: 0 0.7rem;
+    letter-spacing: 0.08em;
+  }
+  .idle .controls,
+  .idle .modeSwitch,
+  .idle .englishSwitch {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .demoNote {
+    top: 0.6rem;
+  }
+}
+@media (max-width: 360px) {
+  /* the smallest phones: the switch shows its icons alone */
+  .modeSwitch button {
+    padding: 0 0.75rem;
+    font-size: 0;
+    gap: 0;
+  }
+}
+
+/* "English voice": hear the story read in English by an AI voice. */
+.englishSwitch {
+  position: absolute;
+  top: clamp(0.6rem, 2vw, 1.2rem);
+  left: clamp(0.6rem, 2vw, 1.2rem);
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.4rem;
+  max-width: min(17rem, 45%);
+  transition: opacity 600ms var(--ease);
+}
+.englishSwitch button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 40px;
+  padding: 0 0.95rem;
+  border-radius: 999px;
+  background: rgba(12, 10, 8, 0.55);
+  border: 1px solid rgba(244, 236, 223, 0.18);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: rgba(244, 236, 223, 0.72);
+  font: inherit;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 300ms var(--ease), color 300ms var(--ease);
+}
+.englishSwitch button:hover {
+  color: var(--night-ink);
+}
+.englishSwitch button[aria-pressed="true"] {
+  background: var(--night-ink);
+  color: var(--night);
+}
+.englishSwitch button:focus-visible {
+  outline: 2px solid var(--night-ink);
+  outline-offset: 2px;
+}
+.aiTag {
+  font-family: var(--font-sans);
+  font-size: 0.58rem;
+  letter-spacing: 0.1em;
+  padding: 0.05rem 0.3rem;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  opacity: 0.8;
+}
+.englishNote {
+  margin: 0;
+  padding: 0.35rem 0.6rem;
+  border-radius: 6px;
+  background: rgba(12, 10, 8, 0.55);
+  font-family: var(--font-sans);
+  font-size: 0.66rem;
+  line-height: 1.4;
+  color: rgba(239, 230, 214, 0.8);
+}
+.idle .englishSwitch {
+  opacity: 0;
+  pointer-events: none;
+}
+.listenAi {
+  margin: 0.6rem 0 0;
+  font-family: var(--font-sans);
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(239, 230, 214, 0.6);
+}
+@media (max-width: 600px) {
+  .englishSwitch button {
+    min-height: 34px;
+    padding: 0 0.7rem;
+    font-size: 0.72rem;
+  }
+  .englishNote {
+    display: none;
+  }
+}
+.listening.idle .englishSwitch {
+  opacity: 1;
+  pointer-events: auto;
+}
