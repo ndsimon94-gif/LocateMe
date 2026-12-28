@@ -113,6 +113,8 @@ import { FATIK_AND_THE_SPEAKING_BONES } from "./transcripts/fatik-and-the-speaki
 import { THE_LANGUAGES_THAT_OPEN_DOORS } from "./transcripts/the-languages-that-open-doors";
 import { ILE_IFE_WHERE_MEMORY_BECOMES_ART } from "./transcripts/ile-ife-where-memory-becomes-art";
 import { FINDING_MY_VOICE_AGAIN } from "./transcripts/finding-my-voice-again";
+import { THE_STORIES_SEWN_INTO_A_GOWN } from "./transcripts/the-stories-sewn-into-a-gown";
+import { THE_SWAN_WHO_RETURNED_TO_THE_SKY } from "./transcripts/the-swan-who-returned-to-the-sky";
 import type { Language, Story } from "./types";
 
 /**
@@ -190,6 +192,7 @@ const L = {
   frca: { code: "fr-CA", name: "Québécois French", endonym: "Français québécois" },
   yoife: { code: "yo", name: "Yoruba (Ife dialect)", endonym: "Yorùbá" },
   ht: { code: "ht", name: "Haitian Creole", endonym: "Kreyòl ayisyen" },
+  bxrsh: { code: "bxr", name: "Shinekhen Buryat" },
   /** Not yet confirmed: hidden from cards, filters and the story page. */
   und: { code: "und", name: "To be confirmed" },
 } satisfies Record<string, Language>;
@@ -392,6 +395,20 @@ const MULTI_CAST_VIDEO_CHANGES =
 const WIKIMEDIA_NIGERIA_NOTE =
   "The recording was made for the Wikimedia Nigeria Foundation and is shared on Wikimedia Commons. The English follows the translation published with it, lightly edited, and has not yet been reviewed by an Ife Yoruba speaker. The speaker’s own video is kept; the film adds titles, credited contextual photographs and AI-assisted illustrations.";
 
+const YAMAKOSHI_BURYAT = {
+  storytellerRole: "storyteller",
+  subtitleLanguages: [L.en],
+  culturalProtocol: {
+    level: "open" as const,
+    summary: SHARE_ALIKE_SUMMARY,
+    notes: [],
+  },
+  publicationDate: "2026-12-28",
+};
+const YAMAKOSHI_BURYAT_NOTE =
+  "The recording was made by the linguist Yasuhiro Yamakoshi and is shared in the Online Text of Mongolic Languages. The English follows his translation, with light edits for reading. His photographs appear in the film; the other pictures are AI-assisted illustrations, not documentary images.";
+const YAMAKOSHI_BURYAT_CHANGES =
+  "Adapted by LORE: English caption typography, line breaks and some timings, titles, reframed source photographs, and AI-assisted illustration and animation (not documentary images). Original recording unchanged; no generated audio or music. The adapted film is shared under CC BY-SA 4.0.";
 const images = (slug: string, portraitAlt: string, stillAlt: string) => ({
   video: { src: film(slug), audio: sound(slug), poster: `/stories/${slug}/thumbnail.jpg`, burnedInSubtitles: true },
   // The title is set on the thumbnail and repeated beside it, so it needs no alt text.
@@ -4602,5 +4619,87 @@ export const STORIES: Story[] = [
       "Illustration of a Haitian coastal village",
     ),
     pullQuote: "I want to return to Haiti to help my people, to help my country.",
+  },
+  {
+    ...YAMAKOSHI_BURYAT,
+    id: "lore-0107",
+    slug: "the-stories-sewn-into-a-gown",
+    title: "The Stories Sewn into a Gown",
+    storyteller: "Ts. Dugarmaa",
+    storytellerBio:
+      "A speaker of Shinekhen Buryat, recorded in Hailar, in the Hulunbuir region of Inner Mongolia, in March 2005 by the linguist Yasuhiro Yamakoshi.",
+    community: "Shinekhen Buryat speakers",
+    place: "Hailar, Hulunbuir",
+    country: "China",
+    region: "Asia",
+    coordinates: [119.74, 49.21],
+    language: L.bxrsh,
+    duration: 131,
+    description:
+      "Why is a Buryat married woman’s gown cut the way it is? Ts. Dugarmaa gives three answers, from a queen’s memory to a bride who could not sew.",
+    storyContext: [
+      "Why is a Buryat married woman’s gown cut the way it is? Ts. Dugarmaa gives three answers, from a queen’s memory to a bride who could not sew.",
+      "One story says the turned-back sleeves let a woman see her own palm. Another says the seams remember Queen Baljin, killed by the Manchu Qing army. In the third, a beautiful girl who could not sew spills boiled milk in surprise when her grandfather visits, and the shape of the spill becomes the pattern for the gown.",
+      YAMAKOSHI_BURYAT_NOTE,
+    ],
+    themes: ["Clothing", "Women", "Marriage", "Memory", "Craft"],
+    storyType: ["Origin Story", "Legend", "Customs and Knowledge"],
+    transcript: THE_STORIES_SEWN_INTO_A_GOWN,
+    source: {
+      credit: "Told by Ts. Dugarmaa in Hailar, Hulunbuir, Inner Mongolia, 16 March 2005. Recorded and translated by Yasuhiro Yamakoshi, who also took the photographs of the gowns and the cutting of fabric; published in “Shinekhen Buryat Texts: Three Narratives Classified as Domog” (Asian and African Languages and Linguistics 19, 2025)",
+      publication: {
+        title: "Online Text of Mongolic Languages: On the Origin of Buryat Married Women’s Gowns (Yasuhiro Yamakoshi)",
+        url: "https://mongolictxt.aa-ken.jp/detail/shibur_015buryat_womendegel",
+      },
+      license: BY_SA_4,
+      changes: YAMAKOSHI_BURYAT_CHANGES,
+    },
+    ...images(
+      "the-stories-sewn-into-a-gown",
+      "Illustration of a young Buryat woman in a blue gown on the steppe",
+      "Illustration of scissors cutting blue fabric along a line of spilled milk",
+    ),
+    pullQuote: "She cut along the shape of the spilled milk with her scissors.",
+  },
+  {
+    ...YAMAKOSHI_BURYAT,
+    id: "lore-0108",
+    slug: "the-swan-who-returned-to-the-sky",
+    title: "The Swan Who Returned to the Sky",
+    storyteller: "Ts. Jamsu",
+    storytellerBio:
+      "A speaker of Shinekhen Buryat, recorded in Nantun, in the Hulunbuir region of Inner Mongolia, in August 2000 by the linguist Yasuhiro Yamakoshi.",
+    community: "Shinekhen Buryat speakers",
+    place: "Nantun, Hulunbuir",
+    country: "China",
+    region: "Asia",
+    coordinates: [119.65, 49.13],
+    language: L.bxrsh,
+    duration: 280,
+    description:
+      "A hunter by Lake Baikal hides the robe of one of seven swan maidens and makes her his wife. Years later, she asks to see it just once.",
+    storyContext: [
+      "A hunter by Lake Baikal hides the robe of one of seven swan maidens and makes her his wife. Years later, she asks to see it just once.",
+      "Bargadai Mergen and the swan woman raise eleven children. When he finally gives back her robe, she becomes a swan again and flies out through the skylight of the ger. Ts. Jamsu explains that this is why the Buryat say they descend from swans, and why Buryat and Barga people still offer milk when they see swans flying overhead.",
+      YAMAKOSHI_BURYAT_NOTE,
+    ],
+    themes: ["Swans", "Marriage", "Ancestors", "Loss", "Lake Baikal"],
+    storyType: ["Legend", "Origin Story"],
+    transcript: THE_SWAN_WHO_RETURNED_TO_THE_SKY,
+    source: {
+      credit: "Told by Ts. Jamsu in Nantun, Hulunbuir, Inner Mongolia, 28 August 2000. Recorded and translated by Yasuhiro Yamakoshi, who also took the photographs of swans, Lake Baikal and the ger skylight; published in “Texts of Shinekhen Buryat” (Endangered Languages of the North Pacific Rim 8, 2002)",
+      publication: {
+        title: "Online Text of Mongolic Languages: A Swan and a Hunter (Yasuhiro Yamakoshi)",
+        url: "https://mongolictxt.aa-ken.jp/detail/shibur_0021swan-2",
+      },
+      license: BY_SA_4,
+      changes: YAMAKOSHI_BURYAT_CHANGES,
+    },
+    ...images(
+      "the-swan-who-returned-to-the-sky",
+      "Illustration of the hunter Bargadai Mergen with his bow beside Lake Baikal",
+      "Illustration of swans flying over a lake at sunset",
+    ),
+    pullQuote: "As soon as she put on her robe, she became a swan.",
   },
 ];
