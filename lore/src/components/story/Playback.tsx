@@ -13,8 +13,8 @@ import type { TranscriptSegment } from "@/data/types";
  * Until then (demo records) a gentle simulated clock does, so subtitles
  * and transcript sync can be experienced.
  *
- * "In English" plays the English narration track instead: an AI voice
- * reading the translation over the storyteller's own soundtrack, as long as
+ * "In English" plays the English narration track instead: the translation
+ * read over the storyteller's own soundtrack, as long as
  * the film. It drives the clock in both modes; when watching, the film plays
  * muted and follows it.
  */
@@ -39,7 +39,7 @@ interface PlaybackState {
   readAlong: boolean;
   setReadAlong: (v: boolean) => void;
   registerNarration: (a: HTMLAudioElement | null) => void;
-  /** Hear the story read in English by an AI voice. */
+  /** Hear the story in English. */
   english: boolean;
   setEnglish: (v: boolean) => void;
   canEnglish: boolean;

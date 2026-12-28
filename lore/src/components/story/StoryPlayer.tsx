@@ -18,9 +18,8 @@ import styles from "./StoryPlayer.module.css";
  * still from the film, and keeps playing with the screen locked.
  *
  * Where a story has an English narration, "English voice" lets it be heard
- * in English instead of read: an AI voice speaks the translation over the
- * storyteller, whose own voice stays audible underneath. It is always
- * labelled as an AI voice.
+ * in English instead of read: an English narration of the translation plays over
+ * the storyteller, whose own voice stays audible underneath.
  */
 export function StoryPlayer({
   media,
@@ -34,7 +33,7 @@ export function StoryPlayer({
   listenImage,
 }: {
   media: StoryMedia;
-  /** English narration track (AI voice), when there is one. */
+  /** English narration track, when there is one. */
   narration?: string;
   poster: StoryImage;
   /** Shown behind the words while listening. */
@@ -170,7 +169,7 @@ export function StoryPlayer({
                   <p className="label">{started ? (pb.playing ? "Listening" : "Paused") : "Listen to the story"}</p>
                   <p className={styles.listenName}>{title}</p>
                   <p className={styles.listenTeller}>Told by {storyteller}</p>
-                  {pb.english && <p className={styles.listenAi}>Read in English by an AI voice</p>}
+                  {pb.english && <p className={styles.listenNote}>Heard in English, with the storyteller underneath</p>}
                 </div>
               )}
             </div>
@@ -203,16 +202,15 @@ export function StoryPlayer({
               type="button"
               aria-pressed={pb.english}
               onClick={() => pb.setEnglish(!pb.english)}
-              title="Hear the story read in English by an AI voice. The storyteller can still be heard underneath."
+              title="Hear the story in English. The storyteller can still be heard underneath."
             >
               <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
                 <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" />
                 <path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" />
               </svg>
               English voice
-              <span className={styles.aiTag}>AI</span>
             </button>
-            {pb.english && <p className={styles.englishNote}>Read by an AI voice from LORE’s translation. The storyteller is heard underneath.</p>}
+            {pb.english && <p className={styles.englishNote}>English narration of LORE’s translation. The storyteller is heard underneath.</p>}
           </div>
         )}
 
