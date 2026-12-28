@@ -8,8 +8,7 @@ import { StoryCard } from "@/components/StoryCard";
 import { WorldMap } from "@/components/WorldMap";
 import { HERO_SLIDES } from "@/data/hero";
 import { STORY_TYPES } from "@/data/taxonomy";
-import { findEchoes } from "@/lib/echoes";
-import { buildFacets, formatDuration, getFeaturedPicks, getFeaturedStory, getStorySummaries, getTraditionalStories, getVoices } from "@/lib/stories";
+import { buildFacets, formatDuration, getFeaturedPicks, getFeaturedStory, getKinGroups, getStorySummaries, getTraditionalStories, getVoices } from "@/lib/stories";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
@@ -21,7 +20,8 @@ export default function Home() {
   const all = getStorySummaries();
   const traditional = getTraditionalStories();
   const facets = buildFacets(traditional);
-  const echoes = findEchoes(traditional);
+  // Echoes: the "One Story, Many Peoples" groups that reach the most places.
+  const echoes = [...getKinGroups()].sort((a, b) => b.countries.length - a.countries.length).slice(0, 5);
   const voices = getVoices().slice(0, 4);
   const picks = getFeaturedPicks().filter((p) => p.story.id !== featured.id);
   const typeNotes = Object.fromEntries(STORY_TYPES.map((t) => [t.name, t.note]));
@@ -227,9 +227,9 @@ export default function Home() {
             </Reveal>
             <ol className={styles.echoList}>
               {echoes.map((e, i) => (
-                <Reveal as="li" key={e.theme} delay={i * 120}>
-                  <Link href={`/explore?theme=${encodeURIComponent(e.theme)}`} className={styles.echo}>
-                    <span className={styles.echoTheme}>{e.theme}</span>
+                <Reveal as="li" key={e.name} delay={i * 120}>
+                  <Link href={`/explore?tale=${encodeURIComponent(e.name)}`} className={styles.echo}>
+                    <span className={styles.echoTheme}>{e.name}</span>
                     <span className={styles.echoRule} aria-hidden="true" />
                     <span className={styles.echoPlaces}>{e.countries.join(" · ")}</span>
                   </Link>

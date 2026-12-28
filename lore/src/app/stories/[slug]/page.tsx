@@ -336,6 +336,13 @@ export default async function StoryPage({ params }: PageProps<"/stories/[slug]">
                       <StoryCard key={s.id} story={s} />
                     ))}
                   </div>
+                  {g.more && (
+                    <p className={styles.groupMore}>
+                      <Link href={g.more.href} className="text-link">
+                        {g.more.label} <span aria-hidden="true">→</span>
+                      </Link>
+                    </p>
+                  )}
                 </div>
               ))}
             </div>
