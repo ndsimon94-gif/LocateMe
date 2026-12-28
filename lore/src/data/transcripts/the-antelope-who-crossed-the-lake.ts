@@ -6,7 +6,7 @@
 import type { TranscriptSegment } from "../types";
 
 export const THE_ANTELOPE_WHO_CROSSED_THE_LAKE: TranscriptSegment[] = [
-  { start: 0.0, end: 17.6, english: "Original speaker recording - English subtities We, the Konobo people, left Ur when the Tower of Babel fell." },
+  { start: 8.6, end: 17.6, english: "We, the Konobo people, left Ur when the Tower of Babel fell." },
   { start: 17.6, end: 24.8, english: "We who spoke Konobo all left together." },
   { start: 24.8, end: 39.0, english: "On our way, the first place we settled was Naa Bou." },
   { start: 39.0, end: 45.8, english: "After some time, we settled in what is now Ghana." },
