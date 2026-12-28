@@ -12,6 +12,11 @@ import type { TranscriptSegment } from "@/data/types";
  * so a story can be heard with the screen off or the phone in a pocket.
  * Until then (demo records) a gentle simulated clock does, so subtitles
  * and transcript sync can be experienced.
+ *
+ * "In English" plays the English narration track instead: an AI voice
+ * reading the translation over the storyteller's own soundtrack, as long as
+ * the film. It drives the clock in both modes; when watching, the film plays
+ * muted and follows it.
  */
 interface PlaybackState {
   time: number;
@@ -33,10 +38,16 @@ interface PlaybackState {
   canListen: boolean;
   readAlong: boolean;
   setReadAlong: (v: boolean) => void;
+  registerNarration: (a: HTMLAudioElement | null) => void;
+  /** Hear the story read in English by an AI voice. */
+  english: boolean;
+  setEnglish: (v: boolean) => void;
+  canEnglish: boolean;
 }
 
 export type PlayMode = "watch" | "listen";
 const MODE_KEY = "lore-play-mode";
+const ENGLISH_KEY = "lore-english-voice";
 
 const Ctx = createContext<PlaybackState | null>(null);
 
@@ -58,6 +69,7 @@ export function PlaybackProvider({
   duration,
   hasVideo,
   hasAudio = false,
+  hasNarration = false,
   initialCaptions = "en",
   children,
 }: {
@@ -65,6 +77,8 @@ export function PlaybackProvider({
   duration: number;
   hasVideo: boolean;
   hasAudio?: boolean;
+  /** An English narration track exists for this story. */
+  hasNarration?: boolean;
   /** "off" for films whose subtitles are already in the picture. */
   initialCaptions?: string;
   children: ReactNode;
@@ -78,9 +92,18 @@ export function PlaybackProvider({
   const audio = useRef<HTMLAudioElement | null>(null);
   const [mode, setModeState] = useState<PlayMode>("watch");
   const modeRef = useRef<PlayMode>("watch");
-  /** The element that is playing now: the soundtrack when listening, else the film. */
-  const media = useCallback(
-    (): HTMLMediaElement | null => (modeRef.current === "listen" && audio.current ? audio.current : video.current),
+  const narration = useRef<HTMLAudioElement | null>(null);
+  const [english, setEnglishState] = useState(false);
+  const englishRef = useRef(false);
+  /** The element that is playing now: the English narration when chosen, the soundtrack when listening, else the film. */
+  const media = useCallback((): HTMLMediaElement | null => {
+    if (englishRef.current && narration.current) return narration.current;
+    return modeRef.current === "listen" && audio.current ? audio.current : video.current;
+  }, []);
+  /** The film, when it plays silently in step with the English narration. */
+  const follower = useCallback(
+    (): HTMLVideoElement | null =>
+      englishRef.current && narration.current && modeRef.current === "watch" ? video.current : null,
     [],
   );
 
@@ -100,6 +123,20 @@ export function PlaybackProvider({
       setModeState(m);
     }
   }, [hasAudio]);
+
+  // Someone who chose English keeps hearing English on the next story; ?english opens a story that way.
+  useEffect(() => {
+    if (!hasNarration) return;
+    let on = false;
+    try {
+      on = new URLSearchParams(window.location.search).has("english") || window.localStorage.getItem(ENGLISH_KEY) === "1";
+    } catch {}
+    if (on) {
+      englishRef.current = true;
+      setEnglishState(true);
+      if (video.current) video.current.muted = true;
+    }
+  }, [hasNarration]);
 
   // Simulated clock for records without a recording.
   useEffect(() => {
@@ -146,28 +183,109 @@ export function PlaybackProvider({
     },
     [listen],
   );
+  // The narration leads; the muted film keeps up with it, and it waits while the film buffers.
+  const waitingForFilm = useRef(false);
+  const registerNarration = useCallback(
+    (a: HTMLAudioElement | null) => {
+      narration.current = a;
+      if (!a) return;
+      listen(a);
+      a.addEventListener("play", () => {
+        const v = follower();
+        if (v && media() === a) {
+          if (Math.abs(v.currentTime - a.currentTime) > 0.25) v.currentTime = a.currentTime;
+          void v.play().catch(() => {});
+        }
+      });
+      a.addEventListener("pause", () => {
+        if (!waitingForFilm.current) follower()?.pause();
+      });
+      a.addEventListener("seeked", () => {
+        const v = follower();
+        if (v) v.currentTime = a.currentTime;
+      });
+      a.addEventListener("timeupdate", () => {
+        const v = follower();
+        if (v && !v.seeking && Math.abs(v.currentTime - a.currentTime) > 0.35) v.currentTime = a.currentTime;
+      });
+    },
+    [listen, follower, media],
+  );
+  useEffect(() => {
+    const v = video.current;
+    if (!v) return;
+    const onWaiting = () => {
+      const a = narration.current;
+      if (follower() === v && a && !a.paused) {
+        waitingForFilm.current = true;
+        a.pause();
+      }
+    };
+    const onPlaying = () => {
+      const a = narration.current;
+      if (waitingForFilm.current && a) {
+        waitingForFilm.current = false;
+        void a.play().catch(() => {});
+      }
+    };
+    v.addEventListener("waiting", onWaiting);
+    v.addEventListener("playing", onPlaying);
+    v.addEventListener("canplay", onPlaying);
+    return () => {
+      v.removeEventListener("waiting", onWaiting);
+      v.removeEventListener("playing", onPlaying);
+      v.removeEventListener("canplay", onPlaying);
+    };
+  }, [follower]);
 
-  // Switching carries on from the same moment, still playing if it was.
-  const setMode = useCallback(
-    (m: PlayMode) => {
-      if (m === modeRef.current || (m === "listen" && !audio.current)) return;
+  /** Change what is playing, carrying on from the same moment, still playing if it was. */
+  const switchTo = useCallback(
+    (change: () => void) => {
       const from = media();
       const wasPlaying = !!from && !from.paused;
       const at = from ? from.currentTime : 0;
       from?.pause();
-      modeRef.current = m;
-      setModeState(m);
+      follower()?.pause();
+      waitingForFilm.current = false;
+      change();
+      if (video.current) video.current.muted = englishRef.current && !!narration.current;
       const to = media();
+      const f = follower();
+      if (f) f.currentTime = at;
       if (to) {
         to.currentTime = at;
-        if (wasPlaying) void to.play();
+        if (wasPlaying) void to.play().catch(() => {});
       }
       setPlaying(wasPlaying);
+    },
+    [media, follower],
+  );
+
+  const setMode = useCallback(
+    (m: PlayMode) => {
+      if (m === modeRef.current || (m === "listen" && !audio.current)) return;
+      switchTo(() => {
+        modeRef.current = m;
+        setModeState(m);
+      });
       try {
         window.localStorage.setItem(MODE_KEY, m);
       } catch {}
     },
-    [media],
+    [switchTo],
+  );
+  const setEnglish = useCallback(
+    (on: boolean) => {
+      if (on === englishRef.current || (on && !narration.current)) return;
+      switchTo(() => {
+        englishRef.current = on;
+        setEnglishState(on);
+      });
+      try {
+        window.localStorage.setItem(ENGLISH_KEY, on ? "1" : "0");
+      } catch {}
+    },
+    [switchTo],
   );
 
   const play = useCallback(() => {
@@ -186,9 +304,11 @@ export function PlaybackProvider({
       const c = Math.max(0, Math.min(dur, t));
       const el = media();
       if (el) el.currentTime = c;
+      const f = follower();
+      if (f) f.currentTime = c;
       setTime(c);
     },
-    [dur, media],
+    [dur, media, follower],
   );
 
   const activeIndex = useMemo(() => segments.findIndex((s) => time >= s.start && time < s.end), [segments, time]);
@@ -213,8 +333,12 @@ export function PlaybackProvider({
       canListen: hasAudio,
       readAlong,
       setReadAlong,
+      registerNarration,
+      english,
+      setEnglish,
+      canEnglish: hasNarration,
     }),
-    [time, dur, playing, hasVideo, hasAudio, segments, activeIndex, captionLang, play, pause, seek, registerVideo, registerAudio, mode, setMode, readAlong],
+    [time, dur, playing, hasVideo, hasAudio, hasNarration, segments, activeIndex, captionLang, play, pause, seek, registerVideo, registerAudio, registerNarration, mode, setMode, english, setEnglish, readAlong],
   );
 
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;

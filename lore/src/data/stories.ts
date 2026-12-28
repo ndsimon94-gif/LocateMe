@@ -125,6 +125,8 @@ const film = (slug: string) => `${MEDIA_BASE}/${slug}.mp4`;
 /** The soundtrack alone, for Listen. The private preview can't host .m4a files, so it names them <slug>.audio.mp4. */
 const AUDIO_SUFFIX = process.env.NEXT_PUBLIC_AUDIO_SUFFIX ?? ".m4a";
 const sound = (slug: string) => `${MEDIA_BASE}/${slug}${AUDIO_SUFFIX}`;
+/** The English narration (AI voice over the storyteller's soundtrack), for "In English". See src/data/narration.ts. */
+export const narrationFile = (slug: string) => `${MEDIA_BASE}/${slug}.en${AUDIO_SUFFIX}`;
 
 const L = {
   en: { code: "en", name: "English" },
