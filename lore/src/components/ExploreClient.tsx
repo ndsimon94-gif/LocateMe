@@ -4,12 +4,13 @@ import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { previewRoot } from "@/lib/preview";
 import { useEffect, useMemo, useState } from "react";
-import { buildFacets, filterStories, type FacetKey, type Filters, type StorySummary } from "@/lib/stories";
+import { buildFacets, filterStories, type FacetKey, type Filters, type KinGroup, type StorySummary } from "@/lib/stories";
+import { REGION_ORDER } from "@/data/taxonomy";
 import { StoryCard } from "./StoryCard";
 import { WorldMap } from "./WorldMap";
 import styles from "./ExploreClient.module.css";
 
-const KEYS: FacetKey[] = ["region", "country", "community", "language", "theme", "type"];
+const KEYS: FacetKey[] = ["region", "country", "community", "language", "theme", "type", "tale"];
 const PAGE = 24;
 
 const GROUPS: { key: FacetKey; label: string }[] = [
@@ -28,6 +29,7 @@ const PHRASE: Record<FacetKey, string> = {
   language: "told in",
   theme: "about",
   type: "—",
+  tale: "—",
 };
 
 function readFilters(sp: URLSearchParams): Filters {
@@ -41,7 +43,7 @@ function readFilters(sp: URLSearchParams): Filters {
   return f;
 }
 
-export function ExploreClient({ stories }: { stories: StorySummary[] }) {
+export function ExploreClient({ stories, kin }: { stories: StorySummary[]; kin: KinGroup[] }) {
   const sp = useSearchParams();
   const router = useRouter();
   const pathname = usePathname();
@@ -52,7 +54,14 @@ export function ExploreClient({ stories }: { stories: StorySummary[] }) {
   const [shown, setShown] = useState(PAGE);
 
   const facets = useMemo(() => buildFacets(stories), [stories]);
-  const results = useMemo(() => filterStories(stories, filters), [stories, filters]);
+  const results = useMemo(() => {
+    const found = filterStories(stories, filters);
+    if (!filters.tale?.length) return found;
+    // Tales set side by side read best as a journey: region by region, then country by country.
+    const order: readonly string[] = REGION_ORDER;
+    return [...found].sort((a, b) => order.indexOf(a.region) - order.indexOf(b.region) || a.country.localeCompare(b.country));
+  }, [stories, filters]);
+  const openKin = filters.tale?.length === 1 ? kin.find((g) => g.name === filters.tale![0]) : undefined;
 
   const write = (next: Filters, nextView = view) => {
     const p = new URLSearchParams();
@@ -130,6 +139,28 @@ export function ExploreClient({ stories }: { stories: StorySummary[] }) {
             </button>
           ))}
         </div>
+
+        {kin.length > 0 && (
+          <section className={styles.kin} aria-labelledby="kin-title">
+            <h2 id="kin-title" className={styles.kinTitle}>
+              One story, many peoples
+            </h2>
+            <p className={styles.kinIntro}>The same kinds of tale, told in places far apart. Choose one to read them side by side.</p>
+            <div className={styles.kinChips} role="group" aria-labelledby="kin-title">
+              {kin.map((g) => (
+                <button key={g.name} type="button" className={styles.chipSm} aria-pressed={!!filters.tale?.includes(g.name)} onClick={() => toggle("tale", g.name)}>
+                  {g.name}
+                </button>
+              ))}
+            </div>
+            {openKin && (
+              <div className={styles.kinNote} aria-live="polite">
+                <p>{openKin.note}</p>
+                <p className="meta">Told in {openKin.countries.join(" · ")}</p>
+              </div>
+            )}
+          </section>
+        )}
 
         <div className={styles.bar}>
           <button type="button" className={styles.refineBtn} aria-expanded={refine} aria-controls="refine" onClick={() => setRefine((r) => !r)}>

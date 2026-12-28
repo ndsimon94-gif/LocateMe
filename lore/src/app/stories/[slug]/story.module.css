@@ -280,6 +280,9 @@
 .group + .group {
   margin-top: clamp(3.5rem, 6vw, 5rem);
 }
+.groupMore {
+  margin: 1.6rem 0 0;
+}
 .groupHead {
   font-family: var(--font-display);
   font-style: italic;

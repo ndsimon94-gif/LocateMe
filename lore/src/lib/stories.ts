@@ -5,6 +5,7 @@
  */
 import { HIDDEN, VOICES } from "@/data/curation";
 import { FEATURED_PICKS } from "@/data/featured";
+import { TALE_KIN } from "@/data/kinship";
 import { STORIES as ALL_RECORDS } from "@/data/stories";
 import { REGION_ORDER, STORY_TYPES } from "@/data/taxonomy";
 import type { Story, StoryImage } from "@/data/types";
@@ -31,6 +32,8 @@ export interface StorySummary {
   demo?: boolean;
   /** A first-person account shown under Voices, not a passed-down story. */
   voice?: boolean;
+  /** The "One Story, Many Peoples" groups this tale belongs to (see src/data/kinship.ts). */
+  kin: string[];
 }
 
 export function toSummary(s: Story): StorySummary {
@@ -55,6 +58,7 @@ export function toSummary(s: Story): StorySummary {
     thumbnail: s.thumbnail,
     demo: s.demo,
     voice: isVoice(s) || undefined,
+    kin: KIN_BY_SLUG.get(s.slug) ?? [],
   };
 }
 
@@ -62,6 +66,40 @@ export function toSummary(s: Story): StorySummary {
 const STORIES = ALL_RECORDS.filter((s) => !(s.slug in HIDDEN));
 const VOICE_SLUGS = new Set(VOICES);
 const bySlug = new Map(STORIES.map((s) => [s.slug, s]));
+
+/* ───────────────────────── One Story, Many Peoples ───────────────────────── */
+
+export interface KinGroup {
+  name: string;
+  note: string;
+  /** Countries the group's published tales come from, in the archive's region order. */
+  countries: string[];
+  count: number;
+}
+
+/** Groups need tales from at least this many countries to be worth setting side by side. */
+const MIN_KIN_COUNTRIES = 3;
+
+const KIN_GROUPS: KinGroup[] = TALE_KIN.flatMap(({ name, note, slugs }) => {
+  const tales = slugs.flatMap((slug) => {
+    const s = bySlug.get(slug);
+    return s && !VOICE_SLUGS.has(s.slug) ? [s] : [];
+  });
+  const order: readonly string[] = REGION_ORDER;
+  const countries = [...new Set(tales.sort((a, b) => order.indexOf(a.region) - order.indexOf(b.region)).map((s) => s.country))];
+  return countries.length >= MIN_KIN_COUNTRIES ? [{ name, note, countries, count: tales.length }] : [];
+});
+
+const KIN_BY_SLUG = new Map<string, string[]>();
+for (const { name, slugs } of TALE_KIN) {
+  if (!KIN_GROUPS.some((g) => g.name === name)) continue;
+  for (const slug of slugs) KIN_BY_SLUG.set(slug, [...(KIN_BY_SLUG.get(slug) ?? []), name]);
+}
+
+/** The "One Story, Many Peoples" groups shown on the site, in editorial order. */
+export function getKinGroups(): KinGroup[] {
+  return KIN_GROUPS;
+}
 
 export function isVoice(s: { slug: string }): boolean {
   return VOICE_SLUGS.has(s.slug);
@@ -105,7 +143,7 @@ export function getFeaturedPicks(): { story: StorySummary; why: string }[] {
 
 /* ───────────────────────── Facets ───────────────────────── */
 
-export type FacetKey = "region" | "country" | "community" | "language" | "theme" | "type";
+export type FacetKey = "region" | "country" | "community" | "language" | "theme" | "type" | "tale";
 
 export interface FacetOption {
   value: string;
@@ -128,10 +166,12 @@ export function facetValues(s: StorySummary, key: FacetKey): string[] {
       return s.themes;
     case "type":
       return s.storyType;
+    case "tale":
+      return s.kin;
   }
 }
 
-const FACET_KEYS: FacetKey[] = ["region", "country", "community", "language", "theme", "type"];
+const FACET_KEYS: FacetKey[] = ["region", "country", "community", "language", "theme", "type", "tale"];
 
 /** Counts every facet value present in the archive. */
 export function buildFacets(stories: StorySummary[]): Facets {
@@ -147,6 +187,9 @@ export function buildFacets(stories: StorySummary[]): Facets {
       const order = STORY_TYPES.map((t) => t.name);
       const rank = (v: string) => (order.includes(v) ? order.indexOf(v) : order.length);
       options.sort((a, b) => rank(a.value) - rank(b.value) || a.value.localeCompare(b.value));
+    } else if (key === "tale") {
+      const order = KIN_GROUPS.map((g) => g.name);
+      options.sort((a, b) => order.indexOf(a.value) - order.indexOf(b.value));
     } else {
       // Alphabetical — never by popularity. No culture ranks above another.
       options = options.sort((a, b) => a.value.localeCompare(b.value));
@@ -169,7 +212,7 @@ function normalise(t: string) {
 
 export function searchText(s: StorySummary) {
   return normalise(
-    [s.title, s.storyteller, s.community, s.place, s.country, s.region, s.language, s.languageEndonym ?? "", ...s.themes, ...s.storyType, s.description].join(" "),
+    [s.title, s.storyteller, s.community, s.place, s.country, s.region, s.language, s.languageEndonym ?? "", ...s.themes, ...s.storyType, ...s.kin, s.description].join(" "),
   );
 }
 
@@ -198,6 +241,8 @@ export function filterStories(stories: StorySummary[], f: Filters): StorySummary
 export interface RelatedGroup {
   heading: string;
   stories: StorySummary[];
+  /** Where to see the whole group, when it has a page of its own. */
+  more?: { href: string; label: string };
 }
 
 function distanceKm([lon1, lat1]: [number, number], [lon2, lat2]: [number, number]) {
@@ -222,6 +267,12 @@ export function getRelated(story: Story, limit = 3): RelatedGroup[] {
     return picked;
   };
 
+  // The same kind of tale, told by another people: the group with the most tales from elsewhere.
+  const kin = KIN_BY_SLUG.get(story.slug) ?? [];
+  const elsewhere = (name: string) => all.filter((s) => s.kin.includes(name) && s.country !== story.country);
+  const kinName = [...kin].sort((a, b) => elsewhere(b).length - elsewhere(a).length)[0];
+  const kindred = kinName ? take(elsewhere(kinName)) : [];
+
   const sharedThemes = (s: StorySummary) => s.themes.filter((t) => story.themes.includes(t)).length;
   const themed = take(all.filter((s) => sharedThemes(s) > 0).sort((a, b) => sharedThemes(b) - sharedThemes(a)));
 
@@ -235,6 +286,15 @@ export function getRelated(story: Story, limit = 3): RelatedGroup[] {
 
   const noun = isVoice(story) ? "Voices" : "Stories";
   const groups: RelatedGroup[] = [
+    ...(kinName
+      ? [
+          {
+            heading: `${kinName}, told elsewhere`,
+            stories: kindred,
+            more: { href: `/explore?tale=${encodeURIComponent(kinName)}`, label: "Read them side by side" },
+          },
+        ]
+      : []),
     { heading: `${noun} from ${story.region}`, stories: nearby },
     { heading: `${noun} of a similar theme`, stories: themed },
     { heading: `Other ${story.storyType[0].toLowerCase()} ${noun.toLowerCase()}`, stories: typed },
