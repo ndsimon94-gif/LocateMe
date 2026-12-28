@@ -9,6 +9,7 @@ import { SaveOffline } from "@/components/story/SaveOffline";
 import { PlaybackProvider } from "@/components/story/Playback";
 import { StoryPlayer } from "@/components/story/StoryPlayer";
 import { Transcript } from "@/components/story/Transcript";
+import { FILM_IMAGE_CREDITS } from "@/data/film-credits";
 import type { ProtocolLevel } from "@/data/types";
 import { formatDuration, getAllStories, getRelated, getStoryBySlug } from "@/lib/stories";
 import { SHARE_DEFAULTS, jsonLd, storyBreadcrumbLd, storyVideoLd } from "@/lib/seo";
@@ -304,6 +305,22 @@ export default async function StoryPage({ params }: PageProps<"/stories/[slug]">
                     licence.
                   </p>
                   {story.source.changes && <p className="meta">{story.source.changes}</p>}
+                </div>
+              )}
+              {FILM_IMAGE_CREDITS[story.slug] && (
+                <div className={styles.source}>
+                  <p className={styles.careTitle}>Photographs and footage in the film</p>
+                  <ul>
+                    {FILM_IMAGE_CREDITS[story.slug].map((c) => (
+                      <li key={c.url + c.what}>
+                        <a href={c.url} rel="noopener">
+                          {c.what}
+                        </a>
+                        {c.by && <>, {c.by}</>} ({c.license})
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="meta">Shown for context; these are not pictures of the storyteller or of the events told.</p>
                 </div>
               )}
               <p className={styles.careNote}>
