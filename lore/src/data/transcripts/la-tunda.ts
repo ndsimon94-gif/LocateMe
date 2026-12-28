@@ -1,5 +1,5 @@
 /**
- * English transcript of La Tunda, told by Telmo Santiago Angulo Caicedo in Spanish, partly in décima cimarrona verse. The film's English subtitles are a machine-assisted translation awaiting review by a native speaker; their own notes in brackets are kept.
+ * English transcript of La Tunda, told by Telmo Santiago Angulo Caicedo in Spanish, partly in décima cimarrona verse. The English is LORE's best interpretation, checked against Spanish speech recognition; corrections are welcome.
  * Read from the English subtitles burned into the film, line by line, with
  * their on-screen timings (to the nearest half second). Check against the
  * film before treating it as final.

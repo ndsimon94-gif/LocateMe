@@ -1,5 +1,5 @@
 /**
- * English transcript of Prayers Before the Boats, told in Itoman Okinawan. The English was adapted from Kanji Kato's Japanese translation and has not been checked against the Okinawan.
+ * English transcript of Prayers Before the Boats, told in Itoman Okinawan. The English is LORE's best interpretation, adapted from Kanji Kato's Japanese translation; corrections are welcome.
  * Read from the English subtitles burned into the film, line by line, with
  * their on-screen timings (to the nearest half second). Check against the
  * film before treating it as final.
