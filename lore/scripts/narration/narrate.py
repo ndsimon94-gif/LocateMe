@@ -41,6 +41,7 @@ UNDER_DB = 22  # how far the storyteller sits below the English voice while it s
 FADE = 0.5  # seconds for the dip to go down and come back up
 BRIDGE = 3.0  # gaps between English lines shorter than this stay dipped
 MAX_SPEED = 1.2
+CATCH_UP_SPEED = 1.3  # when the English has fallen behind
 JOIN_GAP = 1.2  # subtitle lines this close that split one sentence are read as one
 
 NOTE = re.compile(
@@ -170,8 +171,10 @@ def intro(story: dict, card: dict | None, say, first_line: float) -> list[dict]:
     title = story["title"].rstrip(".") + "."
     lang = spoken_language(story.get("languageName", ""))
     teller = story.get("storyteller", "")
+    if re.match(r"archive speaker|unknown|unnamed|anonymous", teller, re.I):
+        teller = ""  # a catalogue code, not a name: "Told in Teop." says enough
     verb = "Read" if (story.get("storytellerRole") or "").lower().startswith("read") else "Told"
-    by = f"{verb} in {lang} by {teller}." if lang and teller else (f"{verb} by {teller}." if teller else None)
+    by = f"{verb} in {lang} by {teller}." if lang and teller else (f"{verb} by {teller}." if teller else (f"{verb} in {lang}." if lang else None))
     synopsis = (story.get("description") or "").strip() or None
 
     cards = [c for c in (card or {}).get("cards", []) if "logo" not in c["kinds"]]
@@ -212,7 +215,9 @@ def intro(story: dict, card: dict | None, say, first_line: float) -> list[dict]:
 
 def decode(path: str) -> np.ndarray:
     raw = subprocess.run(
-        ["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
+        # Some soundtracks have no packets over the silent title cards; keep the gap as silence
+        # so the timeline matches the film's.
+        ["ffmpeg", "-v", "error", "-i", path, "-af", "aresample=async=1:first_pts=0", "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
         check=True,
         capture_output=True,
     ).stdout
@@ -287,12 +292,16 @@ def narrate(story: dict, voice: Voice, audio_dir: str, out_dir: str, card: dict 
             skipped += 1
             continue
         nxt = next((x["start"] for x in segs[i + 1 :] if x["text"]), s["end"] + 2.0)
-        at = max(s["start"], cursor + s["pause"])
+        behind = cursor + s["pause"] - s["start"]
+        # Running behind the storyteller: shorter breaths and a little more pace, to catch up.
+        pause = min(s["pause"], 0.2) if behind > 1.5 else s["pause"]
+        cap = CATCH_UP_SPEED if behind > 1.5 else MAX_SPEED
+        at = max(s["start"], cursor + pause)
         room = max(nxt, s["end"]) - at
         clip = voice.say(text, voice.speed)
         dur = len(clip) / SR
-        if dur > room > 0:
-            speed = min(MAX_SPEED, voice.speed * dur / room)
+        if dur > room:
+            speed = min(cap, voice.speed * dur / max(room, 0.1))
             if speed > voice.speed * 1.03:
                 clip = voice.say(text, round(speed, 2))
                 sped += 1
