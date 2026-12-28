@@ -360,6 +360,12 @@ const WIKITONGUES_NOTE =
 const WIKITONGUES_CHANGES =
   "Adapted by LORE: framing, English caption edits, titles, contextual cutaways and sound levelling. Original voice retained; no music or synthesized speech. The adapted film is shared under CC BY-SA 4.0.";
 
+const WIKITONGUES_ANIMATED_NOTE =
+  "The recording comes from Wikitongues and is shared on Wikimedia Commons. The English follows the translation published with it, lightly edited. The speaker’s own voice is kept, and the pictures are AI-assisted animated illustrations that interpret the account. They are not documentary images and do not show the speaker.";
+const WIKITONGUES_ANIMATED_CHANGES =
+  "Adapted by LORE: English caption edits, titles, and AI-assisted illustration and animation in place of the original video (not documentary images). Original voice retained; no synthesized speech. The adapted film is shared under CC BY-SA 4.0.";
+const WIKIMEDIA_NIGERIA_ANIMATED_NOTE =
+  "The recording was made for the Wikimedia Nigeria Foundation and is shared on Wikimedia Commons. The English follows the translation published with it, lightly edited, and has not yet been reviewed by an Ife Yoruba speaker. The speaker’s own voice is kept, and the pictures are AI-assisted animated illustrations, not documentary images.";
 const WIKITONGUES_ILLUSTRATED_NOTE =
   "The recording comes from Wikitongues and is shared on Wikimedia Commons. The English follows the translation published with it, lightly edited. The speaker’s own video is kept; the film adds titles, credited contextual photographs and AI-assisted illustrations, which are not documentary images.";
 const WIKITONGUES_ILLUSTRATED_CHANGES =
@@ -3165,7 +3171,7 @@ export const STORIES: Story[] = [
     storyContext: [
       "Omar talks about Jamaican Patois as a family heritage: a language spoken freely back home, kept for the people who understand it, and switched off and on everywhere else.",
       "When Omar speaks deep Patois, even people from other islands tell Omar to “speak English”. With family, a few words are enough: “I’m showing them a picture, but I’m using words.”",
-      WIKITONGUES_ILLUSTRATED_NOTE,
+      WIKITONGUES_ANIMATED_NOTE,
     ],
     themes: ["Language", "Family", "Identity", "Home", "Code-switching"],
     storyType: ["Personal Account", "Reflection"],
@@ -3177,7 +3183,7 @@ export const STORIES: Story[] = [
         url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Omar_Speaking_English_and_Jamaican_Patois.webm",
       },
       license: BY_3,
-      changes: WIKITONGUES_ILLUSTRATED_CHANGES,
+      changes: WIKITONGUES_ANIMATED_CHANGES,
     },
     ...images(
       "when-words-become-pictures",
@@ -3207,7 +3213,7 @@ export const STORIES: Story[] = [
     storyContext: [
       "Living in New York, Frederico speaks Portuguese only a few times a week, yet a week or two in São Paulo brings back the vocabulary, the accent and the logic of the language.",
       "Frederico describes how Portuguese holds a meaning that English does not: a clearer sense of roots, of Brazilian food and of a kind of human contact “unique in the world”.",
-      WIKITONGUES_ILLUSTRATED_NOTE,
+      WIKITONGUES_ANIMATED_NOTE,
     ],
     themes: ["Language", "Bilingualism", "Migration", "Identity", "Home"],
     storyType: ["Personal Account", "Reflection"],
@@ -3219,7 +3225,7 @@ export const STORIES: Story[] = [
         url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Freddie_speaking_Portuguese.webm",
       },
       license: BY_3,
-      changes: WIKITONGUES_ILLUSTRATED_CHANGES,
+      changes: WIKITONGUES_ANIMATED_CHANGES,
     },
     ...images(
       "the-language-i-return-to",
@@ -3291,7 +3297,7 @@ export const STORIES: Story[] = [
     storyContext: [
       "Standing in the snow beside a frozen sea, Anass explains Darija: a mix of Arabic, Tamazight, Spanish and French, spoken far beyond any border drawn on a map.",
       "Anass describes the older town dialects and the countryside dialects brought by the Hilalian tribes, and asks every listener to take care of their language, “because it is part of your identity”.",
-      WIKITONGUES_ILLUSTRATED_NOTE,
+      WIKITONGUES_ANIMATED_NOTE,
     ],
     themes: ["Language", "Migration", "History", "Borders", "Identity"],
     storyType: ["Personal Account", "Customs and Knowledge"],
@@ -3303,7 +3309,7 @@ export const STORIES: Story[] = [
         url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Anass_speaking_Moroccan_Arabic.webm",
       },
       license: BY_SA_4,
-      changes: WIKITONGUES_ILLUSTRATED_CHANGES,
+      changes: WIKITONGUES_ANIMATED_CHANGES,
     },
     ...images(
       "a-language-carried-through-snow",
@@ -3333,7 +3339,7 @@ export const STORIES: Story[] = [
     storyContext: [
       "Aakriti explains how one word can divide and connect: Kashmiri Muslims say “aab” for water, from Persian, while Kashmiri Hindus say “poen”.",
       "Aakriti describes the Persian, Sanskrit and Dardic roots of Kashmiri, its scripts, Nastaliq, Sharada and now Devanagari, and asks for older languages and scripts to be passed on.",
-      WIKITONGUES_ILLUSTRATED_NOTE,
+      WIKITONGUES_ANIMATED_NOTE,
     ],
     themes: ["Language", "Writing", "Script", "Religion", "Heritage"],
     storyType: ["Personal Account", "Customs and Knowledge"],
@@ -3345,7 +3351,7 @@ export const STORIES: Story[] = [
         url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Aakriti_speaking_Kashmiri.webm",
       },
       license: BY_SA_4,
-      changes: WIKITONGUES_ILLUSTRATED_CHANGES,
+      changes: WIKITONGUES_ANIMATED_CHANGES,
     },
     ...images(
       "two-words-for-water",
@@ -3375,7 +3381,7 @@ export const STORIES: Story[] = [
     storyContext: [
       "Ivy remembers Shanghainese at home and Mandarin at school, and worries that many children in Shanghai, nieces and nephews among them, can no longer speak the language at all.",
       "In a city of immigrants, Ivy’s family also spoke the dialects of Ningbo and Suzhou. Shanghainese, Ivy says, is a pretty language “with a lot of music that you can sing”.",
-      WIKITONGUES_ILLUSTRATED_NOTE,
+      WIKITONGUES_ANIMATED_NOTE,
     ],
     themes: ["Language", "Family", "Schooling", "City Life", "Generations"],
     storyType: ["Personal Account", "Reflection"],
@@ -3387,7 +3393,7 @@ export const STORIES: Story[] = [
         url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Ivy_speaking_Shanghainese.webm",
       },
       license: BY_3,
-      changes: WIKITONGUES_ILLUSTRATED_CHANGES,
+      changes: WIKITONGUES_ANIMATED_CHANGES,
     },
     ...images(
       "the-words-we-heard-at-home",
@@ -3417,7 +3423,7 @@ export const STORIES: Story[] = [
     storyContext: [
       "Ona imagines home as a house that grows: the first floor is Mallorca and the lands where Catalan is spoken, and the floors above are still to be built.",
       "For Ona, Catalan is more than a language. It carries history and values, and it is the language in which Ona learned to fight, to defend, to love and to hate.",
-      WIKITONGUES_ILLUSTRATED_NOTE,
+      WIKITONGUES_ANIMATED_NOTE,
     ],
     themes: ["Language", "Home", "Belonging", "Identity", "Youth"],
     storyType: ["Personal Account", "Reflection"],
@@ -3429,7 +3435,7 @@ export const STORIES: Story[] = [
         url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Ona_speaking_Catalan.webm",
       },
       license: BY_3,
-      changes: WIKITONGUES_ILLUSTRATED_CHANGES,
+      changes: WIKITONGUES_ANIMATED_CHANGES,
     },
     ...images(
       "the-house-of-belonging",
@@ -3501,7 +3507,7 @@ export const STORIES: Story[] = [
     storyContext: [
       "Eva never thought the Netherlands had much of a culture. A month in America changed that.",
       "Far from home, Eva began to miss things and to hear how pretty Dutch is. Dutch people, Eva decides, are calm and “don’t long for much more than they have”.",
-      WIKITONGUES_ILLUSTRATED_NOTE,
+      WIKITONGUES_ANIMATED_NOTE,
     ],
     themes: ["Language", "Home", "Travel", "Identity", "Humour"],
     storyType: ["Personal Account", "Reflection"],
@@ -3513,7 +3519,7 @@ export const STORIES: Story[] = [
         url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Eva_speaking_Dutch.webm",
       },
       license: BY_3,
-      changes: WIKITONGUES_ILLUSTRATED_CHANGES,
+      changes: WIKITONGUES_ANIMATED_CHANGES,
     },
     ...images(
       "seeing-home-from-far-away",
@@ -3543,7 +3549,7 @@ export const STORIES: Story[] = [
     storyContext: [
       "Speaking in Tamil, Marapun invites the world to the Cameron Highlands, where Marapun has lived for all 57 years.",
       "Marapun names the family home at Guruvelli Thottam, the religions of Malaysia, the Subramaniam temple and the mossy forest that every visitor should see.",
-      WIKITONGUES_ILLUSTRATED_NOTE,
+      WIKITONGUES_ANIMATED_NOTE,
     ],
     themes: ["Home", "Migration", "Religion", "Place", "Hospitality"],
     storyType: ["Personal Account"],
@@ -3555,7 +3561,7 @@ export const STORIES: Story[] = [
         url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Marapun_speaking_Tamil.webm",
       },
       license: BY_SA_4,
-      changes: WIKITONGUES_ILLUSTRATED_CHANGES,
+      changes: WIKITONGUES_ANIMATED_CHANGES,
     },
     ...images(
       "a-life-in-the-cameron-highlands",
@@ -4532,7 +4538,7 @@ export const STORIES: Story[] = [
     storyContext: [
       "Tunde Odunlade speaks of Ile-Ife as the place all Yoruba people come from, and as a town that sings about everything.",
       "Tunde names Ife’s bronze casting, wood carving and iron smelting, its festivals and its many shrines, and its own foods: jaloke pounded yam with worowo soup.",
-      WIKIMEDIA_NIGERIA_NOTE,
+      WIKIMEDIA_NIGERIA_ANIMATED_NOTE,
     ],
     themes: ["Origins", "Art", "Food", "Festivals", "Identity"],
     storyType: ["Personal Account", "Oral History"],
@@ -4544,7 +4550,7 @@ export const STORIES: Story[] = [
         url: "https://commons.wikimedia.org/wiki/File:Short_oral_history_of_Ile_Ife_in_Ile-Ife_language_by_a_native_speaker.webm",
       },
       license: BY_SA_4,
-      changes: WIKITONGUES_ILLUSTRATED_CHANGES,
+      changes: WIKITONGUES_ANIMATED_CHANGES,
     },
     ...images(
       "ile-ife-where-memory-becomes-art",
