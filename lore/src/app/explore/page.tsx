@@ -3,11 +3,11 @@ import { Suspense } from "react";
 import { ExploreClient } from "@/components/ExploreClient";
 import styles from "@/components/ExploreClient.module.css";
 import { StoryCard } from "@/components/StoryCard";
-import { getTraditionalStories } from "@/lib/stories";
+import { getKinGroups, getTraditionalStories } from "@/lib/stories";
 
 export const metadata: Metadata = {
   title: "Explore",
-  description: "Wander the LORE archive by place, community, language, theme or kind of story.",
+  description: "Wander the LORE archive by place, community, language, theme or kind of story, or set the same kind of tale from different peoples side by side.",
   alternates: { canonical: "/explore" },
 };
 
@@ -35,7 +35,7 @@ export default function ExplorePage() {
         </div>
       }
     >
-      <ExploreClient stories={stories} />
+      <ExploreClient stories={stories} kin={getKinGroups()} />
     </Suspense>
   );
 }
