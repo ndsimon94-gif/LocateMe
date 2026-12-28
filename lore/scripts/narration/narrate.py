@@ -4,8 +4,9 @@ Make the English narration tracks for "Hear it in English".
 For each story, every English line of its transcript is spoken by an AI voice
 (Kokoro, an open-weight text-to-speech model, Apache 2.0, run locally), placed
 at the moment the storyteller says it. The storyteller's own soundtrack stays
-underneath: it dips while the English voice speaks and comes back up in the
-pauses, the way a documentary voice-over does. Songs (lines marked with ♪) are
+underneath, about 22 dB quieter than the English voice while it speaks (measured
+per story, since recordings vary), and comes back up only in songs and pauses
+longer than a few seconds, the way a documentary voice-over does. Songs (lines marked with ♪) are
 left unspoken so the singing is heard.
 
 The result is <slug>.en.m4a, exactly as long as the film, so the site can play
@@ -35,10 +36,12 @@ import sys
 import numpy as np
 
 SR = 48000
-DUCK = 0.22  # storyteller's level under the English voice (about -13 dB)
-FADE = 0.35  # seconds for the dip to go down and come back up
-NARRATION_RMS = 0.085  # about -21 dBFS
-MAX_SPEED = 1.25
+NARRATION_RMS = 0.1  # the English voice, about -20 dBFS
+UNDER_DB = 22  # how far the storyteller sits below the English voice while it speaks
+FADE = 0.5  # seconds for the dip to go down and come back up
+BRIDGE = 3.0  # gaps between English lines shorter than this stay dipped
+MAX_SPEED = 1.2
+JOIN_GAP = 1.2  # subtitle lines this close that split one sentence are read as one
 
 NOTE = re.compile(
     r"unclear|uncertain|untranslated|no english|music|laugh|begins|sound of|unfinished|description|inaudible|applause",
@@ -67,6 +70,32 @@ def clean(text: str) -> str | None:
     t = re.sub(r"\s+", " ", t).strip()
     t = re.sub(r"\s+([,.!?;:])", r"\1", t)
     return t if re.search(r"\w", t) else None
+
+
+SENTENCE_END = re.compile(r"[.!?…:;][\"'”’)\]]*$")
+
+
+def sentences(segs: list[dict]) -> list[dict]:
+    """Join subtitle lines that split one sentence, so each sentence is read in one breath."""
+    out: list[dict] = []
+    for s in segs:
+        text = clean(s["english"])
+        if not text:
+            out.append({"start": s["start"], "end": s["end"], "text": None})
+            continue
+        prev = out[-1] if out else None
+        if (
+            prev
+            and prev["text"]
+            and not SENTENCE_END.search(prev["text"])
+            and s["start"] - prev["end"] < JOIN_GAP
+            and len(prev["text"]) + len(text) < 320
+        ):
+            prev["text"] += " " + text
+            prev["end"] = s["end"]
+        else:
+            out.append({"start": s["start"], "end": s["end"], "text": text})
+    return out
 
 
 def decode(path: str) -> np.ndarray:
@@ -122,12 +151,12 @@ def narrate(story: dict, voice: Voice, audio_dir: str, out_dir: str) -> dict:
     n = len(orig)
     track = np.zeros(n, dtype=np.float32)
     active = np.zeros(n, dtype=np.float32)
-    segs = story["segments"]
+    segs = sentences(story["segments"])
     cursor = 0.0
     spoken = skipped = sped = 0
     worst_lag = 0.0
     for i, s in enumerate(segs):
-        text = clean(s["english"])
+        text = s["text"]
         if not text:
             skipped += 1
             continue
@@ -151,11 +180,20 @@ def narrate(story: dict, voice: Voice, audio_dir: str, out_dir: str) -> dict:
         worst_lag = max(worst_lag, at - s["start"])
         spoken += 1
 
-    # Level the voice, then dip the storyteller under it with soft edges.
+    # Level the voice, then dip the storyteller well under it with soft edges.
     rms = np.sqrt(np.mean(track[active > 0] ** 2)) if active.any() else 1.0
     track *= NARRATION_RMS / max(rms, 1e-6)
-    # Bridge short gaps between lines so the storyteller doesn't pump up and down.
-    gap = int(0.9 * SR)
+    # The recordings vary in loudness: measure the storyteller where the English is
+    # spoken, and set the dip so they sit UNDER_DB below the voice on every story.
+    def rms_of(a: np.ndarray) -> float:
+        loud = a[np.abs(a) > 1e-4]
+        return float(np.sqrt(np.mean(loud**2))) if len(loud) else 0.0
+
+    orig_rms = rms_of(orig[active > 0]) or rms_of(orig) or 1.0
+    full = float(np.clip(NARRATION_RMS * 0.8 / orig_rms, 0.3, 3.0))  # in songs and long pauses
+    under = min(full, NARRATION_RMS * 10 ** (-UNDER_DB / 20) / orig_rms)
+    # Keep it dipped through the short gaps between lines, so it doesn't jump back up.
+    gap = int(BRIDGE * SR)
     idx = np.flatnonzero(np.diff(np.concatenate([[0], active, [0]])))
     starts, ends = idx[::2], idx[1::2]
     for e, s2 in zip(ends[:-1], starts[1:]):
@@ -164,7 +202,8 @@ def narrate(story: dict, voice: Voice, audio_dir: str, out_dir: str) -> dict:
     k = int(FADE * SR)
     kernel = np.ones(k, dtype=np.float32) / k
     env = np.convolve(active, kernel, mode="same")
-    gain = 1.0 - (1.0 - DUCK) * np.clip(env, 0, 1)
+    env = np.clip(env, 0, 1)
+    gain = full - (full - under) * env
     mix = orig * gain + track
     peak = np.max(np.abs(mix))
     if peak > 0.97:
@@ -178,7 +217,7 @@ def narrate(story: dict, voice: Voice, audio_dir: str, out_dir: str) -> dict:
         input=mix.astype(np.float32).tobytes(),
         check=True,
     )
-    return {"slug": slug, "spoken": spoken, "skipped": skipped, "sped_up": sped, "worst_lag_s": round(worst_lag, 1)}
+    return {"slug": slug, "under_db": round(20 * np.log10(NARRATION_RMS / max(rms_of((orig * gain)[active > 0]), 1e-9)), 1), "spoken": spoken, "skipped": skipped, "sped_up": sped, "worst_lag_s": round(worst_lag, 1)}
 
 
 def main() -> None:
