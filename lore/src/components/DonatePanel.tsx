@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { SITE } from "@/data/site";
 import { STRIPE_LINKS, hasStripeLinks } from "@/data/donate-links";
-import { donateLink } from "@/lib/donate";
+import { GIFT_TIERS } from "@/data/gifts";
 import styles from "./DonatePanel.module.css";
 
 const AMOUNTS = [25, 50, 100, 250];
@@ -12,7 +12,7 @@ const AMOUNTS = [25, 50, 100, 250];
 export function DonatePanel() {
   if (hasStripeLinks()) return <LinksPanel />;
   if (SITE.donateProvider === "stripe") return <StripePanel />;
-  return <PayPalPanel />;
+  return <ComingSoonPanel />;
 }
 
 function AmountPicker({ amount, setAmount }: { amount: number | ""; setAmount: (a: number | "") => void }) {
@@ -113,25 +113,31 @@ function StripePanel() {
   );
 }
 
-/** Gifts through Stripe Payment Links: each choice opens a ready-made Stripe checkout page. */
+/**
+ * Gifts through Stripe Payment Links. Each amount names what it goes toward;
+ * choosing one opens a ready-made Stripe checkout page.
+ */
 function LinksPanel() {
   const [frequency, setFrequency] = useState<"once" | "monthly">("once");
-  const [choice, setChoice] = useState<number | "other">(50);
+  const [choice, setChoice] = useState<number | "other">(100);
   const [thanks, setThanks] = useState(false);
   useEffect(() => {
     setThanks(new URLSearchParams(window.location.search).has("thanks"));
   }, []);
 
-  const table = frequency === "once" ? STRIPE_LINKS.once : STRIPE_LINKS.monthly;
-  const amounts = AMOUNTS.filter((a) => table[a]);
-  const other = frequency === "once" ? STRIPE_LINKS.onceOther : undefined;
+  const monthly = frequency === "monthly";
+  const table = monthly ? STRIPE_LINKS.monthly : STRIPE_LINKS.once;
+  const tiers = GIFT_TIERS.filter((t) => table[t.amount]);
+  const amounts = tiers.map((t) => t.amount);
+  const other = monthly ? undefined : STRIPE_LINKS.onceOther;
   const pick = choice === "other" ? (other ? "other" : amounts[0]) : amounts.includes(choice) ? choice : amounts[0];
   const href = pick === "other" ? other : pick ? table[pick] : undefined;
 
   if (thanks) {
     return (
       <div className={styles.panel} role="status">
-        <p>Thank you. Your gift has been received, and a receipt is on its way to your email.</p>
+        <p className={styles.thanks}>Thank you. Your gift has been received, and a receipt is on its way to your email.</p>
+        <p className="meta">Because of you, another story is a little closer to being heard.</p>
         <button type="button" className="btn" onClick={() => setThanks(false)}>
           Give again
         </button>
@@ -142,33 +148,40 @@ function LinksPanel() {
   return (
     <div className={styles.panel}>
       <div className={styles.freq} role="group" aria-label="How often">
-        <button type="button" aria-pressed={frequency === "once"} onClick={() => setFrequency("once")}>
+        <button type="button" aria-pressed={!monthly} onClick={() => setFrequency("once")}>
           Once
         </button>
-        <button type="button" aria-pressed={frequency === "monthly"} onClick={() => setFrequency("monthly")}>
+        <button type="button" aria-pressed={monthly} onClick={() => setFrequency("monthly")}>
           Monthly
         </button>
       </div>
-      <div className={styles.amounts} role="group" aria-label="Amount in US dollars">
-        {amounts.map((a) => (
-          <button key={a} type="button" aria-pressed={pick === a} onClick={() => setChoice(a)}>
-            ${a}
+      <div className={styles.tiers} role="group" aria-label="Choose a gift">
+        {tiers.map((t) => (
+          <button key={t.amount} type="button" className={styles.tier} aria-pressed={pick === t.amount} onClick={() => setChoice(t.amount)}>
+            <span className={styles.tierAmount}>
+              ${t.amount}
+              {monthly && <small> a month</small>}
+            </span>
+            <span className={styles.tierTitle}>{t.title}</span>
+            <span className={styles.tierText}>{monthly ? t.monthly : t.once}</span>
           </button>
         ))}
         {other && (
-          <button type="button" aria-pressed={pick === "other"} onClick={() => setChoice("other")}>
-            Other
+          <button type="button" className={styles.tier} aria-pressed={pick === "other"} onClick={() => setChoice("other")}>
+            <span className={styles.tierAmount}>Your amount</span>
+            <span className={styles.tierTitle}>Give what feels right</span>
+            <span className={styles.tierText}>Every gift, of any size, goes toward recording, translating and caring for stories.</span>
           </button>
         )}
       </div>
       {href && (
         <a href={href} className="btn btn-solid">
-          {pick === "other" ? "Choose an amount and give" : `Give $${pick}${frequency === "monthly" ? " a month" : ""}`}
+          {pick === "other" ? "Choose an amount and give" : `Give $${pick}${monthly ? " a month" : ""}`}
         </a>
       )}
       <p className="meta">
         Payments are handled securely by Stripe. You can give by card, or by Apple Pay or Google Pay where your device offers them
-        {frequency === "monthly" ? (
+        {monthly ? (
           <>
             . To change or stop a monthly gift at any time, <Link href="/contact?topic=supporter">write to us</Link>.
           </>
@@ -180,29 +193,12 @@ function LinksPanel() {
   );
 }
 
-function PayPalPanel() {
-  const [amount, setAmount] = useState<number | "">(50);
-  const link = donateLink(SITE.donateUrl, amount || undefined);
-
-  if (!link) {
-    return (
-      <div className={styles.panel}>
-        <p className="meta">
-          Online giving opens soon. Until then, <Link href="/contact?topic=supporter">write to us</Link> and we’ll tell you how to give.
-        </p>
-      </div>
-    );
-  }
-
+/** Shown only if no Stripe links are set and Stripe Checkout isn't switched on. */
+function ComingSoonPanel() {
   return (
     <div className={styles.panel}>
-      {link.presetsAmount && <AmountPicker amount={amount} setAmount={setAmount} />}
-      <a href={link.href} className="btn btn-solid" target="_blank" rel="noopener">
-        {link.presetsAmount && amount ? `Give $${amount} with PayPal` : "Give with PayPal"}
-      </a>
       <p className="meta">
-        Gifts are received through the PayPal account of Art of Mastery, the nonprofit behind LORE. You can give with a card or a
-        PayPal account, once or every month.
+        Online giving opens soon. Until then, <Link href="/contact?topic=supporter">write to us</Link> and we’ll tell you how to give.
       </p>
     </div>
   );

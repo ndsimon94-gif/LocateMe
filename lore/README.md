@@ -22,7 +22,8 @@ Pages, filters, the map, search, "Echoes" and related stories are all **derived*
 | `src/data/types.ts` | The `Story` data model (with comments on every field) |
 | `src/data/stories.ts` | **12 fictional DEMO records.** Every one is `demo: true` and labelled on the site |
 | `src/data/taxonomy.ts` | Story-type descriptions and region order. It only describes; it never limits what appears |
-| `src/data/site.ts` | Donate URL, contact email, social links (placeholders) |
+| `src/data/site.ts` | Contact email, social links (placeholders) |
+| `src/data/donate-links.ts` | Art of Mastery's Stripe Payment Links for gifts (once and monthly) |
 | `src/lib/stories.ts` | The only access layer: queries, facets, filtering, search, related stories |
 
 ### Adding real stories
@@ -71,7 +72,7 @@ Everything that differs between environments is an environment variable, listed 
 | --- | --- |
 | `NEXT_PUBLIC_SITE_URL` | The public web address. Link previews (the share image) are built from it |
 | `NEXT_PUBLIC_MEDIA_BASE` | Where the films are served from (the R2 bucket's public address) |
-| `NEXT_PUBLIC_CONTACT_EMAIL`, `NEXT_PUBLIC_DONATE_URL`, `NEXT_PUBLIC_YOUTUBE_URL`, `NEXT_PUBLIC_INSTAGRAM_URL` | Public links |
+| `NEXT_PUBLIC_CONTACT_EMAIL`, `NEXT_PUBLIC_YOUTUBE_URL`, `NEXT_PUBLIC_INSTAGRAM_URL` | Public links |
 
 ## Hosting on Cloudflare
 

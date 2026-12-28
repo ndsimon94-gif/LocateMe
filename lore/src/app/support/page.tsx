@@ -4,6 +4,7 @@ import { ArchiveSlideshow } from "@/components/ArchiveSlideshow";
 import { DonatePanel } from "@/components/DonatePanel";
 import p from "@/components/Page.module.css";
 import { Reveal } from "@/components/Reveal";
+import { GOALS } from "@/data/gifts";
 import { getAllStories, getArchiveSlides } from "@/lib/stories";
 import styles from "./support.module.css";
 
@@ -12,15 +13,6 @@ export const metadata: Metadata = {
   description: "LORE is a nonprofit. Your support helps record, translate and care for stories, and the people who tell them.",
   alternates: { canonical: "/support" },
 };
-
-const HELPS = [
-  "Recording stories, simply and well",
-  "Translating and subtitling, so more people can listen",
-  "Archiving recordings carefully and responsibly",
-  "Supporting storytellers and their communities",
-  "Hiring local filmmakers and editors when they’re needed",
-  "Keeping the public archive open, and free to listen to",
-];
 
 /** Places the stories come from, as pictured on their story pages. */
 const PLACES = [
@@ -60,19 +52,40 @@ export default function SupportPage() {
         </Reveal>
       </section>
 
-      <section className="section" style={{ paddingTop: 0 }}>
+      <section className="section" style={{ paddingTop: 0 }} aria-labelledby="goals-title">
         <div className={`wrap ${p.bandGrid}`}>
           <Reveal>
-            <p className="label label-rule">What your support makes possible</p>
+            <p className="label label-rule">What we’re working toward</p>
+            <h2 id="goals-title" className="display h2">
+              Stories that <em>outlive us.</em>
+            </h2>
           </Reveal>
-          <ol className={p.list}>
-            {HELPS.map((h, i) => (
-              <Reveal as="li" key={h} delay={i * 90}>
-                <span aria-hidden="true">{["i", "ii", "iii", "iv", "v", "vi"][i]}.</span>
-                <span>{h}</span>
+          <ol className={styles.goals}>
+            {GOALS.map((g, i) => (
+              <Reveal as="li" key={g.title} delay={i * 90}>
+                <span aria-hidden="true">{["i", "ii", "iii"][i]}.</span>
+                <div>
+                  <h3>{g.title}</h3>
+                  <p>{g.text}</p>
+                </div>
               </Reveal>
             ))}
           </ol>
+        </div>
+      </section>
+
+      <section className={`section ${styles.give}`} aria-labelledby="donate-title" id="donate">
+        <div className="wrap">
+          <Reveal className={styles.giveHead}>
+            <p className="label label-rule">Donate</p>
+            <h2 id="donate-title" className="display h2">
+              Choose what <em>your gift does.</em>
+            </h2>
+            <p>Give once, or give each month. Each amount below goes toward a different part of the work.</p>
+          </Reveal>
+          <Reveal delay={150}>
+            <DonatePanel />
+          </Reveal>
         </div>
       </section>
 
@@ -110,18 +123,10 @@ export default function SupportPage() {
       <section className={`section ${styles.ways}`} aria-labelledby="ways-title">
         <div className="wrap">
           <h2 id="ways-title" className="sr-only">
-            Ways to support
+            Other ways to support
           </h2>
-          <div className={p.split}>
-            <Reveal className={`${p.panel} ${styles.donate}`} id="donate">
-              <p className="label">Donate</p>
-              <h3>Give once, or give each month</h3>
-              <p>Every gift, of any size, goes toward recording, translating and caring for stories.</p>
-              <div className={p.push}>
-                <DonatePanel />
-              </div>
-            </Reveal>
-            <Reveal className={p.panel} delay={150}>
+          <div className={`${p.split} ${styles.two}`}>
+            <Reveal className={p.panel}>
               <p className="label">Become a Supporter</p>
               <h3>Walk alongside the archive</h3>
               <p>
@@ -133,7 +138,7 @@ export default function SupportPage() {
                 </Link>
               </div>
             </Reveal>
-            <Reveal className={p.panel} delay={300}>
+            <Reveal className={p.panel} delay={150}>
               <p className="label">Partner With LORE</p>
               <h3>For foundations, institutions & organisations</h3>
               <p>
