@@ -16,9 +16,15 @@ import styles from "./StoryPlayer.module.css";
  * Every story can also be listened to: "Listen" swaps the film for its
  * soundtrack alone, shows the English of each line as it is spoken over a
  * still from the film, and keeps playing with the screen locked.
+ *
+ * Where a story has an English narration, "English voice" lets it be heard
+ * in English instead of read: an AI voice speaks the translation over the
+ * storyteller, whose own voice stays audible underneath. It is always
+ * labelled as an AI voice.
  */
 export function StoryPlayer({
   media,
+  narration,
   poster,
   title,
   storyteller,
@@ -28,6 +34,8 @@ export function StoryPlayer({
   listenImage,
 }: {
   media: StoryMedia;
+  /** English narration track (AI voice), when there is one. */
+  narration?: string;
   poster: StoryImage;
   /** Shown behind the words while listening. */
   listenImage?: StoryImage;
@@ -124,6 +132,9 @@ export function StoryPlayer({
         {pb.canListen && media.audio && (
           <audio ref={pb.registerAudio} src={sitePath(media.audio)} preload="none" suppressHydrationWarning />
         )}
+        {pb.canEnglish && narration && (
+          <audio ref={pb.registerNarration} src={sitePath(narration)} preload="none" suppressHydrationWarning />
+        )}
         {media.src ? (
           <video
             ref={pb.registerVideo}
@@ -159,6 +170,7 @@ export function StoryPlayer({
                   <p className="label">{started ? (pb.playing ? "Listening" : "Paused") : "Listen to the story"}</p>
                   <p className={styles.listenName}>{title}</p>
                   <p className={styles.listenTeller}>Told by {storyteller}</p>
+                  {pb.english && <p className={styles.listenAi}>Read in English by an AI voice</p>}
                 </div>
               )}
             </div>
@@ -185,6 +197,25 @@ export function StoryPlayer({
           </div>
         )}
 
+        {pb.canEnglish && (
+          <div className={styles.englishSwitch}>
+            <button
+              type="button"
+              aria-pressed={pb.english}
+              onClick={() => pb.setEnglish(!pb.english)}
+              title="Hear the story read in English by an AI voice. The storyteller can still be heard underneath."
+            >
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
+                <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" />
+                <path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" />
+              </svg>
+              English voice
+              <span className={styles.aiTag}>AI</span>
+            </button>
+            {pb.english && <p className={styles.englishNote}>Read by an AI voice from LORE’s translation. The storyteller is heard underneath.</p>}
+          </div>
+        )}
+
         {!started && !listening && (
           <button type="button" className={styles.bigPlay} onClick={toggle} aria-label={`Play ${title}`}>
             <span className={styles.bigPlayIcon} aria-hidden="true">
@@ -194,6 +225,7 @@ export function StoryPlayer({
             </span>
             <span className={styles.bigPlayText}>
               {media.src ? "Watch" : "Listen"}
+              {pb.english ? " in English" : ""}
               <small>{formatDuration(pb.duration)}</small>
             </span>
           </button>
@@ -207,7 +239,7 @@ export function StoryPlayer({
               </svg>
             </span>
             <span className={styles.bigPlayText}>
-              Listen
+              Listen{pb.english ? " in English" : ""}
               <small>{formatDuration(pb.duration)}</small>
             </span>
           </button>

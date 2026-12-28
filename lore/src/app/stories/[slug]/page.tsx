@@ -8,6 +8,7 @@ import { PlaceGlobe } from "@/components/story/PlaceGlobe";
 import { SaveOffline } from "@/components/story/SaveOffline";
 import { PlaybackProvider } from "@/components/story/Playback";
 import { StoryPlayer } from "@/components/story/StoryPlayer";
+import { narrationFor } from "@/data/narration";
 import { Transcript } from "@/components/story/Transcript";
 import { FILM_IMAGE_CREDITS } from "@/data/film-credits";
 import type { ProtocolLevel } from "@/data/types";
@@ -61,6 +62,7 @@ export default async function StoryPage({ params }: PageProps<"/stories/[slug]">
 
   const related = getRelated(story);
   const hasOriginalText = story.transcript.some((s) => s.original);
+  const narration = story.demo ? undefined : narrationFor(story.slug);
   const protocol = PROTOCOL[story.culturalProtocol.level];
   const sections = [
     { id: "about", label: "About this story" },
@@ -76,7 +78,7 @@ export default async function StoryPage({ params }: PageProps<"/stories/[slug]">
   const breadcrumbLd = storyBreadcrumbLd(story);
 
   return (
-    <PlaybackProvider segments={story.transcript} duration={story.duration} hasVideo={!!story.video.src} hasAudio={!!story.video.audio} initialCaptions={story.video.burnedInSubtitles ? "off" : "en"}>
+    <PlaybackProvider segments={story.transcript} duration={story.duration} hasVideo={!!story.video.src} hasAudio={!!story.video.audio} hasNarration={!!narration} initialCaptions={story.video.burnedInSubtitles ? "off" : "en"}>
       <article>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(breadcrumbLd) }} />
         {videoLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(videoLd) }} />}
@@ -85,6 +87,7 @@ export default async function StoryPage({ params }: PageProps<"/stories/[slug]">
           <div className={styles.filmInner}>
             <StoryPlayer
               media={story.video}
+              narration={narration}
               poster={story.thumbnail}
               title={story.title}
               storyteller={story.storyteller}

@@ -718,8 +718,10 @@ li[data-active="true"] .line {
     letter-spacing: 0.08em;
   }
   .idle .controls,
-  .idle .modeSwitch {
+  .idle .modeSwitch,
+  .idle .englishSwitch {
     opacity: 1;
+    pointer-events: auto;
   }
   .demoNote {
     top: 0.6rem;
@@ -732,4 +734,93 @@ li[data-active="true"] .line {
     font-size: 0;
     gap: 0;
   }
+}
+
+/* "English voice": hear the story read in English by an AI voice. */
+.englishSwitch {
+  position: absolute;
+  top: clamp(0.6rem, 2vw, 1.2rem);
+  left: clamp(0.6rem, 2vw, 1.2rem);
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.4rem;
+  max-width: min(17rem, 45%);
+  transition: opacity 600ms var(--ease);
+}
+.englishSwitch button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 40px;
+  padding: 0 0.95rem;
+  border-radius: 999px;
+  background: rgba(12, 10, 8, 0.55);
+  border: 1px solid rgba(244, 236, 223, 0.18);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: rgba(244, 236, 223, 0.72);
+  font: inherit;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 300ms var(--ease), color 300ms var(--ease);
+}
+.englishSwitch button:hover {
+  color: var(--night-ink);
+}
+.englishSwitch button[aria-pressed="true"] {
+  background: var(--night-ink);
+  color: var(--night);
+}
+.englishSwitch button:focus-visible {
+  outline: 2px solid var(--night-ink);
+  outline-offset: 2px;
+}
+.aiTag {
+  font-family: var(--font-sans);
+  font-size: 0.58rem;
+  letter-spacing: 0.1em;
+  padding: 0.05rem 0.3rem;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  opacity: 0.8;
+}
+.englishNote {
+  margin: 0;
+  padding: 0.35rem 0.6rem;
+  border-radius: 6px;
+  background: rgba(12, 10, 8, 0.55);
+  font-family: var(--font-sans);
+  font-size: 0.66rem;
+  line-height: 1.4;
+  color: rgba(239, 230, 214, 0.8);
+}
+.idle .englishSwitch {
+  opacity: 0;
+  pointer-events: none;
+}
+.listenAi {
+  margin: 0.6rem 0 0;
+  font-family: var(--font-sans);
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(239, 230, 214, 0.6);
+}
+@media (max-width: 600px) {
+  .englishSwitch button {
+    min-height: 34px;
+    padding: 0 0.7rem;
+    font-size: 0.72rem;
+  }
+  .englishNote {
+    display: none;
+  }
+}
+.listening.idle .englishSwitch {
+  opacity: 1;
+  pointer-events: auto;
 }
