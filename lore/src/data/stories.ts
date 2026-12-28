@@ -123,6 +123,7 @@ import { THE_ANTELOPE_WHO_CROSSED_THE_LAKE } from "./transcripts/the-antelope-wh
 import { THE_FOOD_WE_REMEMBER } from "./transcripts/the-food-we-remember";
 import { THE_MEAT_HE_WOULD_NOT_LEAVE_BEHIND } from "./transcripts/the-meat-he-would-not-leave-behind";
 import { THE_WISDOM_OF_AN_OLD_FATHER } from "./transcripts/the-wisdom-of-an-old-father";
+import { TALES_OF_DAMING_LAKE } from "./transcripts/tales-of-daming-lake";
 import type { Language, Story } from "./types";
 
 /**
@@ -5059,5 +5060,47 @@ export const STORIES: Story[] = [
       "Illustration of a cat fighting a huge shadowy creature",
     ),
     pullQuote: "My father taught me how to do it. He said, ‘Take a cat.’",
+  },
+  {
+    id: "lore-0117",
+    slug: "tales-of-daming-lake",
+    title: "Tales of Daming Lake",
+    storyteller: "Guan Shuyuan",
+    storytellerRole: "storyteller",
+    storytellerBio:
+      "Guan Shuyuan is from Jinan, in Shandong Province, and grew up hearing the legends of Daming Lake from a grandfather. Recorded for LORE at the edge of the lake.",
+    community: "People of Jinan",
+    place: "Daming Lake, Jinan",
+    country: "China",
+    region: "Asia",
+    coordinates: [117.02, 36.68],
+    language: L.cmn,
+    subtitleLanguages: [L.en],
+    duration: 287,
+    description:
+      "Daming Lake was once dry land with a great temple on it. Guan Shuyuan tells the grandfather’s legend of how a wicked abbot’s crime brought down the temple and filled the valley with water.",
+    storyContext: [
+      "Daming Lake was once dry land with a great temple on it. Guan Shuyuan tells the grandfather’s legend of how a wicked abbot’s crime brought down the temple and filled the valley with water.",
+      "The abbot, Monk Ma, imprisons a young woman who came to pray for her sick mother. Her cry reaches the Jade Emperor, thunder destroys the temple and water rises where it stood. The legend explains the lake’s white lotuses, its big-bellied toads that cannot croak, and its other wonders.",
+      "Content note: the legend includes sexual violence and a suicide. Both are told briefly, and the film’s illustrations show them only indirectly.",
+    ],
+    themes: ["Lakes", "Justice", "Transformation", "Grandparents", "Landmarks"],
+    storyType: ["Legend", "Story of Place", "Origin Story"],
+    transcript: TALES_OF_DAMING_LAKE,
+    culturalProtocol: {
+      level: "attribution",
+      notes: [
+        "Please credit Guan Shuyuan and LORE when you share or quote this story.",
+        "This legend includes sexual violence and a suicide.",
+      ],
+      steward: "LORE",
+    },
+    publicationDate: "2026-12-28",
+    ...images(
+      "tales-of-daming-lake",
+      "Guan Shuyuan speaking beside Daming Lake",
+      "Illustration of water bursting up through a collapsed temple",
+    ),
+    pullQuote: "The dry ground where Daming Temple stood turned into a vast expanse of water.",
   },
 ];

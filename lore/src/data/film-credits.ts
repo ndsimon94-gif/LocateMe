@@ -10,6 +10,9 @@ export interface FilmImageCredit {
 }
 
 export const FILM_IMAGE_CREDITS: Record<string, FilmImageCredit[]> = {
+  "tales-of-daming-lake": [
+    { what: "Under-Moon Pavilion, Daming Lake, 2012", by: "rheins", license: "CC BY 3.0", url: "https://commons.wikimedia.org/wiki/File:%E6%9C%88%E4%B8%8B%E4%BA%AD_-_Under-Moon_Pavilion_-_2012.06_-_panoramio.jpg" },
+  ],
   "a-canoe-from-the-forest": [
     { what: "Toran Bay, Fakfak Regency, West Papua", by: "Aldi bimantara22", license: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Teluk_Toran_Fakfak_Papua.jpg" },
     { what: "Wayob Beach, Fakfak, West Papua", by: "Aldi bimantara22", license: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Pantai_Wayob_Fakfak.jpg" },

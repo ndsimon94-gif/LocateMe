@@ -111,6 +111,7 @@ export const TALE_KIN: TaleKin[] = [
       "yeyemoolu-the-queen-who-became-a-well",
       "the-whale-around-efate",
       "levator-the-river-dragon",
+      "tales-of-daming-lake",
     ],
   },
   {
