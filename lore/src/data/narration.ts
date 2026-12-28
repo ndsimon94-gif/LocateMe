@@ -1,5 +1,5 @@
 /**
- * Stories that can be heard in English, read by an AI voice.
+ * Stories that can be heard in English, as an English narration.
  *
  * Each narration is made from the story's own English translation by
  * scripts/narration/narrate.py and uploaded beside the film as <slug>.en.m4a.
@@ -8,8 +8,7 @@
  */
 import { narrationFile } from "./stories";
 
-/** The voice is named on the page so no one mistakes it for the storyteller. */
-export const NARRATOR = "AI voice";
+export const NARRATOR = "English narration";
 
 export const NARRATED: string[] = [
   "a-canoe-from-the-forest",

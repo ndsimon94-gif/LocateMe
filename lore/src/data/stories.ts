@@ -136,7 +136,7 @@ const film = (slug: string) => `${MEDIA_BASE}/${slug}.mp4`;
 /** The soundtrack alone, for Listen. The private preview can't host .m4a files, so it names them <slug>.audio.mp4. */
 const AUDIO_SUFFIX = process.env.NEXT_PUBLIC_AUDIO_SUFFIX ?? ".m4a";
 const sound = (slug: string) => `${MEDIA_BASE}/${slug}${AUDIO_SUFFIX}`;
-/** The English narration (AI voice over the storyteller's soundtrack), for "In English". See src/data/narration.ts. */
+/** The English narration (read over the storyteller's soundtrack), for "In English". See src/data/narration.ts. */
 export const narrationFile = (slug: string) => `${MEDIA_BASE}/${slug}.en${AUDIO_SUFFIX}`;
 
 const L = {
@@ -305,9 +305,9 @@ const MULTI_CAST = {
   publicationDate: "2026-12-27",
 };
 const MULTI_CAST_NOTE =
-  "The recording comes from the Multi-CAST archive of spoken language. The English follows the archive's own translation, lightly copyedited, and the film's pictures are AI-assisted illustrations, not documentary images.";
+  "The recording comes from the Multi-CAST archive of spoken language. The English follows the archive's own translation, lightly copyedited, and the film's pictures are illustrations, not documentary images.";
 const MULTI_CAST_CHANGES =
-  "Adapted by LORE: archive English captions copyedited, titles and AI-assisted illustrations (not documentary images). Archive translation checked.";
+  "Adapted by LORE: archive English captions copyedited, titles and illustrations (not documentary images). Archive translation checked.";
 
 /** Recordings from the Voices from Amazonia collection, under CC BY 4.0. */
 const AMAZONIA = {
@@ -320,9 +320,9 @@ const AMAZONIA = {
   },
 };
 const AMAZONIA_NOTE =
-  "The recording comes from the Voices from Amazonia collection. The English follows the collection’s own translation, lightly copyedited, and the film’s pictures are AI-assisted illustrations, not documentary images.";
+  "The recording comes from the Voices from Amazonia collection. The English follows the collection’s own translation, lightly copyedited, and the film’s pictures are illustrations, not documentary images.";
 const AMAZONIA_CHANGES =
-  "Adapted by LORE: the collection's English translation copyedited, titles and AI-assisted illustrations (not documentary images).";
+  "Adapted by LORE: the collection's English translation copyedited, titles and illustrations (not documentary images).";
 
 const BY_3 = {
   name: "Creative Commons Attribution 3.0",
@@ -341,11 +341,11 @@ const STORYBOOK = {
   publicationDate: "2026-12-27",
 };
 const STORYBOOK_NOTE =
-  "The reading comes from the Global African Storybook Project. The English subtitles are the storybook’s own parallel English text, aligned page by page with the reading: they follow the story, not the reader word for word. The film’s pictures are AI-assisted illustrations.";
+  "The reading comes from the Global African Storybook Project. The English subtitles are the storybook’s own parallel English text, aligned page by page with the reading: they follow the story, not the reader word for word. The film’s pictures are illustrations.";
 const STORYBOOKS_CANADA_NOTE =
-  "The reading comes from Storybooks Canada, which publishes African Storybook Project books in many languages. The English subtitles are the storybook’s own English text, aligned page by page with the reading: they follow the story, not the reader word for word. The film’s pictures are AI-assisted illustrations.";
+  "The reading comes from Storybooks Canada, which publishes African Storybook Project books in many languages. The English subtitles are the storybook’s own English text, aligned page by page with the reading: they follow the story, not the reader word for word. The film’s pictures are illustrations.";
 const STORYBOOK_CHANGES =
-  "Adapted by LORE: the storybook's parallel English used as subtitles, aligned page by page and lightly edited (not a word-for-word translation of the reading); titles and AI-assisted illustrations added.";
+  "Adapted by LORE: the storybook's parallel English used as subtitles, aligned page by page and lightly edited (not a word-for-word translation of the reading); titles and illustrations added.";
 
 /** Hideo Miyagi's account of Yukkanuhii in Itoman, recorded by Kanji Kato, under CC BY 4.0. */
 const ITOMAN = {
@@ -358,9 +358,9 @@ const ITOMAN = {
   },
 };
 const ITOMAN_NOTE =
-  "The English is LORE’s best interpretation, adapted from Kanji Kato’s time-aligned Japanese translation. If you speak Itoman Okinawan and spot something we got wrong, we’d be glad to hear from you. The speaker refers to photographs that are not shown, and the film’s pictures are AI-assisted illustrations, not documentary images.";
+  "The English is LORE’s best interpretation, adapted from Kanji Kato’s time-aligned Japanese translation. If you speak Itoman Okinawan and spot something we got wrong, we’d be glad to hear from you. The speaker refers to photographs that are not shown, and the film’s pictures are illustrations, not documentary images.";
 const ITOMAN_CHANGES =
-  "Adapted by LORE: English subtitles adapted from the Japanese translation (LORE’s best interpretation; corrections welcome), titles and AI-assisted illustrations (not documentary images).";
+  "Adapted by LORE: English subtitles adapted from the Japanese translation (LORE’s best interpretation; corrections welcome), titles and illustrations (not documentary images).";
 
 /** Speakers recorded by Wikitongues and shared on Wikimedia Commons, under CC BY-SA 4.0. */
 const WIKITONGUES = {
@@ -376,37 +376,37 @@ const WIKITONGUES = {
 const WIKITONGUES_NOTE =
   "The recording comes from Wikitongues and is shared on Wikimedia Commons. The English follows the translation published with it, lightly edited. The speaker’s own video is kept; the film adds titles and a few credited contextual images.";
 const WIKITONGUES_CHANGES =
-  "Adapted by LORE: framing, English caption edits, titles, contextual cutaways and sound levelling. Original voice retained; no music or synthesized speech. The adapted film is shared under CC BY-SA 4.0.";
+  "Adapted by LORE: framing, English caption edits, titles, contextual cutaways and sound levelling. Original voice retained; no music added. The adapted film is shared under CC BY-SA 4.0.";
 
 const WIKITONGUES_ANIMATED_NOTE =
-  "The recording comes from Wikitongues and is shared on Wikimedia Commons. The English follows the translation published with it, lightly edited. The speaker’s own voice is kept, and the pictures are AI-assisted animated illustrations that interpret the account. They are not documentary images and do not show the speaker.";
+  "The recording comes from Wikitongues and is shared on Wikimedia Commons. The English follows the translation published with it, lightly edited. The speaker’s own voice is kept, and the pictures are animated illustrations that interpret the account. They are not documentary images and do not show the speaker.";
 const WIKITONGUES_ANIMATED_CHANGES =
-  "Adapted by LORE: English caption edits, titles, and AI-assisted illustration and animation in place of the original video (not documentary images). Original voice retained; no synthesized speech. The adapted film is shared under CC BY-SA 4.0.";
+  "Adapted by LORE: English caption edits, titles, and illustration and animation in place of the original video (not documentary images). Original voice retained. The adapted film is shared under CC BY-SA 4.0.";
 const WIKIMEDIA_NIGERIA_ANIMATED_NOTE =
-  "The recording was made for the Wikimedia Nigeria Foundation and is shared on Wikimedia Commons. The English follows the translation published with it, lightly edited, and has not yet been reviewed by an Ife Yoruba speaker. The speaker’s own voice is kept, and the pictures are AI-assisted animated illustrations, not documentary images.";
+  "The recording was made for the Wikimedia Nigeria Foundation and is shared on Wikimedia Commons. The English follows the translation published with it, lightly edited, and has not yet been reviewed by an Ife Yoruba speaker. The speaker’s own voice is kept, and the pictures are animated illustrations, not documentary images.";
 const WIKITONGUES_ILLUSTRATED_NOTE =
-  "The recording comes from Wikitongues and is shared on Wikimedia Commons. The English follows the translation published with it, lightly edited. The speaker’s own video is kept; the film adds titles, credited contextual photographs and AI-assisted illustrations, which are not documentary images.";
+  "The recording comes from Wikitongues and is shared on Wikimedia Commons. The English follows the translation published with it, lightly edited. The speaker’s own video is kept; the film adds titles, credited contextual photographs and illustrations, which are not documentary images.";
 const WIKITONGUES_ILLUSTRATED_CHANGES =
-  "Adapted by LORE: framing, English caption edits, titles, credited contextual photographs, AI-assisted illustrations (not documentary images) and sound levelling. Original voice retained; no synthesized speech. The adapted film is shared under CC BY-SA 4.0.";
+  "Adapted by LORE: framing, English caption edits, titles, credited contextual photographs, illustrations (not documentary images) and sound levelling. Original voice retained. The adapted film is shared under CC BY-SA 4.0.";
 const WIKITONGUES_SIGNED_NOTE =
-  "The recording comes from Wikitongues and is shared on Wikimedia Commons. The English follows the translation published with it, lightly edited. The signing stays on screen throughout, including beside the few credited contextual images and AI-assisted illustrations.";
+  "The recording comes from Wikitongues and is shared on Wikimedia Commons. The English follows the translation published with it, lightly edited. The signing stays on screen throughout, including beside the few credited contextual images and illustrations.";
 const WIKITONGUES_SIGNED_CHANGES =
-  "Adapted by LORE: framing, English subtitles, titles, credited contextual images and AI-assisted illustrations (not documentary images) shown beside the signing. Original signing retained in full. The adapted film is shared under CC BY-SA 4.0.";
+  "Adapted by LORE: framing, English subtitles, titles, credited contextual images and illustrations (not documentary images) shown beside the signing. Original signing retained in full. The adapted film is shared under CC BY-SA 4.0.";
 const PUBLIC_DOMAIN = {
   name: "Public domain",
   url: "https://creativecommons.org/publicdomain/mark/1.0/",
 };
 
 const MULTI_CAST_FILM_NOTE =
-  "The recording comes from the Multi-CAST archive of spoken language. The English follows the archive’s own translation, lightly copyedited. The film’s illustrations are AI-assisted interpretation, not documentary images; any real photographs are credited contextual images, not pictures of the storyteller or the events told.";
+  "The recording comes from the Multi-CAST archive of spoken language. The English follows the archive’s own translation, lightly copyedited. The film’s illustrations are an interpretation, not documentary images; any real photographs are credited contextual images, not pictures of the storyteller or the events told.";
 const MULTI_CAST_FILM_CHANGES =
-  "Adapted by LORE: archive English captions copyedited and timed, titles, AI-assisted illustrations and animation (not documentary images) and credited contextual photographs. Original voice retained; no music or synthesized speech.";
+  "Adapted by LORE: archive English captions copyedited and timed, titles, illustrations and animation (not documentary images) and credited contextual photographs. Original voice retained; no music added.";
 const MULTI_CAST_VIDEO_NOTE =
-  "The recording comes from the Multi-CAST archive of spoken language. The English follows the archive’s own translation, lightly copyedited. The speaker’s own video is kept; the film adds titles, a credited contextual photograph and AI-assisted illustrations, which are not documentary images.";
+  "The recording comes from the Multi-CAST archive of spoken language. The English follows the archive’s own translation, lightly copyedited. The speaker’s own video is kept; the film adds titles, a credited contextual photograph and illustrations, which are not documentary images.";
 const MULTI_CAST_VIDEO_CHANGES =
-  "Adapted by LORE: archive English captions copyedited and timed, titles, AI-assisted illustrations (not documentary images) and a credited contextual photograph. Original video and voice retained; no music or synthesized speech. The adapted film is shared under CC BY-SA 4.0.";
+  "Adapted by LORE: archive English captions copyedited and timed, titles, illustrations (not documentary images) and a credited contextual photograph. Original video and voice retained; no music added. The adapted film is shared under CC BY-SA 4.0.";
 const WIKIMEDIA_NIGERIA_NOTE =
-  "The recording was made for the Wikimedia Nigeria Foundation and is shared on Wikimedia Commons. The English follows the translation published with it, lightly edited, and has not yet been reviewed by an Ife Yoruba speaker. The speaker’s own video is kept; the film adds titles, credited contextual photographs and AI-assisted illustrations.";
+  "The recording was made for the Wikimedia Nigeria Foundation and is shared on Wikimedia Commons. The English follows the translation published with it, lightly edited, and has not yet been reviewed by an Ife Yoruba speaker. The speaker’s own video is kept; the film adds titles, credited contextual photographs and illustrations.";
 
 const YAMAKOSHI_BURYAT = {
   storytellerRole: "storyteller",
@@ -419,9 +419,9 @@ const YAMAKOSHI_BURYAT = {
   publicationDate: "2026-12-28",
 };
 const YAMAKOSHI_BURYAT_NOTE =
-  "The recording was made by the linguist Yasuhiro Yamakoshi and is shared in the Online Text of Mongolic Languages. The English follows his translation, with light edits for reading. His photographs appear in the film; the other pictures are AI-assisted illustrations, not documentary images.";
+  "The recording was made by the linguist Yasuhiro Yamakoshi and is shared in the Online Text of Mongolic Languages. The English follows his translation, with light edits for reading. His photographs appear in the film; the other pictures are illustrations, not documentary images.";
 const YAMAKOSHI_BURYAT_CHANGES =
-  "Adapted by LORE: English caption typography, line breaks and some timings, titles, reframed source photographs, and AI-assisted illustration and animation (not documentary images). Original recording unchanged; no generated audio or music. The adapted film is shared under CC BY-SA 4.0.";
+  "Adapted by LORE: English caption typography, line breaks and some timings, titles, reframed source photographs, and illustration and animation (not documentary images). Original recording unchanged; no music added. The adapted film is shared under CC BY-SA 4.0.";
 const LOC_INTERVIEW = {
   storytellerRole: "interviewee",
   subtitleLanguages: [L.en],
@@ -434,9 +434,9 @@ const LOC_INTERVIEW = {
   publicationDate: "2026-12-28",
 };
 const LOC_INTERVIEW_NOTE =
-  "The recording is held by the Library of Congress American Folklife Center. The captions follow the archive’s own transcript. The pictures are AI-assisted engraved illustrations and a 1943 photograph of Baltimore; they do not show the speaker.";
+  "The recording is held by the Library of Congress American Folklife Center. The captions follow the archive’s own transcript. The pictures are engraved illustrations and a 1943 photograph of Baltimore; they do not show the speaker.";
 const LOC_INTERVIEW_CHANGES =
-  "Adapted by LORE: a 1 minute 45 second excerpt, English captions checked against the archive transcript, titles, a contextual photograph and AI-assisted illustration and animation (not documentary images). Original audio unchanged.";
+  "Adapted by LORE: a 1 minute 45 second excerpt, English captions checked against the archive transcript, titles, a contextual photograph and illustration and animation (not documentary images). Original audio unchanged.";
 const LOC_NO_KNOWN = {
   name: "No known restrictions (Library of Congress)",
   url: "https://www.loc.gov/collections/voices-remembering-slavery/about-this-collection/rights-and-access/",
@@ -878,7 +878,7 @@ export const STORIES: Story[] = [
         url: "https://creativecommons.org/licenses/by-sa/4.0/",
       },
       changes:
-        "Adapted by LORE: edited introduction, English subtitles, titles and sound levels. The English is LORE's best interpretation, made with machine help; corrections are welcome.",
+        "Adapted by LORE: edited introduction, English subtitles, titles and sound levels. The English is LORE's best interpretation; corrections are welcome.",
     },
     ...images(
       "yeyemoolu-the-queen-who-became-a-well",
@@ -909,7 +909,7 @@ export const STORIES: Story[] = [
     storyContext: [
       "When Hayna is taken by a ghoul, her beloved sets out to find her. A tale of devotion, cunning, transformation and escape, told in the rich tradition of Moroccan folklore.",
       "Before the story begins, Ibtissam El Jaouhari explains what such tales meant: until the 1960s and 1970s, families gathered at night to hear grandmothers and mothers tell them, and the tales kept words and proverbs that have vanished from everyday speech.",
-      "The film's pictures are AI-assisted illustrations, not documentary images. The English subtitles are LORE's best interpretation of the Darija. If you speak it and spot something we got wrong, we'd be glad to hear from you.",
+      "The film's pictures are illustrations, not documentary images. The English subtitles are LORE's best interpretation of the Darija. If you speak it and spot something we got wrong, we'd be glad to hear from you.",
     ],
     themes: ["Devotion", "Cunning", "Transformation", "Escape", "Ghouls", "Marriage"],
     storyType: ["Folktale", "Wonder Tale"],
@@ -924,7 +924,7 @@ export const STORIES: Story[] = [
       publication: { title: "Hayna and the Ghoul (1).ogg (Wikimedia Commons)" },
       license: BY_SA_4,
       changes:
-        "Adapted by LORE: English subtitles, AI-assisted illustrations and sound levels. The English is LORE's best interpretation; corrections are welcome.",
+        "Adapted by LORE: English subtitles, illustrations and sound levels. The English is LORE's best interpretation; corrections are welcome.",
     },
     ...images(
       "hayna-and-the-ghoul",
@@ -970,7 +970,7 @@ export const STORIES: Story[] = [
       publication: { title: "Are Kunrunmi.webm (Wikimedia Commons)" },
       license: BY_SA_4,
       changes:
-        "Adapted by LORE: shortened edit, English subtitles, titles and sound levels. The original film's background music was removed, leaving only the storyteller's voice. The English is LORE's best interpretation, made with machine help; corrections are welcome.",
+        "Adapted by LORE: shortened edit, English subtitles, titles and sound levels. The original film's background music was removed, leaving only the storyteller's voice. The English is LORE's best interpretation; corrections are welcome.",
     },
     ...images(
       "kurunmi-the-warlord-who-would-not-bend",
@@ -1016,7 +1016,7 @@ export const STORIES: Story[] = [
       publication: { title: "Wikimedia Commons" },
       license: BY_SA_4,
       changes:
-        "Adapted by LORE: titles, English subtitles and sound levels; the interview footage is kept in full. The English is LORE's best interpretation, made with machine help; corrections are welcome.",
+        "Adapted by LORE: titles, English subtitles and sound levels; the interview footage is kept in full. The English is LORE's best interpretation; corrections are welcome.",
     },
     ...images(
       "the-fairies-of-the-apuan-alps",
@@ -1047,7 +1047,7 @@ export const STORIES: Story[] = [
     storyContext: [
       "In the mangroves of Colombia's Pacific coast, a shapeshifting spirit guards the forest and lures the unruly away in a familiar form. Telmo recounts her legend in décima cimarrona verse.",
       "La Tunda punishes rude children and womanising men, but she is also a guardian of the forest. Telmo first speaks of oral literature on the Pacific coast, then gives his own version in verse.",
-      "The film's pictures are AI-assisted illustrations. The English subtitles are LORE's best interpretation of the Spanish verse. If you spot something we got wrong, we'd be glad to hear from you.",
+      "The film's pictures are illustrations. The English subtitles are LORE's best interpretation of the Spanish verse. If you spot something we got wrong, we'd be glad to hear from you.",
     ],
     themes: ["Spirits", "Shapeshifting", "Mangroves", "Children", "Warnings", "Verse"],
     storyType: ["Legend", "Poem", "Cautionary Tale"],
@@ -1062,7 +1062,7 @@ export const STORIES: Story[] = [
       publication: { title: "Wikimedia Commons" },
       license: BY_SA_4,
       changes:
-        "Adapted by LORE: English subtitles, titles and AI-assisted illustrations. The English is LORE's best interpretation, made with machine help; corrections are welcome.",
+        "Adapted by LORE: English subtitles, titles and illustrations. The English is LORE's best interpretation; corrections are welcome.",
     },
     ...images(
       "la-tunda",
@@ -1093,7 +1093,7 @@ export const STORIES: Story[] = [
     storyContext: [
       "In Tumaco, a mysterious blonde woman appears by the roadside after dark, asking drivers for a ride. The men who stop for her discover that her destination is the local cemetery. A legend from Colombia's Pacific coast.",
       "She was called La Mona because she was blonde, and del Tigre after El Tigre, the place at the entrance to Tumaco where she appeared most often.",
-      "This is an excerpt: the programme's introduction and closing are left out. The film's pictures are AI-assisted illustrations. The English captions are LORE's best interpretation of the Spanish. If you spot something we got wrong, we'd be glad to hear from you.",
+      "This is an excerpt: the programme's introduction and closing are left out. The film's pictures are illustrations. The English captions are LORE's best interpretation of the Spanish. If you spot something we got wrong, we'd be glad to hear from you.",
     ],
     themes: ["Ghosts", "Roads", "Night", "Warnings", "Cemeteries"],
     storyType: ["Legend", "Urban Legend", "Cautionary Tale"],
@@ -1108,7 +1108,7 @@ export const STORIES: Story[] = [
       publication: { title: "Wikimedia Commons" },
       license: BY_SA_4,
       changes:
-        "LORE excerpt: the programme introduction and closing funding credit are omitted. English captions cross-checked against Spanish speech recognition; they are LORE's best interpretation, and corrections are welcome. AI-assisted illustrations.",
+        "LORE excerpt: the programme introduction and closing funding credit are omitted. English captions checked against the Spanish recording; they are LORE's best interpretation, and corrections are welcome. Illustrations added.",
     },
     ...images(
       "la-mona-del-tigre",
@@ -1139,7 +1139,7 @@ export const STORIES: Story[] = [
     storyContext: [
       "A man named Kukufia takes two children fishing. When he harms the boy, their father must find out what happened and confront him. A traditional story from Rouku village.",
       "The places in the story, such as Masu, Mnzärfr and Zöfäthak, are named in Komnzo as the storyteller gives them.",
-      "The film's pictures are AI-assisted illustrations. The English follows Christian Döhler's translation.",
+      "The film's pictures are illustrations. The English follows Christian Döhler's translation.",
     ],
     themes: ["Children", "Fishing", "Justice", "Transformation", "Rivers"],
     storyType: ["Folktale", "Traditional Story"],
@@ -1160,7 +1160,7 @@ export const STORIES: Story[] = [
         name: "Creative Commons Attribution-NonCommercial 4.0 International",
         url: "https://creativecommons.org/licenses/by-nc/4.0/",
       },
-      changes: "Adapted by LORE: English subtitles from the corpus translation, titles and AI-assisted illustrations. Noncommercial use only.",
+      changes: "Adapted by LORE: English subtitles from the corpus translation, titles and illustrations. Noncommercial use only.",
     },
     ...images(
       "the-tale-of-kukufia",

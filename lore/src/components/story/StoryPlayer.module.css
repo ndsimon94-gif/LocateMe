@@ -736,7 +736,7 @@ li[data-active="true"] .line {
   }
 }
 
-/* "English voice": hear the story read in English by an AI voice.
+/* "English voice": hear the story in English.
    It sits top right, under Watch / Listen, so it never covers the LORE
    wordmark and title printed at the top left of every thumbnail. */
 .englishSwitch {
@@ -783,15 +783,6 @@ li[data-active="true"] .line {
   outline: 2px solid var(--night-ink);
   outline-offset: 2px;
 }
-.aiTag {
-  font-family: var(--font-sans);
-  font-size: 0.58rem;
-  letter-spacing: 0.1em;
-  padding: 0.05rem 0.3rem;
-  border: 1px solid currentColor;
-  border-radius: 3px;
-  opacity: 0.8;
-}
 .englishNote {
   margin: 0;
   padding: 0.35rem 0.6rem;
@@ -806,7 +797,7 @@ li[data-active="true"] .line {
   opacity: 0;
   pointer-events: none;
 }
-.listenAi {
+.listenNote {
   margin: 0.6rem 0 0;
   font-family: var(--font-sans);
   font-size: 0.66rem;
