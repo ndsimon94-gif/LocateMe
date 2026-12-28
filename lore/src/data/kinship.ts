@@ -185,6 +185,6 @@ export const TALE_KIN: TaleKin[] = [
   {
     name: "Where a people began",
     note: "Two brothers in canoes, a crocodile twin, a bird that led to corn: how a family, a people or a custom came to be.",
-    slugs: ["where-the-smoke-rose", "children-of-the-crocodile", "inkwano", "the-first-corn", "the-meaning-of-makara-sankranti", "the-swan-who-returned-to-the-sky"],
+    slugs: ["where-the-smoke-rose", "children-of-the-crocodile", "inkwano", "the-first-corn", "the-meaning-of-makara-sankranti", "the-swan-who-returned-to-the-sky", "the-antelope-who-crossed-the-lake"],
   },
 ];

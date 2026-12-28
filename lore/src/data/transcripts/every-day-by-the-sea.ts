@@ -1,0 +1,53 @@
+/**
+ * English transcript of Every Day by the Sea.
+ * Read from the English captions burned into the film, with their on-screen timings
+ * (to the nearest fifth of a second). Check against the film before treating it as final.
+ */
+import type { TranscriptSegment } from "../types";
+
+export const EVERY_DAY_BY_THE_SEA: TranscriptSegment[] = [
+  { start: 8.2, end: 10.2, english: "My name is Elfie Goliat." },
+  { start: 10.2, end: 12.0, english: "I am from Dobo." },
+  { start: 12.0, end: 16.0, english: "Dobo is in the Aru Islands in Maluku." },
+  { start: 16.0, end: 21.6, english: "Dobo is the capital of Aru regency, Ambon is the capital of the province." },
+  { start: 22.2, end: 24.8, english: "When I was young I lived in Ambon..." },
+  { start: 24.8, end: 25.8, english: "I lived in Dobo." },
+  { start: 28.4, end: 34.8, english: "Then I moved to Surabaya to go to high school." },
+  { start: 36.0, end: 43.0, english: "There I spoke the Dobo dialect every day." },
+  { start: 43.0, end: 47.2, english: "Even though I lived in Surabaya, I never learned Javanese." },
+  { start: 47.2, end: 51.4, english: "I could still speak the Dobo dialect." },
+  { start: 51.6, end: 58.6, english: "Sometimes I call Dobo dialect Ambonese, because Dobo is not very well known." },
+  { start: 58.6, end: 61.2, english: "If I say I am from Dobo, people don’t understand." },
+  { start: 61.2, end: 63.2, english: "They ask, “Where is that?”" },
+  { start: 63.2, end: 64.8, english: "So I just say I'm from Ambon." },
+  { start: 65.4, end: 70.8, english: "But the language I speak is a little different from the language in Ambon It's the language of Dobo, Southeast Maluku." },
+  { start: 72.0, end: 78.6, english: "I came to America to go to university." },
+  { start: 79.0, end: 81.6, english: "Then I got married and had a child here." },
+  { start: 81.6, end: 83.2, english: "I got engaged while I was living here." },
+  { start: 83.2, end: 87.2, english: "So that's why I'm staying here, because now I'm married." },
+  { start: 87.2, end: 88.8, english: "I got married." },
+  { start: 88.8, end: 91.2, english: "To a Javanese man." },
+  { start: 91.6, end: 95.4, english: "In Aru, there are lots of small islands." },
+  { start: 95.8, end: 102.0, english: "The islands are small and undeveloped." },
+  { start: 102.0, end: 108.0, english: "There is no electricity, no telephone service." },
+  { start: 108.0, end: 111.2, english: "So people use candles." },
+  { start: 111.2, end: 115.4, english: "They use candles or oil lamps." },
+  { start: 115.4, end: 121.6, english: "People speak different languages on the different islands." },
+  { start: 121.6, end: 127.2, english: "So even within Aru itself, The different small islands have different dialects." },
+  { start: 127.2, end: 129.6, english: "But they can more or less understand one another." },
+  { start: 129.6, end: 133.8, english: "So, when I was little, I used to live in Dobo." },
+  { start: 134.8, end: 137.8, english: "My childhood was very happy, because there was no..." },
+  { start: 137.8, end: 144.6, english: "I would play with friends every day, run around in the street, Play with the animals." },
+  { start: 144.6, end: 148.2, english: "There was no television or electricity." },
+  { start: 148.2, end: 155.8, english: "So life was good in Dobo because we spent every day by the sea. I played on the beach every day." },
+  { start: 156.2, end: 160.2, english: "Every day I swam and paddled in canoes around the different islands." },
+  { start: 160.2, end: 166.2, english: "And like I say, in Aru, There are lots of small islands." },
+  { start: 166.8, end: 171.2, english: "The smaller islands each have dialects, like Dobo or Tual or Ambon." },
+  { start: 171.6, end: 173.4, english: "These each have different dialects." },
+  { start: 173.8, end: 177.8, english: "For example, if I was in Dobo I would say “terima kasih” (thank you)." },
+  { start: 177.8, end: 179.8, english: "Someone from Ambon would say “dangke.”" },
+  { start: 179.8, end: 182.2, english: "\"Dangke\" is Dutch for thank you." },
+  { start: 182.2, end: 186.8, english: "An Ambonese person might say “Se, sepi mana?” (Hey, where are you going?)" },
+  { start: 186.8, end: 188.8, english: "But I would say “kopi mana?”" },
+  { start: 188.8, end: 194.6, english: "And if I was talking to someone older than me I would say “kakak.” Differences like that." },
+];

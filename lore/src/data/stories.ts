@@ -115,6 +115,14 @@ import { ILE_IFE_WHERE_MEMORY_BECOMES_ART } from "./transcripts/ile-ife-where-me
 import { FINDING_MY_VOICE_AGAIN } from "./transcripts/finding-my-voice-again";
 import { THE_STORIES_SEWN_INTO_A_GOWN } from "./transcripts/the-stories-sewn-into-a-gown";
 import { THE_SWAN_WHO_RETURNED_TO_THE_SKY } from "./transcripts/the-swan-who-returned-to-the-sky";
+import { EVERY_DAY_BY_THE_SEA } from "./transcripts/every-day-by-the-sea";
+import { I_NEVER_HAD_SHOES } from "./transcripts/i-never-had-shoes-until-i-was-thirteen";
+import { MY_FATHER_LOVES_ME_IN_SPANISH } from "./transcripts/my-father-loves-me-in-spanish";
+import { PASS_ME_THE_SALT_IN_CORNISH } from "./transcripts/pass-me-the-salt-in-cornish";
+import { THE_ANTELOPE_WHO_CROSSED_THE_LAKE } from "./transcripts/the-antelope-who-crossed-the-lake";
+import { THE_FOOD_WE_REMEMBER } from "./transcripts/the-food-we-remember";
+import { THE_MEAT_HE_WOULD_NOT_LEAVE_BEHIND } from "./transcripts/the-meat-he-would-not-leave-behind";
+import { THE_WISDOM_OF_AN_OLD_FATHER } from "./transcripts/the-wisdom-of-an-old-father";
 import type { Language, Story } from "./types";
 
 /**
@@ -193,6 +201,10 @@ const L = {
   yoife: { code: "yo", name: "Yoruba (Ife dialect)", endonym: "Yorùbá" },
   ht: { code: "ht", name: "Haitian Creole", endonym: "Kreyòl ayisyen" },
   bxrsh: { code: "bxr", name: "Shinekhen Buryat" },
+  abs: { code: "abs", name: "Dobo Malay (Bahasa Aru)" },
+  kw: { code: "kw", name: "Cornish", endonym: "Kernewek" },
+  kqo: { code: "kqo", name: "Konobo (Eastern Krahn)" },
+  ng: { code: "ng", name: "Oshiwambo", endonym: "Oshiwambo" },
   /** Not yet confirmed: hidden from cards, filters and the story page. */
   und: { code: "und", name: "To be confirmed" },
 } satisfies Record<string, Language>;
@@ -409,6 +421,25 @@ const YAMAKOSHI_BURYAT_NOTE =
   "The recording was made by the linguist Yasuhiro Yamakoshi and is shared in the Online Text of Mongolic Languages. The English follows his translation, with light edits for reading. His photographs appear in the film; the other pictures are AI-assisted illustrations, not documentary images.";
 const YAMAKOSHI_BURYAT_CHANGES =
   "Adapted by LORE: English caption typography, line breaks and some timings, titles, reframed source photographs, and AI-assisted illustration and animation (not documentary images). Original recording unchanged; no generated audio or music. The adapted film is shared under CC BY-SA 4.0.";
+const LOC_INTERVIEW = {
+  storytellerRole: "interviewee",
+  subtitleLanguages: [L.en],
+  culturalProtocol: {
+    level: "open" as const,
+    summary:
+      "This archive recording has no known restrictions on use. Please credit the speaker, the interviewer and the Library of Congress, and remember it is a person’s account of slavery.",
+    notes: [],
+  },
+  publicationDate: "2026-12-28",
+};
+const LOC_INTERVIEW_NOTE =
+  "The recording is held by the Library of Congress American Folklife Center. The captions follow the archive’s own transcript. The pictures are AI-assisted engraved illustrations and a 1943 photograph of Baltimore; they do not show the speaker.";
+const LOC_INTERVIEW_CHANGES =
+  "Adapted by LORE: a 1 minute 45 second excerpt, English captions checked against the archive transcript, titles, a contextual photograph and AI-assisted illustration and animation (not documentary images). Original audio unchanged.";
+const LOC_NO_KNOWN = {
+  name: "No known restrictions (Library of Congress)",
+  url: "https://www.loc.gov/collections/voices-remembering-slavery/about-this-collection/rights-and-access/",
+};
 const images = (slug: string, portraitAlt: string, stillAlt: string) => ({
   video: { src: film(slug), audio: sound(slug), poster: `/stories/${slug}/thumbnail.jpg`, burnedInSubtitles: true },
   // The title is set on the thumbnail and repeated beside it, so it needs no alt text.
@@ -4701,5 +4732,332 @@ export const STORIES: Story[] = [
       "Illustration of swans flying over a lake at sunset",
     ),
     pullQuote: "As soon as she put on her robe, she became a swan.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0109",
+    slug: "every-day-by-the-sea",
+    title: "Every Day by the Sea",
+    storyteller: "Elfie Goliat",
+    storytellerBio:
+      "Elfie Goliat grew up in Dobo, in the Aru Islands of Maluku, went to high school in Surabaya and later moved to the United States for university.",
+    community: "Speakers of the Dobo dialect",
+    place: "Dobo, Aru Islands",
+    country: "Indonesia",
+    region: "Asia",
+    coordinates: [134.22, -5.76],
+    language: L.abs,
+    duration: 210,
+    description:
+      "Elfie Goliat remembers Dobo through afternoon games and canoe trips between islands. Away from home, Elfie still carries the language of those streets.",
+    storyContext: [
+      "Elfie Goliat remembers Dobo through afternoon games and canoe trips between islands. Away from home, Elfie still carries the language of those streets.",
+      "In Aru, each small island has its own way of speaking. Elfie explains how “thank you” or “where are you going?” changes from Dobo to Ambon, and why people far away hear the Dobo dialect as Ambonese.",
+      WIKITONGUES_ANIMATED_NOTE,
+    ],
+    themes: ["Language", "Islands", "Childhood", "Migration", "Home"],
+    storyType: ["Personal Account"],
+    transcript: EVERY_DAY_BY_THE_SEA,
+    source: {
+      credit: "Spoken by Elfie Goliat; recorded by Daniel Bögre Udell for Wikitongues. English adapted from the community captions. Contextual photographs: Yos Sudarso Seaport, Dobo (Kementerian Perhubungan Republik Indonesia, public domain) and Ambon, Maluku (Beril Huliselan, CC BY 2.0)",
+      publication: {
+        title: "WIKITONGUES: Elfie speaking Bahasa Aru (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/?curid=80042988",
+      },
+      license: BY_SA_4,
+      changes: WIKITONGUES_ANIMATED_CHANGES,
+    },
+    ...images(
+      "every-day-by-the-sea",
+      "Elfie Goliat speaking in a shop",
+      "Illustration of an outrigger canoe on a beach",
+    ),
+    pullQuote: "Life was good in Dobo, because we spent every day by the sea.",
+  },
+  {
+    ...LOC_INTERVIEW,
+    id: "lore-0110",
+    slug: "i-never-had-shoes-until-i-was-thirteen",
+    title: "I Never Had Shoes Until I Was Thirteen",
+    storyteller: "Fountain Hughes",
+    storytellerBio:
+      "Fountain Hughes was born into slavery in Charlottesville, Virginia, and was interviewed in Baltimore in 1949, when he was over a hundred years old.",
+    community: "Voices Remembering Slavery",
+    place: "Baltimore, Maryland",
+    country: "United States",
+    region: "North America",
+    coordinates: [-76.61, 39.29],
+    language: L.en,
+    duration: 128,
+    description:
+      "In a 1949 interview in Baltimore, Fountain Hughes remembers the ground under his bare feet, the clothes he wore as a boy and the first shoes he ever owned.",
+    storyContext: [
+      "In a 1949 interview in Baltimore, Fountain Hughes remembers the ground under his bare feet, the clothes he wore as a boy and the first shoes he ever owned.",
+      "The recollection is a short excerpt from a longer interview about his childhood under slavery. The film’s engraved illustrations follow the objects he remembers and do not depict Fountain Hughes himself.",
+      LOC_INTERVIEW_NOTE,
+    ],
+    themes: ["Childhood", "Slavery", "Memory", "Clothing", "History"],
+    storyType: ["Oral History", "Personal Account"],
+    transcript: I_NEVER_HAD_SHOES,
+    source: {
+      credit: "Fountain Hughes, interviewed by Hermond Norwood, Baltimore, Maryland, 11 June 1949. Library of Congress, American Folklife Center, Voices Remembering Slavery (AFC 1950/037: AFS 09990A), excerpt 06:02–07:47. Street photograph of Baltimore, 1943, by John Vachon (FSA/OWI Collection, Library of Congress)",
+      publication: {
+        title: "Library of Congress: Interview with Fountain Hughes, Baltimore, Maryland, June 11, 1949",
+        url: "https://www.loc.gov/item/afc1950037_afs09990a/",
+      },
+      license: LOC_NO_KNOWN,
+      changes: LOC_INTERVIEW_CHANGES,
+    },
+    ...images(
+      "i-never-had-shoes-until-i-was-thirteen",
+      "Illustration of a sunlit window and a wooden chair in a bare room",
+      "Illustration of a country road beside a split-rail fence",
+    ),
+    pullQuote: "I never had no shoes till I was thirteen years old.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0111",
+    slug: "my-father-loves-me-in-spanish",
+    title: "My Father Loves Me in Spanish",
+    storyteller: "Regina Morgan Muñoz",
+    storytellerBio:
+      "Regina Morgan Muñoz grew up in Puerto Rico speaking Spanish first and learned English at six from television.",
+    community: "Puerto Rican Spanish speakers",
+    place: "San Juan",
+    country: "Puerto Rico",
+    region: "North America",
+    coordinates: [-66.11, 18.47],
+    language: L.es,
+    duration: 136,
+    description:
+      "Regina Morgan Muñoz learned English from television. Regina describes how the two languages meet in everyday Puerto Rican speech, and why affection sounds different in Spanish.",
+    storyContext: [
+      "Regina Morgan Muñoz learned English from television. Regina describes how the two languages meet in everyday Puerto Rican speech, and why affection sounds different in Spanish.",
+      "From “vamos a hangear” to “te quiero, te amo, te adoro,” Regina explains feeling between two cultures, and sums it up in one line: “My dad shouts at me in English and loves me in Spanish.”",
+      WIKITONGUES_ANIMATED_NOTE,
+    ],
+    themes: ["Language", "Family", "Identity", "Love", "Home"],
+    storyType: ["Personal Account"],
+    transcript: MY_FATHER_LOVES_ME_IN_SPANISH,
+    source: {
+      credit: "Spoken by Regina Morgan Muñoz; recorded for Wikitongues. English adapted from the community captions. Contextual photographs: Old San Juan from San Juan Bay (JacksonvilleDistrict, CC BY 2.0) and Carol M. Highsmith (Library of Congress, no known restrictions)",
+      publication: {
+        title: "WIKITONGUES: Regina speaking Spanish (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/?curid=181437329",
+      },
+      license: BY_3,
+      changes: WIKITONGUES_ANIMATED_CHANGES,
+    },
+    ...images(
+      "my-father-loves-me-in-spanish",
+      "Regina Morgan Muñoz smiling",
+      "Illustration of an open turquoise door with ribbons of colour",
+    ),
+    pullQuote: "My dad shouts at me in English and loves me in Spanish.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0112",
+    slug: "pass-me-the-salt-in-cornish",
+    title: "Pass Me the Salt in Cornish",
+    storyteller: "Elizabeth",
+    storytellerBio:
+      "Elizabeth grew up speaking Cornish at home in Cornwall, later worked as a Cornish language officer and now lives in Truro.",
+    community: "Cornish speakers",
+    place: "Truro, Cornwall",
+    country: "United Kingdom",
+    region: "Europe",
+    coordinates: [-5.05, 50.26],
+    language: L.kw,
+    duration: 251,
+    description:
+      "Elizabeth’s mother brought Cornish home from evening classes. Asking for salt at the dinner table was one way a whole family learned to speak it.",
+    storyContext: [
+      "Elizabeth’s mother brought Cornish home from evening classes. Asking for salt at the dinner table was one way a whole family learned to speak it.",
+      "Elizabeth describes the children who grew up at Cornish language weekends, the language’s recognition in 2002, and the conversation group and radio news programme that keep it spoken today.",
+      WIKITONGUES_ANIMATED_NOTE,
+    ],
+    themes: ["Language", "Revival", "Family", "Community", "Home"],
+    storyType: ["Personal Account"],
+    transcript: PASS_ME_THE_SALT_IN_CORNISH,
+    source: {
+      credit: "Spoken by Elizabeth; recorded for Wikitongues. English adapted from the community captions. Contextual photographs: Cornish valleys (JackPeasePhotography, CC BY 2.0) and Truro Cathedral (Tim Green, CC BY 2.0)",
+      publication: {
+        title: "WIKITONGUES: Elizabeth speaking Cornish (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/?curid=150887038",
+      },
+      license: BY_3,
+      changes: WIKITONGUES_ANIMATED_CHANGES,
+    },
+    ...images(
+      "pass-me-the-salt-in-cornish",
+      "Elizabeth smiling",
+      "Illustration of the Cornish coast seen through a window",
+    ),
+    pullQuote: "The next generation is learning Cornish from childhood.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0113",
+    slug: "the-antelope-who-crossed-the-lake",
+    title: "The Antelope Who Crossed the Lake",
+    storyteller: "Jackson Sluwor Glorloe (Glorloe Klah)",
+    storytellerBio:
+      "Jackson Sluwor Glorloe, also called Glorloe Klah, is a Konobo (Eastern Krahn) speaker from Liberia, recorded telling the journey of the Konobo people so that children could learn it at school.",
+    community: "Konobo (Eastern Krahn) people",
+    place: "Konobo District, Grand Gedeh",
+    country: "Liberia",
+    region: "Africa",
+    coordinates: [-8.07, 5.98],
+    language: L.kqo,
+    duration: 232,
+    description:
+      "In Jackson Sluwor Glorloe’s account of a Konobo ancestral journey, an antelope sets foot on the surface of a lake and shows the travellers a way across.",
+    storyContext: [
+      "In Jackson Sluwor Glorloe’s account of a Konobo ancestral journey, an antelope sets foot on the surface of a lake and shows the travellers a way across.",
+      "The journey runs through present-day Ghana and Côte d’Ivoire to a lake too wide to cross. After the antelope leads them over, the people never eat that antelope again. Glorloe Klah ends by asking that the recording be used in schools so children learn how their people came to Liberia.",
+      WIKITONGUES_ANIMATED_NOTE,
+    ],
+    themes: ["Migration", "Ancestors", "Animals", "Taboo", "Journey"],
+    storyType: ["Ancestral Story", "Origin Story"],
+    transcript: THE_ANTELOPE_WHO_CROSSED_THE_LAKE,
+    source: {
+      credit: "Told by Jackson Sluwor Glorloe (Glorloe Klah); recorded by PCV Doorey for Wikitongues. English adapted from the community captions. Contextual photograph of Liberia by blk24ga (CC BY 3.0)",
+      publication: {
+        title: "WIKITONGUES: Jackson speaking Konobo (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/?curid=75742283",
+      },
+      license: BY_SA_4,
+      changes: WIKITONGUES_ANIMATED_CHANGES,
+    },
+    ...images(
+      "the-antelope-who-crossed-the-lake",
+      "Jackson Sluwor Glorloe speaking outdoors",
+      "Illustration of a village of thatched houses in the forest",
+    ),
+    pullQuote: "We saw an antelope cross the lake from our side.",
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0114",
+    slug: "the-food-we-remember",
+    title: "The Food We Remember",
+    storyteller: "Hannah",
+    storytellerBio:
+      "Hannah was born in Ondangwa, grew up in Walvis Bay and now lives and works in Windhoek, Namibia.",
+    community: "Oshiwambo speakers",
+    place: "Walvis Bay and Windhoek",
+    country: "Namibia",
+    region: "Africa",
+    coordinates: [17.08, -22.56],
+    language: L.ng,
+    duration: 90,
+    description:
+      "Hannah remembers Namibia through a handful of familiar foods, from leafy greens and mopane worms to chicken with pearl millet porridge.",
+    storyContext: [
+      "Hannah remembers Namibia through a handful of familiar foods, from leafy greens and mopane worms to chicken with pearl millet porridge.",
+      WIKITONGUES_ANIMATED_NOTE,
+    ],
+    themes: ["Food", "Home", "Language"],
+    storyType: ["Personal Account"],
+    transcript: THE_FOOD_WE_REMEMBER,
+    source: {
+      credit: "Spoken by Hannah; recorded by Musuweu Theron Kolokwe for Wikitongues. English adapted from the community captions. Contextual photograph of mopane worms by Sonse (CC BY 2.0)",
+      publication: {
+        title: "WIKITONGUES: Hannah speaking Oshiwambo (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/?curid=75677542",
+      },
+      license: BY_SA_4,
+      changes: WIKITONGUES_ANIMATED_CHANGES,
+    },
+    ...images(
+      "the-food-we-remember",
+      "Hannah speaking at home",
+      "Illustration of flamingos in a lagoon below desert dunes",
+    ),
+    pullQuote: "What I love most about my place of birth is the chicken and porridge made with pearl millet flour.",
+  },
+  {
+    ...YAMAKOSHI_BURYAT,
+    id: "lore-0115",
+    slug: "the-meat-he-would-not-leave-behind",
+    title: "The Meat He Would Not Leave Behind",
+    storyteller: "Ts. Dugarmaa",
+    storytellerBio:
+      "A speaker of Shinekhen Buryat from the Hulunbuir region of Inner Mongolia, recorded in March 2006 by the linguist Yasuhiro Yamakoshi.",
+    community: "Shinekhen Buryat speakers",
+    place: "Hulunbuir",
+    country: "China",
+    region: "Asia",
+    coordinates: [119.74, 49.21],
+    language: L.bxrsh,
+    duration: 101,
+    description:
+      "A traveller drops a morsel of meat in the dark and refuses to ride on until he finds it. Waiting for daybreak turns out to save him.",
+    storyContext: [
+      "A traveller drops a morsel of meat in the dark and refuses to ride on until he finds it. Waiting for daybreak turns out to save him.",
+      "Had he ridden on through the night, he would have met a robber. Ts. Dugarmaa explains that this is why Buryat people always pick up meat they drop at night.",
+      YAMAKOSHI_BURYAT_NOTE,
+    ],
+    themes: ["Travel", "Food", "Luck", "Custom"],
+    storyType: ["Teaching Story", "Customs and Knowledge"],
+    transcript: THE_MEAT_HE_WOULD_NOT_LEAVE_BEHIND,
+    source: {
+      credit: "Told by Ts. Dugarmaa, recorded 10 March 2006. Recorded and translated by Yasuhiro Yamakoshi, who also took the archive photographs; published in Yamakoshi (2014), hdl.handle.net/2115/55129. Contextual photograph of the Hulunbuir grasslands by Sergio Tittarini (CC BY 2.0)",
+      publication: {
+        title: "Online Text of Mongolic Languages: Pick Up Meat If You Drop It (Yasuhiro Yamakoshi)",
+        url: "https://mongolictxt.aa-ken.jp/detail/shibur_005lostmeat",
+      },
+      license: BY_SA_4,
+      changes: YAMAKOSHI_BURYAT_CHANGES,
+    },
+    ...images(
+      "the-meat-he-would-not-leave-behind",
+      "Illustration of a traveller searching the grass at night",
+      "Photograph of horses grazing on the Hulunbuir grasslands",
+    ),
+    pullQuote: "That is why we have a custom of always picking up meat if we drop it at night.",
+  },
+  {
+    ...YAMAKOSHI_BURYAT,
+    id: "lore-0116",
+    slug: "the-wisdom-of-an-old-father",
+    title: "The Wisdom of an Old Father",
+    storyteller: "Ts. Dugarmaa",
+    storytellerBio:
+      "A speaker of Shinekhen Buryat from the Hulunbuir region of Inner Mongolia, recorded in August 2002 by the linguist Yasuhiro Yamakoshi.",
+    community: "Shinekhen Buryat speakers",
+    place: "Hulunbuir",
+    country: "China",
+    region: "Asia",
+    coordinates: [119.74, 49.21],
+    language: L.bxrsh,
+    duration: 209,
+    description:
+      "Long ago, people killed their elders at seventy. A young man hides his father instead, and the old man’s advice saves a kingdom’s granary.",
+    storyContext: [
+      "Long ago, people killed their elders at seventy. A young man hides his father instead, and the old man’s advice saves a kingdom’s granary.",
+      "Every guard sent to the king’s storehouse is eaten by a mysterious creature. The son goes with a cat, as his father told him, and the creature turns out to be a giant rat. When he reveals where the advice came from, the people stop killing their elders.",
+      YAMAKOSHI_BURYAT_NOTE,
+    ],
+    themes: ["Elders", "Wisdom", "Fathers and sons", "Courage", "Custom"],
+    storyType: ["Folktale", "Teaching Story"],
+    transcript: THE_WISDOM_OF_AN_OLD_FATHER,
+    source: {
+      credit: "Told by Ts. Dugarmaa, recorded 28 August 2002. Recorded and translated by Yasuhiro Yamakoshi, who also took the archive photographs; published in Yamakoshi (2012), Three Folktales in Shinekhen Buryat (doi:10.15026/69376). Contextual photograph of the Hulunbuir grasslands by Sergio Tittarini (CC BY 2.0)",
+      publication: {
+        title: "Online Text of Mongolic Languages: Why Did People Stop Killing the Elderly? (Yasuhiro Yamakoshi)",
+        url: "https://mongolictxt.aa-ken.jp/detail/shibur_008stopkillingelderly",
+      },
+      license: BY_SA_4,
+      changes: YAMAKOSHI_BURYAT_CHANGES,
+    },
+    ...images(
+      "the-wisdom-of-an-old-father",
+      "Illustration of a young man in a teal robe on the grassland",
+      "Illustration of a cat fighting a huge shadowy creature",
+    ),
+    pullQuote: "My father taught me how to do it. He said, ‘Take a cat.’",
   },
 ];

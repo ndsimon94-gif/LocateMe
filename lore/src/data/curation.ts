@@ -50,4 +50,9 @@ export const VOICES: string[] = [
   "the-languages-that-open-doors",
   "ile-ife-where-memory-becomes-art",
   "finding-my-voice-again",
+  "every-day-by-the-sea",
+  "i-never-had-shoes-until-i-was-thirteen",
+  "my-father-loves-me-in-spanish",
+  "pass-me-the-salt-in-cornish",
+  "the-food-we-remember",
 ];
