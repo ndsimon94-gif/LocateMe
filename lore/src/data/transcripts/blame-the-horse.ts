@@ -1,0 +1,51 @@
+/**
+ * English transcript of Blame the Horse, told by Archive speaker JG01.
+ * Taken from the English subtitle file supplied with the film, with its timings.
+ * Check against the film before treating it as final.
+ */
+import type { TranscriptSegment } from "../types";
+
+export const BLAME_THE_HORSE: TranscriptSegment[] = [
+  { start: 15.25, end: 19.0, english: "My story is about three servants." },
+  { start: 19.02, end: 26.49, english: "One day, they say, a man hired three servants to work in his rice field." },
+  { start: 26.51, end: 30.23, english: "One day the servants…" },
+  { start: 30.25, end: 35.8, english: "The owner sent all three to the field to sow the rice." },
+  { start: 35.82, end: 41.6, english: "He gave them seed and off they went with a horse to sow the rice." },
+  { start: 41.62, end: 45.93, english: "Now, those three were servants." },
+  { start: 45.95, end: 49.26, english: "They didn’t think like the owner of the field." },
+  { start: 49.28, end: 50.98, english: "They thought like servants." },
+  { start: 51.0, end: 55.2, english: "They had no particular wish to do a good job." },
+  { start: 55.22, end: 58.07, english: "It was hot. Very hot that day." },
+  { start: 58.09, end: 62.78, english: "One of them said, “It’s so hot! Let’s rest here a bit.”" },
+  { start: 62.8, end: 65.54, english: "So they sat down for a rest." },
+  { start: 65.56, end: 70.97, english: "They talked and talked, got a little tired and fell asleep." },
+  { start: 70.99, end: 73.83, english: "A while later, the owner came along." },
+  { start: 73.85, end: 78.97, english: "There were his servants, mouths wide open, fast asleep and snoring." },
+  { start: 78.99, end: 80.86, english: "He was angry." },
+  { start: 80.88, end: 83.01, english: "“Let them sleep if they’re tired.”" },
+  { start: 83.03, end: 86.92, english: "He took the seed and walked off." },
+  { start: 86.94, end: 92.49, english: "He sowed the rice himself, went home and stayed there." },
+  { start: 92.51, end: 94.15, english: "The three woke up." },
+  { start: 94.17, end: 95.95, english: "The seed was gone!" },
+  { start: 95.97, end: 97.45, english: "They were afraid." },
+  { start: 97.47, end: 99.4, english: "“What do we tell the owner?”" },
+  { start: 99.42, end: 101.19, english: "“There’s nothing we can do.”" },
+  { start: 101.21, end: 102.53, english: "They just sat there." },
+  { start: 102.55, end: 105.46, english: "“Let’s tell him this." },
+  { start: 105.48, end: 111.36, english: "Let’s say that while we were resting, the horse ate the seed.”" },
+  { start: 111.38, end: 117.8, english: "Once they’d decided that, they sat there until the sun went down." },
+  { start: 117.82, end: 119.2, english: "Then they went home." },
+  { start: 119.22, end: 121.62, english: "“How will they lie to me?”" },
+  { start: 121.64, end: 124.68, english: "the owner wondered. “Or will they tell the truth?”" },
+  { start: 124.7, end: 126.97, english: "“Well, how’s the field?" },
+  { start: 126.99, end: 129.4, english: "How did the sowing go?”" },
+  { start: 129.42, end: 132.11, english: "“Oh, sir, we’re so sorry." },
+  { start: 132.13, end: 139.05, english: "We stopped for a little rest and the horse ate every last grain of rice.”" },
+  { start: 139.07, end: 141.31, english: "They’d left their work undone." },
+  { start: 141.33, end: 143.72, english: "Now he knew he couldn’t trust them either." },
+  { start: 143.74, end: 145.06, english: "He was even angrier." },
+  { start: 145.08, end: 147.34, english: "Why? Because they’d lied to him." },
+  { start: 147.36, end: 151.71, english: "So he dismissed all three of them." },
+  { start: 151.73, end: 155.42, english: "That’s my story about people you can’t rely on." },
+  { start: 155.44, end: 156.98, english: "Thank you." },
+];

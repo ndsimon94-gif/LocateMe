@@ -1,0 +1,51 @@
+/**
+ * English transcript of A Hook Among the Stones, told by Archive speaker MP02.
+ * Taken from the English subtitle file supplied with the film, with its timings.
+ * Check against the film before treating it as final.
+ */
+import type { TranscriptSegment } from "../types";
+
+export const A_HOOK_AMONG_THE_STONES: TranscriptSegment[] = [
+  { start: 15.13, end: 22.44, english: "Yesterday at noon, my in-law and I went down to the water together." },
+  { start: 23.57, end: 27.41, english: "We broke up some little crabs and went fishing." },
+  { start: 27.92, end: 32.1, english: "We caught plenty of fish." },
+  { start: 32.12, end: 34.16, english: "Little ones." },
+  { start: 35.7, end: 40.2, english: "Three mumalao, two sina and one bub." },
+  { start: 41.41, end: 43.91, english: "I went back up and lit a fire." },
+  { start: 43.93, end: 46.64, english: "We roasted them with bananas and ate them." },
+  { start: 47.93, end: 51.69, english: "I sent my in-law for more little crabs." },
+  { start: 52.4, end: 55.09, english: "She found some and we broke them up." },
+  { start: 55.11, end: 57.77, english: "Then we went fishing again." },
+  { start: 58.33, end: 62.49, english: "By afternoon the water was freezing." },
+  { start: 62.51, end: 65.08, english: "I was shivering." },
+  { start: 65.1, end: 68.4, english: "My hook got stuck in the rocks." },
+  { start: 69.68, end: 74.42, english: "I worked at it, stood up and it came loose." },
+  { start: 74.44, end: 77.8, english: "I pulled it out. “I’m good at this!”" },
+  { start: 77.82, end: 80.93, english: "I went in for a swim. “I’ll freeze!”" },
+  { start: 80.95, end: 82.61, english: "I didn’t like that." },
+  { start: 83.46, end: 86.99, english: "I came back up and caught one big mumalao." },
+  { start: 87.01, end: 88.74, english: "I took it to my daughter." },
+  { start: 88.76, end: 92.46, english: "She roasted it, ate it, and I went home." },
+  { start: 92.48, end: 95.8, english: "I went to look for betel nuts." },
+  { start: 96.12, end: 98.94, english: "I found some and went to sleep." },
+  { start: 98.96, end: 100.86, english: "I slept till the afternoon." },
+  { start: 100.88, end: 105.96, english: "My in-law came down to the house looking for me." },
+  { start: 106.85, end: 111.25, english: "My elder daughter told her, “Mum’s asleep.”" },
+  { start: 111.27, end: 112.88, english: "So she went back up." },
+  { start: 112.9, end: 117.28, english: "At dawn, while it was still dark, she came for me again." },
+  { start: 117.3, end: 119.16, english: "“Do you want to go to town?”" },
+  { start: 119.18, end: 121.57, english: "I said, “I can’t go." },
+  { start: 121.59, end: 124.04, english: "I want to sell my betel nuts.”" },
+  { start: 124.9, end: 133.59, english: "As I got up, my other in-law, Yalmai, came down and said, “Let’s go up to Masikan." },
+  { start: 134.14, end: 137.17, english: "There’s a white woman called Danielle." },
+  { start: 137.19, end: 139.81, english: "Let’s go and tell her our stories." },
+  { start: 139.83, end: 141.29, english: "She wants to listen." },
+  { start: 141.31, end: 143.91, english: "Let’s do something.”" },
+  { start: 143.93, end: 145.27, english: "I said, “Wait." },
+  { start: 145.29, end: 148.7, english: "Let me sell my betel nuts. Then I’ll come.”" },
+  { start: 149.45, end: 153.22, english: "So I took the nuts to market." },
+  { start: 153.24, end: 157.12, english: "I sold them at the bridge and came back." },
+  { start: 157.14, end: 159.22, english: "And here I am today." },
+  { start: 159.24, end: 165.79, english: "You, me and my in-law, sitting here telling our stories." },
+  { start: 166.95, end: 169.36, english: "That was yesterday and today." },
+];

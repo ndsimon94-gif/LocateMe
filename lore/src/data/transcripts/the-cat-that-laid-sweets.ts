@@ -1,0 +1,51 @@
+/**
+ * English transcript of The Cat That Laid Sweets, told by Speaker CH01.
+ * Taken from the English subtitle file supplied with the film, with its timings.
+ * Check against the film before treating it as final.
+ */
+import type { TranscriptSegment } from "../types";
+
+export const THE_CAT_THAT_LAID_SWEETS: TranscriptSegment[] = [
+  { start: 14.5, end: 18.57, english: "My father had a cousin called Mohammed." },
+  { start: 18.6, end: 22.0, english: "Akaccaj Mohammed." },
+  { start: 22.03, end: 26.6, english: "He was a funny man. He made people laugh." },
+  { start: 26.63, end: 31.51, english: "He told jokes and made things up." },
+  { start: 31.54, end: 34.51, english: "That’s the sort of thing he’d do." },
+  { start: 34.54, end: 40.36, english: "Once I was sitting with his daughter on the balcony at their house." },
+  { start: 40.39, end: 44.82, english: "“Well, cousin,” he said, “you’re educated. Tell me." },
+  { start: 44.85, end: 47.23, english: "You must know a lot." },
+  { start: 47.26, end: 49.56, english: "What’s an ururuj?”" },
+  { start: 49.59, end: 50.46, english: "— What?" },
+  { start: 50.49, end: 53.61, english: "Ururuj, I thought. Ururuj, ururuj…" },
+  { start: 53.64, end: 56.53, english: "“I don’t know what you’d call an ururuj,” I said." },
+  { start: 56.56, end: 57.83, english: "I had no answer." },
+  { start: 57.86, end: 61.45, english: "Then he asked, “What’s a zittiruj?”" },
+  { start: 61.48, end: 66.38, english: "I couldn’t translate that one straightaway either." },
+  { start: 66.41, end: 81.77, english: "Then he said, “That’s a word the women here in Chirag use. They say ururuj, zittiruj, alalaj, tuttutaj, lullumaj.”" },
+  { start: 81.8, end: 85.8, english: "“Those are the words the women use,” he said." },
+  { start: 85.83, end: 94.38, english: "He waited and waited. Then he said, “Dear sister, dear sister, what do you call that?”" },
+  { start: 94.41, end: 99.01, english: "“She’d say, ‘I don’t know those words! Leave me alone!’”" },
+  { start: 99.04, end: 104.11, english: "That’s how he was. His wife was my aunt." },
+  { start: 104.14, end: 107.32, english: "“Please leave the girls alone,” she said." },
+  { start: 107.35, end: 110.49, english: "“Stop tormenting them!”" },
+  { start: 110.52, end: 113.99, english: "I had a little nephew, my brother’s son." },
+  { start: 114.02, end: 117.87, english: "One day he came here to the village from Kaspiysk." },
+  { start: 117.9, end: 122.1, english: "He went over to their house. My sister told me this." },
+  { start: 122.13, end: 125.36, english: "I wasn’t there at the time." },
+  { start: 125.39, end: 132.97, english: "He said to the boy, who was three or four, “Now then, lad…” There was a cat there." },
+  { start: 133.0, end: 140.63, english: "He slipped some round sweets under the cat, little balls of candy." },
+  { start: 140.66, end: 145.02, english: "“Look, lad! Our cat’s laid eggs!" },
+  { start: 145.05, end: 149.24, english: "Sweet eggs! She’s laid sweets!”" },
+  { start: 149.27, end: 153.23, english: "The boy ate them, and the cat got up and left." },
+  { start: 153.26, end: 157.89, english: "As he ate, he realized they were sweets." },
+  { start: 157.92, end: 162.44, english: "He got up. They had some stairs leading to the roof." },
+  { start: 162.47, end: 170.58, english: "The cat climbed the stairs towards the roof and hid. You couldn’t see her." },
+  { start: 170.61, end: 174.07, english: "The boy followed her. “Uncle, let’s catch her!" },
+  { start: 174.1, end: 177.0, english: "Let’s get her to lay more eggs!”" },
+  { start: 177.03, end: 182.99, english: "He’s hanging on, climbing those steep stairs, saying, “Let’s get her to lay more eggs!”" },
+  { start: 183.02, end: 184.05, english: "Oh, that boy!" },
+  { start: 184.08, end: 187.28, english: "My aunt said, “What a foolish thing to do!" },
+  { start: 187.31, end: 190.86, english: "What would you have done if he’d fallen?" },
+  { start: 190.89, end: 196.48, english: "You put those sweets there and told him the cat had laid them like eggs!”" },
+  { start: 196.51, end: 201.22, english: "That’s the sort of thing he did. Oh, Allah!" },
+];
