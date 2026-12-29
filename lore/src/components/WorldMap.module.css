@@ -1,17 +1,96 @@
+/*
+ * The story map is a night map: the world under a sky of stars, every story
+ * a small lantern lit where it is told.
+ */
 .map {
+  --lantern: #f3c98b;
+  --lantern-hot: #ffe7bf;
+  --gold: #d9a36a;
+  --sky: #0e0b08;
+  --m-ink: #efe6d6;
+  --m-ink-2: #c4b59f;
+  --m-ink-3: #94866f;
+  --m-rule: rgba(239, 214, 170, 0.18);
   position: relative;
   width: 100%;
   overflow: hidden;
   user-select: none;
   -webkit-user-select: none;
+  color: var(--m-ink);
+  background:
+    radial-gradient(120% 90% at 50% 40%, #1d1813 0%, #120f0b 55%, var(--sky) 100%);
+  isolation: isolate;
 }
 .section {
   aspect-ratio: 1.95 / 1;
   min-height: 300px;
+  border-radius: 6px;
+  box-shadow:
+    inset 0 0 0 1px rgba(239, 214, 170, 0.1),
+    0 30px 60px -36px rgba(29, 25, 20, 0.7);
 }
 .full {
   height: 100%;
 }
+
+/* ───────── Sky ───────── */
+.sky {
+  position: absolute;
+  inset: -20px;
+  z-index: -1;
+  pointer-events: none;
+}
+.star,
+.twinkle {
+  position: absolute;
+  border-radius: 50%;
+  background: #f6ead2;
+  opacity: 0.45;
+}
+.twinkle {
+  animation: twinkle ease-in-out infinite;
+  box-shadow: 0 0 4px rgba(255, 231, 191, 0.8);
+}
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.12;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+.shooting {
+  position: absolute;
+  top: 12%;
+  left: 70%;
+  width: 120px;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(255, 231, 191, 0), rgba(255, 231, 191, 0.9));
+  transform: rotate(-18deg);
+  opacity: 0;
+  animation: shoot 17s 6s linear infinite;
+}
+@keyframes shoot {
+  0%,
+  92% {
+    opacity: 0;
+    translate: 0 0;
+  }
+  93% {
+    opacity: 1;
+  }
+  97% {
+    opacity: 0;
+    translate: -260px 85px;
+  }
+  100% {
+    opacity: 0;
+    translate: -260px 85px;
+  }
+}
+
+/* ───────── The world ───────── */
 .svg {
   display: block;
   cursor: grab;
@@ -26,38 +105,76 @@
   cursor: grabbing;
 }
 
+.halo {
+  fill: none;
+  stroke: var(--gold);
+  stroke-opacity: 0.08;
+  stroke-width: 14;
+  vector-effect: non-scaling-stroke;
+}
 .sphere {
-  fill: var(--paper-2);
-  stroke: var(--rule-strong);
+  stroke: var(--gold);
+  stroke-opacity: 0.45;
   stroke-width: 1;
   vector-effect: non-scaling-stroke;
 }
 .graticule {
   fill: none;
-  stroke: var(--ink);
-  stroke-opacity: 0.07;
+  stroke: var(--gold);
+  stroke-opacity: 0.13;
   stroke-width: 0.6;
-  stroke-dasharray: 1 3;
+  stroke-dasharray: 1 4;
+  vector-effect: non-scaling-stroke;
+}
+.coastGlow {
+  fill: none;
+  stroke: var(--gold);
+  stroke-opacity: 0.09;
+  stroke-width: 7;
+  stroke-linejoin: round;
   vector-effect: non-scaling-stroke;
 }
 .land {
-  fill: var(--paper-3);
-  stroke: var(--ink-2);
+  stroke: var(--lantern);
   stroke-opacity: 0.55;
-  stroke-width: 0.6;
+  stroke-width: 0.7;
   vector-effect: non-scaling-stroke;
   stroke-linejoin: round;
 }
+/* A second, slipped coastline, like ink pressed twice by hand. */
+.coastEcho {
+  fill: none;
+  stroke: var(--lantern);
+  stroke-opacity: 0.16;
+  stroke-width: 0.5;
+  vector-effect: non-scaling-stroke;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
 .landHatch {
-  opacity: 0.5;
+  opacity: 0.6;
   pointer-events: none;
 }
 .hatch {
-  stroke: var(--ink-2);
+  stroke: var(--lantern);
   stroke-width: 0.5;
-  stroke-opacity: 0.35;
+  stroke-opacity: 0.12;
 }
 
+.seas {
+  pointer-events: none;
+  transition: opacity 400ms;
+}
+.sea {
+  font-family: var(--font-display);
+  font-style: italic;
+  letter-spacing: 0.32em;
+  text-anchor: middle;
+  fill: var(--m-ink-3);
+  fill-opacity: 0.55;
+}
+
+/* ───────── Lanterns ───────── */
 .marker {
   cursor: pointer;
   outline: none;
@@ -65,77 +182,254 @@
 .hit {
   fill: transparent;
 }
+.lamp {
+  transition: opacity 600ms var(--ease);
+}
+.igniting .lamp {
+  animation: ignite 1100ms var(--ease) both;
+}
+@keyframes ignite {
+  0% {
+    opacity: 0;
+    transform: scale(0.2);
+  }
+  55% {
+    opacity: 1;
+    transform: scale(1.5);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.glow {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: flicker 3.6s ease-in-out infinite;
+  transition: r 400ms var(--ease);
+}
+@keyframes flicker {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(0.92);
+  }
+  22% {
+    opacity: 0.85;
+    transform: scale(1.04);
+  }
+  37% {
+    opacity: 0.62;
+  }
+  58% {
+    opacity: 0.95;
+    transform: scale(1.08);
+  }
+  76% {
+    opacity: 0.7;
+    transform: scale(0.98);
+  }
+}
 .dot {
-  fill: var(--clay);
+  fill: var(--lantern-hot);
   transition: r 400ms var(--ease);
 }
 .ring {
   fill: none;
-  stroke: var(--clay);
-  stroke-width: 1;
-  opacity: 0.55;
+  stroke: var(--lantern);
+  stroke-width: 0.8;
+  opacity: 0.4;
   transform-box: fill-box;
   transform-origin: center;
   animation: breathe 5.5s var(--ease) infinite;
 }
-.glow {
-  opacity: 0;
-  transition: opacity 500ms var(--ease);
-}
 .marker:hover .glow,
 .marker:focus-visible .glow,
 .markerActive .glow {
+  r: 24;
   opacity: 1;
 }
 .marker:hover .dot,
 .marker:focus-visible .dot,
 .markerActive .dot {
-  r: 5;
+  r: 4;
 }
 .marker:focus-visible .ring {
-  stroke: var(--ink);
-  stroke-width: 2;
+  stroke: var(--lantern-hot);
+  stroke-width: 1.6;
   opacity: 1;
+  animation: none;
 }
 .cluster {
-  fill: var(--card);
-  stroke: var(--clay);
+  fill: rgba(20, 16, 12, 0.72);
+  stroke: var(--lantern);
   stroke-width: 1;
+  stroke-opacity: 0.75;
   transition: fill 300ms;
 }
-.marker:hover .cluster {
-  fill: var(--paper);
+.marker:hover .cluster,
+.marker:focus-visible .cluster {
+  fill: rgba(60, 44, 28, 0.85);
+  stroke-opacity: 1;
 }
 .count {
-  font-family: var(--font-sans);
-  font-size: 11px;
-  font-weight: 600;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 500;
   text-anchor: middle;
-  fill: var(--clay);
+  fill: var(--lantern-hot);
+  pointer-events: none;
+}
+.ember {
+  fill: var(--lantern);
+  opacity: 0.22;
 }
 
 @keyframes breathe {
   0%,
   100% {
     transform: scale(0.85);
-    opacity: 0.2;
+    opacity: 0.15;
   }
   50% {
-    transform: scale(1.25);
-    opacity: 0.6;
+    transform: scale(1.4);
+    opacity: 0.55;
   }
 }
 
+/* ───────── Threads ───────── */
+.threads {
+  pointer-events: none;
+}
+.thread {
+  fill: none;
+  stroke: var(--lantern);
+  stroke-width: 1.2;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  opacity: 0.85;
+  animation: draw 1600ms var(--ease) forwards;
+}
+.threadGlow {
+  fill: none;
+  stroke: var(--gold);
+  stroke-width: 5;
+  stroke-opacity: 0.1;
+  stroke-linecap: round;
+  animation: fadeIn 1200ms var(--ease) both;
+}
+.spark {
+  fill: var(--lantern-hot);
+  filter: drop-shadow(0 0 3px rgba(255, 231, 191, 0.9));
+}
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+}
+
+/* ───────── Cartouche (full map) ───────── */
+.cartouche {
+  position: absolute;
+  top: 1.2rem;
+  left: var(--gutter);
+  max-width: calc(100% - 2 * var(--gutter) - 120px);
+  pointer-events: none;
+}
+.cartouche > * {
+  pointer-events: auto;
+}
+.kicker {
+  margin: 0 0 0.35rem;
+  font-family: var(--font-sans);
+  font-size: 0.64rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1.7rem, 3vw, 2.6rem);
+  line-height: 1;
+  letter-spacing: -0.01em;
+  color: var(--m-ink);
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.6);
+}
+.title em {
+  color: var(--lantern);
+}
+.sub {
+  margin: 0.45rem 0 0.8rem;
+  font-family: var(--font-serif);
+  font-size: 0.92rem;
+  font-style: italic;
+  color: var(--m-ink-2);
+}
+.regions {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0.35rem;
+}
+.region {
+  min-height: 32px;
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--m-rule);
+  background: rgba(18, 14, 10, 0.6);
+  backdrop-filter: blur(6px);
+  color: var(--m-ink-2);
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  transition: background 300ms, color 300ms, border-color 300ms;
+}
+.region:hover,
+.region:focus-visible {
+  background: rgba(243, 201, 139, 0.14);
+  border-color: rgba(243, 201, 139, 0.55);
+  color: var(--lantern-hot);
+}
+
+.compass {
+  position: absolute;
+  right: 1.4rem;
+  top: 1.2rem;
+  width: 92px;
+  height: 92px;
+  color: var(--gold);
+  opacity: 0.55;
+  pointer-events: none;
+  animation: settle 2.4s var(--ease) both;
+}
+@keyframes settle {
+  from {
+    transform: rotate(-40deg);
+    opacity: 0;
+  }
+}
+
+/* ───────── Preview ───────── */
 .preview {
   position: absolute;
-  z-index: 5;
-  width: 300px;
-  background: var(--card);
-  color: var(--ink);
+  z-index: 6;
+  width: 320px;
+  background: linear-gradient(180deg, #2a221a, #1d1813);
+  color: var(--m-ink);
+  border: 1px solid rgba(243, 201, 139, 0.28);
   box-shadow:
-    0 1px 0 var(--rule),
-    0 24px 48px -20px rgba(29, 25, 20, 0.45);
-  border-radius: 4px;
+    0 0 0 4px rgba(14, 11, 8, 0.4),
+    0 0 40px -10px rgba(243, 201, 139, 0.35),
+    0 24px 48px -20px rgba(0, 0, 0, 0.8);
+  border-radius: 5px;
   animation: rise 500ms var(--ease);
   pointer-events: auto;
 }
@@ -145,42 +439,81 @@
   bottom: 0.75rem;
   width: auto;
 }
+.full .previewDocked {
+  bottom: 4.2rem;
+}
 .previewLink {
   display: grid;
-  grid-template-columns: 96px 1fr;
+  grid-template-columns: 100px 1fr;
   text-decoration: none;
-  min-height: 132px;
+  color: inherit;
+  min-height: 136px;
 }
 .previewImg {
   height: 100%;
-  border-radius: 4px 0 0 4px;
+  border-radius: 4px 0 0 0;
 }
 .previewBody {
   display: grid;
   gap: 0.25rem;
   align-content: start;
-  padding: 0.9rem 1rem 0.9rem;
+  padding: 0.9rem 1rem;
 }
-.previewBody :global(.label) {
+.previewPlace {
+  font-family: var(--font-sans);
   font-size: 0.6rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
 }
 .previewTitle {
   font-family: var(--font-display);
-  font-size: 1.3rem;
-  line-height: 1.1;
+  font-size: 1.35rem;
+  line-height: 1.08;
+  color: var(--m-ink);
 }
 .previewMeta {
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   line-height: 1.35;
-  color: var(--ink-3);
+  color: var(--m-ink-2);
 }
 .previewCta {
   margin-top: 0.3rem;
   font-family: var(--font-sans);
-  font-size: 0.68rem;
-  letter-spacing: 0.14em;
+  font-size: 0.66rem;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--clay);
+  color: var(--lantern);
+}
+.previewLink:hover .previewCta {
+  color: var(--lantern-hot);
+}
+.previewKin {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem 0.5rem;
+  padding: 0.55rem 1rem 0.7rem;
+  border-top: 1px solid var(--m-rule);
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.78rem;
+  color: var(--m-ink-3);
+}
+.kinLink {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-style: normal;
+  color: var(--lantern);
+  text-decoration: underline;
+  text-decoration-color: rgba(243, 201, 139, 0.35);
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.kinLink:hover {
+  color: var(--lantern-hot);
 }
 .previewClose {
   position: absolute;
@@ -193,7 +526,7 @@
   font-size: 1.4rem;
   line-height: 1;
   cursor: pointer;
-  color: var(--ink-3);
+  color: var(--m-ink-2);
 }
 @keyframes rise {
   from {
@@ -202,29 +535,121 @@
   }
 }
 
+/* ───────── Threads bar (full map) ───────── */
+.threadBar {
+  position: absolute;
+  left: var(--gutter);
+  right: calc(var(--gutter) + 56px);
+  bottom: 0.9rem;
+  z-index: 5;
+  display: grid;
+  gap: 0.6rem;
+  justify-items: start;
+  pointer-events: none;
+}
+.threadBar > * {
+  pointer-events: auto;
+}
+.threadChips {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 0.25rem;
+  mask-image: linear-gradient(90deg, #000 92%, transparent);
+}
+.threadLabel {
+  flex: none;
+  margin-right: 0.4rem;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--gold);
+}
+.threadChip {
+  flex: none;
+  min-height: 32px;
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--m-rule);
+  background: rgba(18, 14, 10, 0.7);
+  color: var(--m-ink-2);
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background 300ms, color 300ms, border-color 300ms, box-shadow 300ms;
+}
+.threadChip:hover {
+  border-color: rgba(243, 201, 139, 0.55);
+  color: var(--lantern-hot);
+}
+.threadChip[aria-pressed="true"] {
+  background: var(--lantern);
+  border-color: var(--lantern);
+  color: #1d1914;
+  box-shadow: 0 0 18px rgba(243, 201, 139, 0.45);
+}
+.threadNote {
+  max-width: 30rem;
+  padding: 0.85rem 1.1rem;
+  border-radius: 5px;
+  border: 1px solid rgba(243, 201, 139, 0.25);
+  background: rgba(20, 16, 12, 0.82);
+  backdrop-filter: blur(8px);
+  animation: rise 500ms var(--ease);
+}
+.threadNote p {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--m-ink-2);
+}
+.threadNote .threadName {
+  margin-bottom: 0.25rem;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  line-height: 1.1;
+  color: var(--lantern);
+}
+.threadNote .threadMeta {
+  margin-top: 0.45rem;
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  color: var(--m-ink-3);
+}
+.threadMeta a {
+  color: var(--lantern);
+}
+
+/* ───────── Controls ───────── */
 .controls {
   position: absolute;
   right: 0.75rem;
   bottom: 0.75rem;
   display: grid;
   gap: 1px;
-  background: var(--rule);
-  border: 1px solid var(--rule);
-  border-radius: 4px;
+  background: var(--m-rule);
+  border: 1px solid var(--m-rule);
+  border-radius: 5px;
   overflow: hidden;
 }
 .controls button {
   width: 40px;
   height: 40px;
-  background: var(--card);
+  background: rgba(20, 16, 12, 0.85);
   border: 0;
   font-size: 1.1rem;
   cursor: pointer;
-  color: var(--ink-2);
+  color: var(--m-ink-2);
 }
 .controls button:hover {
-  background: var(--paper);
-  color: var(--ink);
+  background: rgba(60, 44, 28, 0.95);
+  color: var(--lantern-hot);
 }
 .reset {
   font-size: 0.8rem !important;
@@ -233,44 +658,62 @@
   z-index: 4;
 }
 
-.legend {
+.wander {
   position: absolute;
-  left: 0.75rem;
-  bottom: 0.5rem;
-  margin: 0;
-  font-family: var(--font-sans);
-  font-size: 0.66rem;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--ink-3);
-  pointer-events: none;
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 36px;
+  padding: 0.4rem 1rem 0.4rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid rgba(243, 201, 139, 0.45);
+  background: rgba(20, 16, 12, 0.75);
+  backdrop-filter: blur(6px);
+  color: var(--lantern);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.02rem;
+  cursor: pointer;
+  transition: background 300ms, color 300ms, box-shadow 300ms;
+}
+.wander:hover,
+.wander:focus-visible {
+  background: rgba(243, 201, 139, 0.16);
+  color: var(--lantern-hot);
+  box-shadow: 0 0 24px rgba(243, 201, 139, 0.3);
+}
+.wanderStar {
+  display: inline-block;
+  font-style: normal;
+  font-size: 0.85rem;
+  animation: spin 9s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.full .wander {
+  right: 1rem;
+  top: calc(1.2rem + 104px);
+}
+.section .wander {
+  top: 0.75rem;
+  right: 0.75rem;
 }
 
-.regions {
+.legend {
   position: absolute;
-  top: 1rem;
-  left: var(--gutter);
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  max-width: calc(100% - 2 * var(--gutter));
-}
-.region {
-  min-height: 36px;
-  padding: 0.35rem 0.9rem;
-  border-radius: 999px;
-  border: 1px solid var(--rule-strong);
-  background: rgba(247, 242, 233, 0.85);
-  backdrop-filter: blur(6px);
+  left: 0.9rem;
+  bottom: 0.7rem;
+  margin: 0;
   font-family: var(--font-sans);
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-  cursor: pointer;
-  transition: background 300ms, color 300ms;
-}
-.region:hover {
-  background: var(--ink);
-  color: var(--paper);
+  font-size: 0.64rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--m-ink-3);
+  pointer-events: none;
 }
 
 @media (max-width: 640px) {
@@ -278,19 +721,73 @@
     aspect-ratio: 1.3 / 1;
   }
   .section .legend {
-    top: 0.5rem;
+    top: 0.85rem;
     bottom: auto;
+  }
+  .cartouche {
+    top: 0.75rem;
+  }
+  .title {
+    font-size: 1.55rem;
+  }
+  .sub,
+  .kicker {
+    display: none;
   }
   .regions {
     flex-wrap: nowrap;
     overflow-x: auto;
     scrollbar-width: none;
-    padding-bottom: 0.2rem;
+    margin-top: 0.55rem;
+    width: calc(100vw - 2 * var(--gutter));
   }
   .region {
     flex: none;
   }
-  .previewDocked ~ .controls {
+  .compass {
+    display: none;
+  }
+  .full .wander {
+    top: 0.6rem;
+    right: var(--gutter);
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    justify-content: center;
+  }
+  .full .wanderStar {
+    font-size: 1.05rem;
+  }
+  .full .title {
+    padding-right: 48px;
+  }
+  .threadBar {
+    right: calc(var(--gutter) + 52px);
+  }
+  .threadLabel {
+    font-size: 0.95rem;
+  }
+  .previewDocked ~ .controls,
+  .previewDocked ~ .threadBar .threadNote {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .twinkle,
+  .shooting,
+  .glow,
+  .ring,
+  .wanderStar,
+  .compass,
+  .igniting .lamp {
+    animation: none;
+  }
+  .thread {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+  .spark {
     display: none;
   }
 }
