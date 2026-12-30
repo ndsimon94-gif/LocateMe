@@ -7,6 +7,7 @@ import { Still } from "@/components/Still";
 import { StoryCard } from "@/components/StoryCard";
 import { WorldMap } from "@/components/WorldMap";
 import { HERO_SLIDES } from "@/data/hero";
+import { EPISODES, PODCAST } from "@/data/podcast";
 import { STORY_TYPES } from "@/data/taxonomy";
 import { buildFacets, formatDuration, getFeaturedPicks, getFeaturedStory, getKinGroups, getStorySummaries, getTraditionalStories, getVoices } from "@/lib/stories";
 import styles from "./page.module.css";
@@ -239,6 +240,38 @@ export default function Home() {
           </div>
         </section>
       )}
+
+      {/* ───────── Podcast ───────── */}
+      <section className={`dark ${styles.podcast}`} aria-labelledby="podcast-band-title">
+        <div className={`wrap ${styles.podcastGrid}`}>
+          <Reveal className={styles.podcastArt}>
+            <Link href="/podcast" tabIndex={-1} aria-hidden="true">
+              <img src={PODCAST.cover.small} alt="" width={800} height={800} loading="lazy" />
+            </Link>
+          </Reveal>
+          <Reveal delay={150}>
+            <p className="label label-rule">{PODCAST.name}</p>
+            <h2 id="podcast-band-title" className="display h2">
+              Listen to the stories <em>speak to one another.</em>
+            </h2>
+            <p className={styles.podcastText}>
+              Each episode follows one question through voices from the archive, hosted by {PODCAST.host}. {EPISODES.length} episodes so far, and more on the way.
+            </p>
+            <ul className={styles.podcastEpisodes}>
+              {EPISODES.map((e) => (
+                <li key={e.slug}>
+                  <Link href={`/podcast#episode-${e.number}`}>
+                    <span>{e.number}</span> {e.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <Link href="/podcast" className="btn">
+              Listen to the podcast
+            </Link>
+          </Reveal>
+        </div>
+      </section>
 
       {/* ───────── Invitation ───────── */}
       <section className={`section ${styles.invite}`} aria-labelledby="invite-title">

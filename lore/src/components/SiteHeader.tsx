@@ -12,6 +12,7 @@ export const NAV = [
   { href: "/explore", label: "Explore" },
   { href: "/voices", label: "Voices" },
   { href: "/map", label: "Map" },
+  { href: "/podcast", label: "Podcast" },
   { href: "/share", label: "Share a Story" },
   { href: "/about", label: "About" },
   { href: "/principles", label: "Principles" },
@@ -20,7 +21,7 @@ export const NAV = [
 
 /** Routes that open on a dark, cinematic image — the header starts transparent there. */
 function opensDark(path: string) {
-  return path === "/" || path.startsWith("/stories/");
+  return path === "/" || path === "/podcast" || path.startsWith("/stories/");
 }
 
 export function SiteHeader() {

@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ["/explore", 0.9],
     ["/voices", 0.8],
     ["/map", 0.8],
+    ["/podcast", 0.8],
     ["/about", 0.8],
     ["/principles", 0.7],
     ["/share", 0.7],
