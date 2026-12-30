@@ -25,6 +25,18 @@ export const HIDDEN: Record<string, string> = {
 };
 
 export const VOICES: string[] = [
+  "the-third-climb",
+  "the-house-i-made",
+  "playing-the-piano",
+  "never-take-a-baby-to-market",
+  "the-missing-eight",
+  "come-lets-cook",
+  "the-fence-that-brought-him-home",
+  "a-month-without-washing-our-hair",
+  "the-plates-began-to-rattle",
+  "what-we-traded",
+  "overnight-an-enemy",
+  "dear-adrienne",
   "the-living-culture-of-asante",
   "the-voice-of-the-great-river",
   "the-taste-of-home",

@@ -251,6 +251,26 @@ import { THE_GIRL_AT_THE_WELL } from "./transcripts/the-girl-at-the-well";
 import { THE_HAND_ON_THE_DOORKNOB } from "./transcripts/the-hand-on-the-doorknob";
 import { WHERE_IS_GHAZZALE } from "./transcripts/where-is-ghazzale";
 import { THE_FIRST_GREETING } from "./transcripts/the-first-greeting";
+import { WHAT_SPOKE_IN_THE_BASKET } from "./transcripts/what-spoke-in-the-basket";
+import { A_PRICE_FOR_EVERY_HAIR } from "./transcripts/a-price-for-every-hair";
+import { THE_THIRD_CLIMB } from "./transcripts/the-third-climb";
+import { THE_HOUSE_I_MADE } from "./transcripts/the-house-i-made";
+import { PLAYING_THE_PIANO } from "./transcripts/playing-the-piano";
+import { THE_FATHER_IN_THE_ANTHILL } from "./transcripts/the-father-in-the-anthill";
+import { DINNER_CAME_TO_US } from "./transcripts/dinner-came-to-us";
+import { NEVER_TAKE_A_BABY_TO_MARKET } from "./transcripts/never-take-a-baby-to-market";
+import { THE_MISSING_EIGHT } from "./transcripts/the-missing-eight";
+import { COME_LETS_COOK } from "./transcripts/come-lets-cook";
+import { THE_FENCE_THAT_BROUGHT_HIM_HOME } from "./transcripts/the-fence-that-brought-him-home";
+import { THE_VOICE_AT_THE_CORNER } from "./transcripts/the-voice-at-the-corner";
+import { A_MONTH_WITHOUT_WASHING_OUR_HAIR } from "./transcripts/a-month-without-washing-our-hair";
+import { WHO_PAID_FOR_THE_CHICKEN } from "./transcripts/who-paid-for-the-chicken";
+import { THE_PLATES_BEGAN_TO_RATTLE } from "./transcripts/the-plates-began-to-rattle";
+import { ONE_FOR_ONE } from "./transcripts/one-for-one";
+import { WHAT_WE_TRADED } from "./transcripts/what-we-traded";
+import { A_CAT_AND_YOU_CAN_TALK } from "./transcripts/a-cat-and-you-can-talk";
+import { OVERNIGHT_AN_ENEMY } from "./transcripts/overnight-an-enemy";
+import { DEAR_ADRIENNE } from "./transcripts/dear-adrienne";
 import type { Language, Story } from "./types";
 
 /**
@@ -704,6 +724,51 @@ const C15_CARDS_NOTE =
   "The storyteller’s own voice tells the first part. The rest is told in English cards drawn from the published account, with sound effects made for the film. The pictures are illustrations, not documentary images.";
 const C15_CHANGES =
   "Adapted by LORE with permission: excerpts, English text, titles, and illustration and animation (not documentary images). Original voice retained.";
+
+// Collection 16 (added 30 December 2026)
+const LOC_ARCHIVE = {
+  storytellerRole: "storyteller (archive recording)",
+  subtitleLanguages: [L.en],
+  culturalProtocol: {
+    level: "open" as const,
+    summary:
+      "The Library of Congress knows of no copyright or other restrictions on this recording. Please credit the speaker, the people who recorded it and the Library of Congress.",
+    notes: [],
+  },
+  publicationDate: "2026-12-30",
+};
+const LOC_WPA_FLORIDA = {
+  name: "No known restrictions (Library of Congress)",
+  url: "https://www.loc.gov/collections/florida-folklife-from-the-works-progress-administration/about-this-collection/rights-and-access/",
+};
+const SA_OPEN = {
+  storytellerRole: "storytellers",
+  subtitleLanguages: [L.en],
+  culturalProtocol: { level: "open" as const, summary: SHARE_ALIKE_SUMMARY, notes: [] },
+  publicationDate: "2026-12-30",
+};
+const AHOTSAK_SA = {
+  name: "Creative Commons Attribution-ShareAlike (Euskal Herriko Ahotsak)",
+  url: "https://ahotsak.eus/info/ohar-legala/",
+};
+const C16_PICTURES = "The film’s pictures are illustrations and animation that interpret the story; they are not documentary images.";
+const C16_NOTE = "The English on screen is adapted from the source’s own transcript or translation, condensed for reading. " + C16_PICTURES;
+const C16_CANCEL_NOTE =
+  "The recording comes from Robert Cancel’s Storytelling in Northern Zambia, and the English follows his published translation. " + C16_PICTURES;
+const C16_CANCEL_VIDEO_NOTE =
+  "The recording comes from Robert Cancel’s Storytelling in Northern Zambia, and the English follows his published translation. The film keeps passages of the original video; the other pictures are illustrations, not documentary images.";
+const C16_CANCEL_CHANGES =
+  "Adapted by LORE: an excerpt, English captions condensed from the published translation, titles, and illustration and animation (not documentary images). Original voice retained; no music added. No endorsement by the author or publisher is implied.";
+const C16_IBCC_NOTE =
+  "The interview comes from the International Bomber Command Centre Digital Archive at the University of Lincoln. The captions follow the speaker’s own words. " + C16_PICTURES;
+const C16_CHANGES =
+  "Adapted by LORE: an excerpt, edited English captions, titles, and illustration and animation (not documentary images). Original voice retained; no music added.";
+const C16_AHOTSAK_NOTE =
+  "The recording comes from Euskal Herriko Ahotsak, the archive of Basque oral heritage. The English is a new rendering of the archive’s dialect transcript. The film keeps passages of the original video; the other pictures are illustrations, not documentary images.";
+const C16_SA_CHANGES =
+  "Adapted by LORE: an excerpt, English captions, titles, and illustration and animation (not documentary images) alongside passages of the original video. Original voice retained; no music added. The adapted film is shared under the same licence.";
+const C16_PERMITTED_CHANGES =
+  "Adapted by LORE with permission: an excerpt, English captions, titles, and illustration and animation (not documentary images). Original voice retained; no music added.";
 
 const images = (slug: string, portraitAlt: string, stillAlt: string) => ({
   video: { src: film(slug), audio: sound(slug), poster: `/stories/${slug}/thumbnail.jpg`, burnedInSubtitles: true },
@@ -10552,6 +10617,826 @@ export const STORIES: Story[] = [
       "the-first-greeting",
       "An illustration from The First Greeting",
       "A scene from the film The First Greeting",
+    ),
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0245",
+    slug: "what-spoke-in-the-basket",
+    title: "What Spoke in the Basket",
+    storyteller: "Archive speaker KL01",
+    storytellerBio:
+      "A speaker of Kalamang from the Karas Islands, West Papua, Indonesia, recorded in 2018. The archive identifies the storyteller only by the code KL01.",
+    community: "Kalamang speakers",
+    place: "Karas Islands, West Papua",
+    country: "Indonesia",
+    region: "Asia",
+    coordinates: [132.8, -3.6],
+    language: L.kgv,
+    duration: 147,
+    description:
+      "A couple is carrying coconuts home along the beach. The husband hears a voice behind him. He is certain he knows what it means, until he hears it a second time.",
+    storyContext: [
+      "A couple is carrying coconuts home along the beach. The husband hears a voice behind him. He is certain he knows what it means, until he hears it a second time.",
+      "The story explains the name of a stone on the Karas Islands, Yar Dakdak, glossed in the archive as “chop-chop stone”. The English follows Eline Visser’s translation. The film keeps the act of violence off screen.",
+      MULTI_CAST_FILM_NOTE,
+    ],
+    themes: ["Marriage", "The Sea", "Voices", "Places", "Violence"],
+    storyType: ["Folktale", "Story of Place"],
+    transcript: WHAT_SPOKE_IN_THE_BASKET,
+    source: {
+      credit: "KL01, recorded 2018. Eline Visser (2021), Multi-CAST Kalamang, mc_kalamang_yardakdak; Geoffrey Haig and Stefan Schnell (eds.), Multi-CAST, University of Bamberg",
+      publication: {
+        title: "Multi-CAST Kalamang, text mc_kalamang_yardakdak (doi:10.48564/unibafd-z9wt8-jwd54)",
+        url: "https://doi.org/10.48564/unibafd-z9wt8-jwd54",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_FILM_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "what-spoke-in-the-basket",
+      "An illustration from What Spoke in the Basket",
+      "A scene from the film What Spoke in the Basket",
+    ),
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0246",
+    slug: "a-price-for-every-hair",
+    title: "A Price for Every Hair",
+    storyteller: "Archive speaker JG01",
+    storytellerBio:
+      "A speaker of Jinghpaw from Kachin State, in Myanmar, recorded in 2017. The archive identifies the storyteller only by the code JG01.",
+    community: "Jinghpaw (Kachin) people",
+    place: "Kachin State",
+    country: "Myanmar",
+    region: "Asia",
+    coordinates: [97.4, 25.38],
+    language: L.kac,
+    duration: 205,
+    description:
+      "A dog barks all day at a tree root. Beneath it an orphan finds something so bright that he hides it in a pumpkin. The king wants to pay for it, but how much can you ask for when you have never had anything?",
+    storyContext: [
+      "A dog barks all day at a tree root. Beneath it an orphan finds something so bright that he hides it in a pumpkin. The king wants to pay for it, but how much can you ask for when you have never had anything?",
+      "In the archive the tale is called “The orphan and his grandmother.” The film keeps the discovery in the forest, the audience at the palace and the homecoming, and leaves out an earlier fishing episode, the traders and a village wager.",
+      MULTI_CAST_FILM_NOTE,
+    ],
+    themes: ["Orphans", "Kings", "Treasure", "Grandmothers", "Luck"],
+    storyType: ["Folktale"],
+    transcript: A_PRICE_FOR_EVERY_HAIR,
+    source: {
+      credit: "JG01, recorded 2017. Keita Kurabe (2021), Multi-CAST Jinghpaw, mc_jinghpaw_dwi; Geoffrey Haig and Stefan Schnell (eds.), Multi-CAST, University of Bamberg",
+      publication: {
+        title: "Multi-CAST Jinghpaw, text mc_jinghpaw_dwi (doi:10.48564/unibafd-jav5f-paa07)",
+        url: "https://doi.org/10.48564/unibafd-jav5f-paa07",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_FILM_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "a-price-for-every-hair",
+      "An illustration from A Price for Every Hair",
+      "A scene from the film A Price for Every Hair",
+    ),
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0247",
+    slug: "the-third-climb",
+    title: "The Third Climb",
+    storyteller: "Archive speaker TL02",
+    storytellerBio:
+      "A speaker of Tulil from East New Britain, Papua New Guinea, recorded in 2014. The archive identifies the storyteller only by the code TL02.",
+    community: "Tulil people of East New Britain",
+    place: "East New Britain",
+    country: "Papua New Guinea",
+    region: "Oceania",
+    coordinates: [151.9, -4.6],
+    language: L.tlq,
+    duration: 207,
+    description:
+      "Afraid the monster will steal their voices, a party climbs without speaking. Thunder sends them running to the bright spot where two rivers meet. The man who led them wants to go back and test the same vine again.",
+    storyContext: [
+      "Afraid the monster will steal their voices, a party climbs without speaking. Thunder sends them running to the bright spot where two rivers meet. The man who led them wants to go back and test the same vine again.",
+      "This is a personal account. The teller acts out the thunder, and the English is condensed from the archive’s translation of selected passages.",
+      MULTI_CAST_FILM_NOTE,
+    ],
+    themes: ["Mountains", "Thunder", "Silence", "Courage", "Rivers"],
+    storyType: ["Personal Account", "Story of Place"],
+    transcript: THE_THIRD_CLIMB,
+    source: {
+      credit: "TL02, recorded 2014. Chenxi Meng (2019), Multi-CAST Tulil, mc_tulil_jkpp; Geoffrey Haig and Stefan Schnell (eds.), Multi-CAST, University of Bamberg",
+      publication: {
+        title: "Multi-CAST Tulil, text mc_tulil_jkpp (doi:10.48564/unibafd-h1wq5-wzh05)",
+        url: "https://doi.org/10.48564/unibafd-h1wq5-wzh05",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_FILM_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "the-third-climb",
+      "An illustration from The Third Climb",
+      "A scene from the film The Third Climb",
+    ),
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0248",
+    slug: "the-house-i-made",
+    title: "The House I Made",
+    storyteller: "Archive speaker AR01",
+    storytellerBio:
+      "A speaker of Arta from Quirino Province on Luzon, in the Philippines, recorded in 2018. The archive identifies the storyteller only by the code AR01.",
+    community: "Arta people of Quirino",
+    place: "Nagtipunan, Quirino, Luzon",
+    country: "Philippines",
+    region: "Asia",
+    coordinates: [121.6, 16.2],
+    language: L.atz,
+    duration: 107,
+    description:
+      "How tall was her late husband? About as tall as Mani is now. When Mani was little, the three slept on the road under a blanket, and in the morning his father carried him home.",
+    storyContext: [
+      "How tall was her late husband? About as tall as Mani is now. When Mani was little, the three slept on the road under a blanket, and in the morning his father carried him home.",
+      "The interviewer repeats words and laughs along with the teller, and faint conversation in the background is part of the field recording. The English follows Yukinori Kimoto’s translation.",
+      MULTI_CAST_FILM_NOTE,
+    ],
+    themes: ["Family", "Marriage", "Memory", "Home", "Children"],
+    storyType: ["Personal Account", "Family Story"],
+    transcript: THE_HOUSE_I_MADE,
+    source: {
+      credit: "AR01, recorded 2018. Yukinori Kimoto (2019), Multi-CAST Arta, mc_arta_husband; Geoffrey Haig and Stefan Schnell (eds.), Multi-CAST, University of Bamberg",
+      publication: {
+        title: "Multi-CAST Arta, text mc_arta_husband (doi:10.48564/unibafd-c0jd0-7qt52)",
+        url: "https://doi.org/10.48564/unibafd-c0jd0-7qt52",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_FILM_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "the-house-i-made",
+      "An illustration from The House I Made",
+      "A scene from the film The House I Made",
+    ),
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0249",
+    slug: "playing-the-piano",
+    title: "Playing the Piano",
+    storyteller: "Archive speaker TD01",
+    storytellerBio:
+      "A speaker of Tondano (Toulour) from Minahasa, in North Sulawesi, Indonesia, recorded in 2011. The archive identifies the storyteller only by the code TD01.",
+    community: "Tondano (Toulour) people of Minahasa",
+    place: "Minahasa, North Sulawesi",
+    country: "Indonesia",
+    region: "Asia",
+    coordinates: [124.9, 1.3],
+    language: L.tdn,
+    duration: 165,
+    description:
+      "A grandmother can spend all day in the shops in Brisbane and still think of the house she left in Tondano. Then her family takes her to the Gold Coast to “play the piano.”",
+    storyContext: [
+      "A grandmother can spend all day in the shops in Brisbane and still think of the house she left in Tondano. Then her family takes her to the Gold Coast to “play the piano.”",
+      "The English follows Timothy Brickell’s translation. The collection’s records label the speaker TD01; one of its transcription files uses TN01.",
+      MULTI_CAST_FILM_NOTE,
+    ],
+    themes: ["Travel", "Home", "Grandparents", "Humour", "Family"],
+    storyType: ["Personal Account", "Anecdote"],
+    transcript: PLAYING_THE_PIANO,
+    source: {
+      credit: "TD01, recorded 2011. Timothy Brickell (2016), Multi-CAST Tondano, mc_tondano_holiday; Geoffrey Haig and Stefan Schnell (eds.), Multi-CAST, University of Bamberg",
+      publication: {
+        title: "Multi-CAST Tondano, text mc_tondano_holiday (doi:10.48564/unibafd-1nkkj-f9352)",
+        url: "https://doi.org/10.48564/unibafd-1nkkj-f9352",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_FILM_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "playing-the-piano",
+      "An illustration from Playing the Piano",
+      "A scene from the film Playing the Piano",
+    ),
+  },
+  {
+    ...CANCEL_1989,
+    id: "lore-0250",
+    slug: "the-father-in-the-anthill",
+    title: "The Father in the Anthill",
+    storyteller: "Idon Pandwe",
+    storytellerBio:
+      "Idon Pandwe told this story at Mkomba, Kashiba, in Zambia, during a storytelling session recorded by Robert Cancel on 31 May 1989.",
+    community: "Lunda storytellers of Kashiba",
+    place: "Mkomba, Kashiba",
+    country: "Zambia",
+    region: "Africa",
+    coordinates: [28.9, -10.7],
+    language: L.bem,
+    duration: 256,
+    description:
+      "A chief orders a village emptied of elders. When a snake coils around his neck, his only hope is a young man who has been sneaking food into an anthill.",
+    storyContext: [
+      "A chief orders a village emptied of elders. When a snake coils around his neck, his only hope is a young man who has been sneaking food into an anthill.",
+      "The English follows Robert Cancel’s published translation. The film uses the sound of the recording only, and keeps the deaths in the story off screen.",
+      C16_CANCEL_NOTE,
+    ],
+    themes: ["Elders", "Wisdom", "Chiefs", "Snakes", "Respect"],
+    storyType: ["Folktale", "Teaching Story"],
+    transcript: THE_FATHER_IN_THE_ANTHILL,
+    source: {
+      credit: "Idon Pandwe, “Lunda Storytelling 4,” recorded by Robert Cancel, 31 May 1989, in Robert Cancel, Storytelling in Northern Zambia (Open Book Publishers, 2013), pp. 174–175",
+      publication: {
+        title: "Open Book Publishers, Lunda Storytelling 4 (doi:10.11647/OBP.0033.05)",
+        url: "https://doi.org/10.11647/OBP.0033.05",
+      },
+      license: BY_3,
+      changes: C16_CANCEL_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "the-father-in-the-anthill",
+      "An illustration from The Father in the Anthill",
+      "A scene from the film The Father in the Anthill",
+    ),
+  },
+  {
+    ...CANCEL_1989,
+    id: "lore-0251",
+    slug: "dinner-came-to-us",
+    title: "Dinner Came to Us",
+    storyteller: "George Mwampatisha",
+    storytellerBio:
+      "George Mwampatisha told this story at Chibale’s Village, Nabwalya, in Zambia, in 1989, in a session recorded by Robert Cancel.",
+    community: "Bisa people of Nabwalya",
+    place: "Nabwalya, Luangwa Valley",
+    country: "Zambia",
+    region: "Africa",
+    coordinates: [31.8, -11.9],
+    language: L.bem,
+    duration: 183,
+    description:
+      "Two drenched hunters follow smoke to a fire. Their hosts are discussing what to eat when a voice in the bush changes who is afraid of whom.",
+    storyContext: [
+      "Two drenched hunters follow smoke to a fire. Their hosts are discussing what to eat when a voice in the bush changes who is afraid of whom.",
+      "The film keeps the teller’s own introduction and the laughter and dancing at the end. The voice in the bush is left unexplained, as the teller leaves it.",
+      C16_CANCEL_VIDEO_NOTE,
+    ],
+    themes: ["Hunting", "Fear", "Hospitality", "Animals", "Humour"],
+    storyType: ["Folktale", "Animal Tale"],
+    transcript: DINNER_CAME_TO_US,
+    source: {
+      credit: "George Mwampatisha, “Bisa Storytelling 3,” recorded by Robert Cancel at Chibale’s Village, 1989, in Robert Cancel, Storytelling in Northern Zambia (Open Book Publishers, 2013), pp. 140–141",
+      publication: {
+        title: "Open Book Publishers, Bisa Storytelling 3 (doi:10.11647/OBP.0033.04)",
+        url: "https://doi.org/10.11647/OBP.0033.04",
+      },
+      license: BY_3,
+      changes: C16_CANCEL_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "dinner-came-to-us",
+      "An illustration from Dinner Came to Us",
+      "A scene from the film Dinner Came to Us",
+    ),
+  },
+  {
+    ...PERMITTED("Yaron Matras and Kamal Kelzi", "storyteller"),
+    id: "lore-0252",
+    slug: "never-take-a-baby-to-market",
+    title: "Never Take a Baby to Market",
+    storyteller: "Speaker T016",
+    storytellerBio:
+      "A speaker of the Domari of Aleppo, recorded in western Europe between 2022 and 2024 for a description of the language. The publication identifies the speaker only by the code T016.",
+    community: "Dom community of Aleppo",
+    place: "Aleppo",
+    country: "Syria",
+    region: "Asia",
+    coordinates: [37.16, 36.2],
+    language: { code: "rmt", name: "Domari (Aleppo)", endonym: "Domari" },
+    duration: 90,
+    description:
+      "A mother remembers the baby she could not cool down in Aleppo’s summer market. Twenty-four years later, she tells her daughter about the oath she took that day and the baby in their arms.",
+    storyContext: [
+      "A mother remembers the baby she could not cool down in Aleppo’s summer market. Twenty-four years later, she tells her daughter about the oath she took that day and the baby in their arms.",
+      "Aleppo is where the memory takes place; the recording was made later, in western Europe. The English is condensed from the published interlinear transcript.",
+      C16_NOTE,
+    ],
+    themes: ["Mothers", "Children", "Heat", "Markets", "Promises"],
+    storyType: ["Personal Account", "Family Story"],
+    transcript: NEVER_TAKE_A_BABY_TO_MARKET,
+    source: {
+      credit: "Speaker T016, “At the market with a child,” sample 4, in Yaron Matras and Kamal Kelzi, A Description of the Dom Language of Aleppo (Brill, 2026)",
+      publication: {
+        title: "Domari.org, audio with transcriptions: At the market with a child (sample 4)",
+        url: "https://domari.org/resources/audio-with-transcriptions/",
+      },
+      license: permission("Yaron Matras and Kamal Kelzi", "https://domari.org/resources/audio-with-transcriptions/"),
+      changes: C16_PERMITTED_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "never-take-a-baby-to-market",
+      "An illustration from Never Take a Baby to Market",
+      "A scene from the film Never Take a Baby to Market",
+    ),
+  },
+  {
+    ...PERMITTED("The Moth", "storyteller"),
+    id: "lore-0253",
+    slug: "the-missing-eight",
+    title: "The Missing Eight",
+    storyteller: "Esther Ngumbi",
+    storytellerBio:
+      "Esther Ngumbi grew up in Kenya and told this story on stage for The Moth on 10 November 2015.",
+    community: "Kenyans",
+    place: "Kenya",
+    country: "Kenya",
+    region: "Africa",
+    coordinates: [37.9, 0.0],
+    language: L.en,
+    duration: 208,
+    description:
+      "An eraser takes a student from thirty-eighth to third. Then her mother asks to visit the headmistress. This time the surprise is on the girl.",
+    storyContext: [
+      "An eraser takes a student from thirty-eighth to third. Then her mother asks to visit the headmistress. This time the surprise is on the girl.",
+      "The film is a condensed passage of a live performance, and the audience’s laughter is part of it.",
+      C16_NOTE,
+    ],
+    themes: ["School", "Mothers", "Honesty", "Childhood", "Humour"],
+    storyType: ["Personal Account", "Anecdote"],
+    transcript: THE_MISSING_EIGHT,
+    source: {
+      credit: "Esther Ngumbi, “Number 38 to 3,” The Moth, recorded 10 November 2015",
+      publication: {
+        title: "The Moth, Number 38 to 3",
+        url: "https://themoth.org/stories/number-38-to-3",
+      },
+      license: permission("The Moth", "https://themoth.org/stories/number-38-to-3"),
+      changes: C16_PERMITTED_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "the-missing-eight",
+      "An illustration from The Missing Eight",
+      "A scene from the film The Missing Eight",
+    ),
+  },
+  {
+    ...PERMITTED("The Moth", "storyteller"),
+    id: "lore-0254",
+    slug: "come-lets-cook",
+    title: "Come, Let’s Cook",
+    storyteller: "Okeoma Erojikwe",
+    storytellerBio:
+      "Okeoma Erojikwe grew up in eastern Nigeria and told this story for The Moth on 10 September 2020.",
+    community: "Igbo families of eastern Nigeria",
+    place: "Eastern Nigeria",
+    country: "Nigeria",
+    region: "Africa",
+    coordinates: [7.5, 6.45],
+    language: L.en,
+    duration: 199,
+    description:
+      "Okeoma learnt to tell the truth at her grandmother’s side. At sixteen, she has to keep her grandfather’s death from the very woman who taught her. An invitation to cook together gives her an answer she never thought she would get.",
+    storyContext: [
+      "Okeoma learnt to tell the truth at her grandmother’s side. At sixteen, she has to keep her grandfather’s death from the very woman who taught her. An invitation to cook together gives her an answer she never thought she would get.",
+      "The film is abridged from the recording and keeps its pauses.",
+      C16_NOTE,
+    ],
+    themes: ["Grandmothers", "Truth", "Grief", "Cooking", "Family"],
+    storyType: ["Personal Account", "Family Story"],
+    transcript: COME_LETS_COOK,
+    source: {
+      credit: "Okeoma Erojikwe, “Honest Colors,” The Moth, recorded 10 September 2020",
+      publication: {
+        title: "The Moth, Honest Colors",
+        url: "https://themoth.org/stories/honest-colors",
+      },
+      license: permission("The Moth", "https://themoth.org/stories/honest-colors"),
+      changes: C16_PERMITTED_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "come-lets-cook",
+      "An illustration from Come, Let’s Cook",
+      "A scene from the film Come, Let’s Cook",
+    ),
+  },
+  {
+    ...LOC_ARCHIVE,
+    id: "lore-0255",
+    slug: "the-fence-that-brought-him-home",
+    title: "The Fence That Brought Him Home",
+    storyteller: "Flora Robertson",
+    storytellerBio:
+      "Flora Robertson lived through the dust storms in Oklahoma and was interviewed by Charles L. Todd and Robert Sonkin in Shafter, California, on 5 August 1940.",
+    community: "Dust Bowl migrants from Oklahoma",
+    place: "Oklahoma",
+    country: "United States",
+    region: "North America",
+    coordinates: [-97.5, 35.5],
+    language: L.en,
+    duration: 140,
+    description:
+      "A black cloud rolls over the house. Even with the lamp lit, Flora cannot see the person beside her. Her husband is still out with the cows.",
+    storyContext: [
+      "A black cloud rolls over the house. Even with the lamp lit, Flora cannot see the person beside her. Her husband is still out with the cows.",
+      "Flora remembers the storm as happening in 1934; the interview was recorded six years later in a migrant camp in California. Children’s voices and surface noise are in the original recording.",
+      C14_LOC_NOTE,
+    ],
+    themes: ["Dust Storms", "Marriage", "Farming", "Darkness", "Survival"],
+    storyType: ["Historical Memory", "Personal Account"],
+    transcript: THE_FENCE_THAT_BROUGHT_HIM_HOME,
+    source: {
+      credit: "Flora Robertson, interviewed by Charles L. Todd and Robert Sonkin, Shafter, California, 5 August 1940; Charles L. Todd and Robert Sonkin Migrant Workers Collection (AFC 1985/001), American Folklife Center, Library of Congress",
+      publication: {
+        title: "Library of Congress, American Folklife Center (toddbib000091)",
+        url: "https://www.loc.gov/item/toddbib000091/",
+      },
+      license: { name: "No known restrictions (Library of Congress)", url: "https://www.loc.gov/item/toddbib000091/" },
+      changes: C14_LOC_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "the-fence-that-brought-him-home",
+      "An illustration from The Fence That Brought Him Home",
+      "A scene from the film The Fence That Brought Him Home",
+    ),
+  },
+  {
+    ...LOC_ARCHIVE,
+    id: "lore-0256",
+    slug: "the-voice-at-the-corner",
+    title: "The Voice at the Corner",
+    storyteller: "Evelia Andux",
+    storytellerBio:
+      "Evelia Andux was eleven when this ghost story was recorded in Ybor City, Florida, on 23 August 1939, with prompting from Tony Lopez, also eleven.",
+    community: "Ybor City community",
+    place: "Ybor City, Tampa, Florida",
+    country: "United States",
+    region: "North America",
+    coordinates: [-82.44, 27.96],
+    language: L.es,
+    duration: 164,
+    description:
+      "A stolen supper brings a voice to the corner, then up the steps, then inside the house. Listen to the boy who knows the words without having heard the story.",
+    storyContext: [
+      "A stolen supper brings a voice to the corner, then up the steps, then inside the house. Listen to the boy who knows the words without having heard the story.",
+      "Evelia tells the story in Spanish, and then Tony joins in in English. The film keeps the frightening action out of the pictures.",
+      C14_LOC_NOTE,
+    ],
+    themes: ["Ghosts", "Food", "Children", "Fear", "Family"],
+    storyType: ["Ghost Story", "Folktale"],
+    transcript: THE_VOICE_AT_THE_CORNER,
+    source: {
+      credit: "Evelia Andux with Tony Lopez, “A Ghost Story,” Ybor City, Florida, 23 August 1939. Recorded by Stetson Kennedy and Robert Harrison Cook; Florida Folklife from the WPA (AFC 1939/013), American Folklife Center, Library of Congress",
+      publication: {
+        title: "Library of Congress, Florida Folklife from the WPA (flwpa000196)",
+        url: "https://www.loc.gov/item/flwpa000196/",
+      },
+      license: LOC_WPA_FLORIDA,
+      changes: C14_LOC_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "the-voice-at-the-corner",
+      "An illustration from The Voice at the Corner",
+      "A scene from the film The Voice at the Corner",
+    ),
+  },
+  {
+    ...PERMITTED("the Archivo Nacional de Chile (Memorias del Siglo XX)", "storytellers"),
+    id: "lore-0257",
+    slug: "a-month-without-washing-our-hair",
+    title: "A Month Without Washing Our Hair",
+    storyteller: "María Elena Naguil Nancucheo and María Regina Alarcón Nancucheo",
+    storytellerBio:
+      "María Elena Naguil Nancucheo and María Regina Alarcón Nancucheo of Caulín, on the island of Chiloé in Chile, recorded these memories together for Memorias del Siglo XX on 17 November 2008.",
+    community: "People of Caulín, Chiloé",
+    place: "Caulín, Chiloé",
+    country: "Chile",
+    region: "South America",
+    coordinates: [-73.6, -41.83],
+    language: L.es,
+    duration: 163,
+    description:
+      "In Caulín two women remember the precautions they took after giving birth. A frightening family memory gives way to helpless laughter about a month without washing their hair.",
+    storyContext: [
+      "In Caulín two women remember the precautions they took after giving birth. A frightening family memory gives way to helpless laughter about a month without washing their hair.",
+      "This is a memory of local beliefs about the weeks after giving birth. Sobreparto is the women’s own word for an illness after childbirth; the film does not present it as a diagnosis.",
+      C16_NOTE,
+    ],
+    themes: ["Childbirth", "Beliefs", "Mothers", "Laughter", "Health"],
+    storyType: ["Personal Account", "Historical Memory"],
+    transcript: A_MONTH_WITHOUT_WASHING_OUR_HAIR,
+    source: {
+      credit: "María Elena Naguil Nancucheo and María Regina Alarcón Nancucheo, Los partos en Caulín, 17 November 2008; Memorias del Siglo XX, Archivo Nacional de Chile",
+      publication: {
+        title: "Memorias del Siglo XX, Los partos en Caulín",
+        url: "https://www.memoriasdelsigloxx.cl/601/w3-article-3571.html",
+      },
+      license: permission("the Archivo Nacional de Chile", "https://www.memoriasdelsigloxx.cl/601/w3-article-3571.html"),
+      changes: C16_PERMITTED_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "a-month-without-washing-our-hair",
+      "An illustration from A Month Without Washing Our Hair",
+      "A scene from the film A Month Without Washing Our Hair",
+    ),
+  },
+  {
+    ...LOC_ARCHIVE,
+    id: "lore-0258",
+    slug: "who-paid-for-the-chicken",
+    title: "Who Paid for the Chicken?",
+    storyteller: "Martin Noriega",
+    storytellerBio:
+      "Martin Noriega performed this comic story in Cuban Spanish in Ybor City, Florida, on 25 August 1939, for the WPA folklife recordings.",
+    community: "Ybor City community",
+    place: "Ybor City, Tampa, Florida",
+    country: "United States",
+    region: "North America",
+    coordinates: [-82.44, 27.96],
+    language: L.es,
+    duration: 149,
+    description:
+      "A newlywed brings home no groceries and expects a feast. His wife finds someone to pay for the steak, the potatoes and the chicken. Then her husband comes home early.",
+    storyContext: [
+      "A newlywed brings home no groceries and expects a feast. His wife finds someone to pay for the steak, the potatoes and the chicken. Then her husband comes home early.",
+      "The story is told very fast in Cuban Spanish, with a moment in English, and the English is lightly condensed. The closed door carries the joke.",
+      C14_LOC_NOTE,
+    ],
+    themes: ["Marriage", "Food", "Humour", "Money", "Trickery"],
+    storyType: ["Comic Tale", "Folktale"],
+    transcript: WHO_PAID_FOR_THE_CHICKEN,
+    source: {
+      credit: "Martin Noriega, “Story of a Man of Ybor City,” 25 August 1939. Recorded by Stetson Kennedy and Robert Harrison Cook; Florida Folklife from the WPA (AFC 1939/013), American Folklife Center, Library of Congress",
+      publication: {
+        title: "Library of Congress, Florida Folklife from the WPA (flwpa000189)",
+        url: "https://www.loc.gov/item/flwpa000189/",
+      },
+      license: LOC_WPA_FLORIDA,
+      changes: C14_LOC_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "who-paid-for-the-chicken",
+      "An illustration from Who Paid for the Chicken?",
+      "A scene from the film Who Paid for the Chicken?",
+    ),
+  },
+  {
+    ...LOC_INTERVIEW,
+    id: "lore-0259",
+    slug: "the-plates-began-to-rattle",
+    title: "The Plates Began to Rattle",
+    storyteller: "Wallace Quarterman",
+    storytellerBio:
+      "Wallace Quarterman was born into slavery and was recorded on St. Simons Island, Georgia, in June 1935 by Alan Lomax, Zora Neale Hurston and Mary Elizabeth Barnicle.",
+    community: "Gullah Geechee community of St. Simons Island",
+    place: "St. Simons Island, Georgia",
+    country: "United States",
+    region: "North America",
+    coordinates: [-81.39, 31.22],
+    language: { code: "gul", name: "Gullah and English" },
+    duration: 142,
+    description:
+      "Breakfast plates begin rattling. On St. Simons Island, Wallace Quarterman carries word of freedom to the fields. He remembers who received help afterward, and who went without.",
+    storyContext: [
+      "Breakfast plates begin rattling. On St. Simons Island, Wallace Quarterman carries word of freedom to the fields. He remembers who received help afterward, and who went without.",
+      "Three passages are kept in the order they were recorded. The captions draw on the Library’s transcript and keep the Gullah phrasing. The account closes on who was helped after freedom, and who was not.",
+      C14_LOC_NOTE,
+    ],
+    themes: ["Slavery", "Freedom", "Civil War", "Memory", "Justice"],
+    storyType: ["Historical Memory", "Personal Account"],
+    transcript: THE_PLATES_BEGAN_TO_RATTLE,
+    source: {
+      credit: "Wallace Quarterman, St. Simons Island, Georgia, June 1935. Alan Lomax, Zora Neale Hurston and Mary Elizabeth Barnicle expedition collection (AFC 1935/001), American Folklife Center, Library of Congress; Voices Remembering Slavery",
+      publication: {
+        title: "Library of Congress, Voices Remembering Slavery (afc1935001_afs00342a)",
+        url: "https://www.loc.gov/item/afc1935001_afs00342a/",
+      },
+      license: LOC_NO_KNOWN,
+      changes: C14_LOC_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "the-plates-began-to-rattle",
+      "An illustration from The Plates Began to Rattle",
+      "A scene from the film The Plates Began to Rattle",
+    ),
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0260",
+    slug: "one-for-one",
+    title: "One for One",
+    storyteller: "Archive speaker CH02",
+    storytellerBio:
+      "A speaker of Chirag Dargwa from the village of Chirag, in Dagestan, in the North Caucasus. The archive identifies the storyteller only by the code CH02.",
+    community: "Chirag village, Dagestan",
+    place: "Chirag, Dagestan",
+    country: "Russia",
+    region: "Europe",
+    coordinates: [47.55, 41.85],
+    language: L.chirag,
+    duration: 322,
+    description:
+      "Zahrat finds the family oxen in the dark. She has promised never to tell who helped her. Later, another woman crosses the graveyard on an errand of her own and hears a lullaby.",
+    storyContext: [
+      "Zahrat finds the family oxen in the dark. She has promised never to tell who helped her. Later, another woman crosses the graveyard on an errand of her own and hears a lullaby.",
+      "The story is told as a family account and touches on death in pregnancy and bereavement. The English follows the archive’s aligned translation.",
+      MULTI_CAST_FILM_NOTE,
+    ],
+    themes: ["Spirits", "Promises", "Graveyards", "Lullabies", "Loss"],
+    storyType: ["Folktale", "Legend"],
+    transcript: ONE_FOR_ONE,
+    source: {
+      credit: "CH02, chirag_zahrat. Dmitry Ganenkov and Nils N. Schiborr (2025), Multi-CAST Chirag, University of Bamberg",
+      publication: {
+        title: "Multi-CAST Chirag, text chirag_zahrat (doi:10.48564/unibafd-gryr8-j8p15)",
+        url: "https://doi.org/10.48564/unibafd-gryr8-j8p15",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_FILM_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "one-for-one",
+      "An illustration from One for One",
+      "A scene from the film One for One",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0261",
+    slug: "what-we-traded",
+    title: "What We Traded",
+    storyteller: "A survivor of the Berlin bombing",
+    storytellerBio:
+      "A survivor of the wartime bombing of Berlin, interviewed by Chris Brockbank on 17 July 2017 for the International Bomber Command Centre Digital Archive. The archive does not name the speaker.",
+    community: "Berliners",
+    place: "Berlin and Brandenburg",
+    country: "Germany",
+    region: "Europe",
+    coordinates: [13.4, 52.52],
+    language: L.en,
+    duration: 250,
+    description:
+      "As children in Berlin they knew the going rate for a scrap of shrapnel. After the war, a family’s best silver could buy a few potatoes. Getting them home was another matter.",
+    storyContext: [
+      "As children in Berlin they knew the going rate for a scrap of shrapnel. After the war, a family’s best silver could buy a few potatoes. Getting them home was another matter.",
+      "The exchange is continuous. The speaker is kept anonymous, as in the archive.",
+      C16_IBCC_NOTE,
+    ],
+    themes: ["War", "Childhood", "Hunger", "Trade", "Survival"],
+    storyType: ["Historical Memory", "Personal Account"],
+    transcript: WHAT_WE_TRADED,
+    source: {
+      credit: "Interview with a survivor of the bombing of Berlin, by Chris Brockbank, 17 July 2017; IBCC Digital Archive, University of Lincoln. Contributors Julie Williams and Maureen Clarke",
+      publication: {
+        title: "IBCC Digital Archive, Interview with a survivor of the bombing of Berlin",
+        url: "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/3329",
+      },
+      license: BY_NC_4,
+      changes: C16_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "what-we-traded",
+      "An illustration from What We Traded",
+      "A scene from the film What We Traded",
+    ),
+  },
+  {
+    ...SA_OPEN,
+    id: "lore-0262",
+    slug: "a-cat-and-you-can-talk",
+    title: "A Cat, and You Can Talk?",
+    storyteller: "Mari Karmen and Mercedes Lekerika Libano",
+    storytellerBio:
+      "The sisters Mari Karmen Lekerika Libano and Mercedes Lekerika Libano were recorded in Leioa, Bizkaia, on 21 October 1988 by Jokin Axpe and Isabel Lete.",
+    community: "Basque speakers of Leioa",
+    place: "Leioa, Bizkaia",
+    country: "Spain",
+    region: "Europe",
+    coordinates: [-2.98, 43.33],
+    language: { code: "eu", name: "Basque (Western dialect)", endonym: "Euskara" },
+    duration: 116,
+    description:
+      "Start with a question about what their mother used to tell them. One sister offers flying pigs, then a cat that speaks. Her sister knows exactly who will turn up the next day with a broken arm.",
+    storyContext: [
+      "Start with a question about what their mother used to tell them. One sister offers flying pigs, then a cat that speaks. Her sister knows exactly who will turn up the next day with a broken arm.",
+      "The English is a new rendering of the published dialect transcript. The archive’s own video of the sisters is kept for the exchange about the neighbour and their last laugh.",
+      C16_AHOTSAK_NOTE,
+    ],
+    themes: ["Sisters", "Talking Animals", "Neighbours", "Humour", "Mothers"],
+    storyType: ["Folktale", "Legend"],
+    transcript: A_CAT_AND_YOU_CAN_TALK,
+    source: {
+      credit: "Mari Karmen Lekerika Libano and Mercedes Lekerika Libano, LOA-001-005, Leioa, 21 October 1988. Recorded by Jokin Axpe and Isabel Lete; IRALEren Bizkaiera Bilduma, Euskal Herriko Ahotsak, Badihardugu Euskara Elkartea",
+      publication: {
+        title: "Euskal Herriko Ahotsak, Leioa LOA-001-005",
+        url: "https://ahotsak.eus/leioa/pasarteak/loa-001-005/",
+      },
+      license: AHOTSAK_SA,
+      changes: C16_SA_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "a-cat-and-you-can-talk",
+      "An illustration from A Cat, and You Can Talk?",
+      "A scene from the film A Cat, and You Can Talk?",
+    ),
+  },
+  {
+    ...PERMITTED("Imperial War Museums", "storyteller"),
+    id: "lore-0263",
+    slug: "overnight-an-enemy",
+    title: "Overnight, an Enemy",
+    storyteller: "Maria Beate “Bea” Green",
+    storytellerBio:
+      "Bea Green was born in Munich, came to Britain from Germany as a young person, and recorded this memory for Imperial War Museums in 1999.",
+    community: "Jewish refugees in Wales",
+    place: "Wales",
+    country: "United Kingdom",
+    region: "Europe",
+    coordinates: [-3.8, 52.3],
+    language: L.en,
+    duration: 108,
+    description:
+      "Between the thirteenth and the fourteenth of March, Bea turns sixteen. At a police station in Wales she is given a little grey book. Decades later she remembers the cold in her fingers and the private promise she made.",
+    storyContext: [
+      "Between the thirteenth and the fourteenth of March, Bea turns sixteen. At a police station in Wales she is given a little grey book. Decades later she remembers the cold in her fingers and the private promise she made.",
+      "The pictures evoke objects and places, including a booklet like the one in the story. They do not reconstruct any real document or photograph.",
+      C16_NOTE,
+    ],
+    themes: ["Refugees", "War", "Identity", "Birthdays", "Promises"],
+    storyType: ["Historical Memory", "Personal Account"],
+    transcript: OVERNIGHT_AN_ENEMY,
+    source: {
+      credit: "Maria Beate Green, recorded by Imperial War Museums, 1999 (IWM 19796). Excerpt shared by the Jewish History Association of Wales on People’s Collection Wales",
+      publication: {
+        title: "Imperial War Museums, Green, Maria Beate (IWM 19796)",
+        url: "https://www.iwm.org.uk/collections/item/object/80018250",
+      },
+      license: permission("Imperial War Museums", "https://www.iwm.org.uk/collections/item/object/80018250"),
+      changes: C16_PERMITTED_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "overnight-an-enemy",
+      "An illustration from Overnight, an Enemy",
+      "A scene from the film Overnight, an Enemy",
+    ),
+  },
+  {
+    ...PERMITTED("Amarjit Kaur and the Centre for Stories", "storyteller"),
+    id: "lore-0264",
+    slug: "dear-adrienne",
+    title: "Dear Adrienne",
+    storyteller: "Amarjit Kaur",
+    storytellerBio:
+      "Amarjit Kaur told this story with Sukhjit Khalsa for Saga Sisterhood at the Centre for Stories, recorded on 14 August 2019.",
+    community: "Sikh families in New Zealand and Australia",
+    place: "Wellington",
+    country: "New Zealand",
+    region: "Oceania",
+    coordinates: [174.78, -41.29],
+    language: L.en,
+    duration: 228,
+    description:
+      "A stranger at a Wellington bus stop runs an errand for Amarjit and becomes part of the family. Years later, the one letter with her new address is missing. It takes a daughter’s search and an email only two words long to find her again.",
+    storyContext: [
+      "A stranger at a Wellington bus stop runs an errand for Amarjit and becomes part of the family. Years later, the one letter with her new address is missing. It takes a daughter’s search and an email only two words long to find her again.",
+      "The source’s heading spells the name Adrianne; the telling and the transcript use Adrienne, which the film keeps.",
+      C16_NOTE,
+    ],
+    themes: ["Friendship", "Kindness", "Migration", "Letters", "Reunion"],
+    storyType: ["Personal Account", "Family Story"],
+    transcript: DEAR_ADRIENNE,
+    source: {
+      credit: "Amarjit Kaur with Sukhjit Khalsa, “Looking for Adrianne Smith,” Saga Sisterhood, Centre for Stories, recorded 14 August 2019. © 2019 Amarjit Kaur",
+      publication: {
+        title: "Centre for Stories, Looking for Adrianne Smith",
+        url: "https://centreforstories.com/stories/saga-sisterhood/amarjit-kaur-looking-for-adrianne-smith/",
+      },
+      license: permission("Amarjit Kaur and the Centre for Stories", "https://centreforstories.com/stories/saga-sisterhood/amarjit-kaur-looking-for-adrianne-smith/"),
+      changes: C16_PERMITTED_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "dear-adrienne",
+      "An illustration from Dear Adrienne",
+      "A scene from the film Dear Adrienne",
     ),
   },
 ];

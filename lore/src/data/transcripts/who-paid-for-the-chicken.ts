@@ -1,0 +1,50 @@
+/**
+ * English text of Who Paid for the Chicken?, told by Martin Noriega.
+ * Taken from the English subtitle file supplied with the film, with its timings moved later to make room for the LORE opening and title cards.
+ * Check against the film before treating it as final.
+ */
+import type { TranscriptSegment } from "../types";
+
+export const WHO_PAID_FOR_THE_CHICKEN: TranscriptSegment[] = [
+  { start: 18.49, end: 24.61, english: "I’ll tell you the story of a man who got married in Tampa, in Ybor." },
+  { start: 26.34, end: 30.76, english: "Now this man was a man who didn’t like to work." },
+  { start: 32.2, end: 36.55, english: "He met a very pretty woman and went and married her." },
+  { start: 36.55, end: 44.1, english: "Well, this fellow took his wife home and set her up in a nice little house." },
+  { start: 44.1, end: 45.54, english: "Well…" },
+  { start: 45.54, end: 51.5, english: "He came home the next day about half past nine in the morning and asked his wife, “Come here." },
+  { start: 51.5, end: 52.95, english: "Where’s the food?”" },
+  { start: 54.3, end: 56.32, english: "“You didn’t bring anything to eat!" },
+  { start: 56.32, end: 57.96, english: "How could I cook for you?”" },
+  { start: 57.96, end: 59.66, english: "“Honey, I can’t stand for that!" },
+  { start: 59.66, end: 61.32, english: "I can’t stand for that!”" },
+  { start: 61.32, end: 63.39, english: "Well, he up and left." },
+  { start: 63.39, end: 65.72, english: "Next day, the same old story." },
+  { start: 65.72, end: 68.23, english: "No food, this and that." },
+  { start: 68.23, end: 70.76, english: "He just didn’t like to work." },
+  { start: 70.76, end: 74.73, english: "And his wife says, “What’s my husband playing at?”" },
+  { start: 74.73, end: 77.71, english: "Well, she takes herself a lover." },
+  { start: 78.47, end: 82.47, english: "And she tells him, “My husband doesn’t like to work." },
+  { start: 82.47, end: 84.66, english: "But my husband…" },
+  { start: 84.66, end: 85.98, english: "he likes to eat well.”" },
+  { start: 85.98, end: 89.11, english: "“Well, honey, what can I buy to feed your husband well?”" },
+  { start: 89.11, end: 94.77, english: "So he goes and buys a tenderloin steak, fried potatoes…" },
+  { start: 94.77, end: 96.13, english: "And she sets the table." },
+  { start: 96.13, end: 97.32, english: "Her husband comes in." },
+  { start: 97.32, end: 99.13, english: "“What a feast! Delicious!" },
+  { start: 99.13, end: 100.98, english: "See, honey? I can live with this!" },
+  { start: 100.98, end: 102.2, english: "Now that’s good food.”" },
+  { start: 102.2, end: 103.47, english: "“All right. Fine.”" },
+  { start: 103.47, end: 108.19, english: "Well, next day at ten in the morning, her fellow shows up." },
+  { start: 108.19, end: 112.33, english: "She tells him, “Listen, my husband loves chicken and rice." },
+  { start: 112.33, end: 113.56, english: "Let’s make him some!”" },
+  { start: 113.56, end: 114.98, english: "“All right, let’s do it.”" },
+  { start: 114.98, end: 116.53, english: "So they made chicken and rice." },
+  { start: 116.53, end: 118.43, english: "“See? I can live with this!”" },
+  { start: 118.43, end: 122.04, english: "And he was happy as could be eating his fill." },
+  { start: 122.04, end: 126.73, english: "But the next day, instead of ten in the morning, he came home at eight." },
+  { start: 126.73, end: 128.92, english: "And he found the door locked." },
+  { start: 128.92, end: 131.56, english: "He knocked, but no one opened it!" },
+  { start: 131.56, end: 134.48, english: "Then she called out, “Listen, wait your turn." },
+  { start: 134.48, end: 137.59, english: "The one in here now is the one who pays!”" },
+  { start: 138.72, end: 141.59, english: "And there it ends." },
+];
