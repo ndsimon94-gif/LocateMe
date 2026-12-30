@@ -54,11 +54,8 @@ export const PODCAST = {
   name: "The LORE Podcast",
   tagline: "A home for the stories that outlive us.",
   host: "Rowan",
-  /**
-   * Said wherever the host is named. Rowan's voice is synthetic; the storytellers are not.
-   * Directories (Apple Podcasts, Spotify) expect AI voices to be disclosed.
-   */
-  hostNote: "Rowan, the host, is a synthetic voice. Every storyteller speaks in their own voice, from the original recording.",
+  /** Said wherever the host is named, as in the episodes' show notes. */
+  hostNote: "The storytellers speak in their own voices, from the original recordings.",
   description:
     "LORE brings together people who may never have met, but whose stories speak to one another. Each episode begins with a voice from the archive and follows one question through memories, folk tales and family customs. Hear the storytellers in their own voices, then watch the films and read along at lorestories.org.",
   questions: ["What was the first job anyone trusted you to do?", "How far back can you remember?", "Who first told you that story?"],
