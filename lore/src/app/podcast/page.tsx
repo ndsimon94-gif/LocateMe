@@ -67,7 +67,7 @@ export default function PodcastPage() {
             </Reveal>
           </div>
           <Reveal className={styles.heroArt} delay={200}>
-            <img src={PODCAST.cover.small} alt={`${PODCAST.name} cover: LORE, the podcast. ${PODCAST.tagline}`} width={800} height={800} />
+            <img src={PODCAST.cover.small} alt={`${PODCAST.name} cover: stills from LORE films around the title`} width={800} height={800} />
           </Reveal>
         </div>
         <p className={`wrap ${styles.hostNote}`}>{PODCAST.hostNote}</p>
