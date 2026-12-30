@@ -74,5 +74,4 @@ export const A_CANOE_FROM_THE_FOREST: TranscriptSegment[] = [
   { start: 468, end: 470.5, english: "“We just sell it like that.” — Yes." },
   { start: 473.5, end: 480.5, english: "“If we paint it, buyers will say, ‘It is an old canoe, painted to sell.’”" },
   { start: 480.5, end: 487, english: "“‘They carved it a long time ago, and painted it to fool us into thinking it is new.’”" },
-  { start: 491, end: 492.5, english: "“Finished?” — “That's it.”" },
-];
+  ];
