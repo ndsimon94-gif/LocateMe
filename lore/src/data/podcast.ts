@@ -27,6 +27,8 @@ export type PodcastChapter = {
 };
 
 export type PodcastEpisode = {
+  /** Season number. Season One is episodes 1 to 6. */
+  season: number;
   number: number;
   slug: string;
   title: string;
@@ -89,6 +91,7 @@ const FOLKLIFE = "American Folklife Center, Library of Congress";
 
 export const EPISODES: PodcastEpisode[] = [
   {
+    season: 1,
     number: 1,
     slug: "the-nineteenth-of-june",
     title: "The Nineteenth of June",
@@ -125,6 +128,7 @@ export const EPISODES: PodcastEpisode[] = [
     ],
   },
   {
+    season: 1,
     number: 2,
     slug: "the-work-of-our-hands",
     title: "The Work of Our Hands",
@@ -156,6 +160,7 @@ export const EPISODES: PodcastEpisode[] = [
     ],
   },
   {
+    season: 1,
     number: 3,
     slug: "what-we-give-what-we-take",
     title: "What We Give, What We Take",
@@ -181,6 +186,7 @@ export const EPISODES: PodcastEpisode[] = [
     ],
   },
   {
+    season: 1,
     number: 4,
     slug: "the-truth-can-wait",
     title: "The Truth Can Wait",
@@ -206,6 +212,7 @@ export const EPISODES: PodcastEpisode[] = [
     ],
   },
   {
+    season: 1,
     number: 5,
     slug: "someone-at-the-door",
     title: "Someone at the Door",
@@ -236,6 +243,7 @@ export const EPISODES: PodcastEpisode[] = [
     ],
   },
   {
+    season: 1,
     number: 6,
     slug: "what-the-water-left",
     title: "What the Water Left",
@@ -273,6 +281,19 @@ export const EPISODES: PodcastEpisode[] = [
     ],
   },
 ];
+
+/** Seasons, for the page's headings. */
+export const SEASONS: Record<number, { title: string; note: string }> = {
+  1: {
+    title: "Season One",
+    note: "Six episodes, six questions, and recordings made between 1935 and 2020: Library of Congress interviews, English and Colorado oral histories, family stories and stories told on stage.",
+  },
+};
+
+/** In order, as a season is meant to be heard. */
+export function getEpisodesInOrder(): PodcastEpisode[] {
+  return [...EPISODES].sort((a, b) => a.season - b.season || a.number - b.number);
+}
 
 /** Newest first, as podcast apps list them. */
 export function getEpisodes(): PodcastEpisode[] {

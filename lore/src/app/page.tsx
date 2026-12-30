@@ -255,7 +255,7 @@ export default function Home() {
               Listen to the stories <em>speak to one another.</em>
             </h2>
             <p className={styles.podcastText}>
-              Each episode follows one question through voices from the archive, hosted by {PODCAST.host}. {EPISODES.length} episodes so far, and more on the way.
+              Each episode follows one question through voices from the archive, hosted by {PODCAST.host}. Season One is complete: {EPISODES.length} episodes, to hear in order or one at a time.
             </p>
             <ul className={styles.podcastEpisodes}>
               {EPISODES.map((e) => (

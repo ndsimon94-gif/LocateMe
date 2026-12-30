@@ -44,6 +44,7 @@ function item(e: PodcastEpisode) {
     <item>
       <title>${esc(e.title)}</title>
       <itunes:title>${esc(e.title)}</itunes:title>
+      <itunes:season>${e.season}</itunes:season>
       <itunes:episode>${e.number}</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <guid isPermaLink="false">lore-podcast-${e.slug}</guid>
