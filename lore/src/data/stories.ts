@@ -792,7 +792,7 @@ export const STORIES: Story[] = [
     coordinates: [80.44, 16.31],
     language: L.en,
     subtitleLanguages: [L.en],
-    duration: 451,
+    duration: 437,
     description:
       "A tiny squirrel helps Lord Rama build his bridge to Lanka, and earns the stripes every squirrel still carries.",
     storyContext: [
@@ -832,7 +832,7 @@ export const STORIES: Story[] = [
     coordinates: [80.44, 16.31],
     language: L.en,
     subtitleLanguages: [L.en],
-    duration: 433,
+    duration: 420,
     description:
       "Three winter days of bonfires, sesame and jaggery, garlanded buffaloes and rangoli at the door, and why each one matters.",
     storyContext: [
@@ -871,7 +871,7 @@ export const STORIES: Story[] = [
     coordinates: [14.42, 50.08],
     language: L.en,
     subtitleLanguages: [L.en],
-    duration: 550,
+    duration: 545,
     description:
       "A centuries-old Prague legend of alchemy, human greed and the price of a pact with the devil.",
     storyContext: [
@@ -896,7 +896,7 @@ export const STORIES: Story[] = [
     id: "lore-0004",
     slug: "the-heart-of-the-world",
     title: "The Heart of the World",
-    duration: 349,
+    duration: 345,
     description:
       "Ancestral teachings from Colombia’s Sierra Nevada de Santa Marta on Mother Earth, and our shared duty to restore the balance that sustains life.",
     storyContext: [
@@ -914,7 +914,7 @@ export const STORIES: Story[] = [
     id: "lore-0005",
     slug: "the-day-the-earth-remembered",
     title: "The Day the Earth Remembered",
-    duration: 212,
+    duration: 208,
     description:
       "People forgot the Creator’s teachings and took from the Earth without giving back, until an elder reminded them that the Earth remembers.",
     storyContext: [
@@ -931,7 +931,7 @@ export const STORIES: Story[] = [
     id: "lore-0006",
     slug: "the-seed-that-carried-the-mountains-memory",
     title: "The Seed That Carried the Mountain’s Memory",
-    duration: 263,
+    duration: 260,
     description:
       "An elder places a seed beside a cup of coffee, and it becomes a promise that prosperity and care for the land must travel together.",
     storyContext: [
@@ -948,7 +948,7 @@ export const STORIES: Story[] = [
     id: "lore-0007",
     slug: "the-mountains-unseen-door",
     title: "The Mountain’s Unseen Door",
-    duration: 167,
+    duration: 163,
     description:
       "A traveler climbs a mountain to explore, and learns why sacred places must be approached with permission.",
     storyContext: [
@@ -965,7 +965,7 @@ export const STORIES: Story[] = [
     id: "lore-0008",
     slug: "inkwano",
     title: "Inkwano: The Story of Bride Price",
-    duration: 188,
+    duration: 186,
     description:
       "In a time of famine, three men go looking for food, and what happens at one in-law’s home gives rise to inkwano, the Rwandan bride price.",
     storyContext: [
@@ -983,7 +983,7 @@ export const STORIES: Story[] = [
     id: "lore-0009",
     slug: "urujangu-the-wild-mouse",
     title: "Urujangu: The Wild Mouse",
-    duration: 112,
+    duration: 110,
     description:
       "A house mouse boasts to Urujangu, the wild mouse of the fields, about the food it eats indoors, until they reach the house.",
     storyContext: [
@@ -1007,7 +1007,7 @@ export const STORIES: Story[] = [
     community: "Bemba-speaking people of northern Zambia",
     place: "Malole, Northern Province",
     coordinates: [31.3, -10.1],
-    duration: 297,
+    duration: 278,
     description:
       "Three wives go looking for a hunter who has not come home. One can gather, one can join, and one can give life.",
     storyContext: [
@@ -1036,7 +1036,7 @@ export const STORIES: Story[] = [
     community: "Bemba-speaking people of northern Zambia",
     place: "Ilondola, Northern Province",
     coordinates: [32.05, -10.58],
-    duration: 427,
+    duration: 407,
     description:
       "In a time of famine, Kalulu the Hare finds a tree he cannot climb and a friend he can cheat.",
     storyContext: [
@@ -1060,7 +1060,7 @@ export const STORIES: Story[] = [
     community: "Bemba-speaking people of Luapula",
     place: "Mkomba Village, Luapula Province",
     coordinates: [28.95, -10.2],
-    duration: 590,
+    duration: 570,
     description:
       "A jealous young wife goes to the graveyard to fight the wife who died before her. Then the dead decide to answer.",
     storyContext: [
@@ -1084,7 +1084,7 @@ export const STORIES: Story[] = [
     community: "Bemba-speaking people of Luapula",
     place: "Mbereshi, Luapula Province",
     coordinates: [28.73, -9.73],
-    duration: 426,
+    duration: 406,
     description:
       "A child is warned before his birth to stay silent, so that he may see how cruel the world is.",
     storyContext: [
@@ -1108,7 +1108,7 @@ export const STORIES: Story[] = [
     community: "Tabwa people of northern Zambia",
     place: "Kaputa, Northern Province",
     coordinates: [29.67, -8.47],
-    duration: 398,
+    duration: 378,
     description:
       "A stranger frightens the mighty lion into making him a fine bark cloth, and Kalulu the Hare needs someone else to be wearing it.",
     storyContext: [
@@ -1134,7 +1134,7 @@ export const STORIES: Story[] = [
     coordinates: [86.93, 21.49],
     language: L.or,
     subtitleLanguages: [L.en],
-    duration: 173,
+    duration: 154,
     description:
       "Forbidden by custom to speak her husband’s name, a widow turns to a riddle to tell the magistrate who he was.",
     storyContext: [
@@ -1182,7 +1182,7 @@ export const STORIES: Story[] = [
     coordinates: [3.38, 6.52],
     language: L.yo,
     subtitleLanguages: [L.en],
-    duration: 543,
+    duration: 524,
     description:
       "Yeyemoolu, the first queen of the Ooni of Ife, supports her husband with devotion, until that devotion is met with betrayal.",
     storyContext: [
@@ -1232,7 +1232,7 @@ export const STORIES: Story[] = [
     coordinates: [-6.85, 33.97],
     language: L.ary,
     subtitleLanguages: [L.en],
-    duration: 924,
+    duration: 908,
     description:
       "When Hayna is taken by a ghoul, her beloved sets out to find her. A tale of devotion, cunning, transformation and escape, told in the rich tradition of Moroccan folklore.",
     storyContext: [
@@ -1278,7 +1278,7 @@ export const STORIES: Story[] = [
     coordinates: [3.87, 7.6],
     language: L.yo,
     subtitleLanguages: [L.en],
-    duration: 599,
+    duration: 564,
     description:
       "In nineteenth-century Yorubaland, the warrior Kurunmi defies a change in royal tradition. A struggle for power and honor divides his people, and the once-formidable town of Ìjàyè falls.",
     storyContext: [
@@ -1324,7 +1324,7 @@ export const STORIES: Story[] = [
     coordinates: [10.18, 44.08],
     language: L.it,
     subtitleLanguages: [L.en],
-    duration: 218,
+    duration: 199,
     description:
       "In the Apuan Alps, shimmering stones and moonlit caves inspired tales of fairies. Antonia recalls the gifts of their enchanted cloth, and how human greed drove them away forever.",
     storyContext: [
@@ -1370,7 +1370,7 @@ export const STORIES: Story[] = [
     coordinates: [-78.79, 1.8],
     language: L.es,
     subtitleLanguages: [L.en],
-    duration: 280,
+    duration: 261,
     description:
       "In the mangroves of Colombia's Pacific coast, a shapeshifting spirit guards the forest and lures the unruly away in a familiar form. Telmo recounts her legend in décima cimarrona verse.",
     storyContext: [
@@ -1416,7 +1416,7 @@ export const STORIES: Story[] = [
     coordinates: [-78.76, 1.82],
     language: L.es,
     subtitleLanguages: [L.en],
-    duration: 289,
+    duration: 269,
     description:
       "In Tumaco, a mysterious blonde woman appears by the roadside after dark, asking drivers for a ride. The men who stop for her discover that her destination is the local cemetery.",
     storyContext: [
@@ -1462,7 +1462,7 @@ export const STORIES: Story[] = [
     coordinates: [141.6, -8.7],
     language: L.tci,
     subtitleLanguages: [L.en],
-    duration: 403,
+    duration: 386,
     description:
       "A man named Kukufia takes two children fishing. When he harms the boy, their father must find out what happened and confront him. A traditional story from Rouku village.",
     storyContext: [
@@ -1513,7 +1513,7 @@ export const STORIES: Story[] = [
     region: "Oceania",
     coordinates: [168.33, -17.74],
     language: L.erk,
-    duration: 172,
+    duration: 156,
     description:
       "Two birds go swimming together. When one takes the other's comb, the forest and the village become their worlds.",
     storyContext: [
@@ -1554,7 +1554,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [97.4, 25.38],
     language: L.kac,
-    duration: 249,
+    duration: 233,
     description:
       "Two travelers spend the night in an abandoned village. When morning comes, one encounters a spirit and undergoes a mysterious transformation.",
     storyContext: [
@@ -1595,7 +1595,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [117.42, -8.49],
     language: L.smw,
-    duration: 428,
+    duration: 411,
     description:
       "In this Sumbawa legend, a princess is healed by a stranger, but her father breaks a promise. A story of love, pride and the origin of a cape.",
     storyContext: [
@@ -1636,7 +1636,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [132.75, -3.55],
     language: L.kgv,
-    duration: 307,
+    duration: 284,
     description:
       "A dog chases a cassowary from the forest into the sea. Their journey becomes a legend of the islands, shoals and stones of Karas.",
     storyContext: [
@@ -1677,7 +1677,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [47.7, 42.15],
     language: L.dar,
-    duration: 301,
+    duration: 285,
     description:
       "A young shepherd is warned not to look at a certain grove of apple trees. His curiosity brings him face to face with Bazhuk.",
     storyContext: [
@@ -1718,7 +1718,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-72.0, -2.6],
     language: L.boa,
-    duration: 370,
+    duration: 351,
     description:
       "In the opening episode of a Bora creation narrative, a secret is revealed, a young man leaves his family, and the moon of the night comes into being.",
     storyContext: [
@@ -1759,7 +1759,7 @@ export const STORIES: Story[] = [
     region: "Oceania",
     coordinates: [155.2, -5.6],
     language: L.tio,
-    duration: 459,
+    duration: 441,
     description:
       "A woman follows a rolling mango into a giant's cave. Years pass, until she finds a way to return home with her son.",
     storyContext: [
@@ -1800,7 +1800,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [121.6, 16.2],
     language: L.atz,
-    duration: 398,
+    duration: 380,
     description:
       "A woman remembers the typhoon they call Labuyu. In her own words: shelter, lost crops, wet rice and the difficult days that followed.",
     storyContext: [
@@ -1841,7 +1841,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [48.1, 41.95],
     language: L.tab,
-    duration: 391,
+    duration: 374,
     description:
       "In two villages, a stolen silver belt threatens a friendship. A trusted guard must choose how to restore what has been taken.",
     storyContext: [
@@ -1883,7 +1883,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-61.6, -12.6],
     language: L.skf,
-    duration: 295,
+    duration: 277,
     description:
       "A forest bird leads a man to the source of maize. With seeds and food from Kõtkõrã’s village, a new way of eating comes into being.",
     storyContext: [
@@ -1925,7 +1925,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-53.2, -12.0],
     language: L.tpy,
-    duration: 294,
+    duration: 276,
     description:
       "A bird pretends that his grandmother has died. A strange lament follows, in a story handed down from Kumaru’s father, a respected storyteller.",
     storyContext: [
@@ -1966,7 +1966,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [124.8, -8.3],
     language: L.woi,
-    duration: 280,
+    duration: 262,
     description:
       "Kollau gives birth to twins: a human child and a crocodile. The storyteller recounts the origins of a family and its extraordinary connection to a pond.",
     storyContext: [
@@ -2007,7 +2007,7 @@ export const STORIES: Story[] = [
     region: "Oceania",
     coordinates: [145.78, -4.92],
     language: L.mjk,
-    duration: 388,
+    duration: 370,
     description:
       "Two brothers travel along the coast in their canoes. They find places to stay, and their descendants remember how their families came to live there.",
     storyContext: [
@@ -2048,7 +2048,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [124.9, 1.3],
     language: L.tdn,
-    duration: 659,
+    duration: 641,
     description:
       "A speaker describes the work of collecting palm sap and boiling it into sugar, patiently transforming the sweetness of the forest into food.",
     storyContext: [
@@ -2089,7 +2089,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [132.7, -3.5],
     language: L.urn,
-    duration: 520,
+    duration: 502,
     description:
       "From choosing a tree to bringing a finished canoe to the sea, a speaker describes knowledge held in hands, tools, and the work of a whole community.",
     storyContext: [
@@ -2131,7 +2131,7 @@ export const STORIES: Story[] = [
     region: "Oceania",
     coordinates: [151.9, -4.6],
     language: L.tlq,
-    duration: 365,
+    duration: 347,
     description:
       "A hunter finds what seems to be a fallen tree across a flooded river. The log is not a log at all. Augustine tells the story he learned from his grandfather.",
     storyContext: [
@@ -2172,7 +2172,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [47.55, 41.85],
     language: L.chirag,
-    duration: 328,
+    duration: 310,
     description:
       "Above the village, rocks resemble shepherds. The elders tell two versions of how they came to be, both reminding listeners to treat pregnant women with respect.",
     storyContext: [
@@ -2214,7 +2214,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [34.4, 1.1],
     language: L.myx,
-    duration: 498,
+    duration: 480,
     description:
       "During a famine, a family finds refuge in a stranger’s garden. But their host is an ogre, and the family must rely on their ingenuity to escape.",
     storyContext: [
@@ -2256,7 +2256,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [32.6, 0.35],
     language: L.lg,
-    duration: 138,
+    duration: 121,
     description:
       "Children made of wax work only at night. When a brother longs for sunlight, his siblings find a beautiful way to carry him into the dawn.",
     storyContext: [
@@ -2297,7 +2297,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [121.6, 16.3],
     language: L.atz,
-    duration: 349,
+    duration: 331,
     description:
       "An Arta speaker remembers the food of Disubu: the roots, fruits and seasonings of a forest that once sustained her community.",
     storyContext: [
@@ -2339,7 +2339,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [47.55, 41.85],
     language: L.chirag,
-    duration: 746,
+    duration: 729,
     description:
       "Ismail remembers his grandfather, a village blacksmith, his grandmother’s perseverance, and his own life. His final plea is to keep speaking their language.",
     storyContext: [
@@ -2380,7 +2380,7 @@ export const STORIES: Story[] = [
     region: "Oceania",
     coordinates: [167.5, -13.8],
     language: L.vra,
-    duration: 488,
+    duration: 470,
     description:
       "A man from Lēmērig ventures out to a reef. Carried far from home by an extraordinary companion, he returns with a story that lives in the coastal landscape.",
     storyContext: [
@@ -2421,7 +2421,7 @@ export const STORIES: Story[] = [
     region: "Oceania",
     coordinates: [155.2, -5.6],
     language: L.tio,
-    duration: 390,
+    duration: 372,
     description:
       "A boy who bathes each morning in the river is discovered by two giants. His cleverness becomes his only way to survive.",
     storyContext: [
@@ -2463,7 +2463,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [127.67, 26.12],
     language: L.ryu,
-    duration: 897,
+    duration: 879,
     description:
       "An elder recounts the prayers, races and rituals of Yukkanuhii in Itoman in 2019, a day rooted in the sea and the people who depend on it.",
     storyContext: [
@@ -2504,7 +2504,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [41.8, 39.3],
     language: L.kmr,
-    duration: 1236,
+    duration: 1218,
     description:
       "A king of the fairies, a blacksmith and a beggar appear in three traditional tales about fortune, human choices and the consequences of greed.",
     storyContext: [
@@ -2546,7 +2546,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [35.7, -6.2],
     language: L.sw,
-    duration: 184,
+    duration: 168,
     description:
       "Anansi wishes to keep all the wisdom of the world inside a pot. But the simplest advice from his son reveals a truth no one can keep for themselves.",
     storyContext: [
@@ -2588,7 +2588,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [35.7, -6.2],
     language: L.sw,
-    duration: 434,
+    duration: 416,
     description:
       "A honeyguide leads a hungry hunter to a hive. When the hunter refuses to share its reward, the bird teaches him a lesson in reciprocity.",
     storyContext: [
@@ -2629,7 +2629,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [97.4, 25.4],
     language: L.kac,
-    duration: 192,
+    duration: 174,
     description:
       "Long ago, the birds gathered for the Manau festival. They lent their finest feathers to a bird who then forgot the kindness that had made him beautiful.",
     storyContext: [
@@ -2670,7 +2670,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-72.0, -2.5],
     language: L.boa,
-    duration: 770,
+    duration: 752,
     description:
       "A grandmother recounts the origins of warfare, two heroes, and a mysterious war tree. The surviving recording ends before the tale is finished.",
     storyContext: [
@@ -2711,7 +2711,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [47.4, 42.3],
     language: L.dar,
-    duration: 367,
+    duration: 336,
     description:
       "A village builds a watermill, but the art of harnessing the river teaches its people unexpected lessons in ingenuity and listening.",
     storyContext: [
@@ -2752,7 +2752,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [124.8, -8.3],
     language: L.woi,
-    duration: 422,
+    duration: 404,
     description:
       "Old Aribei knows a secret path to the coast. When her neighbours discover it, the landscape is changed forever. An origin story of Tuttaa.",
     storyContext: [
@@ -2793,7 +2793,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [97.4, 25.4],
     language: L.kac,
-    duration: 198,
+    duration: 180,
     description:
       "A young deer ignores her father’s warning and ventures into the forest. A Kachin tale about curiosity, danger and the shape of the world.",
     storyContext: [
@@ -2834,7 +2834,7 @@ export const STORIES: Story[] = [
     region: "Oceania",
     coordinates: [151.9, -4.6],
     language: L.tlq,
-    duration: 426,
+    duration: 408,
     description:
       "A lizard and a turtle each claim a conch shell as a friend. The teller explains how it came to live in the sea, and demonstrates its calls.",
     storyContext: [
@@ -2875,7 +2875,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [124.9, 1.3],
     language: L.tdn,
-    duration: 463,
+    duration: 432,
     description:
       "An elder remembers mapalus, collective work, and how community sustained her through the uncertainty of the Permesta years.",
     storyContext: [
@@ -2916,7 +2916,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [121.6, 16.3],
     language: L.atz,
-    duration: 254,
+    duration: 236,
     description:
       "An Arta elder is invited to offer wedding advice. He passes on lessons about commitment, reconciliation and growing old together.",
     storyContext: [
@@ -2957,7 +2957,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [117.4, -8.5],
     language: L.smw,
-    duration: 406,
+    duration: 388,
     description:
       "A poor family is held down by debt. A child’s riddle about his parents and the rice fields changes their fortune.",
     storyContext: [
@@ -2999,7 +2999,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [35.5, -18.7],
     language: L.ar,
-    duration: 158,
+    duration: 141,
     description:
       "A hippo accidentally steps on a rabbit’s foot. The rabbit refuses her apology, and its revenge explains why hippos stay near the water.",
     storyContext: [
@@ -3041,7 +3041,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [37.9, 0.0],
     language: L.am,
-    duration: 217,
+    duration: 199,
     description:
       "The birds once walked everywhere. A clever plan gives them wings, but a borrowed sewing needle explains the rivalry between Hen and Eagle.",
     storyContext: [
@@ -3083,7 +3083,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [27.9, -32.0],
     language: L.so,
-    duration: 250,
+    duration: 232,
     description:
       "Nozibele loses her way after visiting the river. A talking dog holds her in his home, but three magical hairs help her find her way back.",
     storyContext: [
@@ -3125,7 +3125,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-52.4, -11.9],
     language: L.suy,
-    duration: 583,
+    duration: 566,
     description:
       "An ancestor goes into the forest and is captured by the monster Khátpy. His ingenuity offers him a way to escape, just as Kujussi’s father once told it.",
     storyContext: [
@@ -3167,7 +3167,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-60.4, -12.7],
     language: L.tba,
-    duration: 741,
+    duration: 723,
     description:
       "Luiz tells a story from grandmother Kwã’ĩ: a fox impersonates a cousin and leads two girls away. Their return is a story of danger, compassion and healing.",
     storyContext: [
@@ -3209,7 +3209,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [-1.57, 6.82],
     language: L.tw,
-    duration: 132,
+    duration: 129,
     description:
       "Kwadwo Brekyi speaks in Twi about Asante culture: the Adowa dance, the Adae festival, Kente cloth, and the Asantehene, whose authority reaches beyond the Asante.",
     storyContext: [
@@ -3251,7 +3251,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [94.45, 51.72],
     language: L.tyv,
-    duration: 213,
+    duration: 210,
     description:
       "On the eve of Tuvan Language Day, Aydyn speaks from the bank of the Yenisey, the great river, in praise of the Tuvan mother tongue.",
     storyContext: [
@@ -3293,7 +3293,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-57.3, -25.3],
     language: L.gn,
-    duration: 199,
+    duration: 197,
     description:
       "María left Paraguay for Argentina in search of a better life. In Guarani, María tells what is missed most: family, language and a mother’s cooking.",
     storyContext: [
@@ -3335,7 +3335,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [74.2, 30.1],
     language: L.bgq,
-    duration: 186,
+    duration: 184,
     description:
       "Raj Kamal’s village sits where Punjab, Rajasthan and Haryana meet, and it mixes all three cultures. In Bagri, Raj Kamal describes its clothes, food, festivals and pilgrimages.",
     storyContext: [
@@ -3377,7 +3377,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-73.96, 40.71],
     language: L.yi,
-    duration: 413,
+    duration: 410,
     description:
       "In Williamsburg, speak rich Satmar Yiddish and strangers will soon work out who your family is. Suri tells three stories of a very small world.",
     storyContext: [
@@ -3419,7 +3419,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [-3.3, 53.33],
     language: L.cy,
-    duration: 130,
+    duration: 127,
     description:
       "Sandra Wyn grew up hearing Welsh but not speaking it. After years working in England and Scotland, Sandra came home and learned it, to help it last.",
     storyContext: [
@@ -3461,7 +3461,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [112.81, 32.69],
     language: L.henan,
-    duration: 246,
+    duration: 244,
     description:
       "Ying Li shows how Henan Chinese differs from standard Mandarin: its own words for times of day, for animals, and a teacher’s unforgettable sayings.",
     storyContext: [
@@ -3503,7 +3503,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [-11.2, 7.0],
     language: L.vai,
-    duration: 319,
+    duration: 317,
     description:
       "Two Vai speakers hold up a book written entirely in the Vai script and ask the government and the wider world to help keep their language and its writing alive.",
     storyContext: [
@@ -3545,7 +3545,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-77.3, 18.11],
     language: L.jam,
-    duration: 269,
+    duration: 262,
     description:
       "Omar talks about Jamaican Patois as a family heritage: a language spoken freely back home, kept for the people who understand it, and switched off and on everywhere else.",
     storyContext: [
@@ -3587,7 +3587,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-46.63, -23.55],
     language: L.pt,
-    duration: 276,
+    duration: 265,
     description:
       "Living in New York, Frederico speaks Portuguese only a few times a week, yet a week or two in São Paulo brings back the vocabulary, the accent and the logic of the language.",
     storyContext: [
@@ -3629,7 +3629,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [47.52, -18.91],
     language: L.mg,
-    duration: 125,
+    duration: 117,
     description:
       "Candy introduces the Malagasy language: its many dialects, from Betsileo to Antandroy, and the Merina variety that became the official language.",
     storyContext: [
@@ -3671,7 +3671,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [-6.84, 34.02],
     language: L.ary,
-    duration: 304,
+    duration: 297,
     description:
       "Standing in the snow beside a frozen sea, Anass explains Darija: a mix of Arabic, Tamazight, Spanish and French, spoken far beyond any border drawn on a map.",
     storyContext: [
@@ -3713,7 +3713,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [74.86, 32.73],
     language: L.ks,
-    duration: 160,
+    duration: 153,
     description:
       "Aakriti explains how one word can divide and connect: Kashmiri Muslims say “aab” for water, from Persian, while Kashmiri Hindus say “poen”.",
     storyContext: [
@@ -3755,7 +3755,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [121.47, 31.23],
     language: L.wuu,
-    duration: 154,
+    duration: 170,
     description:
       "Ivy remembers Shanghainese at home and Mandarin at school, and worries that many children in Shanghai, nieces and nephews among them, can no longer speak the language at all.",
     storyContext: [
@@ -3797,7 +3797,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [3.12, 39.85],
     language: L.ca,
-    duration: 202,
+    duration: 192,
     description:
       "Ona imagines home as a house that grows: the first floor is Mallorca and the lands where Catalan is spoken, and the floors above are still to be built.",
     storyContext: [
@@ -3839,7 +3839,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [-7.39, 57.15],
     language: L.gd,
-    duration: 97,
+    duration: 90,
     description:
       "Rosemary’s father spoke Gaelic and Rosemary’s mother did not. Rosemary learned it at school and has spent a working life giving it a future.",
     storyContext: [
@@ -3881,7 +3881,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [4.9, 52.37],
     language: L.nl,
-    duration: 125,
+    duration: 117,
     description:
       "Eva never thought the Netherlands had much of a culture. A month in America changed that.",
     storyContext: [
@@ -3923,7 +3923,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [101.38, 4.47],
     language: L.ta,
-    duration: 179,
+    duration: 173,
     description:
       "Speaking in Tamil, Marapun invites the world to the Cameron Highlands, where Marapun has lived for all 57 years.",
     storyContext: [
@@ -3965,7 +3965,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [0.88, 51.23],
     language: L.kent,
-    duration: 186,
+    duration: 179,
     description:
       "Alistair Crown remembers a father who dealt in horses and earned a good name for genuine business, and the boys who rode every pony to see if it was safe.",
     storyContext: [
@@ -4006,7 +4006,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [108.94, 34.34],
     language: L.cmn,
-    duration: 638,
+    duration: 631,
     description:
       "A storyteller in Xi’an retells the old legend of Hua Mulan, who took her father’s place in the army, and asks what it says about the equality of women and men.",
     storyContext: [
@@ -4047,7 +4047,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [47.8, 42.05],
     language: L.dar,
-    duration: 346,
+    duration: 340,
     description:
       "While Patima gathers walnuts in the forest, a wolf swallows her sisters. A passing fox has a plan.",
     storyContext: [
@@ -4088,7 +4088,7 @@ export const STORIES: Story[] = [
     region: "Oceania",
     coordinates: [168.4, -17.68],
     language: L.erk,
-    duration: 222,
+    duration: 215,
     description:
       "The hawk has an herb that lets a bird fly high. When the owl’s share is drunk by another bird, the mlapuas, the owl is left to fly low.",
     storyContext: [
@@ -4129,7 +4129,7 @@ export const STORIES: Story[] = [
     region: "Oceania",
     coordinates: [145.82, -4.95],
     language: L.mjk,
-    duration: 162,
+    duration: 155,
     description:
       "A woman tells her family’s story: a Matugar mother and a Kudag father, a marriage, a new village, and children raised on gardens, sago and fish.",
     storyContext: [
@@ -4170,7 +4170,7 @@ export const STORIES: Story[] = [
     region: "Oceania",
     coordinates: [151.95, -4.5],
     language: L.tlq,
-    duration: 517,
+    duration: 510,
     description:
       "Dog and Wallaby once walked on four legs and were good friends, until Dog invited Wallaby to swim across the sea.",
     storyContext: [
@@ -4211,7 +4211,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [132.75, -3.45],
     language: L.urn,
-    duration: 155,
+    duration: 149,
     description:
       "Four sacks of nutmeg, peeled, dried over the fire and sold in Fakfak for six million rupiah, become the stock for a little shop.",
     storyContext: [
@@ -4252,7 +4252,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [117.5, -8.55],
     language: L.smw,
-    duration: 320,
+    duration: 313,
     description:
       "Lanangmate sets an eel trap in the middle of a field, and catches termites. Every loss after that becomes a bargain.",
     storyContext: [
@@ -4293,7 +4293,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [121.55, 16.25],
     language: L.atz,
-    duration: 188,
+    duration: 181,
     description:
       "After the war, the Arta and the Bugkalot fought for years. Then their elders agreed to shake hands, and each carried the promise home.",
     storyContext: [
@@ -4335,7 +4335,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [24.94, 60.17],
     language: L.fse,
-    duration: 166,
+    duration: 160,
     description:
       "In Finnish Sign Language, Eetu tells how Viparo began: a deaf interpreter, Markus Aro, was told no company would hire him, so he founded his own.",
     storyContext: [
@@ -4378,7 +4378,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [47.5, 41.8],
     language: L.chirag,
-    duration: 276,
+    duration: 271,
     description:
       "Kujche and Harataj long for a taste of their neighbours’ bartishan, so they stage a noisy quarrel to get themselves invited in.",
     storyContext: [
@@ -4419,7 +4419,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [97.5, 25.3],
     language: L.kac,
-    duration: 234,
+    duration: 228,
     description:
       "At the village fish-pond festival, a poor widow’s son is ashamed of his mother’s torn basket, and gives his best fish to others.",
     storyContext: [
@@ -4460,7 +4460,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [124.85, -8.25],
     language: L.woi,
-    duration: 305,
+    duration: 299,
     description:
       "As a child on Alor, KM02 would sit wherever another village’s language was spoken, just to learn it, and went to school without asking permission.",
     storyContext: [
@@ -4501,7 +4501,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [48.15, 41.9],
     language: L.tab,
-    duration: 390,
+    duration: 384,
     description:
       "Orphaned as a boy, Nuradin, born in 1887, had no land, no cattle and no home, so he taught himself to build.",
     storyContext: [
@@ -4542,7 +4542,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [47.6, 42.25],
     language: L.dar,
-    duration: 139,
+    duration: 134,
     description:
       "Two friends trade jokes in Dargwa about a roll of sticky tape, sure the shop assistant cannot understand them.",
     storyContext: [
@@ -4583,7 +4583,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [132.8, -3.6],
     language: L.kgv,
-    duration: 366,
+    duration: 360,
     description:
       "A mother leaves one crab to be roasted and warns her children not to eat it. When the little one is given a single claw, she walks into the sea.",
     storyContext: [
@@ -4624,7 +4624,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [110.5, 33.5],
     language: L.cmn,
-    duration: 486,
+    duration: 481,
     description:
       "Zhu Yingtai dresses as a boy to study, and comes to love her schoolmate Liang Shanbo. The storyteller calls it “our Chinese Romeo and Juliet.”",
     storyContext: [
@@ -4665,7 +4665,7 @@ export const STORIES: Story[] = [
     region: "Oceania",
     coordinates: [168.25, -17.8],
     language: L.erk,
-    duration: 292,
+    duration: 287,
     description:
       "On a visit in 1956, an elder answers the guests with a riddle about small fish and a whale, and then explains it.",
     storyContext: [
@@ -4706,7 +4706,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [117.35, -8.45],
     language: L.smw,
-    duration: 472,
+    duration: 466,
     description:
       "Two hungry children play on the Langléló stone while their mother pounds rice. “Mother, give us rice before the stone grows too high!”",
     storyContext: [
@@ -4747,7 +4747,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [121.65, 16.15],
     language: L.atz,
-    duration: 200,
+    duration: 194,
     description:
       "A woman remembers falling ill as a child after sitting on an anthill, and the long sickness that left her with a disability.",
     storyContext: [
@@ -4788,7 +4788,7 @@ export const STORIES: Story[] = [
     region: "Oceania",
     coordinates: [167.45, -13.85],
     language: L.vra,
-    duration: 564,
+    duration: 559,
     description:
       "A pigeon in a tree and a rat in a log become friends. That night a flood carries the rat’s log out to sea.",
     storyContext: [
@@ -4829,7 +4829,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [41.6, 39.1],
     language: L.kmr,
-    duration: 741,
+    duration: 735,
     description:
       "The orphan Fatik is mistreated by her stepmother and stepsister, but the bones of her mother’s cow can speak, and they help her.",
     storyContext: [
@@ -4871,7 +4871,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-71.21, 46.81],
     language: L.frca,
-    duration: 387,
+    duration: 381,
     description:
       "In a café in Estonia, Maxime overhears a student say she is from Georgia, the country Maxime most longs to visit, and finds a way in through a game of Scrabble.",
     storyContext: [
@@ -4912,7 +4912,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [4.56, 7.48],
     language: L.yoife,
-    duration: 241,
+    duration: 235,
     description:
       "Tunde Odunlade speaks of Ile-Ife as the place all Yoruba people come from, and as a town that sings about everything.",
     storyContext: [
@@ -4954,7 +4954,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-73.19, 19.85],
     language: L.ht,
-    duration: 270,
+    duration: 263,
     description:
       "Castelline thought the trip to Miami was a two-week family visit. Then the door closed, and Castelline did not see their father again for ten years.",
     storyContext: [
@@ -4995,7 +4995,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [119.74, 49.21],
     language: L.bxrsh,
-    duration: 131,
+    duration: 134,
     description:
       "Why is a Buryat married woman’s gown cut the way it is? Ts. Dugarmaa gives three answers, from a queen’s memory to a bride who could not sew.",
     storyContext: [
@@ -5036,7 +5036,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [119.65, 49.13],
     language: L.bxrsh,
-    duration: 280,
+    duration: 283,
     description:
       "A hunter by Lake Baikal hides the robe of one of seven swan maidens and makes her his wife. Years later, she asks to see it just once.",
     storyContext: [
@@ -5077,7 +5077,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [134.22, -5.76],
     language: L.abs,
-    duration: 210,
+    duration: 213,
     description:
       "Elfie Goliat remembers Dobo through afternoon games and canoe trips between islands. Away from home, Elfie still carries the language of those streets.",
     storyContext: [
@@ -5118,7 +5118,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-76.61, 39.29],
     language: L.en,
-    duration: 128,
+    duration: 131,
     description:
       "In a 1949 interview in Baltimore, Fountain Hughes remembers the ground under his bare feet, the clothes he wore as a boy and the first shoes he ever owned.",
     storyContext: [
@@ -5159,7 +5159,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-66.11, 18.47],
     language: L.es,
-    duration: 136,
+    duration: 138,
     description:
       "Regina Morgan Muñoz learned English from television. Regina describes how the two languages meet in everyday Puerto Rican speech, and why affection sounds different in Spanish.",
     storyContext: [
@@ -5200,7 +5200,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [-5.05, 50.26],
     language: L.kw,
-    duration: 251,
+    duration: 254,
     description:
       "Elizabeth’s mother brought Cornish home from evening classes. Asking for salt at the dinner table was one way a whole family learned to speak it.",
     storyContext: [
@@ -5241,7 +5241,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [-8.07, 5.98],
     language: L.kqo,
-    duration: 232,
+    duration: 235,
     description:
       "In Jackson Sluwor Glorloe’s account of a Konobo ancestral journey, an antelope sets foot on the surface of a lake and shows the travellers a way across.",
     storyContext: [
@@ -5282,7 +5282,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [17.08, -22.56],
     language: L.ng,
-    duration: 90,
+    duration: 93,
     description:
       "Hannah remembers Namibia through a handful of familiar foods, from leafy greens and mopane worms to chicken with pearl millet porridge.",
     storyContext: [
@@ -5322,7 +5322,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [119.74, 49.21],
     language: L.bxrsh,
-    duration: 101,
+    duration: 104,
     description:
       "A traveller drops a morsel of meat in the dark and refuses to ride on until he finds it. Waiting for daybreak turns out to save him.",
     storyContext: [
@@ -5363,7 +5363,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [119.74, 49.21],
     language: L.bxrsh,
-    duration: 209,
+    duration: 212,
     description:
       "Long ago, people killed their elders at seventy. A young man hides his father instead, and the old man’s advice saves a kingdom’s granary.",
     storyContext: [
@@ -5405,7 +5405,7 @@ export const STORIES: Story[] = [
     coordinates: [117.02, 36.68],
     language: L.cmn,
     subtitleLanguages: [L.en],
-    duration: 287,
+    duration: 291,
     description:
       "Daming Lake was once dry land with a great temple on it. Guan Shuyuan tells the grandfather’s legend of how a wicked abbot’s crime brought down the temple and filled the valley with water.",
     storyContext: [
@@ -5446,7 +5446,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [97.4, 25.4],
     language: L.kac,
-    duration: 144,
+    duration: 141,
     description:
       "The crow has found a piece of meat and a high branch where she can enjoy it. The wolf below has nothing but words. A compliment becomes an invitation to rule the birds. Then comes a small request.",
     storyContext: [
@@ -5487,7 +5487,7 @@ export const STORIES: Story[] = [
     region: "Oceania",
     coordinates: [168.32, -17.7],
     language: L.erk,
-    duration: 187,
+    duration: 184,
     description:
       "At Tassiriki there is a natopu named Lisau. She knows the people of the village and looks after them. In a conversation recorded in 1998, a listener asks what happens when someone takes her a present.",
     storyContext: [
@@ -5528,7 +5528,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [124.75, -8.25],
     language: L.woi,
-    duration: 97,
+    duration: 93,
     description:
       "The Wind and the Sun cannot agree on which of them is stronger. A traveler comes along wrapped in a cloth, and the two settle on a test. Which of them can get him to take it off?",
     storyContext: [
@@ -5569,7 +5569,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [86.15, 23.67],
     language: { code: "bn", name: "Bengali", endonym: "বাংলা" },
-    duration: 105,
+    duration: 100,
     description:
       "When Pradeep Bhattacharjee joined Bokaro Steel Plant, seventy or eighty young engineers started together. They were much the same age. Almost four decades later, he describes what it felt like to grow older in their company.",
     storyContext: [
@@ -5610,7 +5610,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-96.08, 30.1],
     language: L.en,
-    duration: 123,
+    duration: 120,
     description:
       "“We didn’t know where to go.” In this 1941 interview, Laura Smalley remembers being a child in Texas at the end of slavery. She thought the man who enslaved her family had died. Then he came back from the war.",
     storyContext: [
@@ -5651,7 +5651,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-53.4, -12.2],
     language: { code: "kui", name: "Kalapalo" },
-    duration: 234,
+    duration: 230,
     description:
       "Kamagisa has been rejected. As he grieves, Kakakugu comes to find him. The great snake can take human form, and his house is a little palm that grows on a mound in the cerrado.",
     storyContext: [
@@ -5692,7 +5692,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-69.6, 0.9],
     language: { code: "gvc", name: "Kotiria (Wanano)" },
-    duration: 179,
+    duration: 175,
     description:
       "Kotiria elder Maria Teresinha Marques, Bu’sana Phoko of Matapí, Colombia, speaks at a community workshop across the Vaupés River in Brazil. She remembers a story her father passed on to her. A great ancestor goes into the earth alive. His children know the moment by the thunder.",
     storyContext: [
@@ -5733,7 +5733,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [0.03, 51.51],
     language: { code: "en", name: "English (London)" },
-    duration: 203,
+    duration: 199,
     description:
       "A young London waterman goes looking for water while bombs fall near the Victoria Dock. On his own boat, a father rocks his son in the dark. On the next boat the crew have the light on and a card game going. He stays a little longer than he meant to.",
     storyContext: [
@@ -5774,7 +5774,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [-3.73, 50.36],
     language: { code: "en", name: "English (Devon)" },
-    duration: 96,
+    duration: 93,
     description:
       "When his family leaves Moreleigh, a nine-year-old chorister’s new parish knows nothing of his singing. His mother has one letter of introduction and no one to give it to. Then a curate cycles up to their house.",
     storyContext: [
@@ -5815,7 +5815,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [47.53, 41.83],
     language: L.chirag,
-    duration: 216,
+    duration: 213,
     description:
       "On a balcony in Chirag, two girls come up against Mohammed’s talent for asking impossible questions. Decades later, the teller can still slip into his voice and reel off the words that baffled her.",
     storyContext: [
@@ -5856,7 +5856,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [73.05, 33.68],
     language: { code: "ur", name: "Urdu", endonym: "اردو" },
-    duration: 144,
+    duration: 140,
     description:
       "At twenty-two, Seema remembers just how quickly a new country caught her attention. She lives in the United States and speaks Urdu with her family. Back in Pakistan, she notices the distance in her own voice.",
     storyContext: [
@@ -5897,7 +5897,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [-6.68, 40.33],
     language: { code: "ast", name: "Leonese (Palra d’El Rebollar)" },
-    duration: 71,
+    duration: 67,
     description:
       "In the hubbub of a language gathering in Salamanca, José Benito Mateos Pascual introduces himself through the village he comes from and the way people speak there. He calls it the palra of El Rebollar.",
     storyContext: [
@@ -5938,7 +5938,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [-8.22, 4.6],
     language: { code: "klu", name: "Klao (Kru)" },
-    duration: 156,
+    duration: 153,
     description:
       "John J. Sikloh teaches at P. G. Wollor School in Grand Cess. Outside, with birds calling over his shoulder, he introduces the people who farm, fish, teach and build in his town. Then he turns to the water.",
     storyContext: [
@@ -5979,7 +5979,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [97.4, 25.4],
     language: L.kac,
-    duration: 172,
+    duration: 168,
     description:
       "A farmer sends three servants to sow his rice. They take a horse, a supply of seed and, before long, a break in the shade. Nobody sees what the farmer does while they sleep.",
     storyContext: [
@@ -6020,7 +6020,7 @@ export const STORIES: Story[] = [
     region: "Oceania",
     coordinates: [145.78, -4.9],
     language: L.mjk,
-    duration: 185,
+    duration: 181,
     description:
       "A woman fishing with her in-law counts the catch, cooks it with bananas and goes back for more. By the next morning there are betel nuts to sell and a visitor up at Masikan who wants to hear a story.",
     storyContext: [
@@ -6061,7 +6061,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [121.3, 24.99],
     language: { code: "hi", name: "Hindi", endonym: "हिन्दी" },
-    duration: 130,
+    duration: 126,
     description:
       "In Taoyuan, Krishna Ahuja introduces himself in Hindi. He grew up near New Delhi and came to Taiwan to study at Chang Gung University. When he tries to explain how he came by his research job, he pauses. There’s a friend he wants to thank.",
     storyContext: [
@@ -6102,7 +6102,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [121.5, 16.4],
     language: L.atz,
-    duration: 166,
+    duration: 162,
     description:
       "In this Arta account, a man recalls what his father told him about the Japanese occupation of the Philippines. Even if a hunt went well, nobody went out for firewood. A single thread of smoke could give away the family’s location.",
     storyContext: [
@@ -6143,7 +6143,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [133.0, -3.5],
     language: L.urn,
-    duration: 194,
+    duration: 190,
     description:
       "Each morning the children need money for school. In this Uruangnirin conversation from the Karas Islands in Indonesia, their mother walks her listener through the cost of a day’s work selling snacks. There’s the rice, the oil, the fish and even the petrol for the boat.",
     storyContext: [
@@ -6184,7 +6184,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-53.2, -12.2],
     language: { code: "kui", name: "Kuikuro" },
-    duration: 184,
+    duration: 180,
     description:
       "A widow grieves for a man who died before he could eat what he had planted. She leaves the children for a moment and walks around his old garden. Someone comes toward her and remembers the man as he was at a feast, always ready to dance.",
     storyContext: [
@@ -6225,7 +6225,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-71.18, 44.47],
     language: { code: "fr", name: "New England French", endonym: "Français" },
-    duration: 172,
+    duration: 168,
     description:
       "Christian calls it Berlin Franglais. English and French take turns in the same conversation, and the French he grew up speaking in northern New Hampshire draws comments from people who learned it elsewhere.",
     storyContext: [
@@ -6266,7 +6266,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-93.97, 32.75],
     language: L.en,
-    duration: 120,
+    duration: 116,
     description:
       "At night Bob Ledbetter’s father would sit up and teach his children to spell and read. Bob copied the examples his father set until he could write on his own. In this 1940 interview from Oil City, Louisiana, he tells John Lomax what he could do with that skill.",
     storyContext: [
@@ -6307,7 +6307,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-87.2, 14.08],
     language: L.es,
-    duration: 146,
+    duration: 142,
     description:
       "Azariah Amador is in Tokyo when she reenacts a conversation she often has on her travels. Someone asks where she comes from and she replies, “Honduras.” When the name draws a blank, she brings both hands into the picture.",
     storyContext: [
@@ -6348,7 +6348,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-72.0, 11.5],
     language: { code: "guc", name: "Wayuunaiki and Spanish", endonym: "Wayuunaiki" },
-    duration: 106,
+    duration: 102,
     description:
       "David Hernández Palmar greets us in Wayuunaiki and then gives his name again in Spanish. Speaking in New York City, he introduces the Wayuu people of Venezuela and Colombia and a language whose name means “the speech of the Wayuu.”",
     storyContext: [
@@ -6389,7 +6389,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [47.53, 41.83],
     language: L.chirag,
-    duration: 222,
+    duration: 218,
     description:
       "The men have laid down their tools for a rest. A wrestler from Khosrekh walks up and down in front of them, bellowing like an ox. Who will take him on? When Mannay Omar volunteers, his own neighbours beg him to pretend he never heard the challenge.",
     storyContext: [
@@ -6430,7 +6430,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [7.49, 48.54],
     language: { code: "gsw", name: "Alsatian", endonym: "Elsässisch" },
-    duration: 151,
+    duration: 147,
     description:
       "Dominique Lang was born in Mulhouse and grew up near Paris. In 1974 he came back to Alsace to study medicine. At the hospital, most of the older people he cared for spoke Alsatian or German.",
     storyContext: [
@@ -6471,7 +6471,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [46.99, 35.31],
     language: { code: "ckb", name: "Sorani Kurdish", endonym: "کوردی" },
-    duration: 141,
+    duration: 138,
     description:
       "Golala talks about learning to read and write Kurdish at home. Books, magazines and articles passed from one reader to another. In the part of Kurdistan she came from, she says, families took it upon themselves to teach what was missing at school.",
     storyContext: [
@@ -6512,7 +6512,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [14.25, 40.84],
     language: { code: "nap", name: "Neapolitan", endonym: "Napulitano" },
-    duration: 63,
+    duration: 59,
     description:
       "Foffo checks that the camera is running and launches straight into a portrait of the Quartieri Spagnoli. In a few breaths he takes in the people, the food, the view of Vesuvius and the weather, which he concedes is occasionally less than perfect.",
     storyContext: [
@@ -6553,7 +6553,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [0.9, 51.2],
     language: L.kent,
-    duration: 204,
+    duration: 200,
     description:
       "Winch and Winder know how to get themselves into position at the cart. It takes the new farmhand a little longer. At the first gate he discovers that what works with a horse can leave a man with two oxen and a wheel up against a post.",
     storyContext: [
@@ -6594,7 +6594,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [-9.75, 7.8],
     language: { code: "lom", name: "Loma" },
-    duration: 155,
+    duration: 152,
     description:
       "Which road? Someone within earshot of Zubah Gaweh wants him to be specific. The one from Borkeza to the junction, he replies. The question sets him remembering how people dug and packed earth by hand, and how passengers once travelled in a seat borne on the shoulders of others.",
     storyContext: [
@@ -6634,7 +6634,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [-12.08, 10.38],
     language: { code: "fuf", name: "Pular", endonym: "Pulaar" },
-    duration: 100,
+    duration: 96,
     description:
       "Dr. Ibrahima Kanté introduces himself by naming the places that matter to him, the members of his family and the work he does at a health post. Then he turns to Pular, the language in which he has been speaking all along.",
     storyContext: [
@@ -6675,7 +6675,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [97.4, 25.4],
     language: L.kac,
-    duration: 207,
+    duration: 203,
     description:
       "A rice farmer lies down among the roots of a tree for a midday nap. By the time he wakes up, a stranger is leading his cow away. The farmer catches up with him, but the stranger has a perfectly reasonable explanation.",
     storyContext: [
@@ -6716,7 +6716,7 @@ export const STORIES: Story[] = [
     region: "Oceania",
     coordinates: [168.32, -17.7],
     language: L.erk,
-    duration: 209,
+    duration: 206,
     description:
       "“Has anyone told you about him?” A woman on Efate asks her listener about the local natopu, a spirit whose messengers live in the shallows. They have come for a girl named Litog.",
     storyContext: [
@@ -6757,7 +6757,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [124.75, -8.25],
     language: L.woi,
-    duration: 175,
+    duration: 171,
     description:
       "Before people paid with money, the speaker recalls, they traded what they had. One person might bring dried venison and another cassava. But how could both people be sure to show up on the same day?",
     storyContext: [
@@ -6798,7 +6798,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-69.2, 0.2],
     language: { code: "jup", name: "Hup" },
-    duration: 110,
+    duration: 106,
     description:
       "As the woman works her way up a forest stream, she keeps finding fish. Who takes such trouble over a stranger’s supper? In Isabel Salustiano’s telling, the answer shifts between a deer looking down from the bank and a man with shining red skin.",
     storyContext: [
@@ -6839,7 +6839,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-91.36, 14.91],
     language: { code: "quc", name: "Spanish and K’iche’", endonym: "K’iche’" },
-    duration: 80,
+    duration: 76,
     description:
       "Andrea Ixchíu records the stories of Indigenous communities as they happen. One story took her years to understand. Why had her grandparents stopped speaking K’iche’ to her family?",
     storyContext: [
@@ -6880,7 +6880,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-92.02, 30.22],
     language: { code: "frc", name: "English and Louisiana French", endonym: "Français louisianais" },
-    duration: 112,
+    duration: 108,
     description:
       "Louis Michot locates a break in his family’s history in Freetown, a neighborhood of Lafayette. His grandfather grew up with two teachers as parents and an instruction about the language everyone before him had spoken.",
     storyContext: [
@@ -6921,7 +6921,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-70.33, -27.37],
     language: { code: "arn", name: "Mapudungun and Quechua", endonym: "Mapudungun" },
-    duration: 167,
+    duration: 163,
     description:
       "Hugo is a Chilean from Copiapó, and people are curious about his choice to learn Mapudungun. He remembers hearing the language called useless. Each time he answers that charge, he thinks of the people he has met and the stories they have shared.",
     storyContext: [
@@ -6962,7 +6962,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-76.68, 38.05],
     language: L.en,
-    duration: 92,
+    duration: 88,
     description:
       "In Oldhams, Virginia, in 1935, Archibald Hill asked Susanna Rebecca Wright Thompson how people used to get their ice. Her answer takes us into an icehouse dug deep into the ground. She recalled great chunks of ice, the work of hauling them and the straw laid over them.",
     storyContext: [
@@ -7004,7 +7004,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [47.9, 41.9],
     language: L.tab,
-    duration: 173,
+    duration: 169,
     description:
       "A house, cattle, a family. Old Urcmi can think of any number of things Gulali ought to want. Gulali would much rather go riding, sing with his friends and sit down to a glass of wine. One evening the friends persuade him to try a trick on Granny Naz.",
     storyContext: [
@@ -7045,7 +7045,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [-21.94, 64.15],
     language: { code: "is", name: "Icelandic", endonym: "Íslenska" },
-    duration: 165,
+    duration: 161,
     description:
       "Before Ljóni tells you he taught Icelandic, he offers a miniature lesson. Listen for the vowel changing in fjörður as he runs through the forms of a single word. He also sets a small test for anyone brave enough to say the word for gills.",
     storyContext: [
@@ -7086,7 +7086,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [-3.53, 50.4],
     language: { code: "en", name: "English (Devon)" },
-    duration: 210,
+    duration: 206,
     description:
       "At fifteen he went into shipbuilding. He remembers how deep a steam saw could cut and how the apprentices dealt with an elm trunk that was deeper still. Two slices of that great tree would become the keel of a boat.",
     storyContext: [
@@ -7127,7 +7127,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [6.6, 50.9],
     language: { code: "de", name: "German", endonym: "Deutsch" },
-    duration: 158,
+    duration: 155,
     description:
       "When someone asks where in Germany he lives, Gereon has a way to help them picture it. He starts with the nearest border. In the middle of explaining this, he thinks of a holiday in Romania in 1974.",
     storyContext: [
@@ -7168,7 +7168,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [4.6, 7.6],
     language: L.yo,
-    duration: 111,
+    duration: 108,
     description:
       "How far can you go before the familiar sight of a tray of fried bean cakes stops you in your tracks? In Taiwo Bukola Adejumo’s account, you could travel in any direction from Osu and still meet someone selling akara.",
     storyContext: [
@@ -7209,7 +7209,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [97.4, 25.4],
     language: L.kac,
-    duration: 253,
+    duration: 250,
     description:
       "Two neighbors make a promise as they clear their fields. Tonight they’ll sleep together in the field hut. But one woman feels ill and goes home without telling the other.",
     storyContext: [
@@ -7250,7 +7250,7 @@ export const STORIES: Story[] = [
     region: "Oceania",
     coordinates: [145.78, -4.9],
     language: L.mjk,
-    duration: 132,
+    duration: 128,
     description:
       "A woman speaking Matukar Panau remembers being in school when the Japanese came. She broke her hand jumping from a window. By the time the girls reached the bush, their mothers had gone ahead.",
     storyContext: [
@@ -7291,7 +7291,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [121.5, 16.4],
     language: L.atz,
-    duration: 166,
+    duration: 162,
     description:
       "Udulan shoots an arrow in Danak. It flies all the way to Sabing, where it reaches a young woman. Months later she has a baby. Udulan is still in Danak.",
     storyContext: [
@@ -7332,7 +7332,7 @@ export const STORIES: Story[] = [
     region: "Oceania",
     coordinates: [167.47, -13.8],
     language: L.vra,
-    duration: 188,
+    duration: 185,
     description:
       "It’s too hot to stay in the house. Cat suggests a walk to the sea, where the tide has left a whole reef exposed. Rat would love to go fishing, but there’s something a friend needs to know first.",
     storyContext: [
@@ -7373,7 +7373,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-80.03, 32.7],
     language: { code: "gul", name: "Gullah" },
-    duration: 105,
+    duration: 101,
     description:
       "In a recording made on Johns Island in 1932, Susan A. Quall remembers fleeing with her father during the Civil War. She was afraid of being caught. She called out to him to put her down, and he answered her without breaking stride.",
     storyContext: [
@@ -7414,7 +7414,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-101.92, 28.06],
     language: { code: "afs", name: "Afro-Seminole Creole" },
-    duration: 121,
+    duration: 118,
     description:
       "On her grandmother’s ranch in Nacimiento, Bertha remembers how quiet the afternoons could be. Then her father and brothers would get their hats, take the truck and disappear. They always came back with something to share.",
     storyContext: [
@@ -7455,7 +7455,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-71.97, -13.53],
     language: L.es,
-    duration: 146,
+    duration: 143,
     description:
       "Eight travelers emerge from a mountain in search of a place to settle. One of them can carve a ravine with his sling. His brothers, frightened by his strength, send him back to the cave for golden cups and seeds.",
     storyContext: [
@@ -7496,7 +7496,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-99.1, 19.29],
     language: L.es,
-    duration: 118,
+    duration: 114,
     description:
       "On the Island of the Dolls in Xochimilco, the founder’s nephew points visitors toward a cross by the water. He tells them what his uncle used to say about the young woman who drowned there, and how a trip to fetch food became a search for dolls.",
     storyContext: [
@@ -7537,7 +7537,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-60.7, -31.63],
     language: L.es,
-    duration: 102,
+    duration: 99,
     description:
       "“What do you want me to tell you? What I lost?” In June 2003, a few weeks after the flood in Santa Fe, Argentina, Gladys Barbatto sat down with the oral history team Memoria Urgente. She lived in Barrio Roma, on the city’s west side.",
     storyContext: [
@@ -7578,7 +7578,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [47.53, 41.83],
     language: L.chirag,
-    duration: 351,
+    duration: 347,
     description:
       "Back in the village for the fortieth day after his uncle’s death, the narrator runs into two men. One knows how much he likes a story. Has he heard about the brothers who stole Aglarkhan’s white horse?",
     storyContext: [
@@ -7619,7 +7619,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [4.0, 50.9],
     language: { code: "nl", name: "Haaltert dialect (East Flemish)", endonym: "Haalterts" },
-    duration: 146,
+    duration: 143,
     description:
       "Yorick has a few pages of notes in case he forgets anything. The words themselves come easily. At home, listening to his father and the neighbours, he learned a way of speaking that nobody had set out to teach him.",
     storyContext: [
@@ -7660,7 +7660,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [120.16, 30.27],
     language: L.cmn,
-    duration: 487,
+    duration: 484,
     description:
       "Every night Guangliang opens a cupboard and admires the robe he plans to wear when he becomes abbot. One night he opens it and shouts the same words as always, for a very different reason.",
     storyContext: [
@@ -7701,7 +7701,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [3.62, 8.62],
     language: { code: "yo", name: "Onko (Yoruba)" },
-    duration: 108,
+    duration: 105,
     description:
       "Adeleke Adewumi Ilori calls the people of Sepeteri the firstborn children of Ifon. In her account, a dispute over who should wear the crown set her ancestors on the road to Oke-Ogun. Finding the right place to settle would take more than one try.",
     storyContext: [
@@ -7742,7 +7742,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [3.29, 7.43],
     language: { code: "yo", name: "Ibarapa Yoruba" },
-    duration: 99,
+    duration: 95,
     description:
       "What accounts for all the twins in Igbo-Ora? Awoniran Ifabamise Anifalage begins at the table with amala and ilasa. Some people, he says, put it down to the food.",
     storyContext: [
@@ -7783,7 +7783,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [32.29, 2.77],
     language: { code: "ach", name: "Acholi and Kinyarwanda" },
-    duration: 71,
+    duration: 67,
     description:
       "Opoka speaks about peace and the way people treat one another. In a separate recording Daisy introduces the hills of Rwanda, the people who live among them and the welcome that awaits a visitor.",
     storyContext: [
@@ -7824,7 +7824,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [97.4, 25.4],
     language: L.kac,
-    duration: 255,
+    duration: 251,
     description:
       "A river full of fish, a hungry wolf and an otter happy to share. The wolf has worked out a way to get the whole catch for himself. Only a water bird can get him out of the trouble that follows.",
     storyContext: [
@@ -7865,7 +7865,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [85.14, 25.59],
     language: { code: "bho", name: "Bhojpuri", endonym: "भोजपुरी" },
-    duration: 106,
+    duration: 102,
     description:
       "Nimita Pandey was born in Patna, Bihar. As she puts it, she was born into Bhojpuri. It was the language she spoke with her parents and the one she heard wherever she went.",
     storyContext: [
@@ -7906,7 +7906,7 @@ export const STORIES: Story[] = [
     region: "Oceania",
     coordinates: [145.78, -4.9],
     language: L.mjk,
-    duration: 147,
+    duration: 144,
     description:
       "Before the baby is born, a man who cared for his father has a request. If it’s a boy, give him my name. In this part of his life story, the speaker then tells how his family hid him inside a fallen tree.",
     storyContext: [
@@ -7947,7 +7947,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [71.45, 51.17],
     language: { code: "kk", name: "Kazakh", endonym: "Қазақ тілі" },
-    duration: 156,
+    duration: 152,
     description:
       "At twenty-two, translator Mereinur Tabuldin is learning four languages and teaching his own online. He tells how it feels when people from far away ask him for lessons in Kazakh.",
     storyContext: [
@@ -7987,7 +7987,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [133.0, -3.5],
     language: L.urn,
-    duration: 163,
+    duration: 159,
     description:
       "In this account of a marriage proposal, the guests bring money to “open the door.” People from four villages sit down together, and the village head from Mas begins to speak.",
     storyContext: [
@@ -8028,7 +8028,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-87.24, 32.05],
     language: L.en,
-    duration: 133,
+    duration: 130,
     description:
       "In 1941 Robert Sonkin sat down with Isom Moseley in Gee’s Bend. When the interviewer asked about soap, Moseley had a ready answer. He had been the boy carrying water to the ash hopper.",
     storyContext: [
@@ -8069,7 +8069,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-98.33, 18.98],
     language: { code: "vec", name: "Chipileño (Venetian)", endonym: "Chipileño" },
-    duration: 144,
+    duration: 140,
     description:
       "What could connect a river in northern Italy with a sign in a park in Mexico? In Chipileño, Nicholas Piloni tells how families from the Veneto left flooded homes and fields behind and made their way to Chipilo in 1882.",
     storyContext: [
@@ -8110,7 +8110,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-46.63, -23.55],
     language: { code: "es", name: "Spanish and Portuguese" },
-    duration: 108,
+    duration: 104,
     description:
       "A Venezuelan woman tries out a greeting in Portuguese, then confesses that she doesn’t speak it. In March 2017 her son, Wilfredo Rodríguez, filmed her in São Paulo, where she had just arrived for a holiday.",
     storyContext: [
@@ -8151,7 +8151,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-75.33, -11.94],
     language: L.es,
-    duration: 144,
+    duration: 141,
     description:
       "A visitor to the Ruraq Maki fair in Lima might have walked right past the wooden figure on José Carlos Beriche’s table. The carver stops to show us a Huacón, one of the masked dancers who take on the role of authorities in his hometown of Mito.",
     storyContext: [
@@ -8192,7 +8192,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-60.73, -31.62],
     language: L.es,
-    duration: 124,
+    duration: 120,
     description:
       "The little flag is in the window now. During the 2003 flood in Santa Fe, Claudio Peralta and his neighbors in Barranquitas tied it to a utility pole so that people bringing supplies knew where to stop.",
     storyContext: [
@@ -8233,7 +8233,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [-0.02, 51.51],
     language: { code: "en", name: "English (London)" },
-    duration: 180,
+    duration: 176,
     description:
       "Seven shillings a week paid for three rooms above a London street. Then a crane driver lowered a load of cargo onto a man working in a barge. His wife had two little children and now a husband who needed her help to dress.",
     storyContext: [
@@ -8274,7 +8274,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [47.53, 41.83],
     language: L.chirag,
-    duration: 297,
+    duration: 294,
     description:
       "The reed burns up in a baker’s fire. Bisbisaj stamps his feet and demands his reed back, or a measure of grain. The baker has plenty of grain. Can you guess what he’ll demand when he gets to a field where a ploughman has run out of seed?",
     storyContext: [
@@ -8315,7 +8315,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [51.39, 35.69],
     language: { code: "fa", name: "Persian", endonym: "فارسی" },
-    duration: 209,
+    duration: 205,
     description:
       "A gardener has lost a basket of fruit. Some boys come by, eating as they walk. If you were the gardener, what would you think? And what if someone told you the boys had just done a small kindness?",
     storyContext: [
@@ -8356,7 +8356,7 @@ export const STORIES: Story[] = [
     region: "Oceania",
     coordinates: [168.32, -17.7],
     language: L.erk,
-    duration: 117,
+    duration: 114,
     description:
       "The first stone has a name, Lelep. The next two came from the edge of a river on Aneityum. Then the storyteller remembers another kind of stone, one you stand up in a garden at planting time.",
     storyContext: [
@@ -8397,7 +8397,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [41.49, 38.74],
     language: L.kmr,
-    duration: 198,
+    duration: 194,
     description:
       "The palace must have five doors, one behind the next. The keyhole goes in a wall, away from the door it opens. The well goes inside. Mihemed wants to make sure that even a fly cannot find its way into his house.",
     storyContext: [
@@ -8438,7 +8438,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-58.16, 6.8],
     language: { code: "gyn", name: "English and Guyanese Creole", endonym: "Creolese" },
-    duration: 54,
+    duration: 69,
     description:
       "Sandra begins with her childhood dream of flying out of Guyana and ends with a memory of the grandparents who raised all six siblings.",
     storyContext: [
@@ -8478,7 +8478,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [99.8, 6.35],
     language: { code: "ms", name: "Malay", endonym: "Bahasa Melayu" },
-    duration: 135,
+    duration: 150,
     description:
       "A cart worker in Langkawi walks through the hours of his day, then the shape of his family and the person he still hopes to meet.",
     storyContext: [
@@ -8518,7 +8518,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [5.8, 53.2],
     language: { code: "fy", name: "West Frisian", endonym: "Frysk" },
-    duration: 106,
+    duration: 121,
     description:
       "A bookshop in Leeuwarden leads to a garden where visitors can discover languages spoken across the city.",
     storyContext: [
@@ -8558,7 +8558,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [14.53, 35.83],
     language: { code: "mt", name: "Maltese", endonym: "Malti" },
-    duration: 40,
+    duration: 56,
     description:
       "Keith leads us from the last wild stretches of southern Malta to the places he would show a visitor.",
     storyContext: [
@@ -8598,7 +8598,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [88.36, 22.57],
     language: { code: "bn", name: "Bengali", endonym: "বাংলা" },
-    duration: 131,
+    duration: 147,
     description:
       "Sanjoy was an infant when his family left Kolkata. He remembers coming back in 1976 and the friends who grew up alongside him.",
     storyContext: [
@@ -8638,7 +8638,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [85.32, 27.72],
     language: { code: "ne", name: "Nepali", endonym: "नेपाली" },
-    duration: 70,
+    duration: 86,
     description:
       "Safal begins with the many languages of Nepal and ends with a challenge to picture a greener country.",
     storyContext: [
@@ -8678,7 +8678,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [6.93, 46.99],
     language: { code: "fr", name: "French", endonym: "Français" },
-    duration: 45,
+    duration: 61,
     description:
       "Clara grew up hearing French and Spanish together at home. From Neuchâtel she describes what it feels like to belong to both.",
     storyContext: [
@@ -8718,7 +8718,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [4.05, 36.71],
     language: { code: "kab", name: "Kabyle", endonym: "Taqbaylit" },
-    duration: 94,
+    duration: 110,
     description:
       "Ghilès starts with his home near Tizi Ouzou and introduces Kabyle and other Berber languages spoken across North Africa.",
     storyContext: [
@@ -8758,7 +8758,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [21.17, 42.66],
     language: { code: "hu", name: "Hungarian", endonym: "Magyar" },
-    duration: 100,
+    duration: 116,
     description:
       "When Orsi tells people where she lives, they worry about her. She hopes to stay long enough for them to see the city through her eyes.",
     storyContext: [
@@ -8798,7 +8798,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-77.04, 38.9],
     language: { code: "mul", name: "English, Spanish and Greek" },
-    duration: 143,
+    duration: 159,
     description:
       "One speaker introduces himself three ways. His family story moves from Washington to relatives in Bolivia and grandparents displaced from Thrace.",
     storyContext: [
@@ -8838,7 +8838,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [106.9, 47.9],
     language: { code: "mn", name: "Mongolian", endonym: "Монгол хэл" },
-    duration: 66,
+    duration: 82,
     description:
       "During a homestay in Japan, Khulan thinks about the countryside she explores back in Mongolia and the histories attached to particular places.",
     storyContext: [
@@ -8878,7 +8878,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [-6.84, 34.02],
     language: L.ary,
-    duration: 193,
+    duration: 209,
     description:
       "A teacher takes Moroccan Arabic out of the classroom. She shows how one expression changes the warmth of a thank-you and another ends a conversation.",
     storyContext: [
@@ -8918,7 +8918,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [36.29, 33.51],
     language: { code: "apc", name: "Syrian Arabic", endonym: "عربي شامي" },
-    duration: 52,
+    duration: 68,
     description:
       "A young software engineer in Texas reflects on the language he first spoke and still shares with his brother.",
     storyContext: [
@@ -8958,7 +8958,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [23.34, 53.21],
     language: { code: "pl", name: "Polish", endonym: "Polski" },
-    duration: 152,
+    duration: 167,
     description:
       "Marta describes what home means after years abroad. A familiar dinner matters, and so does being able to understand a stranger passing on the street.",
     storyContext: [
@@ -8998,7 +8998,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [106.85, -6.21],
     language: { code: "id", name: "Indonesian", endonym: "Bahasa Indonesia" },
-    duration: 124,
+    duration: 140,
     description:
       "Nila starts in Jakarta traffic, travels in memory to forests and islands, and asks visitors to look beyond Bali.",
     storyContext: [
@@ -9038,7 +9038,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [107.6, -6.9],
     language: { code: "su", name: "Sundanese", endonym: "Basa Sunda" },
-    duration: 169,
+    duration: 185,
     description:
       "Yusuf traces regional differences in Sundanese, the history of its script and a shift in the language children learn first.",
     storyContext: [
@@ -9078,7 +9078,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [121.0, 14.6],
     language: { code: "fil", name: "Filipino, English and Spanish", endonym: "Filipino" },
-    duration: 139,
+    duration: 154,
     description:
       "A video editor from Metro Manila tells his own story three times. Listen for the small changes when he switches languages.",
     storyContext: [
@@ -9118,7 +9118,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [75.63, 35.3],
     language: { code: "bft", name: "Balti", endonym: "སྦལ་ཏི" },
-    duration: 160,
+    duration: 175,
     description:
       "Rizwan tells a history of Baltistan through the scripts people have used to write Balti and the script some hope to revive.",
     storyContext: [
@@ -9158,7 +9158,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [106.63, 26.65],
     language: { code: "cmn", name: "Guiyang dialect (Southwestern Mandarin)", endonym: "贵阳话" },
-    duration: 298,
+    duration: 314,
     description:
       "A couple remember a childhood festival hike, a scraped foot and the scent of embroidered sachets. The two have different ideas about where those customs live on.",
     storyContext: [
@@ -9198,7 +9198,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-88.9, 20.7],
     language: { code: "yua", name: "Yucatec Maya", endonym: "Maaya t’aan" },
-    duration: 124,
+    duration: 122,
     description:
       "A darkening reflection in a pail sends the children racing to make noise and overturn chairs. The storyteller offers a second way to see the eclipse.",
     storyContext: [
@@ -9239,7 +9239,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [12.0, 50.05],
     language: { code: "bar", name: "Bavarian", endonym: "Boarisch" },
-    duration: 135,
+    duration: 132,
     description:
       "Carolin and a friend had a horse too old to ride. What they did with him on cold autumn afternoons still shapes the home she hopes to make.",
     storyContext: [
@@ -9280,7 +9280,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-87.27, 32.18],
     language: L.en,
-    duration: 90,
+    duration: 88,
     description:
       "In a 1941 recording, Alice Gaston remembers the day Union soldiers came through. Her father left with three of her siblings. She remained behind with a secret to keep.",
     storyContext: [
@@ -9321,7 +9321,7 @@ export const STORIES: Story[] = [
     region: "Oceania",
     coordinates: [141.6, -8.7],
     language: L.tci,
-    duration: 203,
+    duration: 201,
     description:
       "Brolga dives while Cassowary counts. When she surfaces, her friend has taken her grass skirt. Their chase explains why one bird keeps to open water and the other hides in the forest.",
     storyContext: [
@@ -9362,7 +9362,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-34.88, -8.05],
     language: L.pt,
-    duration: 132,
+    duration: 130,
     description:
       "What did Maria Clara bring with her when she moved south? Around the family table, one familiar dish takes everyone straight back to Grandma’s house and the beach in Recife.",
     storyContext: [
@@ -9403,7 +9403,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [100.68, 27.8],
     language: { code: "nru", name: "Yongning Na", endonym: "Na" },
-    duration: 172,
+    duration: 170,
     description:
       "A dog agrees to exchange lifespans with a human. On New Year’s Eve, a full bowl recalls what the dog gave up.",
     storyContext: [
@@ -9444,7 +9444,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [47.7, 42.15],
     language: L.dar,
-    duration: 364,
+    duration: 362,
     description:
       "The empty village should have been a warning. It takes a mouse to convince the traveller to run, and three trees to give the dogs time to hear him whistle.",
     storyContext: [
@@ -9485,7 +9485,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [87.67, 27.35],
     language: { code: "lif", name: "Limbu", endonym: "Yakthung pan" },
-    duration: 129,
+    duration: 126,
     description:
       "Two men try everything to move a tree wedged between rocks. One look at the older man standing behind them explains why they tell this story on themselves.",
     storyContext: [
@@ -9526,7 +9526,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-92.64, 16.74],
     language: { code: "tzo", name: "Tsotsil", endonym: "Bats’i k’op" },
-    duration: 246,
+    duration: 244,
     description:
       "A widower and his dog come home together each evening to a swept floor and fresh tortillas. He tries to find out who has been looking after him.",
     storyContext: [
@@ -9567,7 +9567,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [16.37, 48.21],
     language: L.pt,
-    duration: 134,
+    duration: 132,
     description:
       "In occupied Vienna, a black car stops beside a grandmother and a little girl. For the child, a ride around the block is the thrill of a lifetime. Then the passenger tells Grandma what he has in mind.",
     storyContext: [
@@ -9608,7 +9608,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [-6.95, 57.8],
     language: L.gd,
-    duration: 152,
+    duration: 150,
     description:
       "Iain leaves Harris at eighteen. In Glasgow he finds a piece of the Hebrides between the shelves of a bookshop, then hears the islands again in the pub down the road.",
     storyContext: [
@@ -9649,7 +9649,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [103.35, 22.53],
     language: { code: "twh", name: "Tai Dón", endonym: "Tai Dón" },
-    duration: 106,
+    duration: 104,
     description:
       "A bee crosses a threshold. What happens next depends on the day. Nong Van Chom recites a sequence of traditional omens about visitors, disputes and unexpected gifts.",
     storyContext: [
@@ -9690,7 +9690,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [124.75, -8.25],
     language: L.woi,
-    duration: 365,
+    duration: 363,
     description:
       "A hungry boy is sent to fetch water in a bucket that never fills. A pigeon high in the trees knows why. When Saiko’s mother comes looking for him, his answer comes from the canopy.",
     storyContext: [
@@ -9731,7 +9731,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-88.19, 32.58],
     language: L.en,
-    duration: 82,
+    duration: 80,
     description:
       "Asked whether he would rather look after the baby or plow with a horse called Old John, Joe knows just what to say. Then someone finds him under a very large oak.",
     storyContext: [
@@ -9772,7 +9772,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-98.4, 21.1],
     language: { code: "nhe", name: "Huasteca Nahuatl", endonym: "Nawatl" },
-    duration: 237,
+    duration: 235,
     description:
       "Every time a farmer clears his field, a rabbit calls the plants back to life. When the farmer catches him doing it, the rabbit explains why a canoe will soon be more useful than a crop.",
     storyContext: [
@@ -9813,7 +9813,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [9.19, 45.46],
     language: { code: "lmo", name: "Lombard", endonym: "Lombard" },
-    duration: 134,
+    duration: 132,
     description:
       "Pietro grew up speaking Italian. As an adult he decided to learn Lombard, and started speaking it every chance he got. A long silence lets us in on the joke.",
     storyContext: [
@@ -9854,7 +9854,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [46.2, 35.2],
     language: { code: "hac", name: "Hewramî", endonym: "Hewramî" },
-    duration: 255,
+    duration: 253,
     description:
       "The sheikh gives a swarm of grasshoppers his crop. His farmhand is horrified until the neighbours begin to arrive with baskets of produce.",
     storyContext: [

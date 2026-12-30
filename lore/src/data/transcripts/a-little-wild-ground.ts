@@ -6,12 +6,12 @@
 import type { TranscriptSegment } from "../types";
 
 export const A_LITTLE_WILD_GROUND: TranscriptSegment[] = [
-  { start: 4.1, end: 5.15, english: "I'm Keith." },
-  { start: 5.2, end: 9.0, english: "I live in Birżebbuġa in southern Malta." },
-  { start: 10.8, end: 15.98, english: "I enjoy walking in the wild places we still have." },
-  { start: 16.0, end: 18.0, english: "A tiny, lovely island." },
-  { start: 19.0, end: 21.7, english: "I work in Valletta. I like it there too." },
-  { start: 22.0, end: 26.5, english: "Explore the capital and Mdina in the center." },
-  { start: 26.52, end: 31.4, english: "Go north to Gozo, a bit smaller than Malta." },
-  { start: 31.5, end: 33.65, english: "Come visit. Thank you!" },
+  { start: 18.4, end: 19.45, english: "I'm Keith." },
+  { start: 19.5, end: 23.3, english: "I live in Birżebbuġa in southern Malta." },
+  { start: 25.1, end: 30.28, english: "I enjoy walking in the wild places we still have." },
+  { start: 30.3, end: 32.3, english: "A tiny, lovely island." },
+  { start: 33.3, end: 36, english: "I work in Valletta. I like it there too." },
+  { start: 36.3, end: 40.8, english: "Explore the capital and Mdina in the center." },
+  { start: 40.82, end: 45.7, english: "Go north to Gozo, a bit smaller than Malta." },
+  { start: 45.8, end: 47.95, english: "Come visit. Thank you!" },
 ];

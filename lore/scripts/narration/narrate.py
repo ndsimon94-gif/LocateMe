@@ -168,10 +168,11 @@ def intro(story: dict, card: dict | None, say, first_line: float) -> list[dict]:
     then the synopsis, each on its own with a pause between, all finished
     well before the storyteller begins.
     """
-    title = story["title"].rstrip(".") + "."
+    title = story["title"].rstrip(".")
+    title = title if title[-1:] in "?!" else title + "."
     lang = spoken_language(story.get("languageName", ""))
     teller = story.get("storyteller", "")
-    if re.match(r"archive speaker|unknown|unnamed|anonymous", teller, re.I):
+    if re.match(r"archive speaker|unknown|unnamed|anonymous", teller, re.I) or re.search(r"\b[A-Z]{2,}\d", teller):
         teller = ""  # a catalogue code, not a name: "Told in Teop." says enough
     verb = "Read" if (story.get("storytellerRole") or "").lower().startswith("read") else "Told"
     by = f"{verb} in {lang} by {teller}." if lang and teller else (f"{verb} by {teller}." if teller else (f"{verb} in {lang}." if lang else None))
