@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ChapterTime, PlayButton, PodcastPlayer, type PodcastTrack } from "@/components/podcast/PodcastPlayer";
 import { Reveal } from "@/components/Reveal";
-import { getEpisodes, PODCAST } from "@/data/podcast";
+import { getEpisodesInOrder, PODCAST, SEASONS } from "@/data/podcast";
 import { getStoryBySlug } from "@/lib/stories";
 import styles from "./podcast.module.css";
 
@@ -18,7 +18,8 @@ export const metadata: Metadata = {
 const minutes = (s: number) => `${Math.round(s / 60)} min`;
 
 export default function PodcastPage() {
-  const episodes = getEpisodes();
+  const episodes = getEpisodesInOrder();
+  const season = SEASONS[episodes[0]?.season ?? 1];
   const tracks: PodcastTrack[] = [
     { id: "trailer", kicker: PODCAST.name, title: PODCAST.trailer.title, src: PODCAST.trailer.audio.src, duration: PODCAST.trailer.audio.duration, cover: PODCAST.cover.small },
     ...episodes.map((e) => ({ id: e.slug, kicker: `Episode ${e.number}`, title: e.title, src: e.audio.src, duration: e.audio.duration, cover: e.cover.small })),
@@ -51,7 +52,7 @@ export default function PodcastPage() {
             </Reveal>
             <Reveal delay={450} className={styles.heroActions}>
               <PlayButton id="trailer" label="Play the trailer" detail={`Hosted by ${PODCAST.host} · ${minutes(PODCAST.trailer.audio.duration)}`} />
-              <a href={episodes.length ? `#episode-${episodes.at(-1)!.number}` : "#episodes"} className="btn">
+              <a href={episodes.length ? `#episode-${episodes[0].number}` : "#episodes"} className="btn">
                 Start with episode 1
               </a>
             </Reveal>
@@ -77,11 +78,13 @@ export default function PodcastPage() {
       <section id="episodes" className={`section ${styles.episodes}`} aria-labelledby="episodes-title">
         <div className="wrap">
           <Reveal className={styles.episodesHead}>
-            <p className="label label-rule">Episodes</p>
+            <p className="label label-rule">{season.title}</p>
             <h2 id="episodes-title" className="display h2">
               One question <em>at a time.</em>
             </h2>
-            <p className={styles.episodesNote}>New episodes are on their way. Each one links to the films, so you can watch the storytellers and read along.</p>
+            <p className={styles.episodesNote}>
+              {season.note} Each episode links to the films, so you can watch the storytellers and read along.
+            </p>
           </Reveal>
 
           <ol className={styles.list}>
@@ -92,7 +95,9 @@ export default function PodcastPage() {
                 </Reveal>
                 <div className={styles.body}>
                   <p className={styles.kicker}>
-                    <span>Episode {e.number}</span>
+                    <span>
+                      S{e.season} · Episode {e.number}
+                    </span>
                     <span>{minutes(e.audio.duration)}</span>
                     {e.explicit && <span className={styles.explicit}>Explicit</span>}
                   </p>
