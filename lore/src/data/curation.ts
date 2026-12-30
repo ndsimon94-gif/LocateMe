@@ -101,4 +101,11 @@ export const VOICES: string[] = [
   "call-me-james",
   "the-letters-of-balti",
   "the-scent-of-a-festival",
+  "tea-in-the-stable",
+  "and-they-left-me",
+  "recife-at-the-table",
+  "once-around-the-block",
+  "the-islands-at-the-end-of-the-road",
+  "old-john-and-the-baby",
+  "every-chance-i-get",
 ];

@@ -216,6 +216,23 @@ import { SUNDANESE_ON_THE_PAGE } from "./transcripts/sundanese-on-the-page";
 import { CALL_ME_JAMES } from "./transcripts/call-me-james";
 import { THE_LETTERS_OF_BALTI } from "./transcripts/the-letters-of-balti";
 import { THE_SCENT_OF_A_FESTIVAL } from "./transcripts/the-scent-of-a-festival";
+import { WHEN_DAY_EMBRACED_NIGHT } from "./transcripts/when-day-embraced-night";
+import { TEA_IN_THE_STABLE } from "./transcripts/tea-in-the-stable";
+import { AND_THEY_LEFT_ME } from "./transcripts/and-they-left-me";
+import { THE_BORROWED_SKIRT } from "./transcripts/the-borrowed-skirt";
+import { RECIFE_AT_THE_TABLE } from "./transcripts/recife-at-the-table";
+import { THE_YEARS_THE_DOG_GAVE_US } from "./transcripts/the-years-the-dog-gave-us";
+import { THE_THIRD_TREE } from "./transcripts/the-third-tree";
+import { LIGHT_AS_A_FEATHER } from "./transcripts/light-as-a-feather";
+import { WHEN_DOGS_COULD_SPEAK } from "./transcripts/when-dogs-could-speak";
+import { ONCE_AROUND_THE_BLOCK } from "./transcripts/once-around-the-block";
+import { THE_ISLANDS_AT_THE_END_OF_THE_ROAD } from "./transcripts/the-islands-at-the-end-of-the-road";
+import { WHEN_BEES_FLY_IN } from "./transcripts/when-bees-fly-in";
+import { SAIKO_AND_THE_BIRDS_WHO_FED_HIM } from "./transcripts/saiko-and-the-birds-who-fed-him";
+import { OLD_JOHN_AND_THE_BABY } from "./transcripts/old-john-and-the-baby";
+import { THE_RABBIT_WHO_LEAPT_TO_THE_MOON } from "./transcripts/the-rabbit-who-leapt-to-the-moon";
+import { EVERY_CHANCE_I_GET } from "./transcripts/every-chance-i-get";
+import { A_FIELD_FOR_THE_GRASSHOPPERS } from "./transcripts/a-field-for-the-grasshoppers";
 import type { Language, Story } from "./types";
 
 /**
@@ -558,6 +575,82 @@ const COMMONS_FILM_NOTE =
   "The recording is shared on Wikimedia Commons. LORE adapted the English from the original Spanish. The speaker’s own voice is kept, and the pictures are illustrations and credited contextual photographs, not documentary images of the account.";
 const COMMONS_FILM_CHANGES =
   "Adapted by LORE: an excerpt, English subtitles, titles, illustration and animation (not documentary images) and credited contextual photographs. Original voice retained; no music added. The adapted film is shared under CC BY-SA 4.0.";
+// Collection 14 (added 30 December 2026)
+const BY_NC_4 = {
+  name: "Creative Commons Attribution-NonCommercial 4.0 International",
+  url: "https://creativecommons.org/licenses/by-nc/4.0/",
+};
+const BY_NC_SA_4 = {
+  name: "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International",
+  url: "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+};
+const BY_NC_2_5 = {
+  name: "Creative Commons Attribution-NonCommercial 2.5",
+  url: "https://creativecommons.org/licenses/by-nc/2.5/",
+};
+const NC_ONLY = {
+  name: "Noncommercial use only (Pangloss Collection)",
+  url: "https://hdl.handle.net/10670/1.kkrrz6",
+};
+const NONCOMMERCIAL = {
+  storytellerRole: "storyteller (archive recording)",
+  subtitleLanguages: [L.en],
+  culturalProtocol: {
+    level: "attribution" as const,
+    summary:
+      "This recording is shared under a noncommercial licence: you may watch, share and adapt it for noncommercial purposes, as long as you credit the storyteller and the researchers who recorded it. It may not be used commercially.",
+    notes: [],
+  },
+  publicationDate: "2026-12-30",
+};
+const WITSI = {
+  storytellerRole: "storyteller and reader",
+  subtitleLanguages: [L.en],
+  culturalProtocol: {
+    level: "open" as const,
+    summary:
+      "This reading is shared under an open licence: you may watch, share and adapt it, as long as you credit the storyteller, the illustrator and Witsi.",
+    notes: [],
+  },
+  publicationDate: "2026-12-30",
+};
+const RESEARCH_OPEN = {
+  storytellerRole: "storyteller (archive recording)",
+  subtitleLanguages: [L.en],
+  culturalProtocol: {
+    level: "open" as const,
+    summary:
+      "This recording is shared under an open licence: you may watch, share and adapt it, as long as you credit the storyteller and the researcher who recorded it.",
+    notes: [],
+  },
+  publicationDate: "2026-12-30",
+};
+const C14_PICTURES = "The film’s pictures are illustrations and animation that interpret the story; they are not documentary images.";
+const C14_CHANGES =
+  "Adapted by LORE: English captions, titles, and illustration and animation (not documentary images). Original voice retained; no music added.";
+const C14_WITSI_NOTE =
+  "The reading comes from Witsi, which publishes stories in the Indigenous languages of Mexico. The storyteller wrote down this oral tradition and reads it in their own language. The English is adapted from the Spanish version published with it, and the film’s pictures are new illustrations, not the book’s own.";
+const C14_WITSI_CHANGES =
+  "Adapted by LORE: the page recordings joined in reading order, English captions adapted from the published Spanish, titles, and illustration and animation (not documentary images). Original voice retained; no music added.";
+const C14_WIKITONGUES_NOTE =
+  "The recording comes from Wikitongues and is shared on Wikimedia Commons. The English is adapted from the captions published with it. The speaker’s own voice is kept; the pictures are illustrations that interpret the account, with short passages of the original video.";
+const C14_WIKITONGUES_CHANGES =
+  "Adapted by LORE: English caption edits, titles, and illustration and animation (not documentary images) alongside passages of the original video. Original voice retained; no music added. The adapted film is shared under CC BY-SA 4.0.";
+const C14_CASPER_NOTE =
+  "The recording was made by students of the Faculdade Cásper Líbero for its Projeto Commons and is shared on Wikimedia Commons. LORE adapted the English from the original Portuguese. The speaker’s own voice is kept, and the pictures are illustrations, not documentary images.";
+const C14_CASPER_CHANGES =
+  "Adapted by LORE: an excerpt, English subtitles, titles, and illustration and animation (not documentary images). Original voice retained; no music added. The adapted film is shared under CC BY-SA 4.0.";
+const C14_LOC_NOTE =
+  "The recording is held by the Library of Congress American Folklife Center. The captions follow the archive’s own transcript. The pictures are illustrations; they do not show the speaker or the events told.";
+const C14_LOC_CHANGES =
+  "Adapted by LORE: an excerpt, English captions checked against the archive transcript, titles, and illustration and animation (not documentary images). Original audio unchanged; no music added.";
+const C14_PANGLOSS_NOTE =
+  "The recording comes from the Pangloss Collection of CNRS-LACITO. The English is adapted from the archive’s own translation. " + C14_PICTURES;
+const C14_KOMNZO_NOTE =
+  "The recording comes from Christian Döhler’s Komnzo text corpus. The English is adapted from his translation. " + C14_PICTURES;
+const C14_HEWRAMI_NOTE =
+  "The recording comes from Masoud Mohammadirad’s corpus of Hewramî recordings, published with transcription and translation. The English is condensed from that translation. " + C14_PICTURES;
+
 const images = (slug: string, portraitAlt: string, stillAlt: string) => ({
   video: { src: film(slug), audio: sound(slug), poster: `/stories/${slug}/thumbnail.jpg`, burnedInSubtitles: true },
   // The title is set on the thumbnail and repeated beside it, so it needs no alt text.
@@ -8970,6 +9063,703 @@ export const STORIES: Story[] = [
       "the-scent-of-a-festival",
       "An illustration from The Scent of a Festival",
       "A scene from the film The Scent of a Festival",
+    ),
+  },
+  {
+    ...WITSI,
+    id: "lore-0210",
+    slug: "when-day-embraced-night",
+    title: "When Day Embraced Night",
+    storyteller: "Hilario Chi Canul",
+    storytellerBio:
+      "Hilario Chi Canul is a Maya writer from the Yucatán Peninsula who wrote down this oral tradition, made its Spanish translation and reads it here in Maaya t’aan for Witsi.",
+    community: "Yucatec Maya people",
+    place: "Yucatán Peninsula",
+    country: "Mexico",
+    region: "North America",
+    coordinates: [-88.9, 20.7],
+    language: { code: "yua", name: "Yucatec Maya", endonym: "Maaya t’aan" },
+    duration: 124,
+    description:
+      "A darkening reflection in a pail sends the children racing to make noise and overturn chairs. The storyteller offers a second way to see the eclipse.",
+    storyContext: [
+      "A darkening reflection in a pail sends the children racing to make noise and overturn chairs. The storyteller offers a second way to see the eclipse.",
+      "Listen for the noise of the eclipse, from tins and gourds to a shotgun, and then for the gentle turn at the end, when the storyteller asks us to see the dark sky as an embrace.",
+      C14_WITSI_NOTE,
+    ],
+    themes: ["Eclipse", "Sun and Moon", "Children", "Home", "Beliefs"],
+    storyType: ["Folktale", "Customs and Knowledge"],
+    transcript: WHEN_DAY_EMBRACED_NIGHT,
+    source: {
+      credit: "Written and read in Maaya t’aan by Hilario Chi Canul, who also made the Spanish translation; Witsi, 2024",
+      publication: {
+        title: "Witsi, Chi’ibal Uj (El eclipse), yua/0006",
+        url: "https://witsi.net/stories/yua/0006/",
+      },
+      license: BY_4,
+      changes: C14_WITSI_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "when-day-embraced-night",
+      "An illustration from When Day Embraced Night",
+      "A scene from the film When Day Embraced Night",
+    ),
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0211",
+    slug: "tea-in-the-stable",
+    title: "Tea in the Stable",
+    storyteller: "Carolin Wunderlich",
+    storytellerBio:
+      "Carolin Wunderlich grew up in a village in the Sechsämterland of northern Bavaria, near the Czech border, and was studying in a nearby city when Wikitongues recorded this conversation in 2018.",
+    community: "Bavarian speakers",
+    place: "Sechsämterland, Bavaria",
+    country: "Germany",
+    region: "Europe",
+    coordinates: [12.0, 50.05],
+    language: { code: "bar", name: "Bavarian", endonym: "Boarisch" },
+    duration: 135,
+    description:
+      "Carolin and a friend had a horse too old to ride. What they did with him on cold autumn afternoons still shapes the home she hopes to make.",
+    storyContext: [
+      "Carolin and a friend had a horse too old to ride. What they did with him on cold autumn afternoons still shapes the home she hopes to make.",
+      "Carolin talks about skiing through the forest, the thinner snow of the last winter and the dream of one day living on a farm with sheep, horses, a cat and, whatever Mum says, a dog.",
+      C14_WIKITONGUES_NOTE,
+    ],
+    themes: ["Home", "Animals", "Winter", "Friendship", "Village Life"],
+    storyType: ["Story of Place", "Personal Account"],
+    transcript: TEA_IN_THE_STABLE,
+    source: {
+      credit: "Spoken by Carolin Wunderlich; recorded for Wikitongues, 23 November 2018. English adapted from the captions published with the recording",
+      publication: {
+        title: "WIKITONGUES: Carolin speaking Bavarian (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Carolin_speaking_Bavarian.webm",
+      },
+      license: BY_SA_4,
+      changes: C14_WIKITONGUES_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "tea-in-the-stable",
+      "An illustration from Tea in the Stable",
+      "A scene from the film Tea in the Stable",
+    ),
+  },
+  {
+    ...LOC_INTERVIEW,
+    id: "lore-0212",
+    slug: "and-they-left-me",
+    title: "And They Left Me",
+    storyteller: "Alice Gaston",
+    storytellerBio:
+      "Alice Gaston was born into slavery in Alabama. These memories were recorded by Robert Sonkin at Gee’s Bend in 1941 for the Library of Congress.",
+    community: "African American community of Gee’s Bend",
+    place: "Gee’s Bend, Alabama",
+    country: "United States",
+    region: "North America",
+    coordinates: [-87.27, 32.18],
+    language: L.en,
+    duration: 90,
+    description:
+      "In a 1941 recording, Alice Gaston remembers the day Union soldiers came through. Her father left with three of her siblings. She remained behind with a secret to keep.",
+    storyContext: [
+      "In a 1941 recording, Alice Gaston remembers the day Union soldiers came through. Her father left with three of her siblings. She remained behind with a secret to keep.",
+      "The account is short and keeps returning to the same few facts: who was taken, who was left behind, and what the children were told not to say. It is on the B side of the same disc as Isom Moseley’s recording.",
+      C14_LOC_NOTE,
+    ],
+    themes: ["Slavery", "Civil War", "Family", "Separation", "Memory"],
+    storyType: ["Historical Memory", "Personal Account"],
+    transcript: AND_THEY_LEFT_ME,
+    source: {
+      credit: "Alice Gaston, Gee’s Bend, Alabama, 1941. Recorded by Robert Sonkin; Robert Sonkin Alabama and New Jersey collection (AFC 1941/018), American Folklife Center, Library of Congress",
+      publication: {
+        title: "Library of Congress, American Folklife Center (afc1941018_afs05091b)",
+        url: "https://www.loc.gov/item/afc1941018_afs05091b/",
+      },
+      license: LOC_NO_KNOWN,
+      changes: C14_LOC_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "and-they-left-me",
+      "An illustration from And They Left Me",
+      "A scene from the film And They Left Me",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0213",
+    slug: "the-borrowed-skirt",
+    title: "The Borrowed Skirt",
+    storyteller: "Alice Abia",
+    storytellerBio:
+      "Alice Abia is from Rouku, a village in the Western Province of Papua New Guinea. This story from Wando was told in Komnzo to the linguist Christian Döhler in 2013.",
+    community: "Komnzo speakers of Rouku",
+    place: "Rouku, Western Province",
+    country: "Papua New Guinea",
+    region: "Oceania",
+    coordinates: [141.6, -8.7],
+    language: L.tci,
+    duration: 203,
+    description:
+      "Brolga dives while Cassowary counts. When she surfaces, her friend has taken her grass skirt. Their chase explains why one bird keeps to open water and the other hides in the forest.",
+    storyContext: [
+      "Brolga dives while Cassowary counts. When she surfaces, her friend has taken her grass skirt. Their chase explains why one bird keeps to open water and the other hides in the forest.",
+      "The chase runs past real places around Rouku, from Warbo Ŋari to the old village of Krbu and on to Yarnzth. The telling ends by giving the story back to the ancestors: the brolga has it now.",
+      C14_KOMNZO_NOTE,
+    ],
+    themes: ["Birds", "Friendship", "Trickery", "Origins", "Rivers"],
+    storyType: ["Animal Tale", "Origin Story"],
+    transcript: THE_BORROWED_SKIRT,
+    source: {
+      credit: "Told by Alice Abia; recorded and translated by Christian Döhler, 23 September 2013",
+      publication: {
+        title: "Komnzo text corpus (2024), recording tci20130923a-01 (doi:10.5281/zenodo.5653678)",
+        url: "https://doi.org/10.5281/zenodo.5653678",
+      },
+      license: BY_NC_4,
+      changes: C14_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "the-borrowed-skirt",
+      "An illustration from The Borrowed Skirt",
+      "A scene from the film The Borrowed Skirt",
+    ),
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0214",
+    slug: "recife-at-the-table",
+    title: "Recife at the Table",
+    storyteller: "Maria Clara",
+    storytellerBio:
+      "Maria Clara grew up in Recife and moved to São Paulo, and was interviewed in 2021 for O Hoje, a student project of the Faculdade Cásper Líbero.",
+    community: "Brazilians from Recife",
+    place: "Recife and São Paulo",
+    country: "Brazil",
+    region: "South America",
+    coordinates: [-34.88, -8.05],
+    language: L.pt,
+    duration: 132,
+    description:
+      "What did Maria Clara bring with her when she moved south? Around the family table, one familiar dish takes everyone straight back to Grandma’s house and the beach in Recife.",
+    storyContext: [
+      "What did Maria Clara bring with her when she moved south? Around the family table, one familiar dish takes everyone straight back to Grandma’s house and the beach in Recife.",
+      "The interview ends with the most important question, whether Maria Clara is happy in the new life, and the answer comes without hesitation.",
+      C14_CASPER_NOTE,
+    ],
+    themes: ["Food", "Family", "Migration", "Home", "Memory"],
+    storyType: ["Family Story", "Personal Account"],
+    transcript: RECIFE_AT_THE_TABLE,
+    source: {
+      credit: "Maria Clara interviewed for O Hoje; recording by Bmdmrocha, 25 May 2021, Projeto Commons da Faculdade Cásper Líbero",
+      publication: {
+        title: "O Hoje (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:O_Hoje.ogg",
+      },
+      license: BY_SA_4,
+      changes: C14_CASPER_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "recife-at-the-table",
+      "An illustration from Recife at the Table",
+      "A scene from the film Recife at the Table",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0215",
+    slug: "the-years-the-dog-gave-us",
+    title: "The Years the Dog Gave Us",
+    storyteller: "Latami Dashilame",
+    storytellerBio:
+      "Latami Dashilame is a Na storyteller from Yongning in Yunnan, China. The linguist Alexis Michaud recorded this telling in 2011.",
+    community: "Na (Mosuo) people",
+    place: "Yongning, Yunnan",
+    country: "China",
+    region: "Asia",
+    coordinates: [100.68, 27.8],
+    language: { code: "nru", name: "Yongning Na", endonym: "Na" },
+    duration: 172,
+    description:
+      "A dog agrees to exchange lifespans with a human. On New Year’s Eve, a full bowl recalls what the dog gave up.",
+    storyContext: [
+      "A dog agrees to exchange lifespans with a human. On New Year’s Eve, a full bowl recalls what the dog gave up.",
+      "The story explains a custom still kept at Na New Year: the ancestors are fed first, then the dogs, and only then the family. It also explains why Na children come of age at thirteen.",
+      C14_PANGLOSS_NOTE,
+    ],
+    themes: ["Dogs", "Lifespan", "New Year", "Ancestors", "Origins"],
+    storyType: ["Folktale", "Origin Story"],
+    transcript: THE_YEARS_THE_DOG_GAVE_US,
+    source: {
+      credit: "Told by Latami Dashilame; recorded by Alexis Michaud, 6 September 2011; Pangloss Collection, CNRS-LACITO",
+      publication: {
+        title: "Pangloss Collection, Yongning Na corpus (Dog)",
+        url: "https://huggingface.co/datasets/Lacito/pangloss/tree/main/yong1288",
+      },
+      license: BY_NC_SA_4,
+      changes: C14_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "the-years-the-dog-gave-us",
+      "An illustration from The Years the Dog Gave Us",
+      "A scene from the film The Years the Dog Gave Us",
+    ),
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0216",
+    slug: "the-third-tree",
+    title: "The Third Tree",
+    storyteller: "Archive speaker SD02",
+    storytellerBio:
+      "A speaker of Sanzhi Dargwa from Daghestan, in the Russian Caucasus, recorded in 2013. The archive identifies the storyteller only by the code SD02.",
+    community: "Sanzhi Dargwa speakers",
+    place: "Daghestan",
+    country: "Russia",
+    region: "Europe",
+    coordinates: [47.7, 42.15],
+    language: L.dar,
+    duration: 364,
+    description:
+      "The empty village should have been a warning. It takes a mouse to convince the traveller to run, and three trees to give the dogs time to hear him whistle.",
+    storyContext: [
+      "The empty village should have been a warning. It takes a mouse to convince the traveller to run, and three trees to give the dogs time to hear him whistle.",
+      "SD02, who also told The Shepherd and Bazhuk, builds the escape around three trees and a whistle that has to reach the dogs in time.",
+      MULTI_CAST_FILM_NOTE,
+    ],
+    themes: ["Monsters", "Siblings", "Escape", "Dogs", "Warnings"],
+    storyType: ["Folktale", "Wonder Tale"],
+    transcript: THE_THIRD_TREE,
+    source: {
+      credit: "Recorded by Diana Forker and Nils Norman Schiborr, 2013; Multi-CAST Sanzhi Dargwa (2019), University of Bamberg",
+      publication: {
+        title: "Multi-CAST Sanzhi Dargwa, text mc_sanzhi_dragon (doi:10.48564/unibafd-fahwc-1ha62)",
+        url: "https://doi.org/10.48564/unibafd-fahwc-1ha62",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_FILM_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "the-third-tree",
+      "An illustration from The Third Tree",
+      "A scene from the film The Third Tree",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0217",
+    slug: "light-as-a-feather",
+    title: "Light as a Feather",
+    storyteller: "Motta",
+    storytellerBio:
+      "Motta was a Limbu storyteller from Libang in eastern Nepal, recorded by Martine Mazaudon and Boyd Michailovsky in 1977.",
+    community: "Limbu (Yakthung) people",
+    place: "Libang, Tamur Valley",
+    country: "Nepal",
+    region: "Asia",
+    coordinates: [87.67, 27.35],
+    language: { code: "lif", name: "Limbu", endonym: "Yakthung pan" },
+    duration: 129,
+    description:
+      "Two men try everything to move a tree wedged between rocks. One look at the older man standing behind them explains why they tell this story on themselves.",
+    storyContext: [
+      "Two men try everything to move a tree wedged between rocks. One look at the older man standing behind them explains why they tell this story on themselves.",
+      "It is a story Motta tells on Motta and a friend, Sakcyong. The last line says it all: back to work, not a word.",
+      C14_PANGLOSS_NOTE,
+    ],
+    themes: ["Work", "Family", "Strength", "Humour", "Forests"],
+    storyType: ["Personal Account", "Anecdote"],
+    transcript: LIGHT_AS_A_FEATHER,
+    source: {
+      credit: "Told by Motta, Libang, July 1977; recorded by Martine Mazaudon and Boyd Michailovsky; Pangloss Collection, CNRS-LACITO",
+      publication: {
+        title: "Pangloss Collection, Limbu: Father-in-law (crdo-LIF_NUPPA)",
+        url: "https://hdl.handle.net/10670/1.kkrrz6",
+      },
+      license: NC_ONLY,
+      changes: C14_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "light-as-a-feather",
+      "An illustration from Light as a Feather",
+      "A scene from the film Light as a Feather",
+    ),
+  },
+  {
+    ...WITSI,
+    id: "lore-0218",
+    slug: "when-dogs-could-speak",
+    title: "When Dogs Could Speak",
+    storyteller: "Ángela Pérez López",
+    storytellerBio:
+      "Ángela Pérez López is a Tsotsil writer from Chiapas, Mexico, who wrote down this oral tradition, made its Spanish translation and reads it here in Tsotsil for Witsi.",
+    community: "Tsotsil Maya people",
+    place: "Chiapas highlands",
+    country: "Mexico",
+    region: "North America",
+    coordinates: [-92.64, 16.74],
+    language: { code: "tzo", name: "Tsotsil", endonym: "Bats’i k’op" },
+    duration: 246,
+    description:
+      "A widower and his dog come home together each evening to a swept floor and fresh tortillas. He tries to find out who has been looking after him.",
+    storyContext: [
+      "A widower and his dog come home together each evening to a swept floor and fresh tortillas. He tries to find out who has been looking after him.",
+      "The elders tell it to explain why dogs no longer talk. The answer lies in what the man does once he finds out who has been looking after him.",
+      C14_WITSI_NOTE,
+    ],
+    themes: ["Dogs", "Loss", "Loyalty", "Home", "Origins"],
+    storyType: ["Folktale", "Origin Story"],
+    transcript: WHEN_DOGS_COULD_SPEAK,
+    source: {
+      credit: "Written and read in Tsotsil by Ángela Pérez López, who also made the Spanish translation; Witsi, 2024",
+      publication: {
+        title: "Witsi, Li ts’i’e chk’opoj to’ox la (Cuando el perro hablaba), tzo/0018",
+        url: "https://witsi.net/stories/tzo/0018/",
+      },
+      license: BY_4,
+      changes: C14_WITSI_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "when-dogs-could-speak",
+      "An illustration from When Dogs Could Speak",
+      "A scene from the film When Dogs Could Speak",
+    ),
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0219",
+    slug: "once-around-the-block",
+    title: "Once Around the Block",
+    storyteller: "Silvia Lefèvre",
+    storytellerBio:
+      "Silvia Lefèvre spent early childhood in Vienna in the years after the Second World War. This memory was told in Portuguese to Julia Dias in 2021 for a student project of the Faculdade Cásper Líbero.",
+    community: "Viennese families",
+    place: "Vienna",
+    country: "Austria",
+    region: "Europe",
+    coordinates: [16.37, 48.21],
+    language: L.pt,
+    duration: 134,
+    description:
+      "In occupied Vienna, a black car stops beside a grandmother and a little girl. For the child, a ride around the block is the thrill of a lifetime. Then the passenger tells Grandma what he has in mind.",
+    storyContext: [
+      "In occupied Vienna, a black car stops beside a grandmother and a little girl. For the child, a ride around the block is the thrill of a lifetime. Then the passenger tells Grandma what he has in mind.",
+      "It is told as one of Silvia’s very first memories, and the telling enjoys how differently a three-year-old and Grandma saw the same afternoon.",
+      C14_CASPER_NOTE,
+    ],
+    themes: ["Childhood", "Grandmothers", "Occupation", "Family", "Memory"],
+    storyType: ["Family Story", "Personal Account"],
+    transcript: ONCE_AROUND_THE_BLOCK,
+    source: {
+      credit: "Silvia Lefèvre in conversation with Julia Dias, 26 May 2021; recorded by Stingynator, Projeto Commons da Faculdade Cásper Líbero",
+      publication: {
+        title: "Entrevista com Silvia Lefèvre (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:Entrevista_com_Sivlia_Lef%C3%A8vre.ogg",
+      },
+      license: BY_SA_4,
+      changes: C14_CASPER_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "once-around-the-block",
+      "An illustration from Once Around the Block",
+      "A scene from the film Once Around the Block",
+    ),
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0220",
+    slug: "the-islands-at-the-end-of-the-road",
+    title: "The Islands at the End of the Road",
+    storyteller: "Iain Tormod MacDhòmhnaill",
+    storytellerBio:
+      "Iain Tormod MacDhòmhnaill grew up in the south of Harris, in the Outer Hebrides, and was working at the Gaelic Books Council in Glasgow when Wikitongues recorded this in 2014.",
+    community: "Gaels of the Outer Hebrides",
+    place: "Isle of Harris and Glasgow",
+    country: "United Kingdom",
+    region: "Europe",
+    coordinates: [-6.95, 57.8],
+    language: L.gd,
+    duration: 152,
+    description:
+      "Iain leaves Harris at eighteen. In Glasgow he finds a piece of the Hebrides between the shelves of a bookshop, then hears the islands again in the pub down the road.",
+    storyContext: [
+      "Iain leaves Harris at eighteen. In Glasgow he finds a piece of the Hebrides between the shelves of a bookshop, then hears the islands again in the pub down the road.",
+      "Seven years after leaving the islands, Iain speaks Gaelic all day at work and still hears it among the older men from Uist and Lewis in the pub down the road.",
+      C14_WIKITONGUES_NOTE,
+    ],
+    themes: ["Language", "Islands", "Migration", "Books", "Community"],
+    storyType: ["Story of Place", "Personal Account"],
+    transcript: THE_ISLANDS_AT_THE_END_OF_THE_ROAD,
+    source: {
+      credit: "Spoken by Iain Tormod MacDhòmhnaill; recorded for Wikitongues, 18 September 2014. English adapted from the captions published with the recording",
+      publication: {
+        title: "WIKITONGUES: Iain speaking Scottish Gaelic (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Iain_speaking_Scottish_Gaelic.webm",
+      },
+      license: BY_3,
+      changes: C14_WIKITONGUES_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "the-islands-at-the-end-of-the-road",
+      "An illustration from The Islands at the End of the Road",
+      "A scene from the film The Islands at the End of the Road",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0221",
+    slug: "when-bees-fly-in",
+    title: "When Bees Fly In",
+    storyteller: "Nong Van Chom",
+    storytellerBio:
+      "Nong Van Chom is a Tai Dón speaker from Phong Thổ in Lai Châu Province, northern Vietnam. The linguist Michel Ferlus made this recording in 2014.",
+    community: "Tai Dón (White Tai) people",
+    place: "Phong Thổ, Lai Châu",
+    country: "Vietnam",
+    region: "Asia",
+    coordinates: [103.35, 22.53],
+    language: { code: "twh", name: "Tai Dón", endonym: "Tai Dón" },
+    duration: 106,
+    description:
+      "A bee crosses a threshold. What happens next depends on the day. Nong Van Chom recites a sequence of traditional omens about visitors, disputes and unexpected gifts.",
+    storyContext: [
+      "A bee crosses a threshold. What happens next depends on the day. Nong Van Chom recites a sequence of traditional omens about visitors, disputes and unexpected gifts.",
+      "Each omen is tied to a day of the twelve-animal calendar, so the same bee can bring an argument, a missing animal or a gift.",
+      C14_PANGLOSS_NOTE,
+    ],
+    themes: ["Omens", "Bees", "Calendar", "Visitors", "Beliefs"],
+    storyType: ["Customs and Knowledge"],
+    transcript: WHEN_BEES_FLY_IN,
+    source: {
+      credit: "Spoken by Nong Van Chom; recorded by Michel Ferlus, 11 November 2014; Pangloss Collection, CNRS-LACITO",
+      publication: {
+        title: "Pangloss Collection, Tai Dón: Bees entering home (crdo-TWH_T19)",
+        url: "https://github.com/CNRS-LACITO/Pangloss_website/blob/master/Pangloss_Website/eastling/documents/ferlus/crdo-TWH_T19_SOUND_rec.mp3",
+      },
+      license: BY_NC_2_5,
+      changes: C14_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "when-bees-fly-in",
+      "An illustration from When Bees Fly In",
+      "A scene from the film When Bees Fly In",
+    ),
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0222",
+    slug: "saiko-and-the-birds-who-fed-him",
+    title: "Saiko and the Birds Who Fed Him",
+    storyteller: "Archive speaker KM01",
+    storytellerBio:
+      "A speaker of Kamang from Alor in eastern Indonesia. The archive identifies the storyteller only by the code KM01.",
+    community: "Kamang people",
+    place: "Alor",
+    country: "Indonesia",
+    region: "Asia",
+    coordinates: [124.75, -8.25],
+    language: L.woi,
+    duration: 365,
+    description:
+      "A hungry boy is sent to fetch water in a bucket that never fills. A pigeon high in the trees knows why. When Saiko’s mother comes looking for him, his answer comes from the canopy.",
+    storyContext: [
+      "A hungry boy is sent to fetch water in a bucket that never fills. A pigeon high in the trees knows why. When Saiko’s mother comes looking for him, his answer comes from the canopy.",
+      "KM01, who also told The Wind and the Sun, lets the pigeon’s warning return again and again as the bucket stays empty.",
+      MULTI_CAST_FILM_NOTE,
+    ],
+    themes: ["Children", "Birds", "Abandonment", "Hunger", "Family"],
+    storyType: ["Folktale", "Wonder Tale"],
+    transcript: SAIKO_AND_THE_BIRDS_WHO_FED_HIM,
+    source: {
+      credit: "Recorded, transcribed and translated by Antoinette Schapper, 2010; Multi-CAST Kamang (2026), University of Bamberg",
+      publication: {
+        title: "Multi-CAST Kamang, text mc_kamang_saiko (doi:10.48564/unibafd-ryx6m-gx868)",
+        url: "https://doi.org/10.48564/unibafd-ryx6m-gx868",
+      },
+      license: BY_4,
+      changes: MULTI_CAST_FILM_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "saiko-and-the-birds-who-fed-him",
+      "An illustration from Saiko and the Birds Who Fed Him",
+      "A scene from the film Saiko and the Birds Who Fed Him",
+    ),
+  },
+  {
+    ...LOC_INTERVIEW,
+    id: "lore-0223",
+    slug: "old-john-and-the-baby",
+    title: "Old John and the Baby",
+    storyteller: "Joe McDonald",
+    storytellerBio:
+      "Joe McDonald was born into slavery in Alabama and was recorded in Livingston, Alabama, in 1940 by John A. and Ruby T. Lomax for the Library of Congress.",
+    community: "African American community of Livingston",
+    place: "Livingston, Alabama",
+    country: "United States",
+    region: "North America",
+    coordinates: [-88.19, 32.58],
+    language: L.en,
+    duration: 82,
+    description:
+      "Asked whether he would rather look after the baby or plow with a horse called Old John, Joe knows just what to say. Then someone finds him under a very large oak.",
+    storyContext: [
+      "Asked whether he would rather look after the baby or plow with a horse called Old John, Joe knows just what to say. Then someone finds him under a very large oak.",
+      "It is told as a joke against the teller, with laughter in the room, and it is also a memory of a child put to work in slavery.",
+      C14_LOC_NOTE,
+    ],
+    themes: ["Slavery", "Childhood", "Work", "Humour", "Memory"],
+    storyType: ["Historical Memory", "Personal Account"],
+    transcript: OLD_JOHN_AND_THE_BABY,
+    source: {
+      credit: "Joe McDonald, Livingston, Alabama, 1940. Recorded by John A. and Ruby T. Lomax; John and Ruby Lomax 1940 southern states recordings collection (AFC 1940/003), American Folklife Center, Library of Congress",
+      publication: {
+        title: "Library of Congress, American Folklife Center (afc1940003_afs04034a)",
+        url: "https://www.loc.gov/item/afc1940003_afs04034a/",
+      },
+      license: LOC_NO_KNOWN,
+      changes: C14_LOC_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "old-john-and-the-baby",
+      "An illustration from Old John and the Baby",
+      "A scene from the film Old John and the Baby",
+    ),
+  },
+  {
+    ...WITSI,
+    id: "lore-0224",
+    slug: "the-rabbit-who-leapt-to-the-moon",
+    title: "The Rabbit Who Leapt to the Moon",
+    storyteller: "Moisés Bautista",
+    storytellerBio:
+      "Moisés Bautista Cruz is a Nahua writer from La Huasteca, Mexico, who retold this oral tradition and translated it into Spanish. The Huasteca Nahuatl reading is also credited to Moisés Bautista.",
+    community: "Huasteca Nahua people",
+    place: "La Huasteca",
+    country: "Mexico",
+    region: "North America",
+    coordinates: [-98.4, 21.1],
+    language: { code: "nhe", name: "Huasteca Nahuatl", endonym: "Nawatl" },
+    duration: 237,
+    description:
+      "Every time a farmer clears his field, a rabbit calls the plants back to life. When the farmer catches him doing it, the rabbit explains why a canoe will soon be more useful than a crop.",
+    storyContext: [
+      "Every time a farmer clears his field, a rabbit calls the plants back to life. When the farmer catches him doing it, the rabbit explains why a canoe will soon be more useful than a crop.",
+      "The film follows part of the book, from the night the farmer hides in his field to the rabbit’s warning of a flood, and the canoe that rises all the way to the sky.",
+      C14_WITSI_NOTE,
+    ],
+    themes: ["Rabbits", "Moon", "Flood", "Farming", "Origins"],
+    storyType: ["Folktale", "Origin Story"],
+    transcript: THE_RABBIT_WHO_LEAPT_TO_THE_MOON,
+    source: {
+      credit: "Retold and translated into Spanish by Moisés Bautista Cruz, who reads it in Huasteca Nahuatl; Witsi, 2024",
+      publication: {
+        title: "Witsi, Kenijkatsa kuatochi asito pan meetstli (Cómo llegó el conejo a la luna), nhe/0001",
+        url: "https://witsi.net/stories/nhe/0001/",
+      },
+      license: BY_4,
+      changes: C14_WITSI_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "the-rabbit-who-leapt-to-the-moon",
+      "An illustration from The Rabbit Who Leapt to the Moon",
+      "A scene from the film The Rabbit Who Leapt to the Moon",
+    ),
+  },
+  {
+    ...WIKITONGUES,
+    id: "lore-0225",
+    slug: "every-chance-i-get",
+    title: "Every Chance I Get",
+    storyteller: "Pietro (Peder)",
+    storytellerBio:
+      "Pietro, known as Peder in Lombard, grew up speaking Italian in Milan and learned Lombard as an adult, and was recorded for Wikitongues in 2014.",
+    community: "Lombard speakers",
+    place: "Milan, Lombardy",
+    country: "Italy",
+    region: "Europe",
+    coordinates: [9.19, 45.46],
+    language: { code: "lmo", name: "Lombard", endonym: "Lombard" },
+    duration: 134,
+    description:
+      "Pietro grew up speaking Italian. As an adult he decided to learn Lombard, and started speaking it every chance he got. A long silence lets us in on the joke.",
+    storyContext: [
+      "Pietro grew up speaking Italian. As an adult he decided to learn Lombard, and started speaking it every chance he got. A long silence lets us in on the joke.",
+      "Pietro argues that Lombard is a language, not a dialect, and that the only way to keep it alive is to use it, even with a camera that cannot answer back.",
+      C14_WIKITONGUES_NOTE,
+    ],
+    themes: ["Language", "Revival", "Identity", "Family", "Humour"],
+    storyType: ["Personal Account", "Reflection"],
+    transcript: EVERY_CHANCE_I_GET,
+    source: {
+      credit: "Spoken by Pietro (Peder); recorded for Wikitongues, 4 December 2014. English adapted from the captions published with the recording",
+      publication: {
+        title: "WIKITONGUES: Pietro speaking Lombard (Wikimedia Commons)",
+        url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Pietro_speaking_Lombard.webm",
+      },
+      license: BY_3,
+      changes: C14_WIKITONGUES_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "every-chance-i-get",
+      "An illustration from Every Chance I Get",
+      "A scene from the film Every Chance I Get",
+    ),
+  },
+  {
+    ...RESEARCH_OPEN,
+    id: "lore-0226",
+    slug: "a-field-for-the-grasshoppers",
+    title: "A Field for the Grasshoppers",
+    storyteller: "Sey Muhammad",
+    storytellerBio:
+      "Sey Muhammad is a Hewramî storyteller from Saru Piri in Hewraman, in the borderlands of Iran and Iraq. The telling was recorded and translated by Masoud Mohammadirad in 2022.",
+    community: "Hewramî (Gorani) speakers",
+    place: "Saru Piri, Hewraman",
+    country: "Iran",
+    region: "Asia",
+    coordinates: [46.2, 35.2],
+    language: { code: "hac", name: "Hewramî", endonym: "Hewramî" },
+    duration: 255,
+    description:
+      "The sheikh gives a swarm of grasshoppers his crop. His farmhand is horrified until the neighbours begin to arrive with baskets of produce.",
+    storyContext: [
+      "The sheikh gives a swarm of grasshoppers his crop. His farmhand is horrified until the neighbours begin to arrive with baskets of produce.",
+      "The sheikh is Sheikh Aladin of Biyare, and the story turns on a bargain: give up one harvest so that the grasshoppers spare everyone else’s, and trust the neighbours to share.",
+      C14_HEWRAMI_NOTE,
+    ],
+    themes: ["Generosity", "Farming", "Faith", "Community", "Grasshoppers"],
+    storyType: ["Folktale", "Teaching Story"],
+    transcript: A_FIELD_FOR_THE_GRASSHOPPERS,
+    source: {
+      credit: "Told by Sey Muhammad, Saru Piri, August 2022; recorded and translated by Masoud Mohammadirad",
+      publication: {
+        title: "A corpus of Hewramî recordings, Text 4 (doi:10.5281/zenodo.15419952)",
+        url: "https://doi.org/10.5281/zenodo.15419952",
+      },
+      license: BY_4,
+      changes: C14_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "a-field-for-the-grasshoppers",
+      "An illustration from A Field for the Grasshoppers",
+      "A scene from the film A Field for the Grasshoppers",
     ),
   },
 ];
