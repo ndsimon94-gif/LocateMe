@@ -6,14 +6,14 @@
 import type { TranscriptSegment } from "../types";
 
 export const OUR_FIRST_WORDS: TranscriptSegment[] = [
-  { start: 4.0, end: 7.0, english: "I'm David Sammer Arnouk, age 22." },
-  { start: 7.49, end: 12.66, english: "I was born in New York and moved to Texas at six." },
-  { start: 13.01, end: 17.01, english: "I graduated in computer science from UT Dallas in 2016." },
-  { start: 17.91, end: 21.47, english: "Then I joined a software engineering firm." },
-  { start: 21.95, end: 26.95, english: "I like working out, playing piano and video games." },
-  { start: 27.83, end: 31.2, english: "I spoke Arabic first." },
-  { start: 31.2, end: 34.83, english: "I learned to read and write it too." },
-  { start: 36.0, end: 39.0, english: "My younger brother speaks it as well." },
-  { start: 39.0, end: 42.0, english: "Our parents come from Syria." },
-  { start: 42.65, end: 45.65, english: "Thank you all for this chance." },
+  { start: 18.4, end: 21.4, english: "I'm David Sammer Arnouk, age 22." },
+  { start: 21.89, end: 27.06, english: "I was born in New York and moved to Texas at six." },
+  { start: 27.41, end: 31.41, english: "I graduated in computer science from UT Dallas in 2016." },
+  { start: 32.31, end: 35.87, english: "Then I joined a software engineering firm." },
+  { start: 36.35, end: 41.35, english: "I like working out, playing piano and video games." },
+  { start: 42.23, end: 45.6, english: "I spoke Arabic first." },
+  { start: 45.6, end: 49.23, english: "I learned to read and write it too." },
+  { start: 50.4, end: 53.4, english: "My younger brother speaks it as well." },
+  { start: 53.4, end: 56.4, english: "Our parents come from Syria." },
+  { start: 57.05, end: 60.05, english: "Thank you all for this chance." },
 ];
