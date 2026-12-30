@@ -1,0 +1,51 @@
+/**
+ * English text of How Far a Loaf Could Travel, told by Albertina Ajeti-Binaku.
+ * Taken from the English subtitle file supplied with the film, with its timings.
+ * Check against the film before treating it as final.
+ */
+import type { TranscriptSegment } from "../types";
+
+export const HOW_FAR_A_LOAF_COULD_TRAVEL: TranscriptSegment[] = [
+  { start: 8.22, end: 17.95, english: "We heard on Radio Television of Pristina and read in the daily papers that families in Drenica were surrounded." },
+  { start: 17.95, end: 20.95, english: "They had no food and no way to get any." },
+  { start: 20.95, end: 27.88, english: "Everyone was mobilizing then, people all over Kosovo." },
+  { start: 27.88, end: 33.26, english: "The word was going round, “There’s a protest tomorrow. Here’s why.”" },
+  { start: 33.26, end: 38.74, english: "We decided to protest peacefully." },
+  { start: 38.74, end: 43.39, english: "We’d each carry a loaf of bread and walk with it to Drenica." },
+  { start: 43.39, end: 52.25, english: "We wanted to give that bread to the families surrounded by Serbian forces." },
+  { start: 52.53, end: 62.71, english: "As mothers, as women, we felt for the mothers in Drenica who had nothing to feed their children." },
+  { start: 62.97, end: 66.61, english: "I know we walked from the city center." },
+  { start: 66.61, end: 68.49, english: "Exactly where, I can’t remember." },
+  { start: 68.49, end: 71.47, english: "We kept walking, as far as…" },
+  { start: 71.47, end: 77.31, english: "The Show Restaurant was there, where the UN offices are now, near Jysk." },
+  { start: 77.31, end: 81.9, english: "That’s where they stopped us." },
+  { start: 81.9, end: 85.02, english: "The turnout was huge. So many women." },
+  { start: 85.02, end: 90.28, english: "I remember, in the front row…" },
+  { start: 90.28, end: 92.97, english: "I mean, at the time…" },
+  { start: 95.45, end: 100.48, english: "We held our loaves up high in protest, as if to say, “Let us through." },
+  { start: 100.48, end: 104.45, english: "The children need food. The mothers. The families.”" },
+  { start: 104.45, end: 107.42, english: "I know that we were…" },
+  { start: 107.42, end: 109.45, english: "I mean, we walked in a column." },
+  { start: 109.45, end: 112.88, english: "Police watched us from both sides." },
+  { start: 112.88, end: 116.79, english: "When we got there they wouldn’t let us go any farther." },
+  { start: 116.79, end: 121.47, english: "The organizers wanted to negotiate, but the police weren’t willing." },
+  { start: 121.47, end: 124.1, english: "They gave us an order." },
+  { start: 124.1, end: 126.71, english: "“You have to turn back." },
+  { start: 126.71, end: 130.33, english: "We can’t take the risk." },
+  { start: 130.33, end: 133.71, english: "Something might happen to you." },
+  { start: 133.71, end: 135.26, english: "We can’t protect you.”" },
+  { start: 135.26, end: 137.51, english: "They wouldn’t let us go." },
+  { start: 137.51, end: 143.42, english: "We reached the spot where the shopping centers are now, on the road to Fushë Kosova." },
+  { start: 143.42, end: 145.51, english: "They turned us back there." },
+  { start: 145.51, end: 147.77, english: "There were so many police." },
+  { start: 148.11, end: 153.1, english: "I remember it was a gloomy day, cold and rainy." },
+  { start: 153.1, end: 157.47, english: "There were so many women." },
+  { start: 157.47, end: 159.69, english: "And so many police." },
+  { start: 159.89, end: 162.86, english: "Yes, we went back the same way and dispersed." },
+  { start: 162.86, end: 164.87, english: "Back down the same road, and we scattered." },
+  { start: 165.34, end: 168.91, english: "We’d developed that feeling of patriotism." },
+  { start: 168.91, end: 174.29, english: "That feeling that we had to help one another." },
+  { start: 174.29, end: 176.85, english: "That we were all in danger." },
+  { start: 176.85, end: 179.34, english: "It wasn’t just them. We were all in danger." },
+  { start: 179.34, end: 192.0, english: "That somebody living in the countryside needed help from those of us living in the towns." },
+];

@@ -107,5 +107,11 @@ export const VOICES: string[] = [
   "once-around-the-block",
   "the-islands-at-the-end-of-the-road",
   "old-john-and-the-baby",
-  "every-chance-i-get",
+  "every-chance-i-get",  "the-goal-that-never-happened",
+  "we-walked-home-across-the-sea",
+  "the-first-doorbell",
+  "one-lap-around-the-university",
+  "how-far-a-loaf-could-travel",
+  "the-hand-on-the-doorknob",
+  "the-first-greeting",
 ];

@@ -233,6 +233,24 @@ import { OLD_JOHN_AND_THE_BABY } from "./transcripts/old-john-and-the-baby";
 import { THE_RABBIT_WHO_LEAPT_TO_THE_MOON } from "./transcripts/the-rabbit-who-leapt-to-the-moon";
 import { EVERY_CHANCE_I_GET } from "./transcripts/every-chance-i-get";
 import { A_FIELD_FOR_THE_GRASSHOPPERS } from "./transcripts/a-field-for-the-grasshoppers";
+import { THE_GOAL_THAT_NEVER_HAPPENED } from "./transcripts/the-goal-that-never-happened";
+import { TWO_BALLS_OF_THREAD } from "./transcripts/two-balls-of-thread";
+import { THE_LAST_HEAD_IN_THE_SHOP } from "./transcripts/the-last-head-in-the-shop";
+import { WE_WALKED_HOME_ACROSS_THE_SEA } from "./transcripts/we-walked-home-across-the-sea";
+import { WHAT_THE_FISHERMAN_REELED_IN } from "./transcripts/what-the-fisherman-reeled-in";
+import { THE_FIRST_DOORBELL } from "./transcripts/the-first-doorbell";
+import { WHAT_CAME_DOWN_THE_CHIMNEY } from "./transcripts/what-came-down-the-chimney";
+import { A_QUARTER_OF_A_FLATBREAD } from "./transcripts/a-quarter-of-a-flatbread";
+import { ONE_LAP_AROUND_THE_UNIVERSITY } from "./transcripts/one-lap-around-the-university";
+import { THE_BOY_WHO_SPOKE_WITHOUT_OPENING_HIS_MOUTH } from "./transcripts/the-boy-who-spoke-without-opening-his-mouth";
+import { THE_PRISONERS_LAST_DOOR } from "./transcripts/the-prisoners-last-door";
+import { THE_SEVEN_CHILDREN } from "./transcripts/the-seven-children";
+import { THE_HELPERS_WHO_WOULDNT_STOP } from "./transcripts/the-helpers-who-wouldnt-stop";
+import { HOW_FAR_A_LOAF_COULD_TRAVEL } from "./transcripts/how-far-a-loaf-could-travel";
+import { THE_GIRL_AT_THE_WELL } from "./transcripts/the-girl-at-the-well";
+import { THE_HAND_ON_THE_DOORKNOB } from "./transcripts/the-hand-on-the-doorknob";
+import { WHERE_IS_GHAZZALE } from "./transcripts/where-is-ghazzale";
+import { THE_FIRST_GREETING } from "./transcripts/the-first-greeting";
 import type { Language, Story } from "./types";
 
 /**
@@ -650,6 +668,42 @@ const C14_KOMNZO_NOTE =
   "The recording comes from Christian Döhler’s Komnzo text corpus. The English is adapted from his translation. " + C14_PICTURES;
 const C14_HEWRAMI_NOTE =
   "The recording comes from Masoud Mohammadirad’s corpus of Hewramî recordings, published with transcription and translation. The English is condensed from that translation. " + C14_PICTURES;
+
+// Collection 15 (added 30 December 2026). These recordings are not openly licensed; LORE shares them with permission.
+const PERMITTED = (holder: string, role = "storyteller") => ({
+  storytellerRole: role,
+  subtitleLanguages: [L.en],
+  culturalProtocol: {
+    level: "attribution" as const,
+    summary: `Shared on LORE with permission. The rights in this recording stay with ${holder}; please ask them before you reuse or adapt it.`,
+    notes: [],
+  },
+  publicationDate: "2026-12-30",
+});
+const permission = (holder: string, url: string) => ({ name: `Used with permission (rights held by ${holder})`, url });
+const OPEN_FIELD = {
+  storytellerRole: "storyteller",
+  subtitleLanguages: [L.en],
+  culturalProtocol: {
+    level: "open" as const,
+    summary:
+      "This recording is shared under an open licence: you may watch, share and adapt it, as long as you credit the storyteller, the researchers who recorded it and the publisher.",
+    notes: [],
+  },
+  publicationDate: "2026-12-30",
+};
+const C15_NOTE =
+  "The English on screen is adapted from the source’s own transcript or translation, condensed for reading. The pictures are illustrations and animation that interpret the story; they are not documentary images.";
+const C15_ARCHIVE_NOTE =
+  "The English on screen is adapted from the source’s own captions or transcript. The film keeps passages of the original video; the other pictures are illustrations and animation that interpret the story, not documentary images.";
+const C15_FRENCH_NOTE =
+  "The English on screen is adapted from the French captions published with the recording, so it is a translation of a translation. The film keeps passages of the original video; the other pictures are illustrations, not documentary images.";
+const C15_SYNOPSIS_NOTE =
+  "The English on screen summarises the whole tale from the archive’s catalogue. It is not a translation of the words you hear, which come from one passage of the recording. The pictures are illustrations, not documentary images.";
+const C15_CARDS_NOTE =
+  "The storyteller’s own voice tells the first part. The rest is told in English cards drawn from the published account, with sound effects made for the film. The pictures are illustrations, not documentary images.";
+const C15_CHANGES =
+  "Adapted by LORE with permission: excerpts, English text, titles, and illustration and animation (not documentary images). Original voice retained.";
 
 const images = (slug: string, portraitAlt: string, stillAlt: string) => ({
   video: { src: film(slug), audio: sound(slug), poster: `/stories/${slug}/thumbnail.jpg`, burnedInSubtitles: true },
@@ -9760,6 +9814,744 @@ export const STORIES: Story[] = [
       "a-field-for-the-grasshoppers",
       "An illustration from A Field for the Grasshoppers",
       "A scene from the film A Field for the Grasshoppers",
+    ),
+  },
+  {
+    ...PERMITTED("Radio Ambulante Studios", "speaker"),
+    id: "lore-0227",
+    slug: "the-goal-that-never-happened",
+    title: "The Goal That Never Happened",
+    storyteller: "Renato Alarcón",
+    storytellerBio:
+      "Renato Alarcón grew up in Mollendo, on the southern coast of Peru. In 2014 Renato recreated a boyhood radio match for Radio Ambulante, in conversation with Daniel Alarcón, Renato’s son.",
+    community: "People of Mollendo",
+    place: "Mollendo, Arequipa",
+    country: "Peru",
+    region: "South America",
+    coordinates: [-72.02, -17.03],
+    language: L.es,
+    duration: 147,
+    description:
+      "Renato is a boy on a bare stage in Mollendo, facing three hundred listeners and one microphone. He has to call a football match that nobody has ever played.",
+    storyContext: [
+      "Renato is a boy on a bare stage in Mollendo, facing three hundred listeners and one microphone. He has to call a football match that nobody has ever played.",
+      "The play-by-play heard here is Renato’s recreation for the microphone decades later, not a recording from the 1950s. The crowd still answers every move.",
+      C15_NOTE,
+    ],
+    themes: ["Football", "Radio", "Childhood", "Imagination", "Performance"],
+    storyType: ["Personal Account", "Anecdote"],
+    transcript: THE_GOAL_THAT_NEVER_HAPPENED,
+    source: {
+      credit: "Renato Alarcón with Daniel Alarcón; Fútbol imaginario, Radio Ambulante Studios, 9 July 2014. Produced and edited by Daniel Alarcón, sound design by Martina Castro",
+      publication: {
+        title: "Radio Ambulante, Fútbol imaginario (Imaginary Soccer)",
+        url: "https://radioambulante.org/en/audio-en/imaginary-soccer",
+      },
+      license: permission("Radio Ambulante Studios", "https://radioambulante.org/en/audio-en/imaginary-soccer"),
+      changes: C15_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "the-goal-that-never-happened",
+      "An illustration from The Goal That Never Happened",
+      "A scene from the film The Goal That Never Happened",
+    ),
+  },
+  {
+    ...PERMITTED("the National Institute for Japanese Language and Linguistics (NINJAL)", "storyteller"),
+    id: "lore-0228",
+    slug: "two-balls-of-thread",
+    title: "Two Balls of Thread",
+    storyteller: "Ito Oda",
+    storytellerBio:
+      "Ito Oda, a speaker of the Chitose dialect of Ainu in Hokkaido, Japan, told this story. Ito Oda’s tellings are preserved in the National Institute for Japanese Language and Linguistics corpus of Ainu folklore.",
+    community: "Ainu people of Chitose",
+    place: "Chitose, Hokkaido",
+    country: "Japan",
+    region: "Asia",
+    coordinates: [141.65, 42.82],
+    language: { code: "ain", name: "Ainu (Chitose)", endonym: "Aynu itak" },
+    duration: 335,
+    description:
+      "The words her brother uses to offer her child work are the same ones he used the day her husband disappeared. A mother prepares two balls of thread.",
+    storyContext: [
+      "The words her brother uses to offer her child work are the same ones he used the day her husband disappeared. A mother prepares two balls of thread.",
+      "The English follows the corpus’s own published translation, condensed for the screen. Voices in the background of the recording are outside the story.",
+      C15_NOTE,
+    ],
+    themes: ["Family", "Loss", "Revenge", "Weaving", "Siblings"],
+    storyType: ["Folktale", "Traditional Story"],
+    transcript: TWO_BALLS_OF_THREAD,
+    source: {
+      credit: "Told by Ito Oda; A Glossed Audio Corpus of Ainu Folklore, National Institute for Japanese Language and Linguistics (NINJAL), recording OI980905UP",
+      publication: {
+        title: "A Glossed Audio Corpus of Ainu Folklore, White Clew and Black Clew (OI980905UP)",
+        url: "https://ainu.ninjal.ac.jp/folklore/corpus/en/",
+      },
+      license: permission("NINJAL", "https://ainu.ninjal.ac.jp/folklore/corpus/en/"),
+      changes: C15_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "two-balls-of-thread",
+      "An illustration from Two Balls of Thread",
+      "A scene from the film Two Balls of Thread",
+    ),
+  },
+  {
+    ...PERMITTED("Verba Africana", "storyteller"),
+    id: "lore-0229",
+    slug: "the-last-head-in-the-shop",
+    title: "The Last Head in the Shop",
+    storyteller: "Kwakuga Goka",
+    storytellerBio:
+      "Kwakuga Goka is an Ewe storyteller from Seva, in the Volta Region of Ghana, filmed telling stories to children in June 2005 for Verba Africana.",
+    community: "Ewe people of Seva",
+    place: "Seva, Volta Region",
+    country: "Ghana",
+    region: "Africa",
+    coordinates: [0.95, 5.85],
+    language: { code: "ee", name: "Ewe", endonym: "Eʋegbe" },
+    duration: 236,
+    description:
+      "Grandfather makes heads for all the animals. Crab is an excellent shopkeeper until a friend wants the one thing he has put aside for himself.",
+    storyContext: [
+      "Grandfather makes heads for all the animals. Crab is an excellent shopkeeper until a friend wants the one thing he has put aside for himself.",
+      "Listen for the children’s responses as the tale goes on. The film uses the first tale of the session, without the songs around it.",
+      C15_ARCHIVE_NOTE,
+    ],
+    themes: ["Crabs", "Origins", "Greed", "Friendship", "Animals"],
+    storyType: ["Animal Tale", "Origin Story"],
+    transcript: THE_LAST_HEAD_IN_THE_SHOP,
+    source: {
+      credit: "Told by Kwakuga Goka, Seva, June 2005; Verba Africana 1, Ewe Stories and Storytellers from Ghana",
+      publication: {
+        title: "Verba Africana, Headless Crabs",
+        url: "https://www.verbafricana.org/ewe/b-headless-crabs.htm",
+      },
+      license: permission("Verba Africana", "https://www.verbafricana.org/ewe/b-headless-crabs.htm"),
+      changes: C15_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "the-last-head-in-the-shop",
+      "An illustration from The Last Head in the Shop",
+      "A scene from the film The Last Head in the Shop",
+    ),
+  },
+  {
+    ...PERMITTED("the Archivo Nacional de Chile", "interviewee"),
+    id: "lore-0230",
+    slug: "we-walked-home-across-the-sea",
+    title: "We Walked Home Across the Sea",
+    storyteller: "Natividad Soto Soto",
+    storytellerBio:
+      "Natividad Soto Soto lives in Chaicura, near Ancud on the island of Chiloé, Chile. In 2008 Natividad remembered the 1960 earthquake and tsunami for the national archive’s Memorias del Siglo XX project.",
+    community: "People of Chaicura, Chiloé",
+    place: "Chaicura, Ancud, Chiloé",
+    country: "Chile",
+    region: "South America",
+    coordinates: [-73.83, -41.87],
+    language: L.es,
+    duration: 181,
+    description:
+      "The sea drains away under a fishing boat. To find out what has happened to the children at home, Natividad must walk across the sea floor.",
+    storyContext: [
+      "The sea drains away under a fishing boat. To find out what has happened to the children at home, Natividad must walk across the sea floor.",
+      "The 1960 Valdivia earthquake was the strongest ever recorded. In Chiloé the sea pulled back before the waves came in, and this account starts at that moment.",
+      C15_ARCHIVE_NOTE,
+    ],
+    themes: ["Earthquake", "Tsunami", "Family", "Sea", "Survival"],
+    storyType: ["Historical Memory", "Personal Account"],
+    transcript: WE_WALKED_HOME_ACROSS_THE_SEA,
+    source: {
+      credit: "Natividad Soto Soto with Norma Trujillo González and María Elena Ampuero Oyarzo, Chaicura, 2008; Memorias del Siglo XX, Archivo Nacional de Chile",
+      publication: {
+        title: "Memorias del Siglo XX, Vida en Chaicura y el terremoto de 1960 (3525)",
+        url: "https://www.memoriasdelsigloxx.cl/601/w3-article-3525.html",
+      },
+      license: permission("Archivo Nacional de Chile", "https://www.memoriasdelsigloxx.cl/601/w3-article-3525.html"),
+      changes: C15_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "we-walked-home-across-the-sea",
+      "An illustration from We Walked Home Across the Sea",
+      "A scene from the film We Walked Home Across the Sea",
+    ),
+  },
+  {
+    ...PERMITTED("the Raven Book project and the James family", "storyteller"),
+    id: "lore-0231",
+    slug: "what-the-fisherman-reeled-in",
+    title: "What the Fisherman Reeled In",
+    storyteller: "Kaasgéiy Susie James",
+    storytellerBio:
+      "Kaasgéiy Susie James, a Lingít (Tlingit) storyteller from Sitka, Alaska, was recorded by Ḵaatlʼéix̱ʼ Mary Pelayo in the late 1960s.",
+    community: "Lingít (Tlingit) people",
+    place: "Sitka, Alaska",
+    country: "United States",
+    region: "North America",
+    coordinates: [-135.33, 57.05],
+    language: { code: "tli", name: "Tlingit", endonym: "Lingít" },
+    duration: 392,
+    description:
+      "Something has been stealing bait off the halibut lines. The fishermen need someone who can feel even the slightest touch.",
+    storyContext: [
+      "Something has been stealing bait off the halibut lines. The fishermen need someone who can feel even the slightest touch.",
+      "This is one of the Raven stories, told with plenty of humour, including some coarse language. The English is condensed from the Raven Book’s bilingual text.",
+      C15_NOTE,
+    ],
+    themes: ["Raven", "Trickery", "Fishing", "Humour", "Sea"],
+    storyType: ["Folktale", "Trickster Tale"],
+    transcript: WHAT_THE_FISHERMAN_REELED_IN,
+    source: {
+      credit: "Told by Kaasgéiy Susie James, Sitka, late 1960s; recorded by Ḵaatlʼéix̱ʼ Mary Pelayo, transcribed by Ḵeixwnéi Nora Marks Dauenhauer; Raven Book, 06-10 SJ",
+      publication: {
+        title: "Raven Book, Yéil du Lú Kei Wdusyeig̱í / Raven Loses His Nose (06-10 SJ)",
+        url: "https://tlingitlanguage.com/raven/",
+      },
+      license: permission("the Raven Book project", "https://tlingitlanguage.com/raven/"),
+      changes: C15_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "what-the-fisherman-reeled-in",
+      "An illustration from What the Fisherman Reeled In",
+      "A scene from the film What the Fisherman Reeled In",
+    ),
+  },
+  {
+    ...PERMITTED("The Moth", "speaker"),
+    id: "lore-0232",
+    slug: "the-first-doorbell",
+    title: "The First Doorbell",
+    storyteller: "Abeny Kucha",
+    storytellerBio:
+      "Abeny Kucha came to Maine from Sudan as a refugee with young children, and told this story live on stage for The Moth in June 2016.",
+    community: "South Sudanese community in Maine",
+    place: "Portland, Maine",
+    country: "United States",
+    region: "North America",
+    coordinates: [-70.26, 43.66],
+    language: L.en,
+    duration: 307,
+    description:
+      "Abeny warms milk in her first apartment in Maine. When a sound sends her family running, each child already knows what to do.",
+    storyContext: [
+      "Abeny warms milk in her first apartment in Maine. When a sound sends her family running, each child already knows what to do.",
+      "The film uses passages from the live recording, from the first apartment through the visit of a social worker. The full story is on The Moth’s site.",
+      C15_NOTE,
+    ],
+    themes: ["Migration", "Motherhood", "War", "New Beginnings", "Home"],
+    storyType: ["Personal Account", "Life Story"],
+    transcript: THE_FIRST_DOORBELL,
+    source: {
+      credit: "Abeny Kucha, The First Cow, told live for The Moth, 4 June 2016",
+      publication: {
+        title: "The Moth, The First Cow",
+        url: "https://www.themoth.org/stories/the-first-cow",
+      },
+      license: permission("The Moth", "https://www.themoth.org/stories/the-first-cow"),
+      changes: C15_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "the-first-doorbell",
+      "An illustration from The First Doorbell",
+      "A scene from the film The First Doorbell",
+    ),
+  },
+  {
+    ...PERMITTED("Ahotsak (Badihardugu Euskara Elkartea)", "storyteller"),
+    id: "lore-0233",
+    slug: "what-came-down-the-chimney",
+    title: "What Came Down the Chimney",
+    storyteller: "Elvira Iturria Madariaga",
+    storytellerBio:
+      "Elvira Iturria Madariaga is from Igantzi in Navarre, Spain, and was interviewed in Basque by Maite Lakar in 2006 for the Ahotsak oral archive.",
+    community: "Basque speakers of Igantzi",
+    place: "Igantzi, Navarre",
+    country: "Spain",
+    region: "Europe",
+    coordinates: [-1.7, 43.23],
+    language: { code: "eu", name: "Basque", endonym: "Euskara" },
+    duration: 57,
+    description:
+      "An errand, a stream, a farmhouse chimney. Elvira needs less than a minute to tell what happened at Argata.",
+    storyContext: [
+      "An errand, a stream, a farmhouse chimney. Elvira needs less than a minute to tell what happened at Argata.",
+      "The whole clip lasts under a minute. Listen to the short exchange at the end, which changes how the story sounds.",
+      C15_ARCHIVE_NOTE,
+    ],
+    themes: ["Witches", "Lamiak", "Night", "Farmhouses", "Belief"],
+    storyType: ["Legend", "Story of Place"],
+    transcript: WHAT_CAME_DOWN_THE_CHIMNEY,
+    source: {
+      credit: "Elvira Iturria Madariaga, interviewed by Maite Lakar, Igantzi, 6 December 2006; Euskal Herriko Ahotsak, contributed by Patri Arburua Etxeberria",
+      publication: {
+        title: "Ahotsak, Sorginak 12 (IGA-004/050)",
+        url: "https://ahotsak.eus/igantzi/pasarteak/iga-004-050/",
+      },
+      license: permission("Ahotsak", "https://ahotsak.eus/info/ohar-legala/"),
+      changes: C15_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "what-came-down-the-chimney",
+      "An illustration from What Came Down the Chimney",
+      "A scene from the film What Came Down the Chimney",
+    ),
+  },
+  {
+    ...PERMITTED("Verba Africana", "storyteller"),
+    id: "lore-0234",
+    slug: "a-quarter-of-a-flatbread",
+    title: "A Quarter of a Flatbread",
+    storyteller: "Makhlouf Tanssaout",
+    storytellerBio:
+      "Makhlouf Tanssaout is a Kabyle storyteller from Abizar, in Kabylia, Algeria, filmed in March 2013 for Verba Africana.",
+    community: "Kabyle people of Abizar",
+    place: "Abizar, Kabylia",
+    country: "Algeria",
+    region: "Africa",
+    coordinates: [4.2, 36.78],
+    language: { code: "kab", name: "Kabyle", endonym: "Taqbaylit" },
+    duration: 389,
+    description:
+      "How much bread would you set aside for a man who could eat an enormous fish in one sitting? Noah has a ship to build and a giant to feed.",
+    storyContext: [
+      "How much bread would you set aside for a man who could eat an enormous fish in one sitting? Noah has a ship to build and a giant to feed.",
+      "In the teller’s account, the story also explains the old engravings near Abizar.",
+      C15_FRENCH_NOTE,
+    ],
+    themes: ["Giants", "Noah", "Flood", "Bread", "Origins"],
+    storyType: ["Legend", "Origin Story"],
+    transcript: A_QUARTER_OF_A_FLATBREAD,
+    source: {
+      credit: "Told by Makhlouf Tanssaout, Abizar, 24 March 2013; Verba Africana 7, Littérature orale kabyle",
+      publication: {
+        title: "Verba Africana, Amnay ubiẓaṛ / Le cavalier d’Abizar",
+        url: "https://www.verbafricana.org/kabyle/b-video2.htm",
+      },
+      license: permission("Verba Africana", "https://www.verbafricana.org/kabyle/b-video2.htm"),
+      changes: C15_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "a-quarter-of-a-flatbread",
+      "An illustration from A Quarter of a Flatbread",
+      "A scene from the film A Quarter of a Flatbread",
+    ),
+  },
+  {
+    ...PERMITTED("Radio Ambulante Studios", "speaker"),
+    id: "lore-0235",
+    slug: "one-lap-around-the-university",
+    title: "One Lap Around the University",
+    storyteller: "Karla Suárez",
+    storytellerBio:
+      "Karla Suárez is a Cuban writer who grew up in Havana. Karla told this memory to Daniel Alarcón for Radio Ambulante.",
+    community: "Habaneros",
+    place: "Havana",
+    country: "Cuba",
+    region: "North America",
+    coordinates: [-82.38, 23.13],
+    language: L.es,
+    duration: 134,
+    description:
+      "Karla has waited years for a bicycle. At the university in Havana, the only thing between her and the handlebars is a lap around the building.",
+    storyContext: [
+      "Karla has waited years for a bicycle. At the university in Havana, the only thing between her and the handlebars is a lap around the building.",
+      "Karla’s own voice tells the first minute. The rest of the story is told in English cards drawn from the published account of the episode.",
+      C15_CARDS_NOTE,
+    ],
+    themes: ["Childhood", "Bicycles", "Freedom", "Family", "City Life"],
+    storyType: ["Personal Account", "Anecdote"],
+    transcript: ONE_LAP_AROUND_THE_UNIVERSITY,
+    source: {
+      credit: "Karla Suárez with Daniel Alarcón; Toy Story, Radio Ambulante Studios, 8 March 2022. Edited by Camila Segura",
+      publication: {
+        title: "Radio Ambulante, Toy Story",
+        url: "https://radioambulante.org/en/audio-en/toy-story-repeat",
+      },
+      license: permission("Radio Ambulante Studios", "https://radioambulante.org/en/audio-en/toy-story-repeat"),
+      changes: C15_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "one-lap-around-the-university",
+      "An illustration from One Lap Around the University",
+      "A scene from the film One Lap Around the University",
+    ),
+  },
+  {
+    ...PERMITTED("the Shejun Agency", "storyteller"),
+    id: "lore-0236",
+    slug: "the-boy-who-spoke-without-opening-his-mouth",
+    title: "The Boy Who Spoke Without Opening His Mouth",
+    storyteller: "Dorji",
+    storytellerBio:
+      "Dorji is a storyteller from Tsholingkhar, Bhutan, recorded in November 2014 for the Oral Cultures of Bhutan project.",
+    community: "Tsangla (Sharchop) speakers",
+    place: "Tsholingkhar, Tsirang",
+    country: "Bhutan",
+    region: "Asia",
+    coordinates: [90.1, 27.0],
+    language: { code: "tsj", name: "Tsangla", endonym: "Tshangla" },
+    duration: 203,
+    description:
+      "A king is determined to make a young man fail. After a test at the top of a fortress, the next challenge is to speak a language he has three days to learn.",
+    storyContext: [
+      "A king is determined to make a young man fail. After a test at the top of a fortress, the next challenge is to speak a language he has three days to learn.",
+      "The king’s last test is to speak Dzongkha, the language of the court, after only three days. The film tells the end of a longer story.",
+      C15_NOTE,
+    ],
+    themes: ["Kings", "Tests", "Cleverness", "Language", "Spirits"],
+    storyType: ["Folktale", "Wonder Tale"],
+    transcript: THE_BOY_WHO_SPOKE_WITHOUT_OPENING_HIS_MOUTH,
+    source: {
+      credit: "Told by Dorji, Tsholingkhar, 17 November 2014; created by Sherig Dentshog, © Shejun Agency; Oral Cultures of Bhutan, Bhutan Cultural Library, Mandala Collections",
+      publication: {
+        title: "Mandala Collections, A Story about a Precious Legacy of Parents (24071)",
+        url: "https://av.mandala.library.virginia.edu/video/story-about-precious-legacy-parents",
+      },
+      license: permission("Shejun Agency", "https://av.mandala.library.virginia.edu/video/story-about-precious-legacy-parents"),
+      changes: C15_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "the-boy-who-spoke-without-opening-his-mouth",
+      "An illustration from The Boy Who Spoke Without Opening His Mouth",
+      "A scene from the film The Boy Who Spoke Without Opening His Mouth",
+    ),
+  },
+  {
+    ...PERMITTED("the University of New Mexico", "storyteller"),
+    id: "lore-0237",
+    slug: "the-prisoners-last-door",
+    title: "The Prisoner’s Last Door",
+    storyteller: "A K’iche’ storyteller",
+    storytellerBio:
+      "A K’iche’ Maya storyteller recorded in Nahualá, Guatemala, in 1968 for the University of New Mexico’s K’iche’ Maya Oral History Project. The archive does not name the individual teller.",
+    community: "K’iche’ Maya people of Nahualá",
+    place: "Nahualá, Sololá",
+    country: "Guatemala",
+    region: "North America",
+    coordinates: [-91.32, 14.85],
+    language: { code: "quc", name: "K’iche’", endonym: "K’iche’" },
+    duration: 100,
+    description:
+      "A prisoner survives on scraps of hide. After his release he must face a monster and then a much quieter ordeal at home.",
+    storyContext: [
+      "A prisoner survives on scraps of hide. After his release he must face a monster and then a much quieter ordeal at home.",
+      "The voice heard is a passage near the end of the 1968 recording.",
+      C15_SYNOPSIS_NOTE,
+    ],
+    themes: ["Prisoners", "Monsters", "Homecoming", "Endurance", "Fate"],
+    storyType: ["Folktale"],
+    transcript: THE_PRISONERS_LAST_DOOR,
+    source: {
+      credit: "K’iche’ Maya Oral History Project, recording 010, Nahualá, 1968; Latin American and Iberian Institute, University of New Mexico",
+      publication: {
+        title: "K’iche’ Maya Oral History Project, El prisionero (010)",
+        url: "https://digitalrepository.unm.edu/laii_kichemaya/148/",
+      },
+      license: permission("University of New Mexico", "https://digitalrepository.unm.edu/laii_kichemaya/148/"),
+      changes: C15_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "the-prisoners-last-door",
+      "An illustration from The Prisoner’s Last Door",
+      "A scene from the film The Prisoner’s Last Door",
+    ),
+  },
+  {
+    ...OPEN_FIELD,
+    id: "lore-0238",
+    slug: "the-seven-children",
+    title: "The Seven Children",
+    storyteller: "Laudon Ndalazi",
+    storytellerBio:
+      "Laudon Ndalazi, a Bisa storyteller from Nabwalya, Zambia, was filmed by Robert Cancel and Stuart Marks in May 1989.",
+    community: "Bisa people of Nabwalya",
+    place: "Nabwalya, Luangwa Valley",
+    country: "Zambia",
+    region: "Africa",
+    coordinates: [31.8, -11.9],
+    language: { code: "leb", name: "Bisa", endonym: "Ichibisa" },
+    duration: 219,
+    description:
+      "Two children serve as soldiers, four follow their father everywhere and the seventh cleans up. The interviewer needs help solving Laudon’s riddle.",
+    storyContext: [
+      "Two children serve as soldiers, four follow their father everywhere and the seventh cleans up. The interviewer needs help solving Laudon’s riddle.",
+      "The riddle is called a mulumbe in Bisa. Laudon’s listener has to call in a second opinion before the answer comes.",
+      C15_ARCHIVE_NOTE,
+    ],
+    themes: ["Riddles", "Family", "Wit", "Conversation"],
+    storyType: ["Riddle", "Folktale"],
+    transcript: THE_SEVEN_CHILDREN,
+    source: {
+      credit: "Laudon Ndalazi, with Robert Cancel and Stuart Marks, Nabwalya, 19 May 1989; Robert Cancel, Storytelling in Northern Zambia (Open Book Publishers, 2013)",
+      publication: {
+        title: "Open Book Publishers, Bisa Storytelling 2 (doi:10.11647/OBP.0033.04)",
+        url: "https://doi.org/10.11647/OBP.0033.04",
+      },
+      license: BY_3,
+      changes: C15_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "the-seven-children",
+      "An illustration from The Seven Children",
+      "A scene from the film The Seven Children",
+    ),
+  },
+  {
+    ...PERMITTED("Alexandre François", "storyteller"),
+    id: "lore-0239",
+    slug: "the-helpers-who-wouldnt-stop",
+    title: "The Helpers Who Wouldn’t Stop",
+    storyteller: "John Star",
+    storytellerBio:
+      "John Star is a Dorig speaker from Qtevut on the island of Gaua, Vanuatu, recorded by the linguist Alexandre François in August 2003.",
+    community: "Dorig speakers of Gaua",
+    place: "Qtevut, Gaua",
+    country: "Vanuatu",
+    region: "Oceania",
+    coordinates: [167.5, -14.27],
+    language: { code: "wwo", name: "Dorig", endonym: "Dorig" },
+    duration: 586,
+    description:
+      "Two tiny figures playing with flowers offer to lift a fisherman’s canoe. When they come to his aid again, he finds that protection has a terrible cost.",
+    storyContext: [
+      "Two tiny figures playing with flowers offer to lift a fisherman’s canoe. When they come to his aid again, he finds that protection has a terrible cost.",
+      "The tiny helpers are the Watgōrgōr. Their help comes at a terrible price, and the story includes violence and deaths.",
+      C15_NOTE,
+    ],
+    themes: ["Spirits", "Fishing", "Gratitude", "Danger", "Canoes"],
+    storyType: ["Folktale", "Wonder Tale"],
+    transcript: THE_HELPERS_WHO_WOULDNT_STOP,
+    source: {
+      credit: "Told by John Star, Qtevut, Gaua, 25 August 2003; recorded, transcribed and translated by Alexandre François",
+      publication: {
+        title: "Alexandre François, The Story of the Pixies (Dorig)",
+        url: "https://marama.huma-num.fr/AFtxt_drg-pixies_e.htm",
+      },
+      license: permission("Alexandre François", "https://marama.huma-num.fr/AF-audio-access-e.htm"),
+      changes: C15_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "the-helpers-who-wouldnt-stop",
+      "An illustration from The Helpers Who Wouldn’t Stop",
+      "A scene from the film The Helpers Who Wouldn’t Stop",
+    ),
+  },
+  {
+    ...PERMITTED("Oral History Kosovo", "interviewee"),
+    id: "lore-0240",
+    slug: "how-far-a-loaf-could-travel",
+    title: "How Far a Loaf Could Travel",
+    storyteller: "Albertina Ajeti-Binaku",
+    storytellerBio:
+      "Albertina Ajeti-Binaku lives in Pristina, Kosovo. Albertina was interviewed for Oral History Kosovo about the women’s bread march of March 1998.",
+    community: "Kosovo Albanians of Pristina",
+    place: "Pristina",
+    country: "Kosovo",
+    region: "Europe",
+    coordinates: [21.17, 42.66],
+    language: { code: "sq", name: "Albanian", endonym: "Shqip" },
+    duration: 200,
+    description:
+      "In March 1998, women in Pristina set out for Drenica holding loaves of bread. Albertina remembers where the police stopped them.",
+    storyContext: [
+      "In March 1998, women in Pristina set out for Drenica holding loaves of bread. Albertina remembers where the police stopped them.",
+      "In March 1998, thousands of women set out from Pristina carrying bread for Drenica, which was under siege. Only Albertina’s own recollections are used here.",
+      C15_NOTE,
+    ],
+    themes: ["Protest", "Bread", "Women", "War", "Solidarity"],
+    storyType: ["Historical Memory", "Personal Account"],
+    transcript: HOW_FAR_A_LOAF_COULD_TRAVEL,
+    source: {
+      credit: "Albertina Ajeti-Binaku, interviewed for Oral History Kosovo; excerpts from the programme Bread for Drenica",
+      publication: {
+        title: "Oral History Kosovo, Albertina Ajeti-Binaku",
+        url: "https://oralhistorykosovo.org/albertina-ajeti-binaku/",
+      },
+      license: permission("Oral History Kosovo", "https://oralhistorykosovo.org/albertina-ajeti-binaku/"),
+      changes: C15_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "how-far-a-loaf-could-travel",
+      "An illustration from How Far a Loaf Could Travel",
+      "A scene from the film How Far a Loaf Could Travel",
+    ),
+  },
+  {
+    ...PERMITTED("the University of Cambridge", "storyteller"),
+    id: "lore-0241",
+    slug: "the-girl-at-the-well",
+    title: "The Girl at the Well",
+    storyteller: "Alexandr Tarancheev",
+    storytellerBio:
+      "Alexandr Tarancheev is a Kalmyk storyteller recorded in 2019 for the Kalmyk Cultural Heritage Documentation Project at the University of Cambridge.",
+    community: "Kalmyk people",
+    place: "Kalmykia",
+    country: "Russia",
+    region: "Europe",
+    coordinates: [44.27, 46.31],
+    language: { code: "xal", name: "Kalmyk", endonym: "Хальмг келн" },
+    duration: 141,
+    description:
+      "Seryatir recognizes the girl beside a well. When he tries to ride on, his horse cannot move. A small detail about a whip takes on new meaning.",
+    storyContext: [
+      "Seryatir recognizes the girl beside a well. When he tries to ride on, his horse cannot move. A small detail about a whip takes on new meaning.",
+      "The film runs from the opening of the telling through the episode at the well.",
+      C15_SYNOPSIS_NOTE,
+    ],
+    themes: ["Spirits", "Horses", "Journeys", "Belief"],
+    storyType: ["Folktale", "Legend"],
+    transcript: THE_GIRL_AT_THE_WELL,
+    source: {
+      credit: "Alexandr Tarancheev, About Evil Spirits; Kalmyk Cultural Heritage Documentation Project, University of Cambridge, recorded by Baasanjav Terbish, 2019",
+      publication: {
+        title: "University of Cambridge, Alexandr Tarancheev, About Evil Spirits (doi:10.17863/CAM.44596)",
+        url: "https://doi.org/10.17863/CAM.44596",
+      },
+      license: permission("University of Cambridge", "https://doi.org/10.17863/CAM.44596"),
+      changes: C15_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "the-girl-at-the-well",
+      "An illustration from The Girl at the Well",
+      "A scene from the film The Girl at the Well",
+    ),
+  },
+  {
+    ...PERMITTED("The Moth", "speaker"),
+    id: "lore-0242",
+    slug: "the-hand-on-the-doorknob",
+    title: "The Hand on the Doorknob",
+    storyteller: "Primah Kwagala",
+    storytellerBio:
+      "Primah Kwagala is a Ugandan lawyer and women’s rights advocate. Primah told this story for The Moth.",
+    community: "Ugandans",
+    place: "Uganda",
+    country: "Uganda",
+    region: "Africa",
+    coordinates: [32.58, 0.35],
+    language: L.en,
+    duration: 279,
+    description:
+      "Primah’s father taught her to look people in the eye. On Christmas Eve he calls through a window, asking her to open a door her mother has locked.",
+    storyContext: [
+      "Primah’s father taught her to look people in the eye. On Christmas Eve he calls through a window, asking her to open a door her mother has locked.",
+      "The account includes family violence. Primah’s self-correction near the end is part of the telling and is kept.",
+      C15_NOTE,
+    ],
+    themes: ["Fathers", "Family Violence", "Courage", "Love", "Childhood"],
+    storyType: ["Personal Account", "Family Story"],
+    transcript: THE_HAND_ON_THE_DOORKNOB,
+    source: {
+      credit: "Primah Kwagala, First Love, told for The Moth",
+      publication: {
+        title: "The Moth, First Love",
+        url: "https://www.themoth.org/stories/first-love",
+      },
+      license: permission("The Moth", "https://www.themoth.org/stories/first-love"),
+      changes: C15_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "the-hand-on-the-doorknob",
+      "An illustration from The Hand on the Doorknob",
+      "A scene from the film The Hand on the Doorknob",
+    ),
+  },
+  {
+    ...PERMITTED("Yaron Matras", "storyteller"),
+    id: "lore-0243",
+    slug: "where-is-ghazzale",
+    title: "Where Is Ghazzale?",
+    storyteller: "A Domari storyteller",
+    storytellerBio:
+      "A speaker of Jerusalem Domari recorded by the linguist Yaron Matras between 1996 and 2001. The published sample does not name the storyteller.",
+    community: "Dom community of Jerusalem",
+    place: "Jerusalem",
+    country: "Jerusalem",
+    region: "Asia",
+    coordinates: [35.23, 31.78],
+    language: { code: "rmt", name: "Domari", endonym: "Domari" },
+    duration: 217,
+    description:
+      "A sheikh’s son follows Ghazzale’s community to Iraq. The cost of separating the two becomes clear to his father only when his own son falls ill.",
+    storyContext: [
+      "A sheikh’s son follows Ghazzale’s community to Iraq. The cost of separating the two becomes clear to his father only when his own son falls ill.",
+      "The story is set between Aleppo and Iraq, and turns on a sheikh’s son and a Dom girl. Background voices from the field recording are kept.",
+      C15_NOTE,
+    ],
+    themes: ["Love", "Separation", "Fathers", "Journeys", "Loss"],
+    storyType: ["Folktale", "Love Story"],
+    transcript: WHERE_IS_GHAZZALE,
+    source: {
+      credit: "Recorded by Yaron Matras in Jerusalem, 1996–2001; English adapted from Yaron Matras’s interlinear translation, Domari.org sample 3",
+      publication: {
+        title: "Domari.org, A Love Tale (sample 3)",
+        url: "https://domari.org/resources/audio-with-transcriptions/",
+      },
+      license: permission("Yaron Matras / Domari.org", "https://domari.org/resources/audio-with-transcriptions/"),
+      changes: C15_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "where-is-ghazzale",
+      "An illustration from Where Is Ghazzale?",
+      "A scene from the film Where Is Ghazzale?",
+    ),
+  },
+  {
+    ...PERMITTED("Radio Nacional Argentina", "speaker"),
+    id: "lore-0244",
+    slug: "the-first-greeting",
+    title: "The First Greeting",
+    storyteller: "Evangelina Jaime",
+    storytellerBio:
+      "Evangelina Jaime keeps the words and memories of the Chaná people in Paraná, Argentina. Evangelina was interviewed on Radio Nacional’s Chamuyo Litoral in June 2022.",
+    community: "Chaná people",
+    place: "Paraná, Entre Ríos",
+    country: "Argentina",
+    region: "South America",
+    coordinates: [-60.52, -31.73],
+    language: L.es,
+    duration: 221,
+    description:
+      "Evangelina remembers what her father asked of her. As a keeper of Chaná words and memories, she opens the classes to people far beyond Paraná.",
+    storyContext: [
+      "Evangelina remembers what her father asked of her. As a keeper of Chaná words and memories, she opens the classes to people far beyond Paraná.",
+      "Chaná was long thought to have no speakers left. Evangelina’s father, Blas, passed the words on, and the opening and closing cards draw on Radio Ambulante’s account of that inheritance.",
+      C15_NOTE,
+    ],
+    themes: ["Language", "Fathers", "Memory", "Revival", "Identity"],
+    storyType: ["Personal Account", "Reflection"],
+    transcript: THE_FIRST_GREETING,
+    source: {
+      credit: "Evangelina Jaime, interviewed by Diego Martínez Garbino, Chamuyo Litoral, Radio Nacional Argentina, 8 June 2022. Context from Radio Ambulante, The Memory Keeper",
+      publication: {
+        title: "Radio Nacional Argentina, Chamuyo Litoral",
+        url: "https://www.radionacional.com.ar/con-la-ensenanza-de-la-lengua-chana-transmitimos-el-amor-a-la-tierra/",
+      },
+      license: permission("Radio Nacional Argentina", "https://www.radionacional.com.ar/con-la-ensenanza-de-la-lengua-chana-transmitimos-el-amor-a-la-tierra/"),
+      changes: C15_CHANGES,
+    },
+    publicationDate: "2026-12-30",
+    ...images(
+      "the-first-greeting",
+      "An illustration from The First Greeting",
+      "A scene from the film The First Greeting",
     ),
   },
 ];
