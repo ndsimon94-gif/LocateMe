@@ -44,6 +44,8 @@ export type PodcastEpisode = {
   /** The listener prompt at the end of the episode. */
   prompt: string;
   credits: { text: string; href?: string }[];
+  /** LORE films that go with the episode without being in it. */
+  related?: { title: string; teller: string; slug: string; note?: string }[];
   /** ISO date (YYYY-MM-DD) the episode was released. Leave unset until then. */
   published?: string;
 };
@@ -57,8 +59,8 @@ export const PODCAST = {
   /** Said wherever the host is named, as in the episodes' show notes. */
   hostNote: "The storytellers speak in their own voices, from the original recordings.",
   description:
-    "LORE brings together people who may never have met, but whose stories speak to one another. Each episode begins with a voice from the archive and follows one question through memories, folk tales and family customs. Hear the storytellers in their own voices, then watch the films and read along at lorestories.org.",
-  questions: ["What was the first job anyone trusted you to do?", "How far back can you remember?", "Who first told you that story?"],
+    "On LORE, people who have never met take up the same question. A student in Kenya makes an eight disappear from her report card. A teenager in Nigeria has to keep a secret from the woman who taught her to tell the truth. Rowan brings together family memories, folk tales and oral histories, told in the voices of the people who lived them or learned them by heart. Then watch the films and read along at lorestories.org.",
+  questions: ["How far back do you remember?", "Who taught you to do your first job?", "What would you go back for if you had to leave home?"],
   author: "LORE, Living Oral Record Exchange",
   language: "en",
   categories: [["Society & Culture"], ["History"]] as string[][],
@@ -176,6 +178,98 @@ export const EPISODES: PodcastEpisode[] = [
     credits: [
       { text: "Rama and the Squirrel and The Meaning of Makara Sankranti, told by Dr. K. J. Sri from Guntur, Andhra Pradesh, India. LORE archive." },
       { text: "The Legend of Faust’s House, told by Honza Petřišče from Prague, Czech Republic, at Havel’s Bench in Lisbon. LORE archive." },
+    ],
+  },
+  {
+    number: 4,
+    slug: "the-truth-can-wait",
+    title: "The Truth Can Wait",
+    subtitle: "An eraser, a promise and an invitation to cook",
+    question: "Who made it easier for you to come back after a long silence?",
+    description:
+      "Esther Ngumbi can fix her report card with a single rub of an eraser. It’s the visit to the headmistress that’s going to be tricky. In eastern Nigeria, Okeoma Erojikwe’s father needs her to keep a secret. How do you lie to the woman who taught you to tell the truth?",
+    contentNote: "Includes the death of a grandparent.",
+    explicit: false,
+    audio: { src: audio("lore-04-the-truth-can-wait.mp3"), bytes: 26284843, duration: 1295 },
+    cover: { full: "/podcast/episode-4-cover.jpg", small: "/podcast/episode-4-cover-800.webp" },
+    chapters: [
+      { start: 0, title: "Opening" },
+      { start: 85.2, title: "The Missing Eight", teller: "Esther Ngumbi", slug: "the-missing-eight" },
+      { start: 735.7, title: "Come, Let’s Cook", teller: "Okeoma Erojikwe", slug: "come-lets-cook" },
+      { start: 1209.3, title: "Reflection and credits" },
+    ],
+    prompt: "Who made it easier for you to come back after a long silence? What did they ask you to do?",
+    credits: [
+      { text: "LORE’s films in Collection 16 draw from these same two performances. This episode uses the longer recordings, including a short opening passage from Esther’s story." },
+      { text: "The Missing Eight. Esther Ngumbi, Number 38 to 3, The Moth, 10 November 2015.", href: "https://www.themoth.org/stories/number-38-to-3" },
+      { text: "Come, Let’s Cook. Okeoma Erojikwe, Honest Colors, The Moth, 10 September 2020.", href: "https://www.themoth.org/stories/honest-colors" },
+    ],
+  },
+  {
+    number: 5,
+    slug: "someone-at-the-door",
+    title: "Someone at the Door",
+    subtitle: "A locked door, a bell and a stranger at a bus stop",
+    question: "Who would recognize you from just the first two words of a letter?",
+    description:
+      "In Uganda, a little girl reaches for a doorknob. Her father wants her to open the door. Her mother says to leave it shut. In Maine, a newly arrived family runs outside at the sound of a bell. And in Wellington, a knock at a motel door begins a friendship that survives a lost address.",
+    contentNote: "Includes family violence and memories of fleeing war.",
+    explicit: false,
+    audio: { src: audio("lore-05-someone-at-the-door.mp3"), bytes: 20573369, duration: 1008 },
+    cover: { full: "/podcast/episode-5-cover.jpg", small: "/podcast/episode-5-cover-800.webp" },
+    chapters: [
+      { start: 0, title: "Opening" },
+      { start: 82, title: "The Hand on the Doorknob", teller: "Primah Kwagala", slug: "the-hand-on-the-doorknob" },
+      { start: 391.2, title: "The First Doorbell", teller: "Abeny Kucha", slug: "the-first-doorbell" },
+      { start: 729.2, title: "Dear Adrienne", teller: "Amarjit Kaur with Sukhjit Khalsa", slug: "dear-adrienne" },
+      { start: 933.9, title: "Reflection and credits" },
+    ],
+    prompt: "Who would recognize you from just the first two words of a letter?",
+    credits: [
+      { text: "These excerpts follow the film edits from LORE Collections 15 and 16. The opening line comes from Abeny Kucha’s performance." },
+      { text: "The Hand on the Doorknob. Primah Kwagala, First Love, The Moth.", href: "https://www.themoth.org/stories/first-love" },
+      { text: "The First Doorbell. Abeny Kucha, The First Cow, The Moth, 4 June 2016.", href: "https://www.themoth.org/stories/the-first-cow" },
+      {
+        text: "Dear Adrienne. Amarjit Kaur with Sukhjit Khalsa, Looking for Adrianne Smith, Saga Sisterhood, Centre for Stories. Recorded at Bread & Butter, 14 August 2019. © 2019 Amarjit Kaur. The Centre for Stories spells the name “Adrianne”; the episode follows the account itself.",
+        href: "https://centreforstories.com/stories/saga-sisterhood/amarjit-kaur-looking-for-adrianne-smith/",
+      },
+    ],
+  },
+  {
+    number: 6,
+    slug: "what-the-water-left",
+    title: "What the Water Left",
+    subtitle: "A camera, a pair of shoes and a jar of sourdough starter",
+    question: "What’s one thing in your home that would take a whole story to explain?",
+    description:
+      "The first thing Sharon Cole forgets is the dog food. Brian Rasmussen turns back for a camera. In Boulder, a woman asks for her walking shoes. Four people remember the Colorado flood of September 2013, down to the last jar in a chef’s refrigerator.",
+    contentNote: "Includes flooding, evacuation and dementia care.",
+    explicit: false,
+    audio: { src: audio("lore-06-what-the-water-left.mp3"), bytes: 22988474, duration: 1127 },
+    cover: { full: "/podcast/episode-6-cover.jpg", small: "/podcast/episode-6-cover-800.webp" },
+    chapters: [
+      { start: 0, title: "Opening" },
+      { start: 75.9, title: "The sound of boulders", teller: "Sharon Cole" },
+      { start: 275.4, title: "The driveway bridge", teller: "Brian D. Rasmussen" },
+      { start: 495.3, title: "A pair of shoes", teller: "Katie Hanczaryk" },
+      { start: 746.3, title: "The starter", teller: "Deborah DeBord" },
+      { start: 1036.8, title: "Reflection and credits" },
+    ],
+    prompt: "What’s one thing in your home that would take a whole story to explain?",
+    related: [
+      { title: "Twelve Days on the Roof", teller: "Claudio Peralta", slug: "twelve-days-on-the-roof", note: "Santa Fe, Argentina, 2003. In Spanish with English subtitles." },
+      { title: "The Photograph the Water Spared", teller: "Gladys Barbatto", slug: "the-photograph-the-water-spared", note: "Santa Fe, Argentina, 2003. In Spanish with English subtitles." },
+    ],
+    credits: [
+      {
+        text: "Oral histories in this episode were accessed from the Carnegie Library for Local History, Boulder, Colorado. These interviews are part of the Maria Rogers Oral History Program. The original recordings are available under the Creative Commons Attribution-NonCommercial 4.0 International license.",
+        href: "https://creativecommons.org/licenses/by-nc/4.0/",
+      },
+      { text: "The podcast uses continuous excerpts in their original order within each passage, level-matched in the episode. No endorsement by the interview participants or the archive is implied." },
+      { text: "Oral history interview with Sharon Cole, 28 May 2014 (OH1962-V). Interviewed by Martha Dick. Recorded on video by Donald Dick. Archive transcript by Susan Becker.", href: "https://boulderarchive.marmot.org/boulder%3A148015" },
+      { text: "Oral History with Brian D. Rasmussen, 16 March 2015 (OH2014). Interviewed by Martha Dick. Recorded on video by Donald Dick. Archive transcript by John Dungan.", href: "https://boulderarchive.marmot.org/boulder%3A148652" },
+      { text: "Oral history interview with Katie Hanczaryk and Travis Weed, 31 December 2013 (OH1907-V). Katie Hanczaryk interviewed by Christina Ostrom. Recorded on video by Dorothy Ciarlo. Archive transcript by Kelly Crandall.", href: "https://boulderarchive.marmot.org/boulder%3A147873" },
+      { text: "Oral History with Deborah DeBord, 11 March 2014 (OH1939). Interviewed by Peg Brown. Recorded on video by Anne Marie Pois. Archive transcript by Dolly Gavino.", href: "https://boulderarchive.marmot.org/boulder%3A148638" },
     ],
   },
 ];

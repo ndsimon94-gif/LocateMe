@@ -132,6 +132,30 @@ export default function PodcastPage() {
                     })}
                   </ol>
 
+                  {e.related && (
+                    <>
+                      <h4 className={`label ${styles.relatedHead}`}>More from LORE</h4>
+                      <ul className={styles.related}>
+                        {e.related.map((r) => (
+                          <li key={r.slug}>
+                            <Link href={`/stories/${r.slug}`}>
+                              <span className={styles.chTitle}>
+                                {r.title}
+                                <small>
+                                  {r.teller}
+                                  {r.note ? `. ${r.note}` : ""}
+                                </small>
+                              </span>
+                              <span className={styles.film}>
+                                Watch the film <span aria-hidden="true">→</span>
+                              </span>
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    </>
+                  )}
+
                   <div className={styles.prompt}>
                     <p>{e.prompt}</p>
                     <Link href="/share" className="text-link">
