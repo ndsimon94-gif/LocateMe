@@ -9830,7 +9830,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-72.02, -17.03],
     language: L.es,
-    duration: 147,
+    duration: 157,
     description:
       "Renato is a boy on a bare stage in Mollendo, facing three hundred listeners and one microphone. He has to call a football match that nobody has ever played.",
     storyContext: [
@@ -9871,7 +9871,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [141.65, 42.82],
     language: { code: "ain", name: "Ainu (Chitose)", endonym: "Aynu itak" },
-    duration: 335,
+    duration: 345,
     description:
       "The words her brother uses to offer her child work are the same ones he used the day her husband disappeared. A mother prepares two balls of thread.",
     storyContext: [
@@ -9912,7 +9912,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [0.95, 5.85],
     language: { code: "ee", name: "Ewe", endonym: "Eʋegbe" },
-    duration: 236,
+    duration: 246,
     description:
       "Grandfather makes heads for all the animals. Crab is an excellent shopkeeper until a friend wants the one thing he has put aside for himself.",
     storyContext: [
@@ -9953,7 +9953,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-73.83, -41.87],
     language: L.es,
-    duration: 181,
+    duration: 190,
     description:
       "The sea drains away under a fishing boat. To find out what has happened to the children at home, Natividad must walk across the sea floor.",
     storyContext: [
@@ -9994,7 +9994,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-135.33, 57.05],
     language: { code: "tli", name: "Tlingit", endonym: "Lingít" },
-    duration: 392,
+    duration: 402,
     description:
       "Something has been stealing bait off the halibut lines. The fishermen need someone who can feel even the slightest touch.",
     storyContext: [
@@ -10035,7 +10035,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-70.26, 43.66],
     language: L.en,
-    duration: 307,
+    duration: 317,
     description:
       "Abeny warms milk in her first apartment in Maine. When a sound sends her family running, each child already knows what to do.",
     storyContext: [
@@ -10076,7 +10076,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [-1.7, 43.23],
     language: { code: "eu", name: "Basque", endonym: "Euskara" },
-    duration: 57,
+    duration: 66,
     description:
       "An errand, a stream, a farmhouse chimney. Elvira needs less than a minute to tell what happened at Argata.",
     storyContext: [
@@ -10117,7 +10117,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [4.2, 36.78],
     language: { code: "kab", name: "Kabyle", endonym: "Taqbaylit" },
-    duration: 389,
+    duration: 399,
     description:
       "How much bread would you set aside for a man who could eat an enormous fish in one sitting? Noah has a ship to build and a giant to feed.",
     storyContext: [
@@ -10158,7 +10158,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-82.38, 23.13],
     language: L.es,
-    duration: 134,
+    duration: 143,
     description:
       "Karla has waited years for a bicycle. At the university in Havana, the only thing between her and the handlebars is a lap around the building.",
     storyContext: [
@@ -10199,7 +10199,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [90.1, 27.0],
     language: { code: "tsj", name: "Tsangla", endonym: "Tshangla" },
-    duration: 203,
+    duration: 212,
     description:
       "A king is determined to make a young man fail. After a test at the top of a fortress, the next challenge is to speak a language he has three days to learn.",
     storyContext: [
@@ -10240,7 +10240,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-91.32, 14.85],
     language: { code: "quc", name: "K’iche’", endonym: "K’iche’" },
-    duration: 100,
+    duration: 110,
     description:
       "A prisoner survives on scraps of hide. After his release he must face a monster and then a much quieter ordeal at home.",
     storyContext: [
@@ -10281,7 +10281,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [31.8, -11.9],
     language: { code: "leb", name: "Bisa", endonym: "Ichibisa" },
-    duration: 219,
+    duration: 229,
     description:
       "Two children serve as soldiers, four follow their father everywhere and the seventh cleans up. The interviewer needs help solving Laudon’s riddle.",
     storyContext: [
@@ -10322,7 +10322,7 @@ export const STORIES: Story[] = [
     region: "Oceania",
     coordinates: [167.5, -14.27],
     language: { code: "wwo", name: "Dorig", endonym: "Dorig" },
-    duration: 586,
+    duration: 596,
     description:
       "Two tiny figures playing with flowers offer to lift a fisherman’s canoe. When they come to his aid again, he finds that protection has a terrible cost.",
     storyContext: [
@@ -10363,7 +10363,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [21.17, 42.66],
     language: { code: "sq", name: "Albanian", endonym: "Shqip" },
-    duration: 200,
+    duration: 210,
     description:
       "In March 1998, women in Pristina set out for Drenica holding loaves of bread. Albertina remembers where the police stopped them.",
     storyContext: [
@@ -10404,7 +10404,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [44.27, 46.31],
     language: { code: "xal", name: "Kalmyk", endonym: "Хальмг келн" },
-    duration: 141,
+    duration: 151,
     description:
       "Seryatir recognizes the girl beside a well. When he tries to ride on, his horse cannot move. A small detail about a whip takes on new meaning.",
     storyContext: [
@@ -10445,7 +10445,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [32.58, 0.35],
     language: L.en,
-    duration: 279,
+    duration: 288,
     description:
       "Primah’s father taught her to look people in the eye. On Christmas Eve he calls through a window, asking her to open a door her mother has locked.",
     storyContext: [
@@ -10486,7 +10486,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [35.23, 31.78],
     language: { code: "rmt", name: "Domari", endonym: "Domari" },
-    duration: 217,
+    duration: 226,
     description:
       "A sheikh’s son follows Ghazzale’s community to Iraq. The cost of separating the two becomes clear to his father only when his own son falls ill.",
     storyContext: [
@@ -10527,7 +10527,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-60.52, -31.73],
     language: L.es,
-    duration: 221,
+    duration: 231,
     description:
       "Evangelina remembers what her father asked of her. As a keeper of Chaná words and memories, she opens the classes to people far beyond Paraná.",
     storyContext: [
