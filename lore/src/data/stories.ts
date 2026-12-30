@@ -1007,7 +1007,7 @@ export const STORIES: Story[] = [
     community: "Bemba-speaking people of northern Zambia",
     place: "Malole, Northern Province",
     coordinates: [31.3, -10.1],
-    duration: 278,
+    duration: 264,
     description:
       "Three wives go looking for a hunter who has not come home. One can gather, one can join, and one can give life.",
     storyContext: [
@@ -1036,7 +1036,7 @@ export const STORIES: Story[] = [
     community: "Bemba-speaking people of northern Zambia",
     place: "Ilondola, Northern Province",
     coordinates: [32.05, -10.58],
-    duration: 407,
+    duration: 403,
     description:
       "In a time of famine, Kalulu the Hare finds a tree he cannot climb and a friend he can cheat.",
     storyContext: [
@@ -1060,7 +1060,7 @@ export const STORIES: Story[] = [
     community: "Bemba-speaking people of Luapula",
     place: "Mkomba Village, Luapula Province",
     coordinates: [28.95, -10.2],
-    duration: 570,
+    duration: 567,
     description:
       "A jealous young wife goes to the graveyard to fight the wife who died before her. Then the dead decide to answer.",
     storyContext: [
@@ -1084,7 +1084,7 @@ export const STORIES: Story[] = [
     community: "Bemba-speaking people of Luapula",
     place: "Mbereshi, Luapula Province",
     coordinates: [28.73, -9.73],
-    duration: 406,
+    duration: 400,
     description:
       "A child is warned before his birth to stay silent, so that he may see how cruel the world is.",
     storyContext: [
@@ -1324,7 +1324,7 @@ export const STORIES: Story[] = [
     coordinates: [10.18, 44.08],
     language: L.it,
     subtitleLanguages: [L.en],
-    duration: 199,
+    duration: 192,
     description:
       "In the Apuan Alps, shimmering stones and moonlit caves inspired tales of fairies. Antonia recalls the gifts of their enchanted cloth, and how human greed drove them away forever.",
     storyContext: [
@@ -1636,7 +1636,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [132.75, -3.55],
     language: L.kgv,
-    duration: 284,
+    duration: 258,
     description:
       "A dog chases a cassowary from the forest into the sea. Their journey becomes a legend of the islands, shoals and stones of Karas.",
     storyContext: [
@@ -2007,7 +2007,7 @@ export const STORIES: Story[] = [
     region: "Oceania",
     coordinates: [145.78, -4.92],
     language: L.mjk,
-    duration: 370,
+    duration: 364,
     description:
       "Two brothers travel along the coast in their canoes. They find places to stay, and their descendants remember how their families came to live there.",
     storyContext: [
@@ -2089,7 +2089,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [132.7, -3.5],
     language: L.urn,
-    duration: 502,
+    duration: 498,
     description:
       "From choosing a tree to bringing a finished canoe to the sea, a speaker describes knowledge held in hands, tools, and the work of a whole community.",
     storyContext: [
@@ -2875,7 +2875,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [124.9, 1.3],
     language: L.tdn,
-    duration: 432,
+    duration: 418,
     description:
       "An elder remembers mapalus, collective work, and how community sustained her through the uncertainty of the Permesta years.",
     storyContext: [
@@ -2916,7 +2916,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [121.6, 16.3],
     language: L.atz,
-    duration: 236,
+    duration: 214,
     description:
       "An Arta elder is invited to offer wedding advice. He passes on lessons about commitment, reconciliation and growing old together.",
     storyContext: [
@@ -3377,7 +3377,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-73.96, 40.71],
     language: L.yi,
-    duration: 410,
+    duration: 401,
     description:
       "In Williamsburg, speak rich Satmar Yiddish and strangers will soon work out who your family is. Suri tells three stories of a very small world.",
     storyContext: [
@@ -4006,7 +4006,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [108.94, 34.34],
     language: L.cmn,
-    duration: 631,
+    duration: 622,
     description:
       "A storyteller in Xi’an retells the old legend of Hua Mulan, who took her father’s place in the army, and asks what it says about the equality of women and men.",
     storyContext: [
@@ -4170,7 +4170,7 @@ export const STORIES: Story[] = [
     region: "Oceania",
     coordinates: [151.95, -4.5],
     language: L.tlq,
-    duration: 510,
+    duration: 498,
     description:
       "Dog and Wallaby once walked on four legs and were good friends, until Dog invited Wallaby to swim across the sea.",
     storyContext: [
@@ -4419,7 +4419,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [97.5, 25.3],
     language: L.kac,
-    duration: 228,
+    duration: 223,
     description:
       "At the village fish-pond festival, a poor widow’s son is ashamed of his mother’s torn basket, and gives his best fish to others.",
     storyContext: [
@@ -4624,7 +4624,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [110.5, 33.5],
     language: L.cmn,
-    duration: 481,
+    duration: 474,
     description:
       "Zhu Yingtai dresses as a boy to study, and comes to love her schoolmate Liang Shanbo. The storyteller calls it “our Chinese Romeo and Juliet.”",
     storyContext: [
@@ -5200,7 +5200,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [-5.05, 50.26],
     language: L.kw,
-    duration: 254,
+    duration: 248,
     description:
       "Elizabeth’s mother brought Cornish home from evening classes. Asking for salt at the dinner table was one way a whole family learned to speak it.",
     storyContext: [
@@ -6143,7 +6143,7 @@ export const STORIES: Story[] = [
     region: "Asia",
     coordinates: [133.0, -3.5],
     language: L.urn,
-    duration: 190,
+    duration: 184,
     description:
       "Each morning the children need money for school. In this Uruangnirin conversation from the Karas Islands in Indonesia, their mother walks her listener through the cost of a day’s work selling snacks. There’s the rice, the oil, the fish and even the petrol for the boat.",
     storyContext: [
@@ -6512,7 +6512,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [14.25, 40.84],
     language: { code: "nap", name: "Neapolitan", endonym: "Napulitano" },
-    duration: 59,
+    duration: 57,
     description:
       "Foffo checks that the camera is running and launches straight into a portrait of the Quartieri Spagnoli. In a few breaths he takes in the people, the food, the view of Vesuvius and the weather, which he concedes is occasionally less than perfect.",
     storyContext: [
@@ -7086,7 +7086,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [-3.53, 50.4],
     language: { code: "en", name: "English (Devon)" },
-    duration: 206,
+    duration: 202,
     description:
       "At fifteen he went into shipbuilding. He remembers how deep a steam saw could cut and how the apprentices dealt with an elm trunk that was deeper still. Two slices of that great tree would become the keel of a boat.",
     storyContext: [
@@ -7250,7 +7250,7 @@ export const STORIES: Story[] = [
     region: "Oceania",
     coordinates: [145.78, -4.9],
     language: L.mjk,
-    duration: 128,
+    duration: 124,
     description:
       "A woman speaking Matukar Panau remembers being in school when the Japanese came. She broke her hand jumping from a window. By the time the girls reached the bush, their mothers had gone ahead.",
     storyContext: [
@@ -7619,7 +7619,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [4.0, 50.9],
     language: { code: "nl", name: "Haaltert dialect (East Flemish)", endonym: "Haalterts" },
-    duration: 143,
+    duration: 136,
     description:
       "Yorick has a few pages of notes in case he forgets anything. The words themselves come easily. At home, listening to his father and the neighbours, he learned a way of speaking that nobody had set out to teach him.",
     storyContext: [
@@ -10346,7 +10346,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [31.8, -11.9],
     language: { code: "leb", name: "Bisa", endonym: "Ichibisa" },
-    duration: 229,
+    duration: 224,
     description:
       "Two children serve as soldiers, four follow their father everywhere and the seventh cleans up. The interviewer needs help solving Laudon’s riddle.",
     storyContext: [

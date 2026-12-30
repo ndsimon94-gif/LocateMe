@@ -59,7 +59,5 @@ export const BRING_IN_THE_SALTED_FISH: TranscriptSegment[] = [
   { start: 170.84, end: 171.96, english: "No, it’s raining." },
   { start: 171.98, end: 173.77, english: "It’s raining over there. See?" },
   { start: 173.79, end: 175.03, english: "– Yeah. – Okay?" },
-  { start: 175.05, end: 177.12, english: "– Run! – Let’s go!" },
-  { start: 177.14, end: 178.43, english: "– Okay." },
-  { start: 180.48, end: 182.09, english: "Turn that thing off first!" },
-];
+  { start: 175.05, end: 176.95, english: "– Run! – Let’s go!" },
+    ];
