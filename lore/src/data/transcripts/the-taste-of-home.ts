@@ -38,5 +38,5 @@ export const TASTE_OF_HOME: TranscriptSegment[] = [
   { start: 171.21, end: 174.37, english: "Everything bothers them." },
   { start: 174.37, end: 177.98, english: "Bye! See you next time, or who knows when." },
   { start: 177.98, end: 181.5, english: "I don’t know what lies ahead, but see you soon." },
-  { start: 181.5, end: 189.21, english: "[She repeats her farewell in Spanish.] [Interviewer] Great!" },
+  { start: 181.5, end: 186.87, english: "[She repeats her farewell in Spanish.]" },
 ];

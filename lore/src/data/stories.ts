@@ -403,6 +403,9 @@ const CATHERINE = {
  * Zambia (Open Book Publishers, 2013) under CC BY 3.0. LORE reframed the
  * picture, revised the subtitles and added titles.
  */
+/** Added to the changes of films trimmed of recording chatter and slips. */
+const TRIMMED = " Recording chatter, prompts and slips of the tongue trimmed.";
+
 const CANCEL_1989 = {
   region: "Africa" as const,
   country: "Zambia",
@@ -871,7 +874,7 @@ export const STORIES: Story[] = [
     coordinates: [14.42, 50.08],
     language: L.en,
     subtitleLanguages: [L.en],
-    duration: 545,
+    duration: 469,
     description:
       "A centuries-old Prague legend of alchemy, human greed and the price of a pact with the devil.",
     storyContext: [
@@ -1017,6 +1020,7 @@ export const STORIES: Story[] = [
     themes: ["Marriage", "Jealousy", "Song", "Life and death", "Family"],
     storyType: ["Folktale", "Teaching Story"],
     transcript: THREE_WIVES,
+    source: { ...CANCEL_1989.source, changes: CANCEL_1989.source.changes + TRIMMED },
     ...images(
       "the-three-wives-who-sang-a-man-back-to-life",
       "Elizabeth (Bana Chinondo) telling the story",
@@ -1046,6 +1050,7 @@ export const STORIES: Story[] = [
     themes: ["Trickery", "Friendship", "Famine", "Animals", "Consequences"],
     storyType: ["Folktale", "Teaching Story"],
     transcript: HARE_WHO_TOOK_OFF_HIS_SKIN,
+    source: { ...CANCEL_1989.source, changes: CANCEL_1989.source.changes + TRIMMED },
     ...images("the-hare-who-took-off-his-skin", "Henry Chakobe telling the story", "Henry Chakobe seated outdoors, telling the story"),
     pullQuote: "If you deal cunningly with your friend, he will deal cunningly with you.",
   },
@@ -1070,6 +1075,7 @@ export const STORIES: Story[] = [
     themes: ["Jealousy", "Marriage", "Ancestors", "Song", "Community"],
     storyType: ["Folktale", "Teaching Story"],
     transcript: WIFE_WHO_FOUGHT_A_GHOST,
+    source: { ...CANCEL_1989.source, changes: CANCEL_1989.source.changes + TRIMMED },
     ...images("the-wife-who-fought-a-ghost", "Luva Kombe telling the story", "Luva Kombe seated outdoors, telling the story"),
     pullQuote: "I died long ago, yet you follow me.",
   },
@@ -1094,6 +1100,7 @@ export const STORIES: Story[] = [
     themes: ["Silence", "Injustice", "Childhood", "Proverbs", "Family"],
     storyType: ["Folktale", "Teaching Story"],
     transcript: THE_WORLD_IS_CRUEL,
+    source: { ...CANCEL_1989.source, changes: CANCEL_1989.source.changes + TRIMMED },
     ...images("the-world-is-cruel", "Paolo Kaoma telling the story", "Paolo Kaoma seated outdoors, telling the story"),
     pullQuote: "Truly, I was told that the world is cruel.",
   },
@@ -1117,6 +1124,7 @@ export const STORIES: Story[] = [
     themes: ["Trickery", "Power", "Animals", "Pride", "Clothing"],
     storyType: ["Folktale"],
     transcript: LION_WHO_POUNDED_BARK_CLOTH,
+    source: { ...CANCEL_1989.source, changes: CANCEL_1989.source.changes + TRIMMED },
     ...images("the-lion-who-pounded-bark-cloth", "Stanley Kalumba telling the story", "Stanley Kalumba seated outdoors, telling the story"),
     pullQuote: "A slave dies with his words in his mouth.",
   },
@@ -1182,7 +1190,7 @@ export const STORIES: Story[] = [
     coordinates: [3.38, 6.52],
     language: L.yo,
     subtitleLanguages: [L.en],
-    duration: 524,
+    duration: 503,
     description:
       "Yeyemoolu, the first queen of the Ooni of Ife, supports her husband with devotion, until that devotion is met with betrayal.",
     storyContext: [
@@ -1207,7 +1215,7 @@ export const STORIES: Story[] = [
         url: "https://creativecommons.org/licenses/by-sa/4.0/",
       },
       changes:
-        "Adapted by LORE: edited introduction, English subtitles, titles and sound levels. The English is LORE's best interpretation; corrections are welcome.",
+        "Adapted by LORE: edited introduction, English subtitles, titles and sound levels. The English is LORE's best interpretation; corrections are welcome." + TRIMMED,
     },
     ...images(
       "yeyemoolu-the-queen-who-became-a-well",
@@ -1330,7 +1338,7 @@ export const STORIES: Story[] = [
     storyContext: [
       "In the Apuan Alps, shimmering stones and moonlit caves inspired tales of fairies. Antonia recalls the gifts of their enchanted cloth, and how human greed drove them away forever.",
       "In Forno's tradition, she explains, the fairies were not the usual sort: they were ordinary women who grew tired of men and went away to live in the onyx quarry.",
-      "The opening words are by the interviewer, Walter Fiani. The English subtitles are LORE's best interpretation of the Italian. If you spot something we got wrong, we'd be glad to hear from you.",
+      "The English subtitles are LORE's best interpretation of the Italian. If you spot something we got wrong, we'd be glad to hear from you.",
     ],
     themes: ["Fairies", "Greed", "Gifts", "Mountains", "Moonlight"],
     storyType: ["Legend", "Story of Place", "Memory"],
@@ -1345,7 +1353,7 @@ export const STORIES: Story[] = [
       publication: { title: "Wikimedia Commons" },
       license: BY_SA_4,
       changes:
-        "Adapted by LORE: titles, English subtitles and sound levels; the interview footage is kept in full. The English is LORE's best interpretation; corrections are welcome.",
+        "Adapted by LORE: titles, English subtitles and sound levels; the interview is trimmed of a false start. The English is LORE's best interpretation; corrections are welcome.",
     },
     ...images(
       "the-fairies-of-the-apuan-alps",
@@ -1654,7 +1662,7 @@ export const STORIES: Story[] = [
         url: "https://doi.org/10.48564/unibafd-z9wt8-jwd54",
       },
       license: BY_4,
-      changes: MULTI_CAST_CHANGES,
+      changes: MULTI_CAST_CHANGES + TRIMMED,
     },
     ...images(
       "the-cassowary-and-the-dog",
@@ -2025,7 +2033,7 @@ export const STORIES: Story[] = [
         url: "https://doi.org/10.48564/unibafd-0sa31-g8r71",
       },
       license: BY_4,
-      changes: MULTI_CAST_CHANGES,
+      changes: MULTI_CAST_CHANGES + TRIMMED,
     },
     ...images(
       "where-the-smoke-rose",
@@ -2107,7 +2115,7 @@ export const STORIES: Story[] = [
         url: "https://doi.org/10.48564/unibafd-jyv7d-5hk35",
       },
       license: BY_4,
-      changes: MULTI_CAST_CHANGES,
+      changes: MULTI_CAST_CHANGES + TRIMMED,
     },
     ...images(
       "a-canoe-from-the-forest",
@@ -2893,7 +2901,7 @@ export const STORIES: Story[] = [
         url: "https://doi.org/10.48564/unibafd-1nkkj-f9352",
       },
       license: BY_4,
-      changes: MULTI_CAST_CHANGES,
+      changes: MULTI_CAST_CHANGES + TRIMMED,
     },
     ...images(
       "the-strength-of-working-together",
@@ -2921,7 +2929,7 @@ export const STORIES: Story[] = [
       "An Arta elder is invited to offer wedding advice. He passes on lessons about commitment, reconciliation and growing old together.",
     storyContext: [
       "An Arta elder is invited to offer wedding advice. He passes on lessons about commitment, reconciliation and growing old together.",
-      "This is a wedding blessing given at an interviewer’s request, not a recording of a wedding. The interviewer’s pauses are noted in brackets.",
+      "This is a wedding blessing given at an interviewer’s request, not a recording of a wedding.",
       MULTI_CAST_NOTE,
     ],
     themes: ["Marriage", "Love", "Elders", "Advice", "Family"],
@@ -2934,7 +2942,7 @@ export const STORIES: Story[] = [
         url: "https://doi.org/10.48564/unibafd-c0jd0-7qt52",
       },
       license: BY_4,
-      changes: MULTI_CAST_CHANGES,
+      changes: MULTI_CAST_CHANGES + TRIMMED,
     },
     ...images(
       "until-we-grow-old",
@@ -3293,7 +3301,7 @@ export const STORIES: Story[] = [
     region: "South America",
     coordinates: [-57.3, -25.3],
     language: L.gn,
-    duration: 197,
+    duration: 194,
     description:
       "María left Paraguay for Argentina in search of a better life. In Guarani, María tells what is missed most: family, language and a mother’s cooking.",
     storyContext: [
@@ -3311,7 +3319,7 @@ export const STORIES: Story[] = [
         url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_María_speaking_Guarani.webm",
       },
       license: BY_SA_4,
-      changes: WIKITONGUES_CHANGES,
+      changes: WIKITONGUES_CHANGES + TRIMMED,
     },
     ...images(
       "the-taste-of-home",
@@ -3395,7 +3403,7 @@ export const STORIES: Story[] = [
         url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Suri_speaking_Yiddish.webm",
       },
       license: BY_SA_4,
-      changes: WIKITONGUES_CHANGES,
+      changes: WIKITONGUES_CHANGES + TRIMMED,
     },
     ...images(
       "a-small-world-in-yiddish",
@@ -4024,7 +4032,7 @@ export const STORIES: Story[] = [
         url: "https://doi.org/10.48564/unibafd-bxcvm-m9e27",
       },
       license: BY_4,
-      changes: MULTI_CAST_CHANGES,
+      changes: MULTI_CAST_CHANGES + TRIMMED,
     },
     ...images(
       "mulan-in-the-storytellers-words",
@@ -4188,7 +4196,7 @@ export const STORIES: Story[] = [
         url: "https://doi.org/10.48564/unibafd-h1wq5-wzh05",
       },
       license: BY_4,
-      changes: MULTI_CAST_CHANGES,
+      changes: MULTI_CAST_CHANGES + TRIMMED,
     },
     ...images(
       "why-the-wallaby-leaps",
@@ -4437,7 +4445,7 @@ export const STORIES: Story[] = [
         url: "https://doi.org/10.48564/unibafd-jav5f-paa07",
       },
       license: BY_4,
-      changes: MULTI_CAST_FILM_CHANGES,
+      changes: MULTI_CAST_FILM_CHANGES + TRIMMED,
     },
     ...images(
       "a-mothers-love",
@@ -4642,7 +4650,7 @@ export const STORIES: Story[] = [
         url: "https://doi.org/10.48564/unibafd-bxcvm-m9e27",
       },
       license: BY_4,
-      changes: MULTI_CAST_FILM_CHANGES,
+      changes: MULTI_CAST_FILM_CHANGES + TRIMMED,
     },
     ...images(
       "the-butterfly-lovers",
@@ -4954,7 +4962,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-73.19, 19.85],
     language: L.ht,
-    duration: 263,
+    duration: 262,
     description:
       "Castelline thought the trip to Miami was a two-week family visit. Then the door closed, and Castelline did not see their father again for ten years.",
     storyContext: [
@@ -4972,7 +4980,7 @@ export const STORIES: Story[] = [
         url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Castelline_speaking_Haitian_Creole.webm",
       },
       license: BY_SA_4,
-      changes: WIKITONGUES_ILLUSTRATED_CHANGES,
+      changes: WIKITONGUES_ILLUSTRATED_CHANGES + TRIMMED,
     },
     ...images(
       "finding-my-voice-again",
@@ -5218,7 +5226,7 @@ export const STORIES: Story[] = [
         url: "https://commons.wikimedia.org/?curid=150887038",
       },
       license: BY_3,
-      changes: WIKITONGUES_ANIMATED_CHANGES,
+      changes: WIKITONGUES_ANIMATED_CHANGES + TRIMMED,
     },
     ...images(
       "pass-me-the-salt-in-cornish",
@@ -5938,7 +5946,7 @@ export const STORIES: Story[] = [
     region: "Africa",
     coordinates: [-8.22, 4.6],
     language: { code: "klu", name: "Klao (Kru)" },
-    duration: 153,
+    duration: 150,
     description:
       "John J. Sikloh teaches at P. G. Wollor School in Grand Cess. Outside, with birds calling over his shoulder, he introduces the people who farm, fish, teach and build in his town. Then he turns to the water.",
     storyContext: [
@@ -5956,7 +5964,7 @@ export const STORIES: Story[] = [
         url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_John_speaking_Klao.webm",
       },
       license: BY_SA_4,
-      changes: WIKITONGUES_FILM_CHANGES,
+      changes: WIKITONGUES_FILM_CHANGES + TRIMMED,
     },
     publicationDate: "2026-12-29",
     ...images(
@@ -6148,7 +6156,7 @@ export const STORIES: Story[] = [
       "Each morning the children need money for school. In this Uruangnirin conversation from the Karas Islands in Indonesia, their mother walks her listener through the cost of a day’s work selling snacks. There’s the rice, the oil, the fish and even the petrol for the boat.",
     storyContext: [
       "Each morning the children need money for school. In this Uruangnirin conversation from the Karas Islands in Indonesia, their mother walks her listener through the cost of a day’s work selling snacks. There’s the rice, the oil, the fish and even the petrol for the boat.",
-      "Then the rain starts. There’s salted fish on the roof and washing on the line. Listen for the laughter as the two women try to decide when to run, and for one last instruction about the recorder.",
+      "Then the rain starts. There’s salted fish on the roof and washing on the line. Listen for the laughter as the two women try to decide when to run.",
       MULTI_CAST_FILM_NOTE,
     ],
     themes: ["Work", "Mothers", "Money", "Everyday Life"],
@@ -6161,7 +6169,7 @@ export const STORIES: Story[] = [
         url: "https://doi.org/10.48564/unibafd-jyv7d-5hk35",
       },
       license: BY_4,
-      changes: MULTI_CAST_FILM_CHANGES,
+      changes: MULTI_CAST_FILM_CHANGES + TRIMMED,
     },
     publicationDate: "2026-12-29",
     ...images(
@@ -6514,9 +6522,9 @@ export const STORIES: Story[] = [
     language: { code: "nap", name: "Neapolitan", endonym: "Napulitano" },
     duration: 57,
     description:
-      "Foffo checks that the camera is running and launches straight into a portrait of the Quartieri Spagnoli. In a few breaths he takes in the people, the food, the view of Vesuvius and the weather, which he concedes is occasionally less than perfect.",
+      "Foffo launches straight into a portrait of the Quartieri Spagnoli. In a few breaths he takes in the people, the food, the view of Vesuvius and the weather, which he concedes is occasionally less than perfect.",
     storyContext: [
-      "Foffo checks that the camera is running and launches straight into a portrait of the Quartieri Spagnoli. In a few breaths he takes in the people, the food, the view of Vesuvius and the weather, which he concedes is occasionally less than perfect.",
+      "Foffo launches straight into a portrait of the Quartieri Spagnoli. In a few breaths he takes in the people, the food, the view of Vesuvius and the weather, which he concedes is occasionally less than perfect.",
       "Recorded in the neighbourhood in 2017, this little invitation in Neapolitan keeps the quick changes of direction in his speech. Painted tile scenes give way to photographs of the city before Foffo turns back to his friends.",
       WIKITONGUES_FILM_NOTE,
     ],
@@ -6530,7 +6538,7 @@ export const STORIES: Story[] = [
         url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Foffo_speaking_Neapolitan.webm",
       },
       license: BY_SA_4,
-      changes: WIKITONGUES_FILM_CHANGES,
+      changes: WIKITONGUES_FILM_CHANGES + TRIMMED,
     },
     publicationDate: "2026-12-29",
     ...images(
@@ -7104,7 +7112,7 @@ export const STORIES: Story[] = [
         url: "https://doi.org/10.48564/unibafd-4nays-jwa80",
       },
       license: PUBLIC_DOMAIN,
-      changes: MULTI_CAST_FILM_CHANGES,
+      changes: MULTI_CAST_FILM_CHANGES + TRIMMED,
     },
     publicationDate: "2026-12-29",
     ...images(
@@ -7268,7 +7276,7 @@ export const STORIES: Story[] = [
         url: "https://doi.org/10.48564/unibafd-0sa31-g8r71",
       },
       license: BY_4,
-      changes: MULTI_CAST_FILM_CHANGES,
+      changes: MULTI_CAST_FILM_CHANGES + TRIMMED,
     },
     publicationDate: "2026-12-29",
     ...images(
@@ -7637,7 +7645,7 @@ export const STORIES: Story[] = [
         url: "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Yorick_speaking_Oiltjers_Dutch.webm",
       },
       license: BY_SA_4,
-      changes: WIKITONGUES_FILM_CHANGES,
+      changes: WIKITONGUES_FILM_CHANGES + TRIMMED,
     },
     publicationDate: "2026-12-29",
     ...images(
@@ -10364,7 +10372,7 @@ export const STORIES: Story[] = [
         url: "https://doi.org/10.11647/OBP.0033.04",
       },
       license: BY_3,
-      changes: C15_CHANGES,
+      changes: C15_CHANGES + TRIMMED,
     },
     publicationDate: "2026-12-30",
     ...images(
@@ -11084,7 +11092,7 @@ export const STORIES: Story[] = [
     region: "North America",
     coordinates: [-82.44, 27.96],
     language: L.es,
-    duration: 164,
+    duration: 153,
     description:
       "A stolen supper brings a voice to the corner, then up the steps, then inside the house. Listen to the boy who knows the words without having heard the story.",
     storyContext: [
@@ -11102,7 +11110,7 @@ export const STORIES: Story[] = [
         url: "https://www.loc.gov/item/flwpa000196/",
       },
       license: LOC_WPA_FLORIDA,
-      changes: C14_LOC_CHANGES,
+      changes: C14_LOC_CHANGES + TRIMMED,
     },
     publicationDate: "2026-12-30",
     ...images(
@@ -11330,7 +11338,7 @@ export const STORIES: Story[] = [
     region: "Europe",
     coordinates: [-2.98, 43.33],
     language: { code: "eu", name: "Basque (Western dialect)", endonym: "Euskara" },
-    duration: 116,
+    duration: 115,
     description:
       "Start with a question about what their mother used to tell them. One sister offers flying pigs, then a cat that speaks. Her sister knows exactly who will turn up the next day with a broken arm.",
     storyContext: [
@@ -11348,7 +11356,7 @@ export const STORIES: Story[] = [
         url: "https://ahotsak.eus/leioa/pasarteak/loa-001-005/",
       },
       license: AHOTSAK_SA,
-      changes: C16_SA_CHANGES,
+      changes: C16_SA_CHANGES + TRIMMED,
     },
     publicationDate: "2026-12-30",
     ...images(
