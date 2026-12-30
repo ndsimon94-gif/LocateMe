@@ -29,7 +29,10 @@ function notes(e: PodcastEpisode) {
     `<p>${esc(e.description)}</p>`,
     `<p>Hosted by ${esc(PODCAST.host)}. ${esc(PODCAST.hostNote)} Music and production by LORE, Living Oral Record Exchange.</p>`,
     `<p>Chapters</p><pre>${esc(chaptersText(e))}</pre>`,
-    `<p>Watch and read along</p><ul>${films}</ul>`,
+    films ? `<p>Watch and read along</p><ul>${films}</ul>` : "",
+    e.related?.length
+      ? `<p>More from LORE</p><ul>${e.related.map((r) => `<li><a href="${absolute(`/stories/${r.slug}`)}">${esc(r.title)}</a>, ${esc(r.teller)}${r.note ? `. ${esc(r.note)}` : ""}</li>`).join("")}</ul>`
+      : "",
     `<p>${esc(e.prompt)} Share a story with LORE at <a href="${absolute("/share")}">${absolute("/share")}</a></p>`,
     `<p>Recording credits</p><ul>${credits}</ul>`,
     `<p><a href="${page}">${page}</a></p>`,
