@@ -1,0 +1,187 @@
+/* ── Play button ── */
+.play {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.play > span:last-child {
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+.play small {
+  font-weight: 400;
+  font-size: 0.8rem;
+  color: var(--ink-3);
+  margin-top: 0.15rem;
+}
+.playIcon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--clay);
+  color: #fff;
+  transition: transform 300ms var(--ease), background 300ms var(--ease);
+}
+:global(.dark) .playIcon {
+  background: var(--ember);
+  color: var(--night);
+}
+.play:hover .playIcon {
+  transform: scale(1.06);
+}
+
+/* ── Chapter times ── */
+.chapterTime {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.82rem;
+  padding: 0.3rem 0.55rem;
+  border: 1px solid var(--rule-strong);
+  border-radius: 999px;
+  background: none;
+  color: var(--ink-2);
+  cursor: pointer;
+  min-width: 4.2rem;
+  transition: border-color 200ms, color 200ms, background 200ms;
+}
+.chapterTime:hover {
+  border-color: var(--clay);
+  color: var(--clay);
+}
+.chapterTime[data-on] {
+  border-color: var(--clay);
+  background: var(--clay);
+  color: #fff;
+}
+
+/* ── Bar along the bottom ── */
+.spacer {
+  height: 88px;
+}
+.bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.7rem var(--gutter);
+  padding-bottom: calc(0.7rem + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--night-rule);
+  box-shadow: 0 -18px 40px rgba(0, 0, 0, 0.25);
+}
+.barCover {
+  width: 48px;
+  height: 48px;
+  border-radius: 4px;
+  flex: none;
+}
+.barPlay {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 0;
+  background: var(--ember);
+  color: var(--night);
+  cursor: pointer;
+}
+.barInfo {
+  min-width: 0;
+  flex: 0 1 16rem;
+}
+.barInfo p {
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.barKicker {
+  font-family: var(--font-sans);
+  font-size: 0.66rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ember);
+}
+.barTitle {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+}
+.barSeek {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-3);
+}
+.barSeek input {
+  flex: 1;
+  appearance: none;
+  height: 3px;
+  border-radius: 3px;
+  background: linear-gradient(to right, var(--ember) var(--p), var(--night-rule) var(--p));
+  cursor: pointer;
+}
+.barSeek input::-webkit-slider-thumb {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--night-ink);
+}
+.barSeek input::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--night-ink);
+}
+.barSkip {
+  flex: none;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+  padding: 0.4rem 0.5rem;
+  border: 1px solid var(--night-rule);
+  border-radius: 999px;
+  background: none;
+  color: var(--night-ink);
+  cursor: pointer;
+}
+
+@media (max-width: 720px) {
+  .bar {
+    flex-wrap: wrap;
+    gap: 0.6rem 0.8rem;
+  }
+  .barInfo {
+    flex: 1 1 0;
+  }
+  .barSeek {
+    order: 5;
+    flex-basis: 100%;
+  }
+  .barSkip {
+    display: none;
+  }
+}

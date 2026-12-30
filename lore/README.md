@@ -43,6 +43,10 @@ Pages, filters, the map, search, "Echoes" and related stories are all **derived*
 - Facets are sorted alphabetically or by the taxonomy, never by popularity.
 - Beyond a few thousand records, replace `filterStories` with a prebuilt index (MiniSearch, Pagefind) and paginate `getStorySummaries`.
 
+## The podcast
+
+`/podcast` and the podcast feed at `/podcast/feed.xml` are built from `src/data/podcast.ts`. To add an episode, add one record there (the file's header lists the steps). The MP3s live in the media bucket under `podcast/`, beside the films; the covers and the banner are in `public/podcast/`. The feed lists only episodes with a `published` date, so nothing reaches Apple Podcasts or Spotify until one is set. Submit `https://lorestories.org/podcast/feed.xml` to each directory, then put the show's links in `PODCAST.listenOn`.
+
 ## The app (home screen and offline listening)
 
 LORE installs as an app from the browser, with no store: `/get-the-app` explains how on iPhone, Android and computers, and offers Chrome's one-step install where it can.
