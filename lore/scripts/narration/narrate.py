@@ -172,7 +172,7 @@ def intro(story: dict, card: dict | None, say, first_line: float) -> list[dict]:
     title = title if title[-1:] in "?!" else title + "."
     lang = spoken_language(story.get("languageName", ""))
     teller = story.get("storyteller", "")
-    if re.match(r"archive speaker|unknown|unnamed|anonymous", teller, re.I) or re.search(r"\b[A-Z]{2,}\d", teller):
+    if re.match(r"archive speaker|unknown|unnamed|anonymous", teller, re.I) or re.search(r"\b[A-Z]{2,}\d|\b[A-Z]\d{2,}\b|^speaker\b", teller, re.I):
         teller = ""  # a catalogue code, not a name: "Told in Teop." says enough
     verb = "Read" if (story.get("storytellerRole") or "").lower().startswith("read") else "Told"
     by = f"{verb} in {lang} by {teller}." if lang and teller else (f"{verb} by {teller}." if teller else (f"{verb} in {lang}." if lang else None))
