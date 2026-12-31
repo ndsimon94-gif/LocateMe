@@ -11586,10 +11586,10 @@ export const STORIES: Story[] = [
     subtitleLanguages: [L.en],
     duration: 173,
     description:
-      "In the summer of 1943, Thomas Begay went to Flagstaff looking for work. Nobody would hire him, so the Marines it was. The Diné veteran, later a Navajo Code Talker, remembers two small surprises from the first days as a recruit: one involves a mirror, the other the last thing left on a plate. Listen for the laugh that comes before the story of the barber.",
+      "In the summer of 1943, Thomas Begay went to Flagstaff looking for work. Nobody would hire Begay, so the Marines it was. The Diné veteran, later a Navajo Code Talker, remembers two small surprises from the first days as a recruit: one involves a mirror, the other the last thing left on a plate. Listen for the laugh that comes before the story of the barber.",
     storyContext: [
-      "In the summer of 1943, Thomas Begay went to Flagstaff looking for work. Nobody would hire him, so the Marines it was. The Diné veteran, later a Navajo Code Talker, remembers two small surprises from the first days as a recruit: one involves a mirror, the other the last thing left on a plate. Listen for the laugh that comes before the story of the barber.",
-      "The Diné veteran, who became a Navajo Code Talker, remembers two small surprises in his first days as a recruit. One involves a mirror. The other is the last thing left on his plate. Listen to the way he laughs before he tells us what the barber did.",
+      "In the summer of 1943, Thomas Begay went to Flagstaff looking for work. Nobody would hire Begay, so the Marines it was. The Diné veteran, later a Navajo Code Talker, remembers two small surprises from the first days as a recruit: one involves a mirror, the other the last thing left on a plate. Listen for the laugh that comes before the story of the barber.",
+      "The Diné veteran, who became a Navajo Code Talker, remembers two small surprises from the first days as a recruit. One involves a mirror. The other is the last thing left on the plate. Listen to the laugh that comes just before Begay tells us what the barber did.",
       C18_NOTE,
       C18_DVIDS_NOTE,
     ],
@@ -11669,12 +11669,12 @@ export const STORIES: Story[] = [
     coordinates: [-40.66, -20.36],
     language: { code: "pom", name: "East Pomeranian", endonym: "Pomerisch" },
     subtitleLanguages: [L.en],
-    duration: 212,
+    duration: 213,
     description:
       "Lília lined up the dolls and wrote on a plank with charcoal. Then came the years of farm work instead of school. Later, the soot in Lília’s nose every morning gave away the studying done at night by kerosene light.",
     storyContext: [
       "Lília lined up the dolls and wrote on a plank with charcoal. Then came the years of farm work instead of school. Later, the soot in Lília’s nose every morning gave away the studying done at night by kerosene light.",
-      "The plank is her first blackboard. By the end of her story, Lília is teaching other teachers how to write in the language she spoke as a child.",
+      "The plank is Lília’s first blackboard. By the end of the story, Lília is teaching other teachers how to write in the language of Lília’s childhood.",
       C18_VIDEO_NOTE,
     ],
     themes: ["School", "Childhood", "Farming", "Language", "Learning"],
@@ -11716,7 +11716,7 @@ export const STORIES: Story[] = [
       "The crane crosses the marsh with a proposal. By the time the heron has made up her mind, he has changed his. Klavdiya Plotnikova needs less than a minute to tell a love story that has yet to end.",
     storyContext: [
       "The crane crosses the marsh with a proposal. By the time the heron has made up her mind, he has changed his. Klavdiya Plotnikova needs less than a minute to tell a love story that has yet to end.",
-      "Leave room for Plotnikova’s last word. She can bring the story to an end even if the two birds can’t.",
+      "Leave room for Plotnikova’s last word. The teller can bring the story to an end even if the two birds can’t.",
       C18_NOTE,
     ],
     themes: ["Birds", "Love", "Indecision", "Marriage", "Humour"],
@@ -11884,7 +11884,7 @@ export const STORIES: Story[] = [
       "A bachelor takes a wife. His mother-in-law becomes pregnant. His own mother gives birth. When Robert Cancel asks Chipioka Patrick to explain, the people gathered round have an excellent suggestion about who should pay for the answer.",
     storyContext: [
       "A bachelor takes a wife. His mother-in-law becomes pregnant. His own mother gives birth. When Robert Cancel asks Chipioka Patrick to explain, the people gathered round have an excellent suggestion about who should pay for the answer.",
-      "Stay with the exchange after Patrick says he’ll stop. That’s when the audience decides what an answer should cost.",
+      "Stay with the exchange after Patrick offers to stop. That’s when the audience decides what an answer should cost.",
       C18_VIDEO_NOTE,
     ],
     themes: ["Family", "Riddles", "Marriage", "Humour", "Audience"],
@@ -11968,7 +11968,7 @@ export const STORIES: Story[] = [
       "A hunter spends years wondering what became of his daughter. Then one day the men at his camp glimpse a dark shape across the marsh. A small piece of iron tells him what he has been looking at.",
     storyContext: [
       "A hunter spends years wondering what became of his daughter. Then one day the men at his camp glimpse a dark shape across the marsh. A small piece of iron tells him what he has been looking at.",
-      "Bolina tells us what the bear once was in her first breath. The suspense lies in how long it will take the hunter to know.",
+      "Bolina tells us what the bear once was in the very first breath of the story. The suspense lies in how long it will take the hunter to know.",
       C18_NOTE,
     ],
     themes: ["Bears", "Daughters", "Hunting", "Transformation", "Loss"],
@@ -12010,7 +12010,7 @@ export const STORIES: Story[] = [
       "Jill White’s father built a canopy over the back of the family’s little truck. The children had a mattress on the floor and a fine view of every motorist they could wave at all the way to Whakatāne. On the trip home from the grandparents’ place, a single nail changed the angle of that view. Nobody was hurt, and the story of what the neighbours did next brings Jill to helpless laughter.",
     storyContext: [
       "Jill White’s father built a canopy over the back of the family’s little truck. The children had a mattress on the floor and a fine view of every motorist they could wave at all the way to Whakatāne. On the trip home from the grandparents’ place, a single nail changed the angle of that view. Nobody was hurt, and the story of what the neighbours did next brings Jill to helpless laughter.",
-      "On the trip home from her grandparents’ place, a single nail changed the angle of that view. Nobody was hurt. As White tells interviewer Leanne Hickman what the neighbours did next, she has to stop to catch her breath from laughing.",
+      "On the trip home from the grandparents’ place, a single nail changed the angle of that view. Nobody was hurt. As White tells interviewer Leanne Hickman what the neighbours did next, the laughter takes over and the story has to pause.",
       C18_NOTE,
     ],
     themes: ["Family", "Travel", "Accidents", "Humour", "Neighbours"],
@@ -12047,12 +12047,12 @@ export const STORIES: Story[] = [
     coordinates: [141.6, -8.9],
     language: L.tci,
     subtitleLanguages: [L.en],
-    duration: 196,
+    duration: 197,
     description:
       "Marua Bai remembers being taught by a father how to call down rain. A tray carved like a little canoe holds a stone and a row of bottles. But after the rain comes, who will know when it is time to stop?",
     storyContext: [
       "Marua Bai remembers being taught by a father how to call down rain. A tray carved like a little canoe holds a stone and a row of bottles. But after the rain comes, who will know when it is time to stop?",
-      "Listen for the moment Marua Bai names the stone. It belonged to his family, and he remembers just where it sat.",
+      "Listen for the moment Marua Bai names the stone. It belonged to the family, and Marua Bai remembers just where it sat.",
       C18_NOTE,
     ],
     themes: ["Rain", "Fathers", "Knowledge", "Weather", "Tradition"],
@@ -12136,7 +12136,7 @@ export const STORIES: Story[] = [
       "Water, vegetables, pigs, rice. A man remembers walking the main road to ask a mother’s relatives for what was needed. Long after repaying those gifts, the teller sits at home and wonders what the grandchildren will need tomorrow.",
     storyContext: [
       "Water, vegetables, pigs, rice. A man remembers walking the main road to ask a mother’s relatives for what was needed. Long after repaying those gifts, the teller sits at home and wonders what the grandchildren will need tomorrow.",
-      "The list of things he received as a child is precise. His question about what he can give his grandchildren is still open.",
+      "The list of things received in childhood is precise. The question of what to give the grandchildren is still open.",
       C18_NOTE,
     ],
     themes: ["Family", "Gifts", "Debt", "Grandchildren", "Farming"],
@@ -12220,7 +12220,7 @@ export const STORIES: Story[] = [
       "A truck driver remembers the sound of tyres on a Latvian road and arriving at a woman’s house long after midnight. By morning she is gone, her gold is on the dresser, and the driver cannot work out how to leave.",
     storyContext: [
       "A truck driver remembers the sound of tyres on a Latvian road and arriving at a woman’s house long after midnight. By morning she is gone, her gold is on the dresser, and the driver cannot work out how to leave.",
-      "Listen for the sound the driver makes with his mouth. After all those years he can still hear the paving slabs under his wheels.",
+      "Listen for the sound the driver makes with closed lips. After all those years, the paving slabs can still be heard under the wheels.",
       C18_NOTE,
     ],
     themes: ["Travel", "Trust", "Strangers", "Night", "Humour"],
@@ -12259,9 +12259,9 @@ export const STORIES: Story[] = [
     subtitleLanguages: [L.en],
     duration: 238,
     description:
-      "The preacher is climbing the steps when something happens at the door. A man remembers the Friday his village gathered twice, first for the usual prayers and later, over tea, to ask that trouble pass them by.",
+      "The preacher is climbing the steps when something happens at the door. A man remembers the Friday the village gathered twice, first for the usual prayers and later, over tea, to ask that trouble pass them by.",
     storyContext: [
-      "The preacher is climbing the steps when something happens at the door. A man remembers the Friday his village gathered twice, first for the usual prayers and later, over tea, to ask that trouble pass them by.",
+      "The preacher is climbing the steps when something happens at the door. A man remembers the Friday the village gathered twice, first for the usual prayers and later, over tea, to ask that trouble pass them by.",
       "In the afternoon the villagers come together a second time. This time someone makes tea.",
       C18_NOTE,
     ],
@@ -12472,7 +12472,7 @@ export const STORIES: Story[] = [
       "Someone asked Kirnesh Pundir to make a little video in Pahari. There was a time when Kirnesh would not even admit to speaking it. Then came a meeting in the city with a few people from back home who spoke it in front of everyone.",
     storyContext: [
       "Someone asked Kirnesh Pundir to make a little video in Pahari. There was a time when Kirnesh would not even admit to speaking it. Then came a meeting in the city with a few people from back home who spoke it in front of everyone.",
-      "Here he is, speaking Giripari into a camera, doing in public the very thing he once went to some trouble to avoid.",
+      "Here is the speaker, using Giripari in front of a camera, doing in public the very thing that once took some trouble to avoid.",
       C18_VIDEO_NOTE,
     ],
     themes: ["Language", "Identity", "Shame", "Pride", "Cities"],
@@ -12640,7 +12640,7 @@ export const STORIES: Story[] = [
       "In 1955 a shepherd volunteers for the army. A week on a train, a captain calling out names, a barracks full of men speaking an unfamiliar language. And in the middle of all that, a bowl of porridge the teller still wishes could have been finished.",
     storyContext: [
       "In 1955 a shepherd volunteers for the army. A week on a train, a captain calling out names, a barracks full of men speaking an unfamiliar language. And in the middle of all that, a bowl of porridge the teller still wishes could have been finished.",
-      "For all the distances he travelled, the recruit can still put us in the seat he had to leave. He had eaten just half his portion when the captain made him stand up.",
+      "For all the distances travelled since, the recruit can still put us in that seat at the mess table. Only half the portion was gone when the captain gave the order to stand.",
       C18_NOTE,
     ],
     themes: ["Army", "Travel", "Language", "Food", "Youth"],
@@ -12761,7 +12761,7 @@ export const STORIES: Story[] = [
     coordinates: [127.5, 49.7],
     language: { code: "mnc", name: "Manchu and Mandarin" },
     subtitleLanguages: [L.en],
-    duration: 162,
+    duration: 163,
     description:
       "How did White Dragon River come to be called Black Dragon River? Shihuan’s answer starts with a newborn, a frightened father and a time when windows were made of paper. Two visitors keep interrupting, and the three tell the story together.",
     storyContext: [
@@ -12805,10 +12805,10 @@ export const STORIES: Story[] = [
     subtitleLanguages: [L.en],
     duration: 218,
     description:
-      "An Arta parent tells the children what drink did to the family’s peace and what it took to change. Then the eldest daughter, Carisa, says what she wants to do with her life.",
+      "An Arta parent tells the children what drink did to the family’s peace and what it took to change. Then the eldest daughter, Carisa, speaks about the life ahead.",
     storyContext: [
-      "An Arta parent tells the children what drink did to the family’s peace and what it took to change. Then the eldest daughter, Carisa, says what she wants to do with her life.",
-      "The father tells this story through the people he misses, the people he came to live with and the children he hopes will choose their own way.",
+      "An Arta parent tells the children what drink did to the family’s peace and what it took to change. Then the eldest daughter, Carisa, speaks about the life ahead.",
+      "This story is told through the people the teller misses, the people the family came to live with and the children who, the teller hopes, will choose their own way.",
       C18_NOTE,
     ],
     themes: ["Fathers", "Daughters", "Drinking", "Change", "Hope"],
@@ -12971,7 +12971,7 @@ export const STORIES: Story[] = [
     coordinates: [67.7, 34.5],
     language: L.en,
     subtitleLanguages: [L.en],
-    duration: 86,
+    duration: 87,
     description:
       "Asked what got Niloofar Rahmani through flight school, the answer starts with the risks the family took, and then a promise made in childhood, long before anyone explained what a pilot did.",
     storyContext: [
@@ -13019,7 +13019,7 @@ export const STORIES: Story[] = [
       "The sun was already high that spring, but the snow was still cold. Irina Koshkaryova remembers falling off a father’s sledge and lying perfectly still, waiting to see when someone would come back.",
     storyContext: [
       "The sun was already high that spring, but the snow was still cold. Irina Koshkaryova remembers falling off a father’s sledge and lying perfectly still, waiting to see when someone would come back.",
-      "There is a shop in the settlement. The sun is high. She can still hear her grandfather calling out, although where they were going that day escapes her.",
+      "There is a shop in the settlement. The sun is high. The voice of a grandfather calling out is still clear, although where they were going that day is lost.",
       C18_NOTE,
     ],
     themes: ["Childhood", "Snow", "Fathers", "Patience", "Travel"],
@@ -13187,7 +13187,7 @@ export const STORIES: Story[] = [
       "Bill Moore gets home in a fish truck, takes a much-needed bath and goes dancing. A sailor has an eye on the same girl. High above the dance floor, her family has already picked a favourite.",
     storyContext: [
       "Bill Moore gets home in a fish truck, takes a much-needed bath and goes dancing. A sailor has an eye on the same girl. High above the dance floor, her family has already picked a favourite.",
-      "In Moore’s telling, the odds change each time he steps onto the floor. The reason has everything to do with a man in India who never came to the dance. The archive notes that the accuracy of this interview has been questioned; the film presents the dance as Bill Moore’s own recollection.",
+      "In Moore’s telling, the odds change with every step onto the floor. The reason has everything to do with a man in India who never came to the dance. The archive notes that the accuracy of this interview has been questioned; the film presents the dance as Bill Moore’s own recollection.",
       C18_NOTE,
     ],
     themes: ["War", "Dancing", "Romance", "Rivalry", "Home Leave"],
@@ -13226,10 +13226,10 @@ export const STORIES: Story[] = [
     subtitleLanguages: [L.en],
     duration: 220,
     description:
-      "Even the betel palms are shrivelling. One day Fidelis sends his cousin to cut a length of bamboo. By the time the two men reach the waterfall, they have everything they need to make it rain.",
+      "Even the betel palms are shrivelling. One day Fidelis sends a cousin to cut a length of bamboo. By the time the two men reach the waterfall, they have everything they need to make it rain.",
     storyContext: [
-      "Even the betel palms are shrivelling. One day Fidelis sends his cousin to cut a length of bamboo. By the time the two men reach the waterfall, they have everything they need to make it rain.",
-      "Augustine Rickie remembers visiting Lambu in 1994. In his account, the two men are still walking down the dry riverbed when they feel the first drops.",
+      "Even the betel palms are shrivelling. One day Fidelis sends a cousin to cut a length of bamboo. By the time the two men reach the waterfall, they have everything they need to make it rain.",
+      "Augustine Rickie remembers visiting Lambu in 1994. In Rickie’s account, the two men are still walking down the dry riverbed when they feel the first drops.",
       C18_NOTE,
     ],
     themes: ["Rain", "Drought", "Cousins", "Secrets", "Knowledge"],
@@ -13313,7 +13313,7 @@ export const STORIES: Story[] = [
       "“I’m fine here,” Leonid Bolin calls to the friends on shore, still in boots and a fur coat, sitting on a sledge in a whirlpool. Then the lasso goes flying toward them.",
     storyContext: [
       "“I’m fine here,” Leonid Bolin calls to the friends on shore, still in boots and a fur coat, sitting on a sledge in a whirlpool. Then the lasso goes flying toward them.",
-      "In this Forest Enets account, recorded in Potapovo, Bolin worries about one small reindeer slipping under the ice. It takes him a while to mention how cold his own legs were.",
+      "In this Forest Enets account, recorded in Potapovo, Bolin worries about one small reindeer slipping under the ice. It takes a while for Bolin to mention how cold those soaked legs were.",
       C18_NOTE,
     ],
     themes: ["Rivers", "Danger", "Reindeer", "Friendship", "Survival"],
@@ -13350,12 +13350,12 @@ export const STORIES: Story[] = [
     coordinates: [44.36, 33.31],
     language: { code: "yhd", name: "Baghdadi Judeo-Arabic" },
     subtitleLanguages: [L.en],
-    duration: 166,
+    duration: 167,
     description:
       "How much of a city does a child need? Yousef Sasson Shummel could walk to an uncle’s house, the sweet shop, the baker and school. A whole life in Baghdad, by Yousef’s reckoning, fit inside two or three miles.",
     storyContext: [
       "How much of a city does a child need? Yousef Sasson Shummel could walk to an uncle’s house, the sweet shop, the baker and school. A whole life in Baghdad, by Yousef’s reckoning, fit inside two or three miles.",
-      "In an interview in Santa Monica, Yousef speaks the Arabic he used with his family in Iraq. At school he learnt another variety so he could read and write.",
+      "In an interview in Santa Monica, Yousef speaks the Arabic of family life in Iraq. School brought another variety, for reading and writing.",
       C20_MIX_NOTE,
     ],
     themes: ["Childhood", "Cities", "Home", "Exile", "Memory"],
@@ -13481,7 +13481,7 @@ export const STORIES: Story[] = [
       "In Mazar-i-Sharif, Margie Dennis cooked on two gas burners. One day the meat was trimmed just as it would have been back in New Zealand, and the woman who cleaned the house asked to take the trimmings home.",
     storyContext: [
       "In Mazar-i-Sharif, Margie Dennis cooked on two gas burners. One day the meat was trimmed just as it would have been back in New Zealand, and the woman who cleaned the house asked to take the trimmings home.",
-      "Dennis remembers the woman’s husband and four children. All these years later, she can still say exactly which part of that meal she wishes she’d kept for herself.",
+      "Dennis remembers the woman’s husband and four children. All these years later, Dennis can still say exactly which part of that meal is the one worth keeping.",
       C18_NOTE,
     ],
     themes: ["Food", "Kindness", "Poverty", "Kitchens", "Learning"],
@@ -13560,7 +13560,7 @@ export const STORIES: Story[] = [
     coordinates: [77.75, 31.2],
     language: { code: "bfz", name: "Mahasuvi (Rohruri)" },
     subtitleLanguages: [L.en],
-    duration: 158,
+    duration: 159,
     description:
       "The apples leave Bhutta in boxes in July and August. Then the nieces and granddaughters come visiting. Aryan Mehta describes the dancing and names the dishes people make for the festivals.",
     storyContext: [
@@ -13602,12 +13602,12 @@ export const STORIES: Story[] = [
     coordinates: [-0.09, 51.47],
     language: L.en,
     subtitleLanguages: [L.en],
-    duration: 138,
+    duration: 139,
     description:
       "“Please keep, please keep singing.” Rita Chapman remembers hearing the men digging the family out of their garden shelter in Camberwell, at nearly six years old.",
     storyContext: [
       "“Please keep, please keep singing.” Rita Chapman remembers hearing the men digging the family out of their garden shelter in Camberwell, at nearly six years old.",
-      "Chris Brockbank interviewed Chapman in 2017 about the London Blitz. She can still picture a bedroom fireplace hanging above the rubble where the rest of a house used to be.",
+      "Chris Brockbank interviewed Chapman in 2017 about the London Blitz. Chapman can still picture a bedroom fireplace hanging above the rubble where the rest of a house used to be.",
       C18_NOTE,
     ],
     themes: ["War", "Childhood", "Rescue", "Singing", "Family"],
@@ -13691,7 +13691,7 @@ export const STORIES: Story[] = [
       "A year into the marriage, Raward Marun threatens to send Kadagoi away unless a child is born. Kadagoi has a proposal: they will travel to the Rai Coast together.",
     storyContext: [
       "A year into the marriage, Raward Marun threatens to send Kadagoi away unless a child is born. Kadagoi has a proposal: they will travel to the Rai Coast together.",
-      "Kadagoi tells in Matukar Panau how she came to share a single betel nut with her husband. She remembers exactly who ran the errands once they knew a baby was on the way.",
+      "Kadagoi tells in Matukar Panau how a single betel nut came to be shared in the marriage. Kadagoi remembers exactly who ran the errands once they knew a baby was on the way.",
       C18_NOTE,
     ],
     themes: ["Marriage", "Children", "Travel", "Beliefs", "Courage"],
@@ -13775,7 +13775,7 @@ export const STORIES: Story[] = [
       "“What kind of Swiss cheese do you have?” It seems an easy enough question to ask at a cheese counter in Kingston. Then someone suggests Jarlsberg.",
     storyContext: [
       "“What kind of Swiss cheese do you have?” It seems an easy enough question to ask at a cheese counter in Kingston. Then someone suggests Jarlsberg.",
-      "Asked for a favourite story about being an immigrant, Sarah-Maria Vischer-James remembers embarrassing her husband, apologising to the owner and finding a better way to say which cheese she wants.",
+      "Asked for a favourite story about being an immigrant, Sarah-Maria Vischer-James remembers an embarrassing moment for the family, apologising to the owner and finding a better way to ask for the right cheese.",
       C18_NOTE,
     ],
     themes: ["Immigration", "Food", "Language", "Humour", "Home"],
@@ -13888,7 +13888,7 @@ export const STORIES: Story[] = [
     title: "He Swam Right to Me",
     storyteller: "Todd Hudson",
     storytellerBio:
-      "Todd Hudson was rescued with a dog by the U.S. Coast Guard off Sanibel Island, Florida, during Hurricane Helene in September 2024. This interview was published by DVIDS.",
+      "Todd Hudson, a U.S. Coast Guard rescue swimmer at Air Station Clearwater, helped rescue a man and a dog off Sanibel Island, Florida, during Hurricane Helene in September 2024. This interview was published by DVIDS.",
     community: "Off Sanibel Island, Florida, USA",
     place: "Off Sanibel Island, Florida",
     country: "United States",
@@ -13898,10 +13898,10 @@ export const STORIES: Story[] = [
     subtitleLanguages: [L.en],
     duration: 118,
     description:
-      "A rescue swimmer comes down on a cable off Sanibel Island. To get a man and his dog off a sailboat taking on water, he needs them to jump into the sea. The dog takes some convincing.",
+      "A rescue swimmer comes down on a cable off Sanibel Island. To get a man and a dog off a sailboat taking on water, the swimmer needs them to jump into the sea. The dog takes some convincing.",
     storyContext: [
-      "A rescue swimmer comes down on a cable off Sanibel Island. To get a man and his dog off a sailboat taking on water, he needs them to jump into the sea. The dog takes some convincing.",
-      "Todd Hudson recalls the rescue during Hurricane Helene. Footage from the Coast Guard crew shows the waves he swam through and the little life vest he held on to.",
+      "A rescue swimmer comes down on a cable off Sanibel Island. To get a man and a dog off a sailboat taking on water, the swimmer needs them to jump into the sea. The dog takes some convincing.",
+      "Coast Guard rescue swimmer Todd Hudson recalls the rescue during Hurricane Helene. Footage from the helicopter crew shows the waves Hudson swam through.",
       C18_VIDEO_NOTE,
       C18_DVIDS_NOTE,
     ],
@@ -13986,7 +13986,7 @@ export const STORIES: Story[] = [
       "At the post office in Saint Lucia, you signed the book when you came in. Roy Augier wrote down the time in Roman numerals. Every time the postmaster crossed them out, Roy had a little more reason to do it again.",
     storyContext: [
       "At the post office in Saint Lucia, you signed the book when you came in. Roy Augier wrote down the time in Roman numerals. Every time the postmaster crossed them out, Roy had a little more reason to do it again.",
-      "Augier spent about a year in the post office. His other great pleasure there was keeping up with the war through a magazine addressed to somebody else.",
+      "Augier spent about a year in the post office. The other great pleasure there was keeping up with the war through a magazine addressed to somebody else.",
       C18_NOTE,
     ],
     themes: ["Work", "Mischief", "War", "Youth", "Humour"],
@@ -14028,7 +14028,7 @@ export const STORIES: Story[] = [
       "Four friends are expecting babies. Three have given birth. October is almost over, and the woman helping the fourth mother has a name in mind if the baby is a girl.",
     storyContext: [
       "Four friends are expecting babies. Three have given birth. October is almost over, and the woman helping the fourth mother has a name in mind if the baby is a girl.",
-      "Lodun Turdagina recorded this family story in Dudinka in 2006. In her telling, she and her friends go back to a time before any of them were born.",
+      "Lodun Turdagina recorded this family story in Dudinka in 2006. In Turdagina’s telling, a group of friends goes back to a time before any of them were born.",
       C18_NOTE,
     ],
     themes: ["Names", "Birth", "Friendship", "Mothers", "Waiting"],
