@@ -1,0 +1,52 @@
+/**
+ * English text of A Hair from Its Tail, told by Archive speaker TS02.
+ * Taken from the English subtitle file supplied with the film, with its timings moved to match the LORE opening and title cards.
+ * Check against the film before treating it as final.
+ */
+import type { TranscriptSegment } from "../types";
+
+export const A_HAIR_FROM_ITS_TAIL: TranscriptSegment[] = [
+  { start: 18.0, end: 24.33, english: "Once there was an old man." },
+  { start: 24.36, end: 28.24, english: "A very poor man." },
+  { start: 28.27, end: 30.87, english: "He had three sons." },
+  { start: 31.06, end: 32.27, english: "The father died." },
+  { start: 32.3, end: 38.81, english: "They had a custom of keeping watch over the grave." },
+  { start: 38.85, end: 41.95, english: "Their father had left instructions." },
+  { start: 41.98, end: 49.4, english: "“My dear sons, every night, sit and guard my grave.”" },
+  { start: 49.59, end: 54.17, english: "The eldest brother had the first watch." },
+  { start: 54.36, end: 60.93, english: "In the middle of that night a terrible wind rose, with driving rain." },
+  { start: 60.96, end: 64.4, english: "The eldest son was afraid." },
+  { start: 64.43, end: 68.42, english: "The back of the gravestone lifted." },
+  { start: 68.45, end: 70.37, english: "He couldn’t move." },
+  { start: 70.4, end: 77.95, english: "Suddenly a great, beautiful horse appeared." },
+  { start: 77.98, end: 86.09, english: "It dug and dug until it had torn up the grave." },
+  { start: 86.28, end: 90.85, english: "When he got home, his brothers asked, “What did you see?”" },
+  { start: 90.88, end: 94.3, english: "“Nothing,” he said. “I saw nothing at all.”" },
+  { start: 94.49, end: 98.19, english: "On the third night, the youngest brother went." },
+  { start: 98.22, end: 103.59, english: "That night the same thing happened." },
+  { start: 103.62, end: 107.87, english: "The horse came and began to dig. The boy wasn’t afraid." },
+  { start: 108.06, end: 113.7, english: "He climbed into the saddle and spurred the horse." },
+  { start: 113.73, end: 116.05, english: "The horse was startled." },
+  { start: 116.24, end: 120.63, english: "That night it threw him to the ground." },
+  { start: 120.82, end: 126.31, english: "On the fourth night it was the eldest brother’s turn again." },
+  { start: 126.34, end: 132.56, english: "“Don’t go, brother,” said the youngest. “I’ll go in your place.”" },
+  { start: 132.75, end: 139.66, english: "He went, hid himself and thought, “This time I won’t be afraid!”" },
+  { start: 139.69, end: 145.17, english: "The horse came that very night." },
+  { start: 145.2, end: 148.78, english: "It started tearing at the grave." },
+  { start: 148.81, end: 157.6, english: "This time the boy jumped on its back, grabbed its neck and held on." },
+  { start: 157.63, end: 162.79, english: "Finally, there was nothing the horse could do." },
+  { start: 162.82, end: 169.22, english: "“Let me be your servant,” it said. “You can be my master." },
+  { start: 169.25, end: 171.5, english: "Let me go.”" },
+  { start: 171.53, end: 177.75, english: "“No. Say what you like. Why are you doing this to my father?”" },
+  { start: 177.78, end: 184.95, english: "The horse said, “He… your father…" },
+  { start: 184.98, end: 192.15, english: "He had this habit, who knows why…" },
+  { start: 192.18, end: 199.79, english: "Your father used to kill my foals.”" },
+  { start: 199.82, end: 203.4, english: "“Then I forgive you,” said the boy." },
+  { start: 203.59, end: 214.94, english: "“Here,” said the horse. It pulled a hair from its tail and gave it to him." },
+  { start: 214.97, end: 222.0, english: "“Burn the hair. Wherever I am, I’ll come to serve you.”" },
+  { start: 222.03, end: 224.12, english: "“So be it.”" },
+  { start: 224.15, end: 230.66, english: "The boy folded the hair, slipped it inside his jacket and went home." },
+  { start: 230.85, end: 234.07, english: "His brothers asked, “What did you see?" },
+  { start: 234.1, end: 238.69, english: "Was there nothing among the graves? No one?”" },
+  { start: 238.72, end: 242.93, english: "“No, brothers. There was nothing for me to see.”" },
+];
