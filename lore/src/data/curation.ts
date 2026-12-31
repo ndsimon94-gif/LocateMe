@@ -25,6 +25,18 @@ export const HIDDEN: Record<string, string> = {
 };
 
 export const VOICES: string[] = [
+  "when-we-made-the-rain",
+  "youve-broken-it",
+  "get-my-reindeer-out",
+  "two-or-three-miles",
+  "the-trimmings",
+  "water-in-a-fist",
+  "please-keep-singing",
+  "half-for-each-of-us",
+  "thats-not-swiss-cheese",
+  "he-swam-right-to-me",
+  "the-postmasters-assistant",
+  "waiting-for-ladune",
   "how-do-you-want-it-cut",
   "my-first-pupils-were-dolls",
   "the-road-to-kumukh",

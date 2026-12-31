@@ -1,0 +1,52 @@
+/**
+ * English text of The Light Across the Valley, told by Archive speaker VR07.
+ * Taken from the English subtitle file supplied with the film, with its timings moved to match the LORE opening and title cards.
+ * Check against the film before treating it as final.
+ */
+import type { TranscriptSegment } from "../types";
+
+export const THE_LIGHT_ACROSS_THE_VALLEY: TranscriptSegment[] = [
+  { start: 18.0, end: 22.01, english: "They lived on top of a little hill." },
+  { start: 22.01, end: 29.77, english: "From there they could see across the bush to Laln̄e’ak and on to N̄erelan̄tir." },
+  { start: 30.03, end: 39.06, english: "The children would come in from playing and ask, “What’s that light down there?”" },
+  { start: 39.06, end: 46.66, english: "Their parents would say, “That light you see burning at night?" },
+  { start: 46.66, end: 49.19, english: "That’s M̄eter, weaving.”" },
+  { start: 49.45, end: 52.99, english: "In those days they made lights from almond trees." },
+  { start: 52.99, end: 56.78, english: "They used the sap from the trunk." },
+  { start: 56.78, end: 59.99, english: "She’d light hers and weave all night." },
+  { start: 60.25, end: 62.53, english: "All the young men wanted her." },
+  { start: 62.53, end: 66.2, english: "Each one tried his luck." },
+  { start: 66.2, end: 69.25, english: "M̄eter wanted none of them." },
+  { start: 69.51, end: 79.49, english: "One day Wowōt asked his father, “Dad, what’s that light?”" },
+  { start: 79.49, end: 87.37, english: "His father told him, “Look closely, Wowōt. That woman is a M̄eter." },
+  { start: 87.37, end: 89.59, english: "She’s as beautiful as you are.”" },
+  { start: 89.85, end: 95.27, english: "One evening the moon was shining bright." },
+  { start: 95.27, end: 97.24, english: "The children played outside." },
+  { start: 97.24, end: 105.21, english: "Later, when all was still and everyone asleep, Wowōt thought he’d go and see for himself." },
+  { start: 105.47, end: 109.17, english: "With everyone asleep, he slipped out." },
+  { start: 109.17, end: 112.15, english: "He took his bow and arrow." },
+  { start: 112.15, end: 116.5, english: "Off he went, running all the way downhill." },
+  { start: 116.5, end: 121.77, english: "He swam across a river they call Red River." },
+  { start: 122.03, end: 128.95, english: "He jumped into the Bēgōrwa’ag and washed off every trace of sweat." },
+  { start: 128.95, end: 132.16, english: "He knew what a beauty he was going to see." },
+  { start: 132.42, end: 134.54, english: "High above, he saw the light." },
+  { start: 134.8, end: 136.78, english: "The path meant death." },
+  { start: 136.78, end: 139.41, english: "Everyone wanted M̄eter." },
+  { start: 139.68, end: 142.12, english: "Some guarded the path at night." },
+  { start: 142.38, end: 146.39, english: "So he climbed the rocks." },
+  { start: 146.39, end: 148.66, english: "Up and up he climbed." },
+  { start: 148.92, end: 153.31, english: "At the top he sprang straight to the door." },
+  { start: 153.31, end: 157.05, english: "Inside he could see M̄eter weaving." },
+  { start: 157.05, end: 160.35, english: "M̄eter felt it all over her body." },
+  { start: 160.35, end: 163.02, english: "Someone was watching her." },
+  { start: 163.02, end: 165.93, english: "“Who’s looking at me? Where?”" },
+  { start: 166.19, end: 170.78, english: "She looked up and Wowōt ducked out of sight." },
+  { start: 170.78, end: 174.7, english: "Too late. M̄eter had seen him." },
+  { start: 174.96, end: 178.61, english: "Where had this young man come from?" },
+  { start: 178.61, end: 186.3, english: "He was just turning to go back down when she caught up. “Hey, where are you from?" },
+  { start: 186.3, end: 187.65, english: "Come on up.”" },
+  { start: 187.65, end: 191.87, english: "He came up. They got to talking." },
+  { start: 191.87, end: 197.33, english: "Whatever they talked about, she knew she liked him." },
+  { start: 197.59, end: 202.14, english: "Then she said, “Come on. Let’s go inside.”" },
+  { start: 202.4, end: 205.39, english: "And they talked and talked and talked." },
+];

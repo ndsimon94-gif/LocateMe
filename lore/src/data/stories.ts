@@ -311,6 +311,26 @@ import { IF_HE_HAD_EARS } from "./transcripts/if-he-had-ears";
 import { ONLY_THE_JAR } from "./transcripts/only-the-jar";
 import { EARTH_FROM_MY_GRAVE } from "./transcripts/earth-from-my-grave";
 import { THE_BALCONY_WAS_ON_MY_SIDE } from "./transcripts/the-balcony-was-on-my-side";
+import { WHEN_WE_MADE_THE_RAIN } from "./transcripts/when-we-made-the-rain";
+import { YOUVE_BROKEN_IT } from "./transcripts/youve-broken-it";
+import { GET_MY_REINDEER_OUT } from "./transcripts/get-my-reindeer-out";
+import { TWO_OR_THREE_MILES } from "./transcripts/two-or-three-miles";
+import { FIVE_ARROWS_AND_A_LITTLE_DOG } from "./transcripts/five-arrows-and-a-little-dog";
+import { THE_LOUDEST_VOICE_ON_THE_LAKE } from "./transcripts/the-loudest-voice-on-the-lake";
+import { THE_TRIMMINGS } from "./transcripts/the-trimmings";
+import { NINE_DRAGONS_AND_A_DEAD_BATTERY } from "./transcripts/nine-dragons-and-a-dead-battery";
+import { WATER_IN_A_FIST } from "./transcripts/water-in-a-fist";
+import { PLEASE_KEEP_SINGING } from "./transcripts/please-keep-singing";
+import { DONT_FOLLOW_THE_BIRD_WEST } from "./transcripts/dont-follow-the-bird-west";
+import { HALF_FOR_EACH_OF_US } from "./transcripts/half-for-each-of-us";
+import { THE_BEAR_WOKE_UP } from "./transcripts/the-bear-woke-up";
+import { THATS_NOT_SWISS_CHEESE } from "./transcripts/thats-not-swiss-cheese";
+import { THE_LIGHT_ACROSS_THE_VALLEY } from "./transcripts/the-light-across-the-valley";
+import { WHAT_GOOD_IS_THIS_MAGIC } from "./transcripts/what-good-is-this-magic";
+import { HE_SWAM_RIGHT_TO_ME } from "./transcripts/he-swam-right-to-me";
+import { SAKIMAS_SONG } from "./transcripts/sakimas-song";
+import { THE_POSTMASTERS_ASSISTANT } from "./transcripts/the-postmasters-assistant";
+import { WAITING_FOR_LADUNE } from "./transcripts/waiting-for-ladune";
 import type { Language, Story } from "./types";
 
 /**
@@ -830,6 +850,8 @@ const C18_VIDEO_NOTE = "The English on screen is adapted from the source’s own
 const C18_MIX_NOTE = "The English on screen is adapted from the captions published with the recording. The film keeps the original video of the conversation, with illustrated scenes between passages that interpret the story; they are not documentary images.";
 const C18_NASA_NOTE = "The sound is the crew’s own onboard recording. The pictures are NASA’s 2013 visual reconstruction of the view from Apollo 8 and the 1968 Earthrise photograph. NASA does not endorse LORE.";
 const C18_DVIDS_NOTE = "The recording comes from DVIDS, the U.S. Defense Visual Information Distribution Service. The appearance of U.S. Department of Defense visual information does not imply or constitute DoD endorsement.";
+
+const C20_MIX_NOTE = "The English on screen is adapted from the source’s own translation or captions. The film keeps passages of the original video of the telling, with illustrated scenes between them that interpret the story; they are not documentary images.";
 
 const images = (slug: string, portraitAlt: string, stillAlt: string) => ({
   video: { src: film(slug), audio: sound(slug), poster: `/stories/${slug}/thumbnail.jpg`, burnedInSubtitles: true },
@@ -13185,6 +13207,847 @@ export const STORIES: Story[] = [
       "the-balcony-was-on-my-side",
       "An illustration from The Balcony Was on My Side",
       "A scene from the film The Balcony Was on My Side",
+    ),
+  },
+  {
+    ...RESEARCH_OPEN,
+    id: "lore-0305",
+    slug: "when-we-made-the-rain",
+    title: "When We Made the Rain",
+    storyteller: "Augustine Rickie",
+    storytellerBio:
+      "Augustine Rickie, a speaker of Tulil from Lambu, in Papua New Guinea, was recorded in 2014 for the Multi-CAST Tulil corpus.",
+    community: "Lambu, New Ireland, Papua New Guinea",
+    place: "Lambu, New Ireland",
+    country: "Papua New Guinea",
+    region: "Oceania",
+    coordinates: [152.4, -4.0],
+    language: L.tlq,
+    subtitleLanguages: [L.en],
+    duration: 220,
+    description:
+      "Even the betel palms are shrivelling. One day Fidelis sends his cousin to cut a length of bamboo. By the time the two men reach the waterfall, they have everything they need to make it rain.",
+    storyContext: [
+      "Even the betel palms are shrivelling. One day Fidelis sends his cousin to cut a length of bamboo. By the time the two men reach the waterfall, they have everything they need to make it rain.",
+      "Augustine Rickie remembers visiting Lambu in 1994. In his account, the two men are still walking down the dry riverbed when they feel the first drops.",
+      C18_NOTE,
+    ],
+    themes: ["Rain", "Drought", "Cousins", "Secrets", "Knowledge"],
+    storyType: ["Personal Account", "Ritual"],
+    transcript: WHEN_WE_MADE_THE_RAIN,
+    source: {
+      credit: "Augustine Rickie (TL01), recorded 2014. Chenxi Meng (2019). Multi-CAST Tulil, mc_tulil_alrm. In Geoffrey Haig & Stefan Schnell (eds.), Multi-CAST, University of Bamberg. English from the v2608 archive annotations, Original speech excerpted. English condensed and retimed for LORE",
+      publication: {
+        title: "Multi-CAST Tulil · mc_tulil_alrm",
+        url: "https://doi.org/10.48564/unibafd-h1wq5-wzh05",
+      },
+      license: BY_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2026-12-31",
+    ...images(
+      "when-we-made-the-rain",
+      "An illustration from When We Made the Rain",
+      "A scene from the film When We Made the Rain",
+    ),
+  },
+  {
+    ...RESEARCH_OPEN,
+    id: "lore-0306",
+    slug: "youve-broken-it",
+    title: "You’ve Broken It!",
+    storyteller: "Kevin Burrows with Rod Watt",
+    storytellerBio:
+      "Kevin Burrows grew up in post-war Palmerston North, in Aotearoa New Zealand, and recorded these memories with Rod Watt in 2019 for Manawatū Heritage.",
+    community: "Palmerston North, Aotearoa New Zealand",
+    place: "Palmerston North",
+    country: "New Zealand",
+    region: "Oceania",
+    coordinates: [175.61, -40.35],
+    language: L.en,
+    subtitleLanguages: [L.en],
+    duration: 198,
+    description:
+      "When you broke the glass on a fire alarm in Palmerston North, you were supposed to stand there and wait for the brigade. Kevin Burrows knew the rule, and also knew a shortcut home.",
+    storyContext: [
+      "When you broke the glass on a fire alarm in Palmerston North, you were supposed to stand there and wait for the brigade. Kevin Burrows knew the rule, and also knew a shortcut home.",
+      "On Manawatū People’s Radio, Kevin Burrows and Rod Watt recall the streets of their childhood. Kevin’s father repaired boots, so there was always good leather to spare for a slingshot.",
+      C18_NOTE,
+    ],
+    themes: ["Childhood", "Mischief", "Firefighters", "Rules", "Humour"],
+    storyType: ["Personal Account", "Childhood Memory"],
+    transcript: YOUVE_BROKEN_IT,
+    source: {
+      credit: "Kevin Burrows and Rod Watt in conversation with Stuart Birks. Manawatū Conversations, Manawatū People’s Radio, broadcast 6 August 2019. Manawatū Heritage, Ian Matheson City Archives, Palmerston North. Interview excerpted, filtered, levelled and captioned",
+      publication: {
+        title: "Manawatū Heritage · Kevin Burrows and Rod Watt, post-war Palmerston North childhood, Part 2 · COMM1565511051",
+        url: "https://manawatuheritage.pncc.govt.nz/item/dd18669a-b11e-4fef-9348-4cb5d3168769",
+      },
+      license: BY_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2026-12-31",
+    ...images(
+      "youve-broken-it",
+      "An illustration from You’ve Broken It!",
+      "A scene from the film You’ve Broken It!",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0307",
+    slug: "get-my-reindeer-out",
+    title: "Get My Reindeer Out",
+    storyteller: "Leonid Bolin",
+    storytellerBio:
+      "Leonid Bolin was recorded in 2008 speaking Forest Enets. The recording is held in the INEL Enets Corpus 1.1, part of the INEL corpora at Universität Hamburg.",
+    community: "Potapovo, Taymyr, Russia",
+    place: "Potapovo, Taymyr",
+    country: "Russia",
+    region: "Europe",
+    coordinates: [86.3, 68.7],
+    language: { code: "enf", name: "Forest Enets" },
+    subtitleLanguages: [L.en],
+    duration: 176,
+    description:
+      "“I’m fine here,” Leonid Bolin calls to the friends on shore, still in boots and a fur coat, sitting on a sledge in a whirlpool. Then the lasso goes flying toward them.",
+    storyContext: [
+      "“I’m fine here,” Leonid Bolin calls to the friends on shore, still in boots and a fur coat, sitting on a sledge in a whirlpool. Then the lasso goes flying toward them.",
+      "In this Forest Enets account, recorded in Potapovo, Bolin worries about one small reindeer slipping under the ice. It takes him a while to mention how cold his own legs were.",
+      C18_NOTE,
+    ],
+    themes: ["Rivers", "Danger", "Reindeer", "Friendship", "Survival"],
+    storyType: ["Personal Account", "Adventure"],
+    transcript: GET_MY_REINDEER_OUT,
+    source: {
+      credit: "Leonid Dmitrievich Bolin (BLD), recorded by Andrey Shluinsky at Potapovo, 6 April 2008. English translation by Andrey Shluinsky and Natalia Kim. Andrey Shluinsky, Olesya Khanina and Beáta Wagner-Nagy (2025), INEL Enets Corpus v1.1. Universität Hamburg, The INEL corpora of indigenous Northern Eurasian languages. · Recording BLD_2008_Whirlpool_nar. English translation adapted for subtitles",
+      publication: {
+        title: "INEL Enets Corpus 1.1 · A whirlpool",
+        url: "https://hdl.handle.net/11022/0000-0008-005C-1",
+      },
+      license: BY_NC_SA_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added. The adapted film is shared under the same licence.",
+    },
+    publicationDate: "2026-12-31",
+    ...images(
+      "get-my-reindeer-out",
+      "An illustration from Get My Reindeer Out",
+      "A scene from the film Get My Reindeer Out",
+    ),
+  },
+  {
+    ...SA_OPEN,
+    id: "lore-0308",
+    slug: "two-or-three-miles",
+    title: "Two or Three Miles",
+    storyteller: "Yousef Sasson Shummel",
+    storytellerBio:
+      "Yousef Sasson Shummel grew up in Baghdad and was recorded speaking Baghdadi Judeo-Arabic for Wikitongues.",
+    community: "Baghdad, Iraq",
+    place: "Baghdad",
+    country: "Iraq",
+    region: "Asia",
+    coordinates: [44.36, 33.31],
+    language: { code: "yhd", name: "Baghdadi Judeo-Arabic" },
+    subtitleLanguages: [L.en],
+    duration: 166,
+    description:
+      "How much of a city does a child need? Yousef Sasson Shummel could walk to an uncle’s house, the sweet shop, the baker and school. A whole life in Baghdad, by Yousef’s reckoning, fit inside two or three miles.",
+    storyContext: [
+      "How much of a city does a child need? Yousef Sasson Shummel could walk to an uncle’s house, the sweet shop, the baker and school. A whole life in Baghdad, by Yousef’s reckoning, fit inside two or three miles.",
+      "In an interview in Santa Monica, Yousef speaks the Arabic he used with his family in Iraq. At school he learnt another variety so he could read and write.",
+      C20_MIX_NOTE,
+    ],
+    themes: ["Childhood", "Cities", "Home", "Exile", "Memory"],
+    storyType: ["Personal Account", "Life Story"],
+    transcript: TWO_OR_THREE_MILES,
+    source: {
+      credit: "Yousef Sasson Shummel, also known as Joseph Samuels. Jacob Kodner recorded this interview for Wikitongues and the HUC-JIR Jewish Language Project. Transcription and translation by Eli Timan, Dr. Assaf Bar-Moshe and Andrew Kline, coordinated by Dr. Evgeniya Gutova. Wikitongues, “Joseph speaking Baghdadi Judeo-Arabic”. Three excerpts from the original interview, English captions adapted and retimed, with illustrated scenes added. Archive copy at (rsPCCsw7UsQ). Original interview published by Wikitongues under CC0 1.0 at ( Translation adapted from the English track accompanying item rsPCCsw7UsQ in the Wikitongues Archive, listed under CC BY-SA 4.0",
+      publication: {
+        title: "Wikitongues · Joseph speaking Baghdadi Judeo-Arabic",
+        url: "https://www.youtube.com/watch?v=rsPCCsw7UsQ",
+      },
+      license: BY_SA_4,
+      changes: "Adapted by LORE: sound levelled, English captions edited, titles, and illustrated scenes (not documentary images) between passages of the original video. Original voices retained; no music added. The adapted film is shared under the same licence.",
+    },
+    publicationDate: "2026-12-31",
+    ...images(
+      "two-or-three-miles",
+      "An illustration from Two or Three Miles",
+      "A scene from the film Two or Three Miles",
+    ),
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0309",
+    slug: "five-arrows-and-a-little-dog",
+    title: "Five Arrows and a Little Dog",
+    storyteller: "Archive speaker NF01",
+    storytellerBio:
+      "A speaker of Nafsan from Nguna, Vanuatu, recorded in 1998. The archive identifies the storyteller only by the code NF01.",
+    community: "Nguna and Krikai, Vanuatu",
+    place: "Nguna",
+    country: "Vanuatu",
+    region: "Oceania",
+    coordinates: [168.35, -17.45],
+    language: L.erk,
+    subtitleLanguages: [L.en],
+    duration: 217,
+    description:
+      "A boy grows up eating cold food. His mother waits till dark to cook because there’s a devil on Nguna who can spot smoke from across the water. One day her son tells her to light the fire.",
+    storyContext: [
+      "A boy grows up eating cold food. His mother waits till dark to cook because there’s a devil on Nguna who can spot smoke from across the water. One day her son tells her to light the fire.",
+      "In this Nafsan telling from 1998, five arrows go by in quick succession. Keep an eye on the little dog who came all that way in the canoe.",
+      C18_NOTE,
+    ],
+    themes: ["Mothers", "Sons", "Devils", "Fire", "Courage"],
+    storyType: ["Folktale", "Traditional Tale"],
+    transcript: FIVE_ARROWS_AND_A_LITTLE_DOG,
+    source: {
+      credit: "Archive speaker NF01, recorded 1998. Nick Thieberger & Timothy Brickell (2018, released 2019). Multi-CAST Nafsan, mc_nafsan_kori. In Geoffrey Haig & Stefan Schnell (eds.), Multi-CAST, University of Bamberg. English from the v2608 archive annotations, Original speech excerpted. English condensed and retimed for LORE",
+      publication: {
+        title: "Multi-CAST Nafsan · mc_nafsan_kori",
+        url: "https://doi.org/10.48564/unibafd-jq8x6-d8p78",
+      },
+      license: BY_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2026-12-31",
+    ...images(
+      "five-arrows-and-a-little-dog",
+      "An illustration from Five Arrows and a Little Dog",
+      "A scene from the film Five Arrows and a Little Dog",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0310",
+    slug: "the-loudest-voice-on-the-lake",
+    title: "The Loudest Voice on the Lake",
+    storyteller: "Tatyana Bolina",
+    storytellerBio:
+      "Tatyana Bolina was recorded in 2019 speaking Northern Evenki. The recording is held in the INEL Evenki Corpus 2.1, part of the INEL corpora at Universität Hamburg.",
+    community: "Khantayskoye Ozero, Taymyr, Russia",
+    place: "Khantayskoye Ozero, Taymyr",
+    country: "Russia",
+    region: "Europe",
+    coordinates: [91.2, 68.4],
+    language: { code: "evn", name: "Northern Evenki" },
+    subtitleLanguages: [L.en],
+    duration: 145,
+    description:
+      "In the days when birds and people spoke the same language, the loon would climb a mountain to announce that he sang better than anyone. Even the eagle kept quiet. Then someone called a meeting.",
+    storyContext: [
+      "In the days when birds and people spoke the same language, the loon would climb a mountain to announce that he sang better than anyone. Even the eagle kept quiet. Then someone called a meeting.",
+      "Tatyana Bolina’s Northern Evenki story explains why the loon’s feet sit so far back. To find out who gets the last word about his dinner, you have to look underwater.",
+      C18_NOTE,
+    ],
+    themes: ["Birds", "Pride", "Singing", "Lakes", "Animals"],
+    storyType: ["Origin Story", "Animal Tale"],
+    transcript: THE_LOUDEST_VOICE_ON_THE_LAKE,
+    source: {
+      credit: "Tatyana Vasilievna Bolina (BTV), recorded by Valentin Gusev in Moscow, 21 August 2019. Transcription by Tatyana Bolina. English translation by Chris Lasse Däbritz. Chris Lasse Däbritz, Valentin Gusev and Natalia Stoynova (2026), INEL Evenki Corpus v2.1. Universität Hamburg, The INEL corpora of indigenous Northern Eurasian languages. · Recording BTV_20190821_LoonEarth_flk. English translation adapted for subtitles",
+      publication: {
+        title: "INEL Evenki Corpus 2.1 · Why the loon doesn’t walk on the earth",
+        url: "https://hdl.handle.net/11022/0000-0008-034C-0",
+      },
+      license: BY_NC_SA_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added. The adapted film is shared under the same licence.",
+    },
+    publicationDate: "2026-12-31",
+    ...images(
+      "the-loudest-voice-on-the-lake",
+      "An illustration from The Loudest Voice on the Lake",
+      "A scene from the film The Loudest Voice on the Lake",
+    ),
+  },
+  {
+    ...RESEARCH_OPEN,
+    id: "lore-0311",
+    slug: "the-trimmings",
+    title: "The Trimmings",
+    storyteller: "Margie Dennis",
+    storytellerBio:
+      "Margie Dennis lived for a time in Mazar-i-Sharif, Afghanistan, and was interviewed in 2023 for Manawatū Heritage in Palmerston North.",
+    community: "Mazar-i-Sharif, Afghanistan",
+    place: "Mazar-i-Sharif",
+    country: "Afghanistan",
+    region: "Asia",
+    coordinates: [67.11, 36.71],
+    language: L.en,
+    subtitleLanguages: [L.en],
+    duration: 128,
+    description:
+      "In Mazar-i-Sharif, Margie Dennis cooked on two gas burners. One day the meat was trimmed just as it would have been back in New Zealand, and the woman who cleaned the house asked to take the trimmings home.",
+    storyContext: [
+      "In Mazar-i-Sharif, Margie Dennis cooked on two gas burners. One day the meat was trimmed just as it would have been back in New Zealand, and the woman who cleaned the house asked to take the trimmings home.",
+      "Dennis remembers the woman’s husband and four children. All these years later, she can still say exactly which part of that meal she wishes she’d kept for herself.",
+      C18_NOTE,
+    ],
+    themes: ["Food", "Kindness", "Poverty", "Kitchens", "Learning"],
+    storyType: ["Personal Account", "Memory"],
+    transcript: THE_TRIMMINGS,
+    source: {
+      credit: "Margie Dennis, Manawatū Conversations, created by Stuart Birks. Manawatū People’s Radio, broadcast 17 January 2023. Manawatū Heritage, Ian Matheson City Archives, Palmerston North. Recording excerpted, filtered, levelled and captioned",
+      publication: {
+        title: "Manawatū Heritage · Margie Dennis, Part 4, Afghanistan, refugees in PN · COMM1674002895",
+        url: "https://manawatuheritage.pncc.govt.nz/item/b75df0a9-ef02-405f-b3c2-b6ece8203e11",
+      },
+      license: BY_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2026-12-31",
+    ...images(
+      "the-trimmings",
+      "An illustration from The Trimmings",
+      "A scene from the film The Trimmings",
+    ),
+  },
+  {
+    ...RESEARCH_OPEN,
+    id: "lore-0312",
+    slug: "nine-dragons-and-a-dead-battery",
+    title: "Nine Dragons and a Dead Battery",
+    storyteller: "Ivy",
+    storytellerBio:
+      "Ivy reads this story in Cantonese for HamBaangLaang, a collection of openly licensed storybooks from Global Storybooks.",
+    community: "Kowloon, Hong Kong",
+    place: "Kowloon",
+    country: "Hong Kong",
+    region: "Asia",
+    coordinates: [114.18, 22.32],
+    language: { code: "yue", name: "Cantonese", endonym: "廣東話" },
+    subtitleLanguages: [L.en],
+    duration: 206,
+    description:
+      "If you want the best mooncakes for your eight little dragons, it makes sense to go straight to the moon. And if you’re too tired to fly, there’s always Mr Lion’s brand-new electric spaceship.",
+    storyContext: [
+      "If you want the best mooncakes for your eight little dragons, it makes sense to go straight to the moon. And if you’re too tired to fly, there’s always Mr Lion’s brand-new electric spaceship.",
+      "Ivy reads a Cantonese story by Viveik and KEIfr. In this telling, a family waiting on a mountaintop gives Kowloon and Lion Rock their names.",
+      C18_NOTE,
+    ],
+    themes: ["Dragons", "Mooncakes", "The Moon", "Mothers", "Humour"],
+    storyType: ["Storybook Reading", "Fable"],
+    transcript: NINE_DRAGONS_AND_A_DEAD_BATTERY,
+    source: {
+      credit: "九龍 (Kowloon) by Viveik and KEIfr. Read in Cantonese by Ivy for HamBaangLaang. Original illustrations by Viveik and KEIfr, not used in this film. Audio LORE joined the complete story on pages 2–21, omitted the spoken title, trimmed pauses and added the English title, translated captions and new visuals",
+      publication: {
+        title: "HamBaangLaang · 九龍 (Kowloon), 00019",
+        url: "https://global-asp.github.io/storybooks-hbl/stories/yue/00019/",
+      },
+      license: BY_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2026-12-31",
+    ...images(
+      "nine-dragons-and-a-dead-battery",
+      "An illustration from Nine Dragons and a Dead Battery",
+      "A scene from the film Nine Dragons and a Dead Battery",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0313",
+    slug: "water-in-a-fist",
+    title: "Water in a Fist",
+    storyteller: "Aryan Mehta",
+    storytellerBio:
+      "Aryan Mehta speaks the Rohruri dialect of Mahasuvi in Bhutta, Himachal Pradesh, India, and was recorded for Wikitongues in 2022.",
+    community: "Bhutta, Himachal Pradesh, India",
+    place: "Bhutta, Himachal Pradesh",
+    country: "India",
+    region: "Asia",
+    coordinates: [77.75, 31.2],
+    language: { code: "bfz", name: "Mahasuvi (Rohruri)" },
+    subtitleLanguages: [L.en],
+    duration: 158,
+    description:
+      "The apples leave Bhutta in boxes in July and August. Then the nieces and granddaughters come visiting. Aryan Mehta describes the dancing and names the dishes people make for the festivals.",
+    storyContext: [
+      "The apples leave Bhutta in boxes in July and August. Then the nieces and granddaughters come visiting. Aryan Mehta describes the dancing and names the dishes people make for the festivals.",
+      "Speaking Rohruri for Wikitongues, Aryan has a request for people back home. It’s meant especially for anyone who thinks they know too little of the language to speak it.",
+      C20_MIX_NOTE,
+    ],
+    themes: ["Apples", "Festivals", "Food", "Dance", "Family"],
+    storyType: ["Personal Account", "Village Portrait"],
+    transcript: WATER_IN_A_FIST,
+    source: {
+      credit: "Aryan Mehta, recorded by Aniket Chauhan in Shimla, Himachal Pradesh, India. Wikitongues, “The Mahasuvi language’s Rohruri dialect, casually spoken” (2022). · Original video excerpted and reframed. English subtitles adapted and retimed from the published English captions",
+      publication: {
+        title: "Wikitongues · The Mahasuvi language’s Rohruri dialect, casually spoken",
+        url: "https://www.youtube.com/watch?v=NNep7NOeaVI",
+      },
+      license: BY_NC_4,
+      changes: "Adapted by LORE: sound levelled, English captions edited, titles, and illustrated scenes (not documentary images) between passages of the original video. Original voices retained; no music added.",
+    },
+    publicationDate: "2026-12-31",
+    ...images(
+      "water-in-a-fist",
+      "An illustration from Water in a Fist",
+      "A scene from the film Water in a Fist",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0314",
+    slug: "please-keep-singing",
+    title: "Please Keep Singing",
+    storyteller: "Rita Chapman",
+    storytellerBio:
+      "Rita Chapman grew up in Camberwell, London, during the Second World War, and was interviewed in 2017 for the International Bomber Command Centre Digital Archive.",
+    community: "Camberwell, London, England",
+    place: "Camberwell, London",
+    country: "United Kingdom",
+    region: "Europe",
+    coordinates: [-0.09, 51.47],
+    language: L.en,
+    subtitleLanguages: [L.en],
+    duration: 138,
+    description:
+      "“Please keep, please keep singing.” Rita Chapman remembers hearing the men digging the family out of their garden shelter in Camberwell, at nearly six years old.",
+    storyContext: [
+      "“Please keep, please keep singing.” Rita Chapman remembers hearing the men digging the family out of their garden shelter in Camberwell, at nearly six years old.",
+      "Chris Brockbank interviewed Chapman in 2017 about the London Blitz. She can still picture a bedroom fireplace hanging above the rubble where the rest of a house used to be.",
+      C18_NOTE,
+    ],
+    themes: ["War", "Childhood", "Rescue", "Singing", "Family"],
+    storyType: ["Personal Account", "Wartime Memory"],
+    transcript: PLEASE_KEEP_SINGING,
+    source: {
+      credit: "Rita Chapman, interviewed by Chris Brockbank, 15 February 2017. International Bomber Command Centre Digital Archive, University of Lincoln. Contributors Julie Williams and Maureen Clarke. Two excerpts joined in sequence, filtered, levelled and captioned",
+      publication: {
+        title: "IBCC Digital Archive · Interview with Rita Chapman · AChapmanR170215",
+        url: "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/10739",
+      },
+      license: BY_NC_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2026-12-31",
+    ...images(
+      "please-keep-singing",
+      "An illustration from Please Keep Singing",
+      "A scene from the film Please Keep Singing",
+    ),
+  },
+  {
+    ...CANCEL_1989,
+    id: "lore-0315",
+    slug: "dont-follow-the-bird-west",
+    title: "Don’t Follow the Bird West",
+    storyteller: "Dismas Kampamba",
+    storytellerBio:
+      "Dismas Kampamba told this mulumbe at Malole, in northern Zambia, in 1989, in a session recorded by Robert Cancel.",
+    community: "Malole, Zambia",
+    place: "Malole, Northern Province",
+    country: "Zambia",
+    region: "Africa",
+    coordinates: [31.0, -10.2],
+    language: L.bem,
+    subtitleLanguages: [L.en],
+    duration: 263,
+    description:
+      "When the honeyguide flies east, four children follow it and bring home honey. When it flies west, their father has told them exactly what to do. They go anyway.",
+    storyContext: [
+      "When the honeyguide flies east, four children follow it and bring home honey. When it flies west, their father has told them exactly what to do. They go anyway.",
+      "Dismas Kampamba told this mulumbe in Malole in 1989. The father’s name means “the one who changes things.” Even he has to ask a black ant for help.",
+      C20_MIX_NOTE,
+    ],
+    themes: ["Honey", "Birds", "Children", "Disobedience", "Fathers"],
+    storyType: ["Folktale", "Mulumbe"],
+    transcript: DONT_FOLLOW_THE_BIRD_WEST,
+    source: {
+      credit: "Dismas Kampamba, Malole, 1989. Bemba Storytelling 1. Robert Cancel, Storytelling in Northern Zambia: Theory, Method, Practice and Other Necessary Fictions (Cambridge, UK, Open Book Publishers, 2013). · Field video by Robert Cancel, published by Open Book Publishers at Excerpted and reframed. English captions adapted and retimed from the published translation",
+      publication: {
+        title: "Open Book Publishers · Bemba Storytelling 1",
+        url: "https://commons.wikimedia.org/wiki/File:Dismas_Kampamba,_%22Bemba_Storytelling_1%22..webm",
+      },
+      license: BY_3,
+      changes: "Adapted by LORE: sound levelled, English captions edited, titles, and illustrated scenes (not documentary images) between passages of the original video. Original voices retained; no music added.",
+    },
+    publicationDate: "2026-12-31",
+    ...images(
+      "dont-follow-the-bird-west",
+      "An illustration from Don’t Follow the Bird West",
+      "A scene from the film Don’t Follow the Bird West",
+    ),
+  },
+  {
+    ...RESEARCH_OPEN,
+    id: "lore-0316",
+    slug: "half-for-each-of-us",
+    title: "Half for Each of Us",
+    storyteller: "Kadagoi",
+    storytellerBio:
+      "Kadagoi, a speaker of Matukar Panau from Madang Province, Papua New Guinea, was recorded in 2019 for the Multi-CAST Matukar Panau corpus.",
+    community: "Madang Province, Papua New Guinea",
+    place: "Matukar, Madang Province",
+    country: "Papua New Guinea",
+    region: "Oceania",
+    coordinates: [145.8, -5.0],
+    language: L.mjk,
+    subtitleLanguages: [L.en],
+    duration: 168,
+    description:
+      "A year into the marriage, Raward Marun threatens to send Kadagoi away unless a child is born. Kadagoi has a proposal: they will travel to the Rai Coast together.",
+    storyContext: [
+      "A year into the marriage, Raward Marun threatens to send Kadagoi away unless a child is born. Kadagoi has a proposal: they will travel to the Rai Coast together.",
+      "Kadagoi tells in Matukar Panau how she came to share a single betel nut with her husband. She remembers exactly who ran the errands once they knew a baby was on the way.",
+      C18_NOTE,
+    ],
+    themes: ["Marriage", "Children", "Travel", "Beliefs", "Courage"],
+    storyType: ["Personal Account", "Family Story"],
+    transcript: HALF_FOR_EACH_OF_US,
+    source: {
+      credit: "Kadagoi (MP07), recorded 2019. Danielle Barth, Kira Davey & Maria Matheas (2023). Multi-CAST Matukar Panau, mc_matukar_yali. In Geoffrey Haig & Stefan Schnell (eds.), Multi-CAST, University of Bamberg. English from the v2608 archive annotations, Original speech excerpted. English condensed and retimed for LORE",
+      publication: {
+        title: "Multi-CAST Matukar Panau · mc_matukar_yali",
+        url: "https://doi.org/10.48564/unibafd-0sa31-g8r71",
+      },
+      license: BY_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2026-12-31",
+    ...images(
+      "half-for-each-of-us",
+      "An illustration from Half for Each of Us",
+      "A scene from the film Half for Each of Us",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0317",
+    slug: "the-bear-woke-up",
+    title: "The Bear Woke Up",
+    storyteller: "Fyodor Kilikejkin",
+    storytellerBio:
+      "Fyodor Kilikejkin was recorded in 1965 speaking Central Selkup. The recording is held in the INEL Selkup Corpus 2.0, part of the INEL corpora at Universität Hamburg.",
+    community: "Napas, Tomsk Oblast, Russia",
+    place: "Napas, Tomsk Oblast",
+    country: "Russia",
+    region: "Europe",
+    coordinates: [81.9, 59.8],
+    language: { code: "sel", name: "Central Selkup" },
+    subtitleLanguages: [L.en],
+    duration: 103,
+    description:
+      "The beekeepers of Telpeka have a plan for the bear who keeps stealing their honey. They leave him enough vodka to put him to sleep. Now they have to get him home.",
+    storyContext: [
+      "The beekeepers of Telpeka have a plan for the bear who keeps stealing their honey. They leave him enough vodka to put him to sleep. Now they have to get him home.",
+      "Fyodor Kilikejkin told this story in Central Selkup in 1965. For a while the whole business goes beautifully, right down to the two horses hitched to the cart.",
+      C18_NOTE,
+    ],
+    themes: ["Bears", "Honey", "Beekeeping", "Tricks", "Humour"],
+    storyType: ["Animal Tale", "Comic Tale"],
+    transcript: THE_BEAR_WOKE_UP,
+    source: {
+      credit: "Fyodor Nikolaevich Kilikejkin (KFN), recorded by Angelina Kuzmina at Napas in 1965. English translation by Maria Brykina. Maria Brykina, Svetlana Orlova and Beáta Wagner-Nagy (2021), INEL Selkup Corpus v2.0. Universität Hamburg, The INEL corpora of indigenous Northern Eurasian languages. · Recording KFN_1965_DrunkBear2_nar. English translation adapted for subtitles",
+      publication: {
+        title: "INEL Selkup Corpus 2.0 · Drunk bear",
+        url: "https://hdl.handle.net/11022/0000-0007-F4D9-1",
+      },
+      license: BY_NC_SA_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added. The adapted film is shared under the same licence.",
+    },
+    publicationDate: "2026-12-31",
+    ...images(
+      "the-bear-woke-up",
+      "An illustration from The Bear Woke Up",
+      "A scene from the film The Bear Woke Up",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0318",
+    slug: "thats-not-swiss-cheese",
+    title: "That’s Not Swiss Cheese!",
+    storyteller: "Sarah-Maria Vischer-James",
+    storytellerBio:
+      "Sarah-Maria Vischer-James came to Kingston, New York, from Switzerland and was interviewed in 2022 for the Kingston Library’s immigrant oral history collection.",
+    community: "Kingston, New York, USA",
+    place: "Kingston, New York",
+    country: "United States",
+    region: "North America",
+    coordinates: [-73.99, 41.93],
+    language: L.en,
+    subtitleLanguages: [L.en],
+    duration: 96,
+    description:
+      "“What kind of Swiss cheese do you have?” It seems an easy enough question to ask at a cheese counter in Kingston. Then someone suggests Jarlsberg.",
+    storyContext: [
+      "“What kind of Swiss cheese do you have?” It seems an easy enough question to ask at a cheese counter in Kingston. Then someone suggests Jarlsberg.",
+      "Asked for a favourite story about being an immigrant, Sarah-Maria Vischer-James remembers embarrassing her husband, apologising to the owner and finding a better way to say which cheese she wants.",
+      C18_NOTE,
+    ],
+    themes: ["Immigration", "Food", "Language", "Humour", "Home"],
+    storyType: ["Personal Account", "Anecdote"],
+    transcript: THATS_NOT_SWISS_CHEESE,
+    source: {
+      credit: "Sarah-Maria Vischer-James interviewed by Anna Likhanova, Kingston Library, New York, 26 March 2022. Kingston Immigrant Oral History Project. Recording excerpted, filtered, levelled and captioned. Adaptation under CC BY-NC-SA 3.0 Unported",
+      publication: {
+        title: "Kingston Library · Kingston Immigrant Oral History Collection · Vischer-James, Sarah-Maria",
+        url: "https://www.kingstonlibrary.org/kingston-immigrant-oral-history-collection/oral-history-vischer-james-sarah-maria/",
+      },
+      license: BY_NC_SA_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added. The adapted film is shared under the same licence.",
+    },
+    publicationDate: "2026-12-31",
+    ...images(
+      "thats-not-swiss-cheese",
+      "An illustration from That’s Not Swiss Cheese!",
+      "A scene from the film That’s Not Swiss Cheese!",
+    ),
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0319",
+    slug: "the-light-across-the-valley",
+    title: "The Light Across the Valley",
+    storyteller: "Archive speaker VR07",
+    storytellerBio:
+      "A speaker of Vera’a from Vanua Lava, Vanuatu, recorded in 2007. The archive identifies the storyteller only by the code VR07.",
+    community: "Vanua Lava, Vanuatu",
+    place: "Vanua Lava",
+    country: "Vanuatu",
+    region: "Oceania",
+    coordinates: [167.5, -13.8],
+    language: L.vra,
+    subtitleLanguages: [L.en],
+    duration: 213,
+    description:
+      "The children come in from playing and ask about a light across the forest. It’s M̄eter at her weaving, working by the glow of burning almond sap. One moonlit night Wowōt sets out to find her.",
+    storyContext: [
+      "The children come in from playing and ask about a light across the forest. It’s M̄eter at her weaving, working by the glow of burning almond sap. One moonlit night Wowōt sets out to find her.",
+      "This episode from a Vera’a tale recorded on Vanua Lava takes us as far as the first conversation. For all the trouble he’s taken to get there, Wowōt nearly slips away without a word.",
+      C18_NOTE,
+    ],
+    themes: ["Love", "Weaving", "Light", "Journeys", "Night"],
+    storyType: ["Folktale", "Courtship Tale"],
+    transcript: THE_LIGHT_ACROSS_THE_VALLEY,
+    source: {
+      credit: "Archive speaker VR07, recorded 2007. Stefan Schnell (2015). Multi-CAST Vera’a, mc_veraa_iswm. In Geoffrey Haig & Stefan Schnell (eds.), Multi-CAST, University of Bamberg. English from the v2608 archive annotations, Original speech excerpted. English condensed and retimed for LORE",
+      publication: {
+        title: "Multi-CAST Vera’a · mc_veraa_iswm",
+        url: "https://doi.org/10.48564/unibafd-es22h-1j872",
+      },
+      license: BY_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2026-12-31",
+    ...images(
+      "the-light-across-the-valley",
+      "An illustration from The Light Across the Valley",
+      "A scene from the film The Light Across the Valley",
+    ),
+  },
+  {
+    ...CANCEL_1989,
+    id: "lore-0320",
+    slug: "what-good-is-this-magic",
+    title: "What Good Is This Magic?",
+    storyteller: "Samson Kapongwe",
+    storytellerBio:
+      "Samson Kapongwe told this story at Chief Puta’s village, in Luapula, Zambia, in 1989, in a session recorded by Robert Cancel.",
+    community: "Chief Puta’s village, Luapula, Zambia",
+    place: "Chief Puta’s village, Luapula",
+    country: "Zambia",
+    region: "Africa",
+    coordinates: [28.9, -8.95],
+    language: { code: "bwc", name: "Bwile" },
+    subtitleLanguages: [L.en],
+    duration: 235,
+    description:
+      "The youngest son has finally got his father’s magic. Now he’s thirsty, and the people carrying water refuse him a drink. He knows just what to do about it. His father has other ideas.",
+    storyContext: [
+      "The youngest son has finally got his father’s magic. Now he’s thirsty, and the people carrying water refuse him a drink. He knows just what to do about it. His father has other ideas.",
+      "Samson Kapongwe performed this Bwile tale in 1989. By sundown the two travellers have found two siblings arguing over who came first. The people listening already know the saying that comes next.",
+      C20_MIX_NOTE,
+    ],
+    themes: ["Magic", "Fathers", "Sons", "Water", "Pride"],
+    storyType: ["Folktale", "Teaching Story"],
+    transcript: WHAT_GOOD_IS_THIS_MAGIC,
+    source: {
+      credit: "Samson Kapongwe, Chief Puta’s village near Chiengi, 1989. Bwile Storytelling 6. Robert Cancel, Storytelling in Northern Zambia: Theory, Method, Practice and Other Necessary Fictions (Cambridge, UK, Open Book Publishers, 2013). · Field video by Robert Cancel, published by Open Book Publishers at Excerpted and reframed. English captions adapted and retimed from the published translation",
+      publication: {
+        title: "Open Book Publishers · Bwile Storytelling 6",
+        url: "https://commons.wikimedia.org/wiki/File:Samson_Kapongwe,_%22Bwile_Storytelling_6%22..webm",
+      },
+      license: BY_3,
+      changes: "Adapted by LORE: sound levelled, English captions edited, titles, and illustrated scenes (not documentary images) between passages of the original video. Original voices retained; no music added.",
+    },
+    publicationDate: "2026-12-31",
+    ...images(
+      "what-good-is-this-magic",
+      "An illustration from What Good Is This Magic?",
+      "A scene from the film What Good Is This Magic?",
+    ),
+  },
+  {
+    ...PD_OPEN,
+    id: "lore-0321",
+    slug: "he-swam-right-to-me",
+    title: "He Swam Right to Me",
+    storyteller: "Todd Hudson",
+    storytellerBio:
+      "Todd Hudson was rescued with a dog by the U.S. Coast Guard off Sanibel Island, Florida, during Hurricane Helene in September 2024. This interview was published by DVIDS.",
+    community: "Off Sanibel Island, Florida, USA",
+    place: "Off Sanibel Island, Florida",
+    country: "United States",
+    region: "North America",
+    coordinates: [-82.1, 26.44],
+    language: L.en,
+    subtitleLanguages: [L.en],
+    duration: 118,
+    description:
+      "A rescue swimmer comes down on a cable off Sanibel Island. To get a man and his dog off a sailboat taking on water, he needs them to jump into the sea. The dog takes some convincing.",
+    storyContext: [
+      "A rescue swimmer comes down on a cable off Sanibel Island. To get a man and his dog off a sailboat taking on water, he needs them to jump into the sea. The dog takes some convincing.",
+      "Todd Hudson recalls the rescue during Hurricane Helene. Footage from the Coast Guard crew shows the waves he swam through and the little life vest he held on to.",
+      C18_VIDEO_NOTE,
+      C18_DVIDS_NOTE,
+    ],
+    themes: ["Hurricanes", "Dogs", "Rescue", "The Sea", "Courage"],
+    storyType: ["Personal Account", "Rescue"],
+    transcript: HE_SWAM_RIGHT_TO_ME,
+    source: {
+      credit: "Petty Officer 2nd Class Todd Hudson, Air Station Clearwater, filmed by Petty Officer 3rd Class Santiago Gomez, 28 September 2024. Rescue footage credited to Lt. Cmdr. Kellerman, 26 September 2024, VIRIN 240926-G-G0107-1001. U.S. Coast Guard Southeast, via DVIDS. Excerpted, intercut, reframed, filtered, levelled and captioned. The appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement",
+      publication: {
+        title: "U.S. Coast Guard Southeast via DVIDS · Interview: Coast Guard rescues man and dog during Hurricane Helene · VIRIN 240927-G-CX249-1001",
+        url: "https://www.dvidshub.net/video/938271/interview-coast-guard-rescues-man-and-dog-during-hurricane-helene",
+      },
+      license: PUBLIC_DOMAIN,
+      changes: "Adapted by LORE: an excerpt of the interview with U.S. Coast Guard footage of the rescue, English captions and titles. Original voice retained; no music added.",
+    },
+    publicationDate: "2026-12-31",
+    ...images(
+      "he-swam-right-to-me",
+      "An illustration from He Swam Right to Me",
+      "A scene from the film He Swam Right to Me",
+    ),
+  },
+  {
+    ...RESEARCH_OPEN,
+    id: "lore-0322",
+    slug: "sakimas-song",
+    title: "Sakima’s Song",
+    storyteller: "Nasim Peikazadi",
+    storytellerBio:
+      "Nasim Peikazadi reads this African Storybook story in Persian for Storybooks Canada.",
+    community: "East Africa",
+    place: "East Africa",
+    country: "Kenya",
+    region: "Africa",
+    coordinates: [36.8, -1.3],
+    language: { code: "fa", name: "Persian", endonym: "فارسی" },
+    subtitleLanguages: [L.en],
+    duration: 198,
+    description:
+      "When Sakima’s little sister is hungry, he sings to her. Then a boy goes missing, and Sakima wants to sing for the boy’s father. His parents can’t see how that would help.",
+    storyContext: [
+      "When Sakima’s little sister is hungry, he sings to her. Then a boy goes missing, and Sakima wants to sing for the boy’s father. His parents can’t see how that would help.",
+      "Nasim Peikazadi reads Ursula Nafula’s story in Persian, translated by Marzieh Mohammadian Haghighi. At a window high above Sakima, a face slowly comes into view.",
+      C18_NOTE,
+    ],
+    themes: ["Singing", "Siblings", "Loss", "Hope", "Community"],
+    storyType: ["Storybook Reading", "Folktale"],
+    transcript: SAKIMAS_SONG,
+    source: {
+      credit: "Sakima’s Song, written by Ursula Nafula for African Storybook. Original illustrations by Peris Wachuka, not used in this film. Persian translation by Marzieh Mohammadian Haghighi, read by Nasim Peikazadi. Recorded at UBC Studios. Audio mixed and edited by Craig Carpenter, Carpenter Sound Services. Storybooks Canada, Original story Complete audio LORE joined pages 2–3, 6–8, 10–15 and 17–19, trimmed pauses and adapted the parallel text for English captions. New visuals",
+      publication: {
+        title: "Storybooks Canada · African Storybook 0315",
+        url: "https://storybookscanada.ca/stories/fa/0315/",
+      },
+      license: BY_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2026-12-31",
+    ...images(
+      "sakimas-song",
+      "An illustration from Sakima’s Song",
+      "A scene from the film Sakima’s Song",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0323",
+    slug: "the-postmasters-assistant",
+    title: "The Postmaster’s Assistant",
+    storyteller: "Sir Fitzroy Augier",
+    storytellerBio:
+      "Sir Fitzroy Augier grew up in Castries, Saint Lucia, and was interviewed in 2017 for the International Bomber Command Centre Digital Archive.",
+    community: "Castries, Saint Lucia",
+    place: "Castries",
+    country: "Saint Lucia",
+    region: "North America",
+    coordinates: [-60.99, 14.01],
+    language: L.en,
+    subtitleLanguages: [L.en],
+    duration: 158,
+    description:
+      "At the post office in Saint Lucia, you signed the book when you came in. Roy Augier wrote down the time in Roman numerals. Every time the postmaster crossed them out, Roy had a little more reason to do it again.",
+    storyContext: [
+      "At the post office in Saint Lucia, you signed the book when you came in. Roy Augier wrote down the time in Roman numerals. Every time the postmaster crossed them out, Roy had a little more reason to do it again.",
+      "Augier spent about a year in the post office. His other great pleasure there was keeping up with the war through a magazine addressed to somebody else.",
+      C18_NOTE,
+    ],
+    themes: ["Work", "Mischief", "War", "Youth", "Humour"],
+    storyType: ["Personal Account", "Wartime Memory"],
+    transcript: THE_POSTMASTERS_ASSISTANT,
+    source: {
+      credit: "Sir Fitzroy ‘Roy’ Augier, interviewed by Alan Cobley, 2 November 2017. International Bomber Command Centre Digital Archive, University of Lincoln. Contributors Julie Williams and Maureen Clarke. Interview excerpted, filtered, levelled and captioned",
+      publication: {
+        title: "IBCC Digital Archive · Interview with Sir Fitzroy Augier · AAugierF171102",
+        url: "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/3333",
+      },
+      license: BY_NC_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2026-12-31",
+    ...images(
+      "the-postmasters-assistant",
+      "An illustration from The Postmaster’s Assistant",
+      "A scene from the film The Postmaster’s Assistant",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0324",
+    slug: "waiting-for-ladune",
+    title: "Waiting for Ladune",
+    storyteller: "Lodun Turdagina",
+    storytellerBio:
+      "Lodun Turdagina was recorded in 2006 speaking Nganasan. The recording is held in the INEL Nganasan Corpus 1.0, part of the INEL corpora at Universität Hamburg.",
+    community: "Dudinka, Taymyr, Russia",
+    place: "Dudinka, Taymyr",
+    country: "Russia",
+    region: "Europe",
+    coordinates: [86.18, 69.4],
+    language: { code: "nio", name: "Nganasan" },
+    subtitleLanguages: [L.en],
+    duration: 101,
+    description:
+      "Four friends are expecting babies. Three have given birth. October is almost over, and the woman helping the fourth mother has a name in mind if the baby is a girl.",
+    storyContext: [
+      "Four friends are expecting babies. Three have given birth. October is almost over, and the woman helping the fourth mother has a name in mind if the baby is a girl.",
+      "Lodun Turdagina recorded this family story in Dudinka in 2006. In her telling, she and her friends go back to a time before any of them were born.",
+      C18_NOTE,
+    ],
+    themes: ["Names", "Birth", "Friendship", "Mothers", "Waiting"],
+    storyType: ["Personal Account", "Naming Story"],
+    transcript: WAITING_FOR_LADUNE,
+    source: {
+      credit: "Lodun Nadeevna Turdagina (TLN), recorded by Michael Daniel at Dudinka, 21 October 2006. English translation by Sándor Szeverényi and Gerrit Jawinsky. Maria Brykina, Valentin Gusev, Sándor Szeverényi and Beáta Wagner-Nagy (2025), INEL Nganasan Corpus v1.0. Universität Hamburg, The INEL corpora of indigenous Northern Eurasian languages. · Recording TLN_061021_MyName_nar. English translation adapted for subtitles",
+      publication: {
+        title: "INEL Nganasan Corpus 1.0 · My name",
+        url: "https://hdl.handle.net/11022/0000-0007-FE63-C",
+      },
+      license: BY_NC_SA_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added. The adapted film is shared under the same licence.",
+    },
+    publicationDate: "2026-12-31",
+    ...images(
+      "waiting-for-ladune",
+      "An illustration from Waiting for Ladune",
+      "A scene from the film Waiting for Ladune",
     ),
   },
 ];
