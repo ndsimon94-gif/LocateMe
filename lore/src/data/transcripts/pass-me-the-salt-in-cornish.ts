@@ -31,6 +31,5 @@ export const PASS_ME_THE_SALT_IN_CORNISH: TranscriptSegment[] = [
   { start: 217.4, end: 221.4, english: "There’s another programme but that’s only available online." },
   { start: 221.4, end: 232.4, english: "Besides that, well, I work at Truro Cathedral and I have a cat. My cat is called Ted." },
   { start: 232.4, end: 236.4, english: "And I have a partner called Ross." },
-  { start: 236.4, end: 242.4, english: "That’s all from me, I think. I can’t think of what else to say." },
-  { start: 242.4, end: 246.2, english: "So yeah, that’s all. Goodbye!" },
+    { start: 236.53, end: 240.06, english: "So yeah, that’s all. Goodbye!" },
 ];

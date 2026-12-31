@@ -7,6 +7,7 @@ import styles from "./SiteFooter.module.css";
 const LINKS = [
   { href: "/explore", label: "Explore" },
   { href: "/map", label: "Map" },
+  { href: "/podcast", label: "Podcast" },
   { href: "/share", label: "Share a Story" },
   { href: "/principles", label: "Our Principles" },
   { href: "/about", label: "About" },
