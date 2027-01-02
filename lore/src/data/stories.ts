@@ -11948,7 +11948,7 @@ export const STORIES: Story[] = [
     coordinates: [29.5, -8.6],
     language: { code: "bem", name: "Bemba (Tabwa tradition)", endonym: "Ichibemba" },
     subtitleLanguages: [L.en],
-    duration: 121,
+    duration: 116,
     description:
       "A bachelor takes a wife. His mother-in-law becomes pregnant. His own mother gives birth. When Robert Cancel asks Chipioka Patrick to explain, the people gathered round have an excellent suggestion about who should pay for the answer.",
     storyContext: [
@@ -11966,7 +11966,7 @@ export const STORIES: Story[] = [
         url: "https://commons.wikimedia.org/wiki/File:Chipioka_Patrick,_%22Tabwa_Storytelling_4%22.webm",
       },
       license: BY_3,
-      changes: "Adapted by LORE: picture reframed, sound levelled, English captions edited for reading and timing, and titles. Original voice and video retained; no music added.",
+      changes: "Adapted by LORE: picture reframed, sound levelled, English captions edited for reading and timing, and titles. Original voice and video retained; no music added." + TRIMMED,
     },
     publicationDate: "2026-12-31",
     ...images(
@@ -13251,7 +13251,7 @@ export const STORIES: Story[] = [
     coordinates: [-4.2, 56.5],
     language: L.en,
     subtitleLanguages: [L.en],
-    duration: 141,
+    duration: 138,
     description:
       "Bill Moore gets home in a fish truck, takes a much-needed bath and goes dancing. A sailor has an eye on the same girl. High above the dance floor, her family has already picked a favourite.",
     storyContext: [
@@ -13269,7 +13269,7 @@ export const STORIES: Story[] = [
         url: "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/3464",
       },
       license: BY_NC_4,
-      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added." + TRIMMED,
     },
     publicationDate: "2026-12-31",
     ...images(
@@ -14387,7 +14387,7 @@ export const STORIES: Story[] = [
     coordinates: [28.75, -9.75],
     language: L.bem,
     subtitleLanguages: [L.en],
-    duration: 217,
+    duration: 213,
     description:
       "Someone has eaten all but one of a farmer’s sweet potatoes. He hides in a bush to catch the thief. When that fails, he carries the last one to the village meeting place.",
     storyContext: [
@@ -14405,7 +14405,7 @@ export const STORIES: Story[] = [
         url: "https://commons.wikimedia.org/wiki/File:Emeliya_Muleya,_%22Lunda_Storytelling_9%22..webm",
       },
       license: BY_3,
-      changes: "Adapted by LORE: sound levelled, English captions edited, titles, and illustrated scenes (not documentary images) between passages of the original video. Original voices retained; no music added.",
+      changes: "Adapted by LORE: sound levelled, English captions edited, titles, and illustrated scenes (not documentary images) between passages of the original video. Original voices retained; no music added." + TRIMMED,
     },
     publicationDate: "2027-01-02",
     ...images(
