@@ -371,6 +371,26 @@ import { THE_STONE_ACROSS_FROM_MUNKES } from "./transcripts/the-stone-across-fro
 import { THREE_EUROS_A_DELIVERY } from "./transcripts/three-euros-a-delivery";
 import { WHEN_THE_DANCING_ENDS } from "./transcripts/when-the-dancing-ends";
 import { TAALS_LAST_QUESTION } from "./transcripts/taals-last-question";
+import { THANK_YOU_BIRCHBARK_POT } from "./transcripts/thank-you-birchbark-pot";
+import { THE_RING_ON_HER_HAND } from "./transcripts/the-ring-on-her-hand";
+import { THE_ANIMAL_THAT_GUARDS_HER_HEART } from "./transcripts/the-animal-that-guards-her-heart";
+import { WHICH_OF_THE_FOUR } from "./transcripts/which-of-the-four";
+import { YOU_HAVE_YOUR_LUGGAGE_ALREADY } from "./transcripts/you-have-your-luggage-already";
+import { A_CANOE_FOR_TWO } from "./transcripts/a-canoe-for-two";
+import { SLEDGE_GO } from "./transcripts/sledge-go";
+import { WHERE_GWADR_TURNED } from "./transcripts/where-gwadr-turned";
+import { THE_PERFECT_LITTLE_HOSTESS } from "./transcripts/the-perfect-little-hostess";
+import { AS_IF_SWATTING_MOSQUITOES } from "./transcripts/as-if-swatting-mosquitoes";
+import { A_LADLE_AND_A_PIECE_OF_WOOD } from "./transcripts/a-ladle-and-a-piece-of-wood";
+import { THE_YELLOW_AND_WHITE_DRESS } from "./transcripts/the-yellow-and-white-dress";
+import { EYES_THAT_SAW_EVERYTHING } from "./transcripts/eyes-that-saw-everything";
+import { THE_MONEY_FOR_LUNCH } from "./transcripts/the-money-for-lunch";
+import { IF_IT_WASNT_FOR_THE_RAIN } from "./transcripts/if-it-wasnt-for-the-rain";
+import { THE_BLACK_STONE_OF_AZRAQ } from "./transcripts/the-black-stone-of-azraq";
+import { THE_WATER_CHOSE_LUPITA } from "./transcripts/the-water-chose-lupita";
+import { THE_HORSE_KNEW_WHERE_TO_STOP } from "./transcripts/the-horse-knew-where-to-stop";
+import { TEA_BEFORE_THE_BOAT_HOME } from "./transcripts/tea-before-the-boat-home";
+import { THE_CHILDREN_SLEPT_IN_THE_MIDDLE } from "./transcripts/the-children-slept-in-the-middle";
 import type { Language, Story } from "./types";
 
 /**
@@ -898,6 +918,9 @@ const BY_NC_SA_3 = {
   url: "https://creativecommons.org/licenses/by-nc-sa/3.0/",
 };
 const C21_DVIDS_NOTE = "The interview and the footage of the flag’s return come from DVIDS, the U.S. Defense Visual Information Distribution Service. The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.";
+
+const C23_DVIDS_NOTE = "The interview comes from DVIDS, the U.S. Defense Visual Information Distribution Service. The appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement. The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.";
+const CC0 = { name: "CC0 1.0 Universal (public domain dedication)", url: "https://creativecommons.org/publicdomain/zero/1.0/" };
 
 const images = (slug: string, portraitAlt: string, stillAlt: string) => ({
   video: { src: film(slug), audio: sound(slug), poster: `/stories/${slug}/thumbnail.jpg`, burnedInSubtitles: true },
@@ -15776,6 +15799,848 @@ export const STORIES: Story[] = [
       "taals-last-question",
       "An illustration from Taal’s Last Question",
       "A scene from the film Taal’s Last Question",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0365",
+    slug: "thank-you-birchbark-pot",
+    title: "Thank You, Birchbark Pot",
+    storyteller: "Klavdiya Plotnikova",
+    storytellerBio:
+      "Klavdiya Plotnikova was the last known speaker of Kamas. These recordings were made by Ago Künnap in Abalakovo between 1964 and 1969 and are held in the INEL Kamas Corpus at Universität Hamburg.",
+    community: "Abalakovo, Krasnoyarsk Krai, Russia",
+    place: "Abalakovo, Krasnoyarsk Krai",
+    country: "Russia",
+    region: "Europe",
+    coordinates: [95.2, 55.4],
+    language: { code: "xas", name: "Kamas" },
+    subtitleLanguages: [L.en],
+    duration: 128,
+    description:
+      "A girl helps a woman carry water. In return she gets a pot made of birchbark, two little instructions and the promise of all the porridge she and her brother can eat.",
+    storyContext: [
+      "A girl helps a woman carry water. In return she gets a pot made of birchbark, two little instructions and the promise of all the porridge she and her brother can eat.",
+      "One day the girl goes out. Her brother tries the pot for himself. Klavdiya Plotnikova, the last known speaker of Kamas, tells this short tale in a recording made in the 1960s.",
+      C18_NOTE,
+    ],
+    themes: ["Kindness", "Magic", "Food", "Siblings", "Rules"],
+    storyType: ["Folktale", "Magic Tale"],
+    transcript: THANK_YOU_BIRCHBARK_POT,
+    source: {
+      credit: "Klavdiya Zakharovna Plotnikova (PKZ), recorded by Ago Künnap in Abalakovo, 1964–1969. Archive of Estonian Dialects and Kindred Languages, University of Tartu. English translation by Tiina Klooster, adapted for subtitles. Valentin Gusev, Tiina Klooster and Beáta Wagner-Nagy (2023), INEL Kamas Corpus v2.0. Universität Hamburg, The INEL corpora of indigenous Northern Eurasian languages. · Recording PKZ_196X_FairyPot_flk",
+      publication: {
+        title: "INEL Kamas Corpus v2.0 · PKZ_196X_FairyPot_flk · Magic pot",
+        url: "https://inel.corpora.uni-hamburg.de/KamasCorpus/",
+      },
+      license: BY_NC_SA_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added. The adapted film is shared under the same licence.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "thank-you-birchbark-pot",
+      "An illustration from Thank You, Birchbark Pot",
+      "A scene from the film Thank You, Birchbark Pot",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0366",
+    slug: "the-ring-on-her-hand",
+    title: "The Ring on Her Hand",
+    storyteller: "Maria Luisa Verniconi",
+    storytellerBio:
+      "Maria Luisa Verniconi grew up in Nettuno, Italy, during the Second World War. The interview is held by Memoro, La banca della memoria, and the International Bomber Command Centre Digital Archive.",
+    community: "Nettuno, Italy",
+    place: "Nettuno",
+    country: "Italy",
+    region: "Europe",
+    coordinates: [12.66, 41.46],
+    language: L.it,
+    subtitleLanguages: [L.en],
+    duration: 230,
+    description:
+      "Maria insists on going along to pick grapes. When the soldiers arrive, Maria jumps a ditch and loses sight of the others. All a small child knows to ask for is the name of the place where the family sleeps.",
+    storyContext: [
+      "Maria insists on going along to pick grapes. When the soldiers arrive, Maria jumps a ditch and loses sight of the others. All a small child knows to ask for is the name of the place where the family sleeps.",
+      "Back at the stable comes the news that the trip to Rome may have to happen without Mum. Maria Luisa Verniconi remembers the long night that followed and the ring on Grandmother’s hand.",
+      C18_NOTE,
+    ],
+    themes: ["War", "Mothers", "Grandmothers", "Fear", "Illness"],
+    storyType: ["Personal Account", "Wartime Memory"],
+    transcript: THE_RING_ON_HER_HAND,
+    source: {
+      credit: "Maria Luisa Verniconi, Memoro. La banca della memoria, and the International Bomber Command Centre Digital Archive, University of Lincoln. Archive contributors Francesca Campani and Maureen Clarke. Selected audio excerpts in order. English subtitles translated from the Italian recording and transcript",
+      publication: {
+        title: "IBCC Digital Archive · Interview with Maria Luisa Verniconi · Memoro#6506",
+        url: "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/305",
+      },
+      license: BY_NC_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "the-ring-on-her-hand",
+      "An illustration from The Ring on Her Hand",
+      "A scene from the film The Ring on Her Hand",
+    ),
+  },
+  {
+    ...RESEARCH_OPEN,
+    id: "lore-0367",
+    slug: "the-animal-that-guards-her-heart",
+    title: "The Animal That Guards Her Heart",
+    storyteller: "Hilario Chi Canul",
+    storytellerBio:
+      "Hilario Chi Canul translated and reads this story by Elodia Ramírez Pérez in Yucatec Maya for Witsi, a library of openly licensed stories in Mexican languages.",
+    community: "Mexico",
+    place: "Mexico",
+    country: "Mexico",
+    region: "North America",
+    coordinates: [-97.7, 17.3],
+    language: { code: "yua", name: "Yucatec Maya", endonym: "Maaya t’aan" },
+    subtitleLanguages: [L.en],
+    duration: 242,
+    description:
+      "A mother carries her little girl to the house of an elder named Anacleto. He scatters a few grains of maize and sees something the mother cannot see. Somewhere, someone has covered the mouth of a burrow.",
+    storyContext: [
+      "A mother carries her little girl to the house of an elder named Anacleto. He scatters a few grains of maize and sees something the mother cannot see. Somewhere, someone has covered the mouth of a burrow.",
+      "Who will look after the creature that watches over us? Hilario Chi Canul reads a Yucatec Maya translation of a story by Elodia Ramírez Pérez, drawn from the Tu’un Savi oral tradition.",
+      C18_NOTE,
+    ],
+    themes: ["Illness", "Elders", "Mothers", "Animals", "Beliefs"],
+    storyType: ["Oral Tradition", "Reading"],
+    transcript: THE_ANIMAL_THAT_GUARDS_HER_HEART,
+    source: {
+      credit: "U yajkanul in chan xch’uupal (El nahual de mi hija), Witsi, 2024. Written by Elodia Ramírez Pérez from the Tu’un Savi oral tradition. Yucatec Maya translation and reading by Hilario Chi Canul. LORE omitted the spoken title, adjusted levels and translated the accompanying Spanish text for English subtitles. Spanish translation by Elodia Ramírez Pérez, Recording",
+      publication: {
+        title: "Witsi",
+        url: "https://witsi.net/stories/yua/0022/",
+      },
+      license: BY_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "the-animal-that-guards-her-heart",
+      "An illustration from The Animal That Guards Her Heart",
+      "A scene from the film The Animal That Guards Her Heart",
+    ),
+  },
+  {
+    ...CANCEL_1989,
+    id: "lore-0368",
+    slug: "which-of-the-four",
+    title: "Which of the Four?",
+    storyteller: "Peter Bwalya",
+    storytellerBio:
+      "Peter Bwalya performed this story at Mbereshi, Zambia, in June 1989, in a session filmed by Robert Cancel.",
+    community: "Mbereshi, Zambia",
+    place: "Mbereshi, Luapula",
+    country: "Zambia",
+    region: "Africa",
+    coordinates: [28.75, -9.75],
+    language: L.bem,
+    subtitleLanguages: [L.en],
+    duration: 136,
+    description:
+      "Peter Bwalya raises one hand to count the four men who set off to rescue a chief’s daughter. The hunter has a job to do. So does the thief. The last two men give the storyteller a little trouble.",
+    storyContext: [
+      "Peter Bwalya raises one hand to count the four men who set off to rescue a chief’s daughter. The hunter has a job to do. So does the thief. The last two men give the storyteller a little trouble.",
+      "At the end Bwalya puts a question to the people gathered at Mano’s village in Mbereshi. The storyteller’s answer breaks a taboo. Listen to what the people just outside the frame have to say about it.",
+      C20_MIX_NOTE,
+    ],
+    themes: ["Riddles", "Rescue", "Skills", "Debate", "Community"],
+    storyType: ["Folktale", "Dilemma Tale"],
+    transcript: WHICH_OF_THE_FOUR,
+    source: {
+      credit: "Bwalya, Peter, “Lunda Storytelling 10,” in Storytelling in Northern Zambia by Robert Cancel. Cambridge, UK, Open Book Publishers, 2013. · Filmed by Robert Cancel at Mbereshi, 2 June 1989. Video published by openbookpublishers, Performance and discussion excerpted, reframed and intercut with illustrations. Subtitles adapted from the English video translation and checked against the book, pp. 196–197",
+      publication: {
+        title: "Robert Cancel · Storytelling in Northern Zambia · Lunda Storytelling 10",
+        url: "https://commons.wikimedia.org/wiki/File:Peter_Bwalya,_%22Lunda_Storytelling_10%22..webm",
+      },
+      license: BY_3,
+      changes: "Adapted by LORE: sound levelled, English captions edited, titles, and illustrated scenes (not documentary images) between passages of the original video. Original voices retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "which-of-the-four",
+      "An illustration from Which of the Four?",
+      "A scene from the film Which of the Four?",
+    ),
+  },
+  {
+    ...PD_OPEN,
+    id: "lore-0369",
+    slug: "you-have-your-luggage-already",
+    title: "You Have Your Luggage Already",
+    storyteller: "Michele Mangan",
+    storytellerBio:
+      "Michele Mangan was evacuated from Sint Maarten after Hurricane Irma in September 2017 and was interviewed in Puerto Rico. The interview was published by DVIDS.",
+    community: "Sint Maarten and Puerto Rico",
+    place: "Sint Maarten",
+    country: "Sint Maarten",
+    region: "North America",
+    coordinates: [-63.05, 18.04],
+    language: L.en,
+    subtitleLanguages: [L.en],
+    duration: 216,
+    description:
+      "Days after Hurricane Irma, a friend wakes Michele up at six with news of leaving. Two shopping bags are within reach. At the airport in Puerto Rico, having so little luggage turns out to be an advantage.",
+    storyContext: [
+      "Days after Hurricane Irma, a friend wakes Michele up at six with news of leaving. Two shopping bags are within reach. At the airport in Puerto Rico, having so little luggage turns out to be an advantage.",
+      "In this interview recorded in September 2017, Michele Mangan has a hard time keeping a straight face about what got saved. Then the interviewer asks if the children were worried.",
+      C18_VIDEO_NOTE,
+      C23_DVIDS_NOTE,
+    ],
+    themes: ["Hurricanes", "Evacuation", "Friendship", "Humour", "Home"],
+    storyType: ["Personal Account", "Disaster"],
+    transcript: YOU_HAVE_YOUR_LUGGAGE_ALREADY,
+    source: {
+      credit: "Michele Mangan. Video by Staff Sgt. Erin Mills, 2D Audiovisual Squadron, via DVIDS, 11 September 2017, VIRIN 170911-F-JA280-004. Interview excerpted, reframed, colour and sound adjusted, English captions added. The appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement.\nThe appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement",
+      publication: {
+        title: "DVIDS · Hurricane Irma Evacuee Interview · 550320",
+        url: "https://www.dvidshub.net/video/550320/hurricane-irma-evacuee-interview",
+      },
+      license: PUBLIC_DOMAIN,
+      changes: "Adapted by LORE: picture reframed, sound levelled, English captions edited for reading and timing, and titles. Original voice and video retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "you-have-your-luggage-already",
+      "A still from You Have Your Luggage Already",
+      "A scene from the film You Have Your Luggage Already",
+    ),
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0370",
+    slug: "a-canoe-for-two",
+    title: "A Canoe for Two",
+    storyteller: "Archive speaker VR05",
+    storytellerBio:
+      "A speaker of Vera’a from Vanua Lava, Vanuatu, recorded in 2007. The archive identifies the storyteller only by the code VR05.",
+    community: "Vanua Lava, Vanuatu",
+    place: "Vanua Lava",
+    country: "Vanuatu",
+    region: "Oceania",
+    coordinates: [167.5, -13.8],
+    language: L.vra,
+    subtitleLanguages: [L.en],
+    duration: 230,
+    description:
+      "Every canoe is leaving Vanua Lava. On the shore, a pregnant woman begs her brother for a place. When the last paddle disappears, she finds a cave. Years later, two young men ask her where everyone has gone.",
+    storyContext: [
+      "Every canoe is leaving Vanua Lava. On the shore, a pregnant woman begs her brother for a place. When the last paddle disappears, she finds a cave. Years later, two young men ask her where everyone has gone.",
+      "From a cave to the edge of the sea, one woman raises a family in secret. This opening episode of a Vera’a legend ends with a request from her sons.",
+      C18_NOTE,
+    ],
+    themes: ["Mothers", "Sons", "Caves", "Survival", "Canoes"],
+    storyType: ["Legend", "Island Legend"],
+    transcript: A_CANOE_FOR_TWO,
+    source: {
+      credit: "VR05, recorded 2007. Stefan Schnell (2015), Multi-CAST Vera’a. Recorded and annotated by Stefan Schnell. In Geoffrey Haig and Stefan Schnell (eds.), Multi-CAST, University of Bamberg. Aligned English text from version 2608, LORE edited mc_veraa_hhak.mp3, source seconds 0.000–9.850, 55.046–58.864, 63.814–86.217, 89.971–113.071, 133.223–138.605, 145.638–284.462, and adapted the English for subtitles",
+      publication: {
+        title: "Multi-CAST Vera'a · University of Bamberg",
+        url: "https://doi.org/10.48564/unibafd-es22h-1j872",
+      },
+      license: BY_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "a-canoe-for-two",
+      "An illustration from A Canoe for Two",
+      "A scene from the film A Canoe for Two",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0371",
+    slug: "sledge-go",
+    title: "Sledge, Go!",
+    storyteller: "Svetlana Aksyonova",
+    storytellerBio:
+      "Svetlana Aksyonova, a speaker of the Avam dialect of Nganasan from Ust-Avam, was recorded in 2016. The recording is held in the INEL Nganasan Corpus at Universität Hamburg.",
+    community: "Ust-Avam, Taymyr, Russia",
+    place: "Ust-Avam, Taymyr",
+    country: "Russia",
+    region: "Europe",
+    coordinates: [90.1, 71.1],
+    language: { code: "nio", name: "Nganasan" },
+    subtitleLanguages: [L.en],
+    duration: 132,
+    description:
+      "Dyaiku has just sailed down the side of a mountain on a little wooden sledge. Coming towards him is a giant ogress, laboriously towing her own reindeer. She likes the look of that sledge.",
+    storyContext: [
+      "Dyaiku has just sailed down the side of a mountain on a little wooden sledge. Coming towards him is a giant ogress, laboriously towing her own reindeer. She likes the look of that sledge.",
+      "Dyaiku knows just what to tell her. In Svetlana Aksyonova’s Nganasan telling, the same two words sound very different the second time around.",
+      C18_NOTE,
+    ],
+    themes: ["Tricksters", "Giants", "Sledges", "Reindeer", "Cleverness"],
+    storyType: ["Trickster Tale", "Folktale"],
+    transcript: SLEDGE_GO,
+    source: {
+      credit: "Svetlana Sygakovna Aksyonova (ASS), recorded by Josefina Budzisch in Moscow, 23 October 2016. Russian translation by Aksyonova. English translation by Sándor Szeverényi, Gerrit Jawinsky, Florian Jark and Alena Kulikova, adapted for subtitles. Maria Brykina, Valentin Gusev, Sándor Szeverényi and Beáta Wagner-Nagy (2025), INEL Nganasan Corpus v1.0. Universität Hamburg, The INEL corpora of indigenous Northern Eurasian languages. · Recording ASS_161023_Djajku1_flkd",
+      publication: {
+        title: "INEL Nganasan Corpus v1.0 · ASS_161023_Djajku1_flkd · Djajku",
+        url: "https://inel.corpora.uni-hamburg.de/NganasanCorpus/",
+      },
+      license: BY_NC_SA_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added. The adapted film is shared under the same licence.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "sledge-go",
+      "An illustration from Sledge, Go!",
+      "A scene from the film Sledge, Go!",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0372",
+    slug: "where-gwadr-turned",
+    title: "Where Gwadr Turned",
+    storyteller: "Daure Kaumb",
+    storytellerBio:
+      "Daure Kaumb, a speaker of Komnzo, was recorded near Rouku, Western Province, Papua New Guinea, in 2012 by Christian Döhler.",
+    community: "Near Rouku, Papua New Guinea",
+    place: "Near Rouku, Western Province",
+    country: "Papua New Guinea",
+    region: "Oceania",
+    coordinates: [141.6, -8.7],
+    language: L.tci,
+    subtitleLanguages: [L.en],
+    duration: 163,
+    description:
+      "Where the creek opens out near Rouku, a crocodile came looking for a place to settle. Daure Kaumb tells how Gwadr got stuck, how he changed the land with his jaw and why a bird made him turn back.",
+    storyContext: [
+      "Where the creek opens out near Rouku, a crocodile came looking for a place to settle. Daure Kaumb tells how Gwadr got stuck, how he changed the land with his jaw and why a bird made him turn back.",
+      "Gwadr gave the swamp a name, Sfisam. Whose land is it? At the end of the account, Kaumb offers to show us the very spot where the crocodile came in.",
+      C20_MIX_NOTE,
+    ],
+    themes: ["Crocodiles", "Land", "Names", "Rivers", "Ancestors"],
+    storyType: ["Place Story", "Origin Story"],
+    transcript: WHERE_GWADR_TURNED,
+    source: {
+      credit: "Daure Kaumb, recorded by Christian Döhler near Rouku, Western Province, Papua New Guinea, 22 September 2012. Sfisam, tci20120922-09, version 2, Zenodo. LORE took the account from 00:04.00 to 02:21.57 of tci20120922a-09.wav. English captions adapted from Christian Döhler’s Komnzo text corpus, version 7, tci20120922a-09.eaf, (CC BY-NC 4.0). Field footage from tci20120922v-09.mpeg in the same record, synchronized to the separate audio and intercut with illustrations",
+      publication: {
+        title: "Komnzo text corpus · Christian Döhler",
+        url: "https://doi.org/10.5281/zenodo.5653592",
+      },
+      license: BY_NC_4,
+      changes: "Adapted by LORE: sound levelled, English captions edited, titles, and illustrated scenes (not documentary images) between passages of the original video. Original voices retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "where-gwadr-turned",
+      "An illustration from Where Gwadr Turned",
+      "A scene from the film Where Gwadr Turned",
+    ),
+  },
+  {
+    ...RESEARCH_OPEN,
+    id: "lore-0373",
+    slug: "the-perfect-little-hostess",
+    title: "The Perfect Little Hostess",
+    storyteller: "Dianne McConnell and Rosalie Hunter",
+    storytellerBio:
+      "Dianne McConnell and Rosalie Hunter grew up on farms in the Manawatū and spoke to Stuart Birks in 2025 for Manawatū Conversations, held by Manawatū Heritage.",
+    community: "Manawatū, Aotearoa New Zealand",
+    place: "Manawatū",
+    country: "New Zealand",
+    region: "Oceania",
+    coordinates: [175.6, -40.3],
+    language: L.en,
+    subtitleLanguages: [L.en],
+    duration: 185,
+    description:
+      "A country dance every week, babies asleep two to a bassinet, ginger kisses gone before you could get to the front of the queue. Rosalie and Dianne can still put together quite a supper between them.",
+    storyContext: [
+      "A country dance every week, babies asleep two to a bassinet, ginger kisses gone before you could get to the front of the queue. Rosalie and Dianne can still put together quite a supper between them.",
+      "The two women remember different ways of feeding a crowd. Rosalie recalls trestle tables at Brunswick. Dianne was sent around the hall with a plate in either hand, and ended up entertaining a very small guest.",
+      C18_NOTE,
+    ],
+    themes: ["Dances", "Food", "Babies", "Community", "Humour"],
+    storyType: ["Personal Account", "Community Memory"],
+    transcript: THE_PERFECT_LITTLE_HOSTESS,
+    source: {
+      credit: "Dianne McConnell and Rosalie Hunter with Stuart Birks. Manawatū Conversations, Manawatū People’s Radio, broadcast 11 February 2025. Manawatū Heritage, Ian Matheson City Archives, Palmerston North. Excerpted and levelled with English subtitles lightly condensed",
+      publication: {
+        title: "Manawatū Heritage · Rosalie Hunter Part 2, Life on the family farm · COMM1752635719",
+        url: "https://manawatuheritage.pncc.govt.nz/item/80cca96c-ab75-468c-b110-02db840510d2",
+      },
+      license: BY_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "the-perfect-little-hostess",
+      "An illustration from The Perfect Little Hostess",
+      "A scene from the film The Perfect Little Hostess",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0374",
+    slug: "as-if-swatting-mosquitoes",
+    title: "As If Swatting Mosquitoes",
+    storyteller: "Lyubov Naltanova",
+    storytellerBio:
+      "Lyubov Naltanova, a speaker of Upper Dolgan, was recorded by Nina Kudryakova in Dudinka in 2002. The recording is held in the INEL Dolgan Corpus at Universität Hamburg.",
+    community: "Dudinka, Taymyr, Russia",
+    place: "Dudinka, Taymyr",
+    country: "Russia",
+    region: "Europe",
+    coordinates: [86.18, 69.4],
+    language: { code: "dlg", name: "Dolgan" },
+    subtitleLanguages: [L.en],
+    duration: 361,
+    description:
+      "Far out on the tundra, two young people are tired of meeting in secret. Hunter rides his white reindeer to ask for his sweetheart’s hand. A little bone comes flying over the stove.",
+    storyContext: [
+      "Far out on the tundra, two young people are tired of meeting in secret. Hunter rides his white reindeer to ask for his sweetheart’s hand. A little bone comes flying over the stove.",
+      "Lyubov Naltanova first heard this story from an aunt, Claudia, in the first year of school. Listen for the way the telling slows down to show us the smallest movement of a hand.",
+      C18_NOTE,
+    ],
+    themes: ["Love", "Reindeer", "Courtship", "Magic", "Secrets"],
+    storyType: ["Courtship Tale", "Folktale"],
+    transcript: AS_IF_SWATTING_MOSQUITOES,
+    source: {
+      credit: "Lyubov Egorovna Naltanova (NaLE), recorded by Nina Kudryakova in Dudinka, 2002. Transcription and Russian translation by Nina Kudryakova. English translation by Chris Lasse Däbritz, adapted for subtitles. Chris Lasse Däbritz, Nina Kudryakova and Eugénie Stapert (2022), INEL Dolgan Corpus v2.0. Universität Hamburg, The INEL corpora of indigenous Northern Eurasian languages. · Recording NaLE_2002_StonyBone_flk",
+      publication: {
+        title: "INEL Dolgan Corpus v2.0 · NaLE_2002_StonyBone_flk · The stony bone",
+        url: "https://inel.corpora.uni-hamburg.de/DolganCorpus/",
+      },
+      license: BY_NC_SA_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added. The adapted film is shared under the same licence.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "as-if-swatting-mosquitoes",
+      "An illustration from As If Swatting Mosquitoes",
+      "A scene from the film As If Swatting Mosquitoes",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0375",
+    slug: "a-ladle-and-a-piece-of-wood",
+    title: "A Ladle and a Piece of Wood",
+    storyteller: "Latami Dashilame",
+    storytellerBio:
+      "Latami Dashilame, a speaker of Yongning Na, was recorded in 2008 by Alexis Michaud. The recording is held in the Pangloss Collection at CNRS-LACITO.",
+    community: "Yongning, Yunnan, China",
+    place: "Yongning, Yunnan",
+    country: "China",
+    region: "Asia",
+    coordinates: [100.78, 27.72],
+    language: { code: "nru", name: "Yongning Na", endonym: "Na" },
+    subtitleLanguages: [L.en],
+    duration: 201,
+    description:
+      "One herder refuses his lunch every day. Every evening he comes home with a greasy mouth. A relative decides to follow him up the mountain. What the family finds will put their whole valley under water.",
+    storyContext: [
+      "One herder refuses his lunch every day. Every evening he comes home with a greasy mouth. A relative decides to follow him up the mountain. What the family finds will put their whole valley under water.",
+      "It takes eighteen water buffaloes to pull the fish from its hiding place. When the water comes, a mother and daughter have only a ladle and a piece of wood to help them escape. Latami Dashilame tells how Lugu Lake and its first boat came to be.",
+      C18_NOTE,
+    ],
+    themes: ["Lakes", "Floods", "Fish", "Mothers", "Origins"],
+    storyType: ["Origin Legend", "Flood Story"],
+    transcript: A_LADLE_AND_A_PIECE_OF_WOOD,
+    source: {
+      credit: "Latami Dashilame (Latami Dashi-Lame), How the Lake was created, version 3, 16 May 2008. Alexis Michaud, CNRS-LACITO, Pangloss Collection. Original recording and annotation © Alexis Michaud, and listed under Segment edition from the Pangloss dataset, Alexis Michaud, Benjamin Galliot and Séverine Guillaume, CC BY-NC-SA 4.0. LORE joined selected Lake3_S clips in sequence, adjusted sound and adapted the English subtitles from the aligned translations",
+      publication: {
+        title: "Pangloss Collection · CNRS-LACITO",
+        url: "https://huggingface.co/datasets/Lacito/pangloss/tree/main/yong1288",
+      },
+      license: BY_NC_SA_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added. The adapted film is shared under the same licence.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "a-ladle-and-a-piece-of-wood",
+      "An illustration from A Ladle and a Piece of Wood",
+      "A scene from the film A Ladle and a Piece of Wood",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0376",
+    slug: "the-yellow-and-white-dress",
+    title: "The Yellow and White Dress",
+    storyteller: "James Flowers",
+    storytellerBio:
+      "James Flowers worked in a munitions factory during the Second World War and was interviewed by Michael Jeffries in 2015 for the International Bomber Command Centre Digital Archive.",
+    community: "Sutton-in-Ashfield, England",
+    place: "Sutton-in-Ashfield",
+    country: "United Kingdom",
+    region: "Europe",
+    coordinates: [-1.26, 53.12],
+    language: L.en,
+    subtitleLanguages: [L.en],
+    duration: 206,
+    description:
+      "James has just enough time to get home, change clothes and cycle back to the swimming baths. Tonight there’s a band playing. From the balcony comes a glimpse of yellow and white.",
+    storyContext: [
+      "James has just enough time to get home, change clothes and cycle back to the swimming baths. Tonight there’s a band playing. From the balcony comes a glimpse of yellow and white.",
+      "There are thousands of soldiers in training nearby. What chance has a boy from the munitions factory? Seventy years later James Flowers can barely get through the answer for laughing.",
+      C18_NOTE,
+    ],
+    themes: ["Love", "Dances", "War", "Bicycles", "Humour"],
+    storyType: ["Personal Account", "Love Story"],
+    transcript: THE_YELLOW_AND_WHITE_DRESS,
+    source: {
+      credit: "Horace James Flowers with Michael Jeffries, 2 June 2015. International Bomber Command Centre Digital Archive, University of Lincoln. Archive contributors Julie Williams, Heather Hughes and Maureen Clarke. Audio excerpt, level adjustment and lightly condensed English subtitles",
+      publication: {
+        title: "IBCC Digital Archive · Interview with James Flowers · AFlowersHJ150602",
+        url: "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/40",
+      },
+      license: BY_NC_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "the-yellow-and-white-dress",
+      "An illustration from The Yellow and White Dress",
+      "A scene from the film The Yellow and White Dress",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0377",
+    slug: "eyes-that-saw-everything",
+    title: "Eyes That Saw Everything",
+    storyteller: "Tatyana Bolina",
+    storytellerBio:
+      "Tatyana Bolina, a speaker of Northern Evenki from Khantayskoye Ozero, was recorded in 2019. The recording is held in the INEL Evenki Corpus at Universität Hamburg.",
+    community: "Khantayka, Taymyr, Russia",
+    place: "Khantayka, Taymyr",
+    country: "Russia",
+    region: "Europe",
+    coordinates: [91.2, 68.4],
+    language: { code: "evn", name: "Northern Evenki" },
+    subtitleLanguages: [L.en],
+    duration: 129,
+    description:
+      "When the shaman came to visit, Tatyana was small enough to be frightened by the shaman’s eyes. Tatyana remembers what was said about the family’s future. By the time of this telling, the children and grandchildren can be counted.",
+    storyContext: [
+      "When the shaman came to visit, Tatyana was small enough to be frightened by the shaman’s eyes. Tatyana remembers what was said about the family’s future. By the time of this telling, the children and grandchildren can be counted.",
+      "Two people hear what lies ahead of them. One is Tatyana’s mother. The other is a man from Igarka who picks a quarrel with Nyokcho. Tatyana Bolina remembers a shaman who, for a time, was afraid to wear the shaman’s own clothes.",
+      C18_NOTE,
+    ],
+    themes: ["Shamans", "Childhood", "Mothers", "Prophecy", "Family"],
+    storyType: ["Personal Account", "Family Memory"],
+    transcript: EYES_THAT_SAW_EVERYTHING,
+    source: {
+      credit: "Tatyana Vasilievna Bolina (BTV), recorded by Alexandre Arkhipov in Moscow, 15 August 2019. Transcription by Tatyana Bolina. English translation by Chris Lasse Däbritz, adapted for subtitles. Chris Lasse Däbritz, Valentin Gusev and Natalia Stoynova (2026), INEL Evenki Corpus v2.1. Universität Hamburg, The INEL corpora of indigenous Northern Eurasian languages. · Recording BTV_20190815_ShamanNyokcho_nar",
+      publication: {
+        title: "INEL Evenki Corpus v2.1 · BTV_20190815_ShamanNyokcho_nar · Stories about the shaman Nyokcho from Xantayka",
+        url: "https://inel.corpora.uni-hamburg.de/EvenkiCorpus/",
+      },
+      license: BY_NC_SA_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added. The adapted film is shared under the same licence.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "eyes-that-saw-everything",
+      "An illustration from Eyes That Saw Everything",
+      "A scene from the film Eyes That Saw Everything",
+    ),
+  },
+  {
+    ...RESEARCH_OPEN,
+    id: "lore-0378",
+    slug: "the-money-for-lunch",
+    title: "The Money for Lunch",
+    storyteller: "Supapornpong Surapornpaiboon",
+    storytellerBio:
+      "Supapornpong Surapornpaiboon reads this LIDA Stories account, written by Aranya, in a Thai translation by Pimusa Butrdee.",
+    community: "Thailand and Norway",
+    place: "Norway",
+    country: "Norway",
+    region: "Europe",
+    coordinates: [10.75, 59.91],
+    language: { code: "th", name: "Thai", endonym: "ภาษาไทย" },
+    subtitleLanguages: [L.en],
+    duration: 212,
+    description:
+      "In Bangkok there was factory work. In Norway there is so little money of one’s own that the lunch money from a husband gets saved instead. Classmates have an idea about where to find work. So does the husband.",
+    storyContext: [
+      "In Bangkok there was factory work. In Norway there is so little money of one’s own that the lunch money from a husband gets saved instead. Classmates have an idea about where to find work. So does the husband.",
+      "An hour on the road, a garage and a dog to walk. A woman looks back at the life imagined before the marriage. Supapornpong Surapornpaiboon reads Aranya’s story in Thai.",
+      C18_NOTE,
+    ],
+    themes: ["Migration", "Marriage", "Money", "Work", "Independence"],
+    storyType: ["Migration Story", "Reading"],
+    transcript: THE_MONEY_FOR_LUNCH,
+    source: {
+      credit: "มีสามีแก่ (An old man as a husband), written by Aranya, LIDA Stories. Thai translation by Pimusa Butrdee, read by Supapornpong Surapornpaiboon. English parallel edition The original illustrations by Sunniva Høiby-Øiset are not used. Audio LORE joined the recordings for pages 2–8, omitted the spoken title, trimmed pauses and adapted the parallel text for English subtitles",
+      publication: {
+        title: "LIDA Stories",
+        url: "https://lidastories.net/uk/stories/th/0030/",
+      },
+      license: BY_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "the-money-for-lunch",
+      "An illustration from The Money for Lunch",
+      "A scene from the film The Money for Lunch",
+    ),
+  },
+  {
+    ...PD_OPEN,
+    id: "lore-0379",
+    slug: "if-it-wasnt-for-the-rain",
+    title: "If It Wasn’t for the Rain",
+    storyteller: "Vincent Santiago",
+    storytellerBio:
+      "Vincent Santiago, a U.S. Marine sergeant major with family in Guam, was interviewed in Okinawa in 2016. The interview was published by DVIDS.",
+    community: "Guam",
+    place: "Guam",
+    country: "Guam",
+    region: "Oceania",
+    coordinates: [144.79, 13.44],
+    language: L.en,
+    subtitleLanguages: [L.en],
+    duration: 218,
+    description:
+      "Rain is pounding on the church in Guam. Four or five pews are filled with the family of Ana Quinene Cruz. Uncle Joe stands up to speak, reaching back to a childhood day with a mother towelling a small child’s hair dry.",
+    storyContext: [
+      "Rain is pounding on the church in Guam. Four or five pews are filled with the family of Ana Quinene Cruz. Uncle Joe stands up to speak, reaching back to a childhood day with a mother towelling a small child’s hair dry.",
+      "In Okinawa in 2016, Vincent Santiago passed on what was said in that church. The story travels from a boy called indoors to the Japanese occupation of Guam, and back again to the faces in the pews.",
+      C20_MIX_NOTE,
+      C23_DVIDS_NOTE,
+    ],
+    themes: ["War", "Family", "Grief", "Mothers", "Memory"],
+    storyType: ["Personal Account", "Family Memory"],
+    transcript: IF_IT_WASNT_FOR_THE_RAIN,
+    source: {
+      credit: "Vincent Santiago. Video by Cpl. Nathaniel Cray, III Marine Expeditionary Force, via DVIDS, 16 September 2016, VIRIN 160919-M-XX123-945. Selected interview passages in order with adjusted audio and lightly condensed English captions. The appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement.\nThe appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement",
+      publication: {
+        title: "DVIDS · Sgt. Maj. Vincent Santiago Interview · 483837",
+        url: "https://www.dvidshub.net/video/483837/sgt-maj-vincent-santiago-interview",
+      },
+      license: PUBLIC_DOMAIN,
+      changes: "Adapted by LORE: sound levelled, English captions edited, titles, and illustrated scenes (not documentary images) between passages of the original video. Original voices retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "if-it-wasnt-for-the-rain",
+      "An illustration from If It Wasn’t for the Rain",
+      "A scene from the film If It Wasn’t for the Rain",
+    ),
+  },
+  {
+    ...RESEARCH_OPEN,
+    id: "lore-0380",
+    slug: "the-black-stone-of-azraq",
+    title: "The Black Stone of Azraq",
+    storyteller: "Jad Al Younis",
+    storytellerBio:
+      "Jad Al Younis lives in Al Azraq Al Shamali, Jordan, and was filmed in 2024 telling how Druze families came to Azraq. The video is in the public domain on Wikimedia Commons.",
+    community: "Al Azraq Al Shamali, Jordan",
+    place: "Al Azraq Al Shamali",
+    country: "Jordan",
+    region: "Asia",
+    coordinates: [36.82, 31.88],
+    language: L.en,
+    subtitleLanguages: [L.en],
+    duration: 105,
+    description:
+      "For Jad Al Younis, the black stone around Azraq once meant safety. You had to know the way through it. In the 1920s, Jad’s grandmother was told to leave Syria at night and cross the desert.",
+    storyContext: [
+      "For Jad Al Younis, the black stone around Azraq once meant safety. You had to know the way through it. In the 1920s, Jad’s grandmother was told to leave Syria at night and cross the desert.",
+      "The grandmother was looking for the people who could say what had become of the grandmother’s husband. The story of how Druze families came to Azraq comes down to one short sentence about Jad’s great-grandfather.",
+      C20_MIX_NOTE,
+    ],
+    themes: ["Migration", "Deserts", "Grandmothers", "Safety", "Family"],
+    storyType: ["Personal Account", "Family History"],
+    transcript: THE_BLACK_STONE_OF_AZRAQ,
+    source: {
+      credit: "Jad Al Younis, interviewed in Al Azraq Al Shamali, Jordan. Jad 2ii, Iainsimpsonstewart, 14 February 2024, Wikimedia Commons. Original video dedicated to the public domain under CC0 1.0. Opening passage excerpted, wind rumble reduced and English captions transcribed and lightly condensed by LORE. Illustrations interpret the family account",
+      publication: {
+        title: "Jad 2ii · The story of how the Druze came to Azraq",
+        url: "https://commons.wikimedia.org/wiki/File:Jad_2ii.webm",
+      },
+      license: CC0,
+      changes: "Adapted by LORE: sound levelled, English captions edited, titles, and illustrated scenes (not documentary images) between passages of the original video. Original voices retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "the-black-stone-of-azraq",
+      "An illustration from The Black Stone of Azraq",
+      "A scene from the film The Black Stone of Azraq",
+    ),
+  },
+  {
+    ...RESEARCH_OPEN,
+    id: "lore-0381",
+    slug: "the-water-chose-lupita",
+    title: "The Water Chose Lupita",
+    storyteller: "Moisés Bautista",
+    storytellerBio:
+      "Moisés Bautista reads this P’urhepecha story by Alicia Mateo Manzo in a Huasteca Nahuatl translation for Witsi, a library of openly licensed stories in Mexican languages.",
+    community: "Santa Cruz Tanaco, Michoacán, Mexico",
+    place: "Santa Cruz Tanaco, Michoacán",
+    country: "Mexico",
+    region: "North America",
+    coordinates: [-101.93, 19.68],
+    language: { code: "nhe", name: "Huasteca Nahuatl", endonym: "Nawatl" },
+    subtitleLanguages: [L.en],
+    duration: 213,
+    description:
+      "In Santa Cruz Tanaco the young women decorate wild honeycombs with bread, flowers and fruit. The orchestra plays all night. At sunrise everyone comes with bowls and buckets. Each person who goes home drenched has helped remember a girl named Lupita.",
+    storyContext: [
+      "In Santa Cruz Tanaco the young women decorate wild honeycombs with bread, flowers and fruit. The orchestra plays all night. At sunrise everyone comes with bowls and buckets. Each person who goes home drenched has helped remember a girl named Lupita.",
+      "Why does a whole town have water? Alicia Mateo Manzo shares a story from the P’urhepecha oral tradition. Moisés Bautista reads it in Huasteca Nahuatl.",
+      C18_NOTE,
+    ],
+    themes: ["Water", "Festivals", "Springs", "Community", "Remembrance"],
+    storyType: ["Festival Legend", "Reading"],
+    transcript: THE_WATER_CHOSE_LUPITA,
+    source: {
+      credit: "Lupita Cachacha, Witsi, 2024. Written by Alicia Mateo Manzo from the P’urhepecha oral tradition. Huasteca Nahuatl translation by Moisés Bautista Cruz, reading credited to Moisés Bautista. English captions from the parallel Spanish text by Alicia Mateo Manzo, LORE omitted the title, adjusted the audio and translated the Spanish for subtitles. Recording Original illustrations by Ana Paula Barajas Pérez are not used",
+      publication: {
+        title: "Witsi",
+        url: "https://witsi.net/stories/nhe/0013/",
+      },
+      license: BY_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "the-water-chose-lupita",
+      "An illustration from The Water Chose Lupita",
+      "A scene from the film The Water Chose Lupita",
+    ),
+  },
+  {
+    ...RESEARCH_OPEN,
+    id: "lore-0382",
+    slug: "the-horse-knew-where-to-stop",
+    title: "The Horse Knew Where to Stop",
+    storyteller: "Reg Bridewell",
+    storytellerBio:
+      "Reg Bridewell grew up in the family bakery in Palmerston North and spoke to Stuart Birks in 2019 for Manawatū Conversations, held by Manawatū Heritage.",
+    community: "Palmerston North, Aotearoa New Zealand",
+    place: "Palmerston North",
+    country: "New Zealand",
+    region: "Oceania",
+    coordinates: [175.61, -40.35],
+    language: L.en,
+    subtitleLanguages: [L.en],
+    duration: 172,
+    description:
+      "In wartime Palmerston North, the clock at Bridewell’s Bakery ran on rising dough. In a cold spell it took longer. Reg Bridewell remembers Dad getting a few hours’ sleep between mixing the dough and baking the bread.",
+    storyContext: [
+      "In wartime Palmerston North, the clock at Bridewell’s Bakery ran on rising dough. In a cold spell it took longer. Reg Bridewell remembers Dad getting a few hours’ sleep between mixing the dough and baking the bread.",
+      "The family had four covered carts, each stacked with loaves. Halfway through a conversation about rationing, Reg remembers a question meant for Stuart. Has Stuart heard about the horses?",
+      C18_NOTE,
+    ],
+    themes: ["Bread", "Horses", "War", "Family", "Work"],
+    storyType: ["Personal Account", "Working Life"],
+    transcript: THE_HORSE_KNEW_WHERE_TO_STOP,
+    source: {
+      credit: "Reg Bridewell interviewed by Stuart Birks, “Reg Bridewell on Bridewell’s Bakery,” Manawatū Conversations, Manawatū People’s Radio, broadcast 8 January 2019. Manawatū Heritage, Ian Matheson City Archives, Palmerston North. Two excerpts, levelled and captioned in English",
+      publication: {
+        title: "Manawatū Heritage · Reg Bridewell on Bridewell’s Bakery · COMM1550128565",
+        url: "https://manawatuheritage.pncc.govt.nz/item/0d2807a4-c200-43b9-a669-10b1fea2adbe",
+      },
+      license: BY_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "the-horse-knew-where-to-stop",
+      "An illustration from The Horse Knew Where to Stop",
+      "A scene from the film The Horse Knew Where to Stop",
+    ),
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0383",
+    slug: "tea-before-the-boat-home",
+    title: "Tea Before the Boat Home",
+    storyteller: "Archive speaker UR01",
+    storytellerBio:
+      "A speaker of Uruangnirin from Kiaba and Tarak, Karas Islands, Indonesia, recorded in 2022. The archive identifies the storyteller only by the code UR01.",
+    community: "Kiaba and Tarak, Karas Islands, Indonesia",
+    place: "Kiaba and Tarak, Karas Islands",
+    country: "Indonesia",
+    region: "Asia",
+    coordinates: [132.3, -3.5],
+    language: L.urn,
+    subtitleLanguages: [L.en],
+    duration: 227,
+    description:
+      "A boat leaves Kiaba at eight. In Tarak, the family has made tea especially for the visitors. It’s the first of several cups that mark the hours of Maulud, the Prophet’s birthday.",
+    storyContext: [
+      "A boat leaves Kiaba at eight. In Tarak, the family has made tea especially for the visitors. It’s the first of several cups that mark the hours of Maulud, the Prophet’s birthday.",
+      "In Kiaba on 9 October 2022, a visitor to Tarak looks back on the day before. The women arrive one after another. Everyone stands to recite, and the women give their alms first.",
+      C18_NOTE,
+    ],
+    themes: ["Festivals", "Tea", "Faith", "Boats", "Community"],
+    storyType: ["Personal Account", "Festival"],
+    transcript: TEA_BEFORE_THE_BOAT_HOME,
+    source: {
+      credit: "UR01, recorded 2022. Eline Visser (2025), Multi-CAST Uruangnirin. Recording and language documentation by Eline Visser. In Geoffrey Haig and Stefan Schnell (eds.), Multi-CAST, University of Bamberg. Aligned English text from version 2608, LORE edited mc_uruangnirin_maulud.mp3, source seconds 12.439–44.465, 46.130–68.852, 98.951–195.370, 210.225–231.391, 233.487–262.044, and adapted the English for subtitles",
+      publication: {
+        title: "Multi-CAST Uruangnirin · University of Bamberg",
+        url: "https://doi.org/10.48564/unibafd-jyv7d-5hk35",
+      },
+      license: BY_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "tea-before-the-boat-home",
+      "An illustration from Tea Before the Boat Home",
+      "A scene from the film Tea Before the Boat Home",
+    ),
+  },
+  {
+    ...SA_OPEN,
+    id: "lore-0384",
+    slug: "the-children-slept-in-the-middle",
+    title: "The Children Slept in the Middle",
+    storyteller: "Gyani Maiya Sen-Kusunda",
+    storytellerBio:
+      "Gyani Maiya Sen-Kusunda, one of the last speakers of Kusunda, spoke with Uday Raj Aaley in 2018 for the OpenSpeaks Gejmehac Gipan project, recorded by Subhashish Panigrahi.",
+    community: "Kulmor, Dang district, Nepal",
+    place: "Kulmor, Dang district",
+    country: "Nepal",
+    region: "Asia",
+    coordinates: [82.3, 28.1],
+    language: { code: "kgg", name: "Kusunda" },
+    subtitleLanguages: [L.en],
+    duration: 215,
+    description:
+      "In Kusunda, Gyani Maiya Sen-Kusunda tells Uday Raj Aaley how the family made a home in the forest. The men hunted. Women went to the village for food. When the food ran out, they moved and put up a roof somewhere else.",
+    storyContext: [
+      "In Kusunda, Gyani Maiya Sen-Kusunda tells Uday Raj Aaley how the family made a home in the forest. The men hunted. Women went to the village for food. When the food ran out, they moved and put up a roof somewhere else.",
+      "Remembering the long winter nights, Gyani Maiya and Uday try out the words for warming yourself by a fire. Laughter. Then comes the answer to where the children slept.",
+      C20_MIX_NOTE,
+    ],
+    themes: ["Forests", "Hunting", "Hunger", "Family", "Fire"],
+    storyType: ["Personal Account", "Life Story"],
+    transcript: THE_CHILDREN_SLEPT_IN_THE_MIDDLE,
+    source: {
+      credit: "Gyani Maiya Sen-Kusunda in conversation with Uday Raj Aaley. Nomadic Life, OpenSpeaks, Gejmehac Gipan project, 11341/0000-0000-0000-A235. Recorded in 2018 by Subhashish Panigrahi for Gyani Maiya. Directed and edited by Subhashish Panigrahi. Kusunda and Nepali subtitles by Uday Raj Aaley and English translation by Subhashish Panigrahi. Excerpted, sound filtered, English captions condensed and retimed, and illustrated by LORE. Original and adaptation under CC BY-SA 4.0,",
+      publication: {
+        title: "OpenSpeaks · Gejmehac Gipan · Nomadic Life",
+        url: "https://commons.wikimedia.org/wiki/File:OpenSpeaks-Kgg-Gejmehac_Gipan-Gyani_Maiya_Sen_Kusunda-Nomadic_Life.webm",
+      },
+      license: BY_SA_4,
+      changes: "Adapted by LORE: sound levelled, English captions edited, titles, and illustrated scenes (not documentary images) between passages of the original video. Original voices retained; no music added. The adapted film is shared under the same licence.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "the-children-slept-in-the-middle",
+      "An illustration from The Children Slept in the Middle",
+      "A scene from the film The Children Slept in the Middle",
     ),
   },
 ];

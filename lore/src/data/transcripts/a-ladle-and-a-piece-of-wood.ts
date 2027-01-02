@@ -1,0 +1,52 @@
+/**
+ * English text of A Ladle and a Piece of Wood, told by Latami Dashilame.
+ * Taken from the English subtitle file supplied with the film, with its timings moved to match the LORE opening and title cards.
+ * Check against the film before treating it as final.
+ */
+import type { TranscriptSegment } from "../types";
+
+export const A_LADLE_AND_A_PIECE_OF_WOOD: TranscriptSegment[] = [
+  { start: 18.0, end: 22.67, english: "This is what they used to say about Lugu Lake." },
+  { start: 22.7, end: 24.87, english: "I never saw it myself, you know." },
+  { start: 24.9, end: 29.71, english: "In one family there was a man who couldn’t speak." },
+  { start: 29.74, end: 35.13, english: "Every day he took the cattle out to graze." },
+  { start: 35.16, end: 41.44, english: "Back then you’d pack lunch in a bag for anyone taking the cattle out." },
+  { start: 41.56, end: 46.56, english: "Everyone took lunch. Only this man would say, “I don’t want any.”" },
+  { start: 46.59, end: 52.28, english: "At night he’d come home with oil all over his mouth, from here to here!" },
+  { start: 52.4, end: 56.62, english: "“What’s going on? We offer him lunch every day. He won’t take it." },
+  { start: 56.65, end: 58.87, english: "He comes home and skips supper." },
+  { start: 58.9, end: 62.43, english: "There’s oil all over his mouth. How come?”" },
+  { start: 62.46, end: 66.43, english: "One day, someone from his family followed him." },
+  { start: 66.55, end: 72.33, english: "From early morning he hid and watched, right up until lunchtime." },
+  { start: 72.45, end: 76.92, english: "The herder went inside a cave." },
+  { start: 76.95, end: 81.42, english: "His relative went to have a look." },
+  { start: 81.45, end: 85.42, english: "There was a fish. An enormous fish, this big!" },
+  { start: 85.45, end: 90.25, english: "Every day he cut off a great piece to eat." },
+  { start: 90.28, end: 94.61, english: "And by the next day it had grown back!" },
+  { start: 94.73, end: 98.95, english: "Oh, my! All he could see were its eyes and tail." },
+  { start: 99.07, end: 102.92, english: "He went home and told them what he’d seen." },
+  { start: 103.04, end: 106.51, english: "The family talked it over." },
+  { start: 106.54, end: 112.76, english: "“What shall we do? Let’s get the water buffaloes to pull it out.”" },
+  { start: 112.88, end: 117.6, english: "They began to pull. Nine pairs of buffaloes." },
+  { start: 117.63, end: 121.97, english: "That makes eighteen, doesn’t it?" },
+  { start: 122.09, end: 126.19, english: "Nine pairs, pulling and pulling and pulling." },
+  { start: 126.22, end: 128.31, english: "Out burst the water!" },
+  { start: 128.34, end: 131.94, english: "It rushed out and the whole place became a lake." },
+  { start: 131.97, end: 133.69, english: "Everyone went under." },
+  { start: 133.72, end: 136.44, english: "It was evening. A woman was feeding her pigs." },
+  { start: 136.47, end: 140.19, english: "A mother and daughter! Mother was feeding the pigs." },
+  { start: 140.22, end: 143.81, english: "The water covered everything. What could they do?" },
+  { start: 143.84, end: 148.56, english: "You’ve seen the boats on Lugu Lake today, haven’t you?" },
+  { start: 148.59, end: 153.44, english: "They say it was those two who invented them." },
+  { start: 153.47, end: 158.06, english: "The trough for feeding pigs was shaped like a boat." },
+  { start: 158.09, end: 160.19, english: "They got in with a big ladle." },
+  { start: 160.22, end: 164.94, english: "Every time water poured in, she scooped and scooped it out." },
+  { start: 165.06, end: 168.78, english: "Her daughter took a piece of wood and rowed and rowed and rowed." },
+  { start: 168.9, end: 172.99, english: "They kept rowing. The mother and daughter got away." },
+  { start: 173.11, end: 176.46, english: "That’s how the lake came to be. Only those two escaped." },
+  { start: 176.49, end: 179.21, english: "One bailed and bailed with a ladle." },
+  { start: 179.24, end: 181.71, english: "One rowed and rowed with a piece of wood." },
+  { start: 181.74, end: 187.46, english: "That’s how they escaped. So today those boats mean something, don’t they?" },
+  { start: 187.49, end: 191.71, english: "They say those two invented the boats we have today." },
+  { start: 191.74, end: 193.21, english: "So the story goes." },
+];

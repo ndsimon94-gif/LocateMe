@@ -25,6 +25,16 @@ export const HIDDEN: Record<string, string> = {
 };
 
 export const VOICES: string[] = [
+  "the-ring-on-her-hand",
+  "you-have-your-luggage-already",
+  "the-perfect-little-hostess",
+  "the-yellow-and-white-dress",
+  "eyes-that-saw-everything",
+  "if-it-wasnt-for-the-rain",
+  "the-black-stone-of-azraq",
+  "the-horse-knew-where-to-stop",
+  "tea-before-the-boat-home",
+  "the-children-slept-in-the-middle",
   "we-crossed-on-the-water",
   "when-my-childhood-started",
   "they-come-home-one-by-one",
