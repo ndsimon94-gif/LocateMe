@@ -15960,7 +15960,7 @@ export const STORIES: Story[] = [
         url: "https://commons.wikimedia.org/wiki/File:Peter_Bwalya,_%22Lunda_Storytelling_10%22..webm",
       },
       license: BY_3,
-      changes: "Adapted by LORE: sound levelled, English captions edited, titles, and illustrated scenes (not documentary images) between passages of the original video. Original voices retained; no music added.",
+      changes: "Adapted by LORE: sound levelled, English captions edited, titles, and illustrated scenes (not documentary images) between passages of the original video. Original voices retained; no music added." + TRIMMED,
     },
     publicationDate: "2027-01-02",
     ...images(
