@@ -331,6 +331,26 @@ import { HE_SWAM_RIGHT_TO_ME } from "./transcripts/he-swam-right-to-me";
 import { SAKIMAS_SONG } from "./transcripts/sakimas-song";
 import { THE_POSTMASTERS_ASSISTANT } from "./transcripts/the-postmasters-assistant";
 import { WAITING_FOR_LADUNE } from "./transcripts/waiting-for-ladune";
+import { THE_COAT_WHITER_THAN_SNOW } from "./transcripts/the-coat-whiter-than-snow";
+import { AND_YOU_WERE_ON_THE_WING } from "./transcripts/and-you-were-on-the-wing";
+import { FIFTH_GRADE } from "./transcripts/fifth-grade";
+import { THE_PROMISE_HE_TOOK_HOME } from "./transcripts/the-promise-he-took-home";
+import { SPARKS_UNDER_THEIR_FEET } from "./transcripts/sparks-under-their-feet";
+import { TEA_FOR_WHOM } from "./transcripts/tea-for-whom";
+import { THE_LAST_SWEET_POTATO } from "./transcripts/the-last-sweet-potato";
+import { DID_OUR_SON_FIND_YOU } from "./transcripts/did-our-son-find-you";
+import { THE_SUN_THE_MOON_AND_THE_RAVEN } from "./transcripts/the-sun-the-moon-and-the-raven";
+import { THE_I_MADE_IT_SMILE } from "./transcripts/the-i-made-it-smile";
+import { THE_WIND_KNEW_THE_WAY } from "./transcripts/the-wind-knew-the-way";
+import { THEN_THE_LIONS_CAME } from "./transcripts/then-the-lions-came";
+import { WHERE_THE_HEADLIGHTS_STOPPED } from "./transcripts/where-the-headlights-stopped";
+import { A_VISITOR_IN_A_SKIRT } from "./transcripts/a-visitor-in-a-skirt";
+import { GO_QUIETLY_BEAR } from "./transcripts/go-quietly-bear";
+import { THE_RIVER_SIDE_OF_CHURCH_STREET } from "./transcripts/the-river-side-of-church-street";
+import { ONLY_SUMMER_CLOTHES } from "./transcripts/only-summer-clothes";
+import { THE_WHISTLING_MAN } from "./transcripts/the-whistling-man";
+import { A_PHOTO_WITH_THE_SNACK_BAG } from "./transcripts/a-photo-with-the-snack-bag";
+import { THE_HEIGHT_OF_A_BOY } from "./transcripts/the-height-of-a-boy";
 import type { Language, Story } from "./types";
 
 /**
@@ -852,6 +872,12 @@ const C18_NASA_NOTE = "The sound is the crew’s own onboard recording. The pict
 const C18_DVIDS_NOTE = "The recording comes from DVIDS, the U.S. Defense Visual Information Distribution Service. The appearance of U.S. Department of Defense visual information does not imply or constitute DoD endorsement.";
 
 const C20_MIX_NOTE = "The English on screen is adapted from the source’s own translation or captions. The film keeps passages of the original video of the telling, with illustrated scenes between them that interpret the story; they are not documentary images.";
+
+const BY_NC_SA_3 = {
+  name: "Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported",
+  url: "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+};
+const C21_DVIDS_NOTE = "The interview and the footage of the flag’s return come from DVIDS, the U.S. Defense Visual Information Distribution Service. The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.";
 
 const images = (slug: string, portraitAlt: string, stillAlt: string) => ({
   video: { src: film(slug), audio: sound(slug), poster: `/stories/${slug}/thumbnail.jpg`, burnedInSubtitles: true },
@@ -13787,7 +13813,7 @@ export const STORIES: Story[] = [
         title: "Kingston Library · Kingston Immigrant Oral History Collection · Vischer-James, Sarah-Maria",
         url: "https://www.kingstonlibrary.org/kingston-immigrant-oral-history-collection/oral-history-vischer-james-sarah-maria/",
       },
-      license: BY_NC_SA_4,
+      license: BY_NC_SA_3,
       changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added. The adapted film is shared under the same licence.",
     },
     publicationDate: "2026-12-31",
@@ -14048,6 +14074,847 @@ export const STORIES: Story[] = [
       "waiting-for-ladune",
       "An illustration from Waiting for Ladune",
       "A scene from the film Waiting for Ladune",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0325",
+    slug: "the-coat-whiter-than-snow",
+    title: "The Coat Whiter Than Snow",
+    storyteller: "Nikolaj Popov",
+    storytellerBio:
+      "Nikolaj Popov was recorded in 2004 speaking Dolgan. The recording is held in the INEL Dolgan Corpus 2.0, part of the INEL corpora at Universität Hamburg.",
+    community: "Dudinka, Taymyr, Russia",
+    place: "Dudinka, Taymyr",
+    country: "Russia",
+    region: "Europe",
+    coordinates: [86.18, 69.4],
+    language: { code: "dlg", name: "Dolgan" },
+    subtitleLanguages: [L.en],
+    duration: 228,
+    description:
+      "Winter comes to the tundra for the first time. A goose knows where the birds can go to stay warm. Then the snowy owl asks to come along.",
+    storyContext: [
+      "Winter comes to the tundra for the first time. A goose knows where the birds can go to stay warm. Then the snowy owl asks to come along.",
+      "The goose insists that the birds give the owl their answer to his face. In Nikolaj Popov’s Dolgan tale, the owl goes home and asks his wife to sew him a coat.",
+      C18_NOTE,
+    ],
+    themes: ["Birds", "Winter", "Migration", "Owls", "Humour"],
+    storyType: ["Origin Story", "Animal Tale"],
+    transcript: THE_COAT_WHITER_THAN_SNOW,
+    source: {
+      credit: "Nikolaj Anisimovich Popov (PoNA), recorded by Nina Kudryakova, Dudinka, 2004. English translation by Chris Lasse Däbritz. Chris Lasse Däbritz, Nina Kudryakova and Eugénie Stapert (2022), INEL Dolgan Corpus v2.0. Universität Hamburg, The INEL corpora of indigenous Northern Eurasian languages. · Recording PoNA_2004_SnowOwl_flk. English translation adapted for subtitles",
+      publication: {
+        title: "INEL Dolgan Corpus 2.0 · The snow owl",
+        url: "https://hdl.handle.net/11022/0000-0007-F9A7-4",
+      },
+      license: BY_NC_SA_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added. The adapted film is shared under the same licence.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "the-coat-whiter-than-snow",
+      "An illustration from The Coat Whiter Than Snow",
+      "A scene from the film The Coat Whiter Than Snow",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0326",
+    slug: "and-you-were-on-the-wing",
+    title: "And You Were on the Wing?",
+    storyteller: "Freda Fairweather",
+    storytellerBio:
+      "Freda Fairweather worked in a village bakery before the Second World War and later on bombers in Lincolnshire. Helen Durham interviewed Freda in 2017 for the International Bomber Command Centre Digital Archive.",
+    community: "Lincolnshire, England",
+    place: "Lincolnshire",
+    country: "United Kingdom",
+    region: "Europe",
+    coordinates: [-0.35, 53.1],
+    language: L.en,
+    subtitleLanguages: [L.en],
+    duration: 144,
+    description:
+      "Freda Fairweather used to make bread and cakes in a village bakery. During the war the work changed to bombers, cleaning the Perspex the pilots looked through.",
+    storyContext: [
+      "Freda Fairweather used to make bread and cakes in a village bakery. During the war the work changed to bombers, cleaning the Perspex the pilots looked through.",
+      "Asked about training at Avro’s, Freda remembers a moment when the crew of a plane had one more person to account for than they realised.",
+      C18_NOTE,
+    ],
+    themes: ["War", "Aircraft", "Work", "Danger", "Humour"],
+    storyType: ["Personal Account", "Wartime Memory"],
+    transcript: AND_YOU_WERE_ON_THE_WING,
+    source: {
+      credit: "Freda Fairweather interviewed by Helen Durham, 30 January 2017. International Bomber Command Centre Digital Archive, University of Lincoln. Contributors Tilly Foster and Maureen Clarke. Two excerpts joined in order, filtered, levelled and captioned",
+      publication: {
+        title: "IBCC Digital Archive · Interview with Freda Fairweather · AFairweatherF170130",
+        url: "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/10796",
+      },
+      license: BY_NC_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "and-you-were-on-the-wing",
+      "An illustration from And You Were on the Wing?",
+      "A scene from the film And You Were on the Wing?",
+    ),
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0327",
+    slug: "fifth-grade",
+    title: "Fifth Grade",
+    storyteller: "Archive speaker AR03",
+    storytellerBio:
+      "A speaker of Arta from Quirino, Luzon, Philippines, recorded in 2018. The archive identifies the storyteller only by the code AR03.",
+    community: "Quirino, Luzon, Philippines",
+    place: "Quirino, Luzon",
+    country: "Philippines",
+    region: "Asia",
+    coordinates: [121.6, 16.3],
+    language: L.atz,
+    subtitleLanguages: [L.en],
+    duration: 206,
+    description:
+      "An Arta father remembers the rice the family grew to feed three children. The daughters never went to school. The son, Bulleo, got as far as fifth grade.",
+    storyContext: [
+      "An Arta father remembers the rice the family grew to feed three children. The daughters never went to school. The son, Bulleo, got as far as fifth grade.",
+      "Then the story turns to Juli’s daughter, the eldest grandchild. The name of that same grade comes up again. This time you can hear the hope in it.",
+      C18_NOTE,
+    ],
+    themes: ["Schooling", "Rice", "Family", "Hope", "Grandchildren"],
+    storyType: ["Personal Account", "Family Memory"],
+    transcript: FIFTH_GRADE,
+    source: {
+      credit: "Archive speaker AR03, recorded 2018. Yukinori Kimoto (2019). Multi-CAST Arta, mc_arta_child. In Geoffrey Haig & Stefan Schnell (eds.), Multi-CAST, University of Bamberg. English from the v2608 archive annotations, Original speech excerpted in sequence, English adapted and retimed for LORE",
+      publication: {
+        title: "Multi-CAST Arta · mc_arta_child",
+        url: "https://doi.org/10.48564/unibafd-c0jd0-7qt52",
+      },
+      license: BY_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "fifth-grade",
+      "An illustration from Fifth Grade",
+      "A scene from the film Fifth Grade",
+    ),
+  },
+  {
+    ...PD_OPEN,
+    id: "lore-0328",
+    slug: "the-promise-he-took-home",
+    title: "The Promise He Took Home",
+    storyteller: "Marvin Strombo",
+    storytellerBio:
+      "Marvin Strombo, a U.S. Marine veteran of the Second World War, was interviewed in Gifu, Japan, in August 2017 by AFN Iwakuni. The interview was published by DVIDS.",
+    community: "Gifu, Japan",
+    place: "Gifu",
+    country: "Japan",
+    region: "Asia",
+    coordinates: [136.76, 35.42],
+    language: L.en,
+    subtitleLanguages: [L.en],
+    duration: 161,
+    description:
+      "Alone beyond the American lines on Saipan, Marvin Strombo came upon a fallen Japanese soldier. Reaching for the flag the soldier carried, Strombo made a private promise.",
+    storyContext: [
+      "Alone beyond the American lines on Saipan, Marvin Strombo came upon a fallen Japanese soldier. Reaching for the flag the soldier carried, Strombo made a private promise.",
+      "In August 2017, Strombo travelled to the Yasue family’s village in Gifu. When Strombo describes the soldier’s sister holding the flag, the film cuts to the moment itself.",
+      C18_VIDEO_NOTE,
+      C21_DVIDS_NOTE,
+    ],
+    themes: ["War", "Promises", "Flags", "Reconciliation", "Family"],
+    storyType: ["Personal Account", "Wartime Memory"],
+    transcript: THE_PROMISE_HE_TOOK_HOME,
+    source: {
+      credit: "Marvin Strombo, interviewed in Gifu, Japan, August 2017. Interview and ceremony filmed by Cpl. Kate Kuebler, AFN Iwakuni. DVIDS 543985 (170816-M-DC020-0003) and 543996 (170816-M-DC020-0002). Both records marked public domain. Ceremony footage:\nThe appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement",
+      publication: {
+        title: "AFN Iwakuni · DVIDS · Interview 543985 and ceremony 543996",
+        url: "https://www.dvidshub.net/video/543985/wwii-marine-veteran-returns-ancestral-flag-japanese-family-interview-strombo",
+      },
+      license: PUBLIC_DOMAIN,
+      changes: "Adapted by LORE: excerpts of the interview reordered in story order and intercut with footage of the flag’s return, framing and sound adjusted, English captions and titles. Original voice retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "the-promise-he-took-home",
+      "An illustration from The Promise He Took Home",
+      "A scene from the film The Promise He Took Home",
+    ),
+  },
+  {
+    ...RESEARCH_OPEN,
+    id: "lore-0329",
+    slug: "sparks-under-their-feet",
+    title: "Sparks Under Their Feet",
+    storyteller: "Moisés Bautista",
+    storytellerBio:
+      "Moisés Bautista reads this Wixárika story in a Huasteca Nahuatl translation for Witsi, a library of openly licensed stories in Mexican languages.",
+    community: "Mexico",
+    place: "Huasteca",
+    country: "Mexico",
+    region: "North America",
+    coordinates: [-98.4, 21.1],
+    language: { code: "nhe", name: "Huasteca Nahuatl", endonym: "Nawatl" },
+    subtitleLanguages: [L.en],
+    duration: 210,
+    description:
+      "Wind and Water are already here. Where is Great-Grandfather Fire? The gods follow his tracks in the dark until a great cat leaps out ahead of them.",
+    storyContext: [
+      "Wind and Water are already here. Where is Great-Grandfather Fire? The gods follow his tracks in the dark until a great cat leaps out ahead of them.",
+      "Moisés Bautista reads this Wixárika story in Huasteca Nahuatl. When the gods find the old man, they brush the earth off him and offer him a seat. They offer him pirul wood first. It won’t catch.",
+      C18_NOTE,
+    ],
+    themes: ["Fire", "Gods", "Journeys", "Animals", "Origins"],
+    storyType: ["Origin Story", "Reading"],
+    transcript: SPARKS_UNDER_THEIR_FEET,
+    source: {
+      credit: "Nelueyitata tlitl (Bisabuelo fuego), Witsi, 2024. From the Wixárika oral tradition, by Casimiro Bautista Parra. Huasteca Nahuatl translation by Moisés Bautista Cruz and reading credited to Moisés Bautista. The Spanish text used for the English captions also appears in Tatewarí, Witsi’s Wixárika edition, which credits the translation to Hermenegildo Rivera Eleoterio. Original illustrations by Isabel Gómez, not used here. Recording LORE joined pages 2–9, trimmed pauses, omitted the spoken title, added illustrations and adapted the accompanying Spanish text into English captions",
+      publication: {
+        title: "Witsi · Nelueyitata tlitl · 0010",
+        url: "https://witsi.net/stories/nhe/0010/",
+      },
+      license: BY_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "sparks-under-their-feet",
+      "An illustration from Sparks Under Their Feet",
+      "A scene from the film Sparks Under Their Feet",
+    ),
+  },
+  {
+    ...RESEARCH_OPEN,
+    id: "lore-0330",
+    slug: "tea-for-whom",
+    title: "Tea for Whom?",
+    storyteller: "Lin Pratt",
+    storytellerBio:
+      "Lin Pratt grew up on farms in the Manawatū and spoke to Stuart Birks in 2023 for Manawatū Conversations, held by Manawatū Heritage.",
+    community: "Manawatū, Aotearoa New Zealand",
+    place: "Manawatū",
+    country: "New Zealand",
+    region: "Oceania",
+    coordinates: [175.6, -40.3],
+    language: L.en,
+    subtitleLanguages: [L.en],
+    duration: 154,
+    description:
+      "Lin Pratt was about three when the children decided to make tea. Their mother took one look and carried the pot away. Many decades later, a question about who was going to drink it sets the room laughing.",
+    storyContext: [
+      "Lin Pratt was about three when the children decided to make tea. Their mother took one look and carried the pot away. Many decades later, a question about who was going to drink it sets the room laughing.",
+      "On the next farm the children walked a mile and a half to school in bare feet. They knew exactly where to stop on the way back to warm their toes.",
+      C18_NOTE,
+    ],
+    themes: ["Childhood", "Mischief", "Mothers", "Farms", "Humour"],
+    storyType: ["Personal Account", "Childhood Memory"],
+    transcript: TEA_FOR_WHOM,
+    source: {
+      credit: "Lin Pratt, Manawatū Conversations, created by Stuart Birks. Manawatū People’s Radio, broadcast 6 June 2023. Manawatū Heritage, Ian Matheson City Archives, Palmerston North. Three excerpts in sequence, filtered, levelled and captioned",
+      publication: {
+        title: "Manawatū Heritage · Lin Pratt Part 1, Early years and CMT · COMM1692779136",
+        url: "https://manawatuheritage.pncc.govt.nz/item/e282097c-5088-4fe2-9449-2d690366eca3",
+      },
+      license: BY_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "tea-for-whom",
+      "An illustration from Tea for Whom?",
+      "A scene from the film Tea for Whom?",
+    ),
+  },
+  {
+    ...CANCEL_1989,
+    id: "lore-0331",
+    slug: "the-last-sweet-potato",
+    title: "The Last Sweet Potato",
+    storyteller: "Emeliya Muleya",
+    storytellerBio:
+      "Emeliya Muleya performed this story at Mbereshi, Zambia, in June 1989, in a session filmed by Robert Cancel.",
+    community: "Mbereshi, Zambia",
+    place: "Mbereshi, Luapula",
+    country: "Zambia",
+    region: "Africa",
+    coordinates: [28.75, -9.75],
+    language: L.bem,
+    subtitleLanguages: [L.en],
+    duration: 217,
+    description:
+      "Someone has eaten all but one of a farmer’s sweet potatoes. He hides in a bush to catch the thief. When that fails, he carries the last one to the village meeting place.",
+    storyContext: [
+      "Someone has eaten all but one of a farmer’s sweet potatoes. He hides in a bush to catch the thief. When that fails, he carries the last one to the village meeting place.",
+      "Emeliya Muleya has a small audience outdoors in Mbereshi. One listener wants the story louder. Another wants an explanation. Muleya obliges them both, in good time.",
+      C20_MIX_NOTE,
+    ],
+    themes: ["Food", "Theft", "Farmers", "Community", "Justice"],
+    storyType: ["Folktale", "Filmed Performance"],
+    transcript: THE_LAST_SWEET_POTATO,
+    source: {
+      credit: "Emeliya Muleya, Mbereshi, Zambia, 2 June 1989. Lunda Storytelling 9. Robert Cancel, Storytelling in Northern Zambia: Theory, Method, Practice and Other Necessary Fictions (Cambridge, UK, Open Book Publishers, 2013). · Field video by Robert Cancel, published by Open Book Publishers at Excerpted and reframed. English captions adapted and retimed from the published translation",
+      publication: {
+        title: "Open Book Publishers · Lunda Storytelling 9",
+        url: "https://commons.wikimedia.org/wiki/File:Emeliya_Muleya,_%22Lunda_Storytelling_9%22..webm",
+      },
+      license: BY_3,
+      changes: "Adapted by LORE: sound levelled, English captions edited, titles, and illustrated scenes (not documentary images) between passages of the original video. Original voices retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "the-last-sweet-potato",
+      "An illustration from The Last Sweet Potato",
+      "A scene from the film The Last Sweet Potato",
+    ),
+  },
+  {
+    ...RESEARCH_OPEN,
+    id: "lore-0332",
+    slug: "did-our-son-find-you",
+    title: "Did Our Son Find You?",
+    storyteller: "Ángela Pérez López",
+    storytellerBio:
+      "Ángela Pérez López wrote down and reads this Tsotsil tale for Witsi, a library of openly licensed stories in Mexican languages.",
+    community: "Chiapas, Mexico",
+    place: "Chiapas",
+    country: "Mexico",
+    region: "North America",
+    coordinates: [-92.6, 16.7],
+    language: { code: "tzo", name: "Tsotsil", endonym: "Bats’i k’op" },
+    subtitleLanguages: [L.en],
+    duration: 158,
+    description:
+      "In a Tsotsil tale, a woman dresses a strange little creature as tenderly as she would a baby. One morning, while her husband is tending the coffee plants, she sends Pepench’uch’ out on an errand.",
+    storyContext: [
+      "In a Tsotsil tale, a woman dresses a strange little creature as tenderly as she would a baby. One morning, while her husband is tending the coffee plants, she sends Pepench’uch’ out on an errand.",
+      "The bean tamales need leaves to wrap them. Ángela Pérez López reads this telling of the story, saving the hardest question for the moment the husband comes home.",
+      C18_NOTE,
+    ],
+    themes: ["Mothers", "Longing", "Errands", "Loss", "Family"],
+    storyType: ["Traditional Tale", "Author Reading"],
+    transcript: DID_OUR_SON_FIND_YOU,
+    source: {
+      credit: "Pepench’uch’, Witsi, 2024. A Tsotsil oral tradition written and read by Ángela Pérez López, who also provided the Spanish translation. Original illustrations by Andrea Díaz Méndez, not used here. Recording LORE joined pages 2–10, trimmed pauses, omitted the spoken title and adapted the parallel text into English captions with new illustrations",
+      publication: {
+        title: "Witsi · Pepench’uch’ · 0017",
+        url: "https://witsi.net/stories/tzo/0017/",
+      },
+      license: BY_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "did-our-son-find-you",
+      "An illustration from Did Our Son Find You?",
+      "A scene from the film Did Our Son Find You?",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0333",
+    slug: "the-sun-the-moon-and-the-raven",
+    title: "The Sun, the Moon and the Raven",
+    storyteller: "Klavdiya Plotnikova",
+    storytellerBio:
+      "Klavdiya Plotnikova was the last known speaker of Kamas. These recordings were made by Ago Künnap between 1964 and 1969 and are held in the INEL Kamas Corpus at Universität Hamburg.",
+    community: "Abalakovo, Krasnoyarsk Krai, Russia",
+    place: "Abalakovo, Krasnoyarsk Krai",
+    country: "Russia",
+    region: "Europe",
+    coordinates: [95.2, 55.4],
+    language: { code: "xas", name: "Kamas" },
+    subtitleLanguages: [L.en],
+    duration: 236,
+    description:
+      "A man comes home with an empty sack. The second time he goes for grain, he asks the sun, the moon and a raven for help. In return he promises them his daughters in marriage.",
+    storyContext: [
+      "A man comes home with an empty sack. The second time he goes for grain, he asks the sun, the moon and a raven for help. In return he promises them his daughters in marriage.",
+      "Klavdiya Plotnikova, the last speaker of Kamas, gives the father a wonderful habit. Whatever he sees on a visit, he wants to try at home. It starts with the pancakes.",
+      C18_NOTE,
+    ],
+    themes: ["The Sun", "The Moon", "Ravens", "Fathers", "Daughters"],
+    storyType: ["Folktale", "Traditional Tale"],
+    transcript: THE_SUN_THE_MOON_AND_THE_RAVEN,
+    source: {
+      credit: "Klavdiya Zakharovna Plotnikova (PKZ). Recorded by Ago Künnap, 1964–1969. English translation by Tiina Klooster. Valentin Gusev, Tiina Klooster and Beáta Wagner-Nagy (2023), INEL Kamas Corpus v2.0. Universität Hamburg, The INEL corpora of indigenous Northern Eurasian languages. · Recording PKZ_196X_SunMoonAndRaven_flk. English translation adapted for subtitles",
+      publication: {
+        title: "INEL Kamas Corpus 2.0 · Sun, moon and raven",
+        url: "https://hdl.handle.net/11022/0000-0007-FC25-4",
+      },
+      license: BY_NC_SA_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added. The adapted film is shared under the same licence.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "the-sun-the-moon-and-the-raven",
+      "An illustration from The Sun, the Moon and the Raven",
+      "A scene from the film The Sun, the Moon and the Raven",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0334",
+    slug: "the-i-made-it-smile",
+    title: "The “I Made It” Smile",
+    storyteller: "Marianna Crans",
+    storytellerBio:
+      "Marianna Crans was born in England to Ukrainian parents and grew up in Kingston, New York. Quang Pham interviewed Marianna in 2022 for the Kingston Library’s immigrant oral history collection.",
+    community: "Kingston, New York, USA",
+    place: "Kingston, New York",
+    country: "United States",
+    region: "North America",
+    coordinates: [-73.99, 41.93],
+    language: L.en,
+    subtitleLanguages: [L.en],
+    duration: 152,
+    description:
+      "In a courthouse hallway a judge asks seven-year-old Marianna what it means to become a citizen. The answer takes just a moment. The judge looks over at Marianna’s mother, who just smiles.",
+    storyContext: [
+      "In a courthouse hallway a judge asks seven-year-old Marianna what it means to become a citizen. The answer takes just a moment. The judge looks over at Marianna’s mother, who just smiles.",
+      "Marianna’s parents met as forced labourers during the Second World War. The family reached the United States in 1956. Marianna remembers two photographs of Dad, one taken for the official papers and another Marianna made.",
+      C18_NOTE,
+    ],
+    themes: ["Citizenship", "Immigration", "Mothers", "Childhood", "Pride"],
+    storyType: ["Personal Account", "Childhood Memory"],
+    transcript: THE_I_MADE_IT_SMILE,
+    source: {
+      credit: "Marianna Crans interviewed by Quang Pham at Kingston Library, New York, 26 March 2022. Kingston Immigrant Oral History Project. Two excerpts joined in sequence, filtered, levelled and captioned",
+      publication: {
+        title: "Kingston Immigrant Oral History Project · Marianna Crans",
+        url: "https://www.kingstonlibrary.org/kingston-immigrant-oral-history-collection/oral-history-crans-marianna/",
+      },
+      license: BY_NC_SA_3,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added. The adapted film is shared under the same licence.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "the-i-made-it-smile",
+      "An illustration from The “I Made It” Smile",
+      "A scene from the film The “I Made It” Smile",
+    ),
+  },
+  {
+    ...MULTI_CAST,
+    id: "lore-0335",
+    slug: "the-wind-knew-the-way",
+    title: "The Wind Knew the Way",
+    storyteller: "Archive speaker VR09",
+    storytellerBio:
+      "A speaker of Vera’a from Vanua Lava, Vanuatu, recorded in 2007. The archive identifies the storyteller only by the code VR09.",
+    community: "Vanua Lava, Vanuatu",
+    place: "Vanua Lava",
+    country: "Vanuatu",
+    region: "Oceania",
+    coordinates: [167.5, -13.8],
+    language: L.vra,
+    subtitleLanguages: [L.en],
+    duration: 225,
+    description:
+      "Two hungry brothers go looking for their mother in the land of the dead. The older boy climbs to the top of a tree and sings. The wind knows where to take his voice.",
+    storyContext: [
+      "Two hungry brothers go looking for their mother in the land of the dead. The older boy climbs to the top of a tree and sings. The wind knows where to take his voice.",
+      "In this episode from a tale told on Vanua Lava, everyone around the boys’ mother tries to tell her it’s only a bird. She keeps listening.",
+      C18_NOTE,
+    ],
+    themes: ["Brothers", "Mothers", "The Dead", "Wind", "Singing"],
+    storyType: ["Folktale", "Traditional Tale"],
+    transcript: THE_WIND_KNEW_THE_WAY,
+    source: {
+      credit: "Archive speaker VR09, recorded 2007. Stefan Schnell (2015). Multi-CAST Vera’a, mc_veraa_mvbw. In Geoffrey Haig & Stefan Schnell (eds.), Multi-CAST, University of Bamberg. English from the v2608 archive annotations, Original speech excerpted in sequence, English adapted and retimed for LORE",
+      publication: {
+        title: "Multi-CAST Vera’a · mc_veraa_mvbw",
+        url: "https://doi.org/10.48564/unibafd-es22h-1j872",
+      },
+      license: BY_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "the-wind-knew-the-way",
+      "An illustration from The Wind Knew the Way",
+      "A scene from the film The Wind Knew the Way",
+    ),
+  },
+  {
+    ...CANCEL_1989,
+    id: "lore-0336",
+    slug: "then-the-lions-came",
+    title: "Then the Lions Came",
+    storyteller: "Chief Puta",
+    storytellerBio:
+      "Chief Puta, identified by the archive as Chief Puta Kasoma, spoke in a classroom near Chiengi, in Luapula, Zambia, in June 1989, in a session filmed by Robert Cancel.",
+    community: "Puta, Luapula, Zambia",
+    place: "Puta, Luapula",
+    country: "Zambia",
+    region: "Africa",
+    coordinates: [29.2, -8.65],
+    language: L.bem,
+    subtitleLanguages: [L.en],
+    duration: 142,
+    description:
+      "Men set their nets on Lake Mweru and take the catch to the Copperbelt. Chief Puta remembers a time when the crocodiles were so bold that even going down to bathe meant risking your life.",
+    storyContext: [
+      "Men set their nets on Lake Mweru and take the catch to the Copperbelt. Chief Puta remembers a time when the crocodiles were so bold that even going down to bathe meant risking your life.",
+      "In 1989 Robert Cancel filmed Chief Puta in a classroom near the lakeshore. Watch the chief’s hands while the story moves from the dangers on the water to those on dry land.",
+      C20_MIX_NOTE,
+    ],
+    themes: ["Lakes", "Fishing", "Crocodiles", "Lions", "Danger"],
+    storyType: ["Personal Account", "Filmed Recollection"],
+    transcript: THEN_THE_LIONS_CAME,
+    source: {
+      credit: "Chief Puta, Puta, Luapula, Zambia, 3 June 1989. Bwile Storytelling 2. Robert Cancel, Storytelling in Northern Zambia: Theory, Method, Practice and Other Necessary Fictions (Cambridge, UK, Open Book Publishers, 2013). · Field video by Robert Cancel, published by Open Book Publishers at Excerpted and reframed. English captions adapted and retimed from the published translation",
+      publication: {
+        title: "Open Book Publishers · Bwile Storytelling 2",
+        url: "https://commons.wikimedia.org/wiki/File:Chief_Puta,_%22Bwile_Storytelling_2%22..webm",
+      },
+      license: BY_3,
+      changes: "Adapted by LORE: sound levelled, English captions edited, titles, and illustrated scenes (not documentary images) between passages of the original video. Original voices retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "then-the-lions-came",
+      "An illustration from Then the Lions Came",
+      "A scene from the film Then the Lions Came",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0337",
+    slug: "where-the-headlights-stopped",
+    title: "Where the Headlights Stopped",
+    storyteller: "Essi Zahedi",
+    storytellerBio:
+      "Essi Zahedi left Iran after the revolution and was interviewed in 2022 by Anna Likhanova for the Kingston Library’s immigrant oral history collection.",
+    community: "Iran–Pakistan border",
+    place: "Iran–Pakistan border",
+    country: "Iran",
+    region: "Asia",
+    coordinates: [61.5, 28.5],
+    language: L.en,
+    subtitleLanguages: [L.en],
+    duration: 202,
+    description:
+      "On a night crossing from Iran into Pakistan, Essi Zahedi and a friend hear gunfire in a dry riverbed. Their guide disappears. Essi finds a hollow in the ground and hears the friend shout a surrender.",
+    storyContext: [
+      "On a night crossing from Iran into Pakistan, Essi Zahedi and a friend hear gunfire in a dry riverbed. Their guide disappears. Essi finds a hollow in the ground and hears the friend shout a surrender.",
+      "At first Essi is angry. Then comes the understanding of what the friend is trying to do. In a Kingston Library interview, Essi recalls how far the light from three cars reached that night.",
+      C18_NOTE,
+    ],
+    themes: ["Escape", "Friendship", "Borders", "Danger", "Night"],
+    storyType: ["Personal Account", "Journey"],
+    transcript: WHERE_THE_HEADLIGHTS_STOPPED,
+    source: {
+      credit: "Essi Zahedi interviewed by Anna Likhanova at Kingston Library, New York, 26 March 2022. Kingston Immigrant Oral History Project. Passages excerpted in sequence, filtered, levelled and captioned",
+      publication: {
+        title: "Kingston Immigrant Oral History Project · Essi Zahedi",
+        url: "https://www.kingstonlibrary.org/kingston-immigrant-oral-history-collection/oral-history-zahedi-essi/",
+      },
+      license: BY_NC_SA_3,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added. The adapted film is shared under the same licence.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "where-the-headlights-stopped",
+      "An illustration from Where the Headlights Stopped",
+      "A scene from the film Where the Headlights Stopped",
+    ),
+  },
+  {
+    ...RESEARCH_OPEN,
+    id: "lore-0338",
+    slug: "a-visitor-in-a-skirt",
+    title: "A Visitor in a Skirt",
+    storyteller: "Hilario Chi Canul",
+    storytellerBio:
+      "Hilario Chi Canul wrote down and reads this Maaya t’aan oral tradition for Witsi, a library of openly licensed stories in Mexican languages.",
+    community: "Yucatán Peninsula, Mexico",
+    place: "Yucatán Peninsula",
+    country: "Mexico",
+    region: "North America",
+    coordinates: [-89.1, 20.6],
+    language: { code: "yua", name: "Yucatec Maya", endonym: "Maaya t’aan" },
+    subtitleLanguages: [L.en],
+    duration: 92,
+    description:
+      "A butterfly comes in at the door, explores a corner and settles on the tip of a toe. A cat is busy washing. Grandmother already knows who’s coming to visit.",
+    storyContext: [
+      "A butterfly comes in at the door, explores a corner and settles on the tip of a toe. A cat is busy washing. Grandmother already knows who’s coming to visit.",
+      "Hilario Chi Canul reads this telling in Maaya t’aan. Grandmother has noticed something about the butterfly’s clothes and something else about the cat’s shoulder.",
+      C18_NOTE,
+    ],
+    themes: ["Butterflies", "Grandmothers", "Signs", "Visitors", "Cats"],
+    storyType: ["Oral Tradition", "Author Reading"],
+    transcript: A_VISITOR_IN_A_SKIRT,
+    source: {
+      credit: "Xt’ut’uch péepem (La mariposa posadora), Witsi, 2024. A Maaya t’aan oral tradition written and read by Hilario Chi Canul, who also provided the Spanish translation. Original illustrations by Karla Moo, not used here. Recording LORE joined pages 2–4, trimmed pauses, omitted the spoken title, added illustrations and adapted the parallel text into English captions",
+      publication: {
+        title: "Witsi · Xt’ut’uch péepem · 0007",
+        url: "https://witsi.net/stories/yua/0007/",
+      },
+      license: BY_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "a-visitor-in-a-skirt",
+      "An illustration from A Visitor in a Skirt",
+      "A scene from the film A Visitor in a Skirt",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0339",
+    slug: "go-quietly-bear",
+    title: "Go Quietly, Bear",
+    storyteller: "Aleksandr Bolin",
+    storytellerBio:
+      "Aleksandr Bolin, a speaker of Forest Enets, was recorded at Potapovo in 2008. The recording is held in the INEL Enets Corpus at Universität Hamburg.",
+    community: "Potapovo, Taymyr, Russia",
+    place: "Potapovo, Taymyr",
+    country: "Russia",
+    region: "Europe",
+    coordinates: [86.3, 68.7],
+    language: { code: "enf", name: "Forest Enets" },
+    subtitleLanguages: [L.en],
+    duration: 221,
+    description:
+      "Two bear cubs follow Aleksandr Bolin’s grandfather everywhere. When the neighbours finally ask for the surviving bear to be taken far away, the old man takes down the tent.",
+    storyContext: [
+      "Two bear cubs follow Aleksandr Bolin’s grandfather everywhere. When the neighbours finally ask for the surviving bear to be taken far away, the old man takes down the tent.",
+      "At the end of the story, Bolin explains what the bear means to the Mogadi. Then the voice softens, speaking to the bear itself.",
+      C18_NOTE,
+    ],
+    themes: ["Bears", "Grandparents", "Loss", "Neighbours", "Respect"],
+    storyType: ["Family Legend", "Animal Tale"],
+    transcript: GO_QUIETLY_BEAR,
+    source: {
+      credit: "Aleksandr Spiridonovich Bolin (BAS). Recorded by Olesya Khanina and Andrey Shluinsky at Potapovo, 24 March 2008. English translation by Andrey Shluinsky and Natalia Kim. Andrey Shluinsky, Olesya Khanina and Beáta Wagner-Nagy (2025), INEL Enets Corpus v1.1. Universität Hamburg, The INEL corpora of indigenous Northern Eurasian languages. · Recording BAS_2008_LegendOfBear_flk. English translation adapted for subtitles",
+      publication: {
+        title: "INEL Enets Corpus 1.1 · The legend about a bear",
+        url: "https://hdl.handle.net/11022/0000-0008-005C-1",
+      },
+      license: BY_NC_SA_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added. The adapted film is shared under the same licence.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "go-quietly-bear",
+      "An illustration from Go Quietly, Bear",
+      "A scene from the film Go Quietly, Bear",
+    ),
+  },
+  {
+    ...RESEARCH_OPEN,
+    id: "lore-0340",
+    slug: "the-river-side-of-church-street",
+    title: "The River Side of Church Street",
+    storyteller: "Jenny Olsson",
+    storytellerBio:
+      "Jenny Olsson grew up in Palmerston North and spoke to Stuart Birks in 2020 for Manawatū Conversations, held by Manawatū Heritage.",
+    community: "Palmerston North, Aotearoa New Zealand",
+    place: "Palmerston North",
+    country: "New Zealand",
+    region: "Oceania",
+    coordinates: [175.61, -40.35],
+    language: L.en,
+    subtitleLanguages: [L.en],
+    duration: 138,
+    description:
+      "In a photograph of the 1941 flood, three men walk up Albert Street, arms linked. Jenny Olsson’s father is one of the three. The water is up to their chests.",
+    storyContext: [
+      "In a photograph of the 1941 flood, three men walk up Albert Street, arms linked. Jenny Olsson’s father is one of the three. The water is up to their chests.",
+      "Years later, Jenny and a fiancé went looking for land to build a house. Jenny’s father had a rule about one particular street, and the opening of the new floodgates did nothing to change it.",
+      C18_NOTE,
+    ],
+    themes: ["Floods", "Fathers", "Rivers", "Home", "Rules"],
+    storyType: ["Personal Account", "Family Memory"],
+    transcript: THE_RIVER_SIDE_OF_CHURCH_STREET,
+    source: {
+      credit: "Jenny Olsson, Manawatū Conversations, created by Stuart Birks. Manawatū People’s Radio, broadcast 28 January 2020. Manawatū Heritage, Ian Matheson City Archives, Palmerston North. Recording excerpted, filtered, levelled and captioned",
+      publication: {
+        title: "Manawatū Heritage · Jenny Olsson Part 1, Growing up in Palmerston North · COMM1583550525",
+        url: "https://manawatuheritage.pncc.govt.nz/item/67a3e27e-a159-47f8-9078-5b067e777deb",
+      },
+      license: BY_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "the-river-side-of-church-street",
+      "An illustration from The River Side of Church Street",
+      "A scene from the film The River Side of Church Street",
+    ),
+  },
+  {
+    ...RESEARCH_OPEN,
+    id: "lore-0341",
+    slug: "only-summer-clothes",
+    title: "Only Summer Clothes",
+    storyteller: "Mohamed Iman Mohamed",
+    storytellerBio:
+      "Mohamed Iman Mohamed reads this account in Somali for LIDA Stories. The text is credited to Aamiina, an anonymous contributor, and was translated by Mohamed Abdirashid.",
+    community: "Somalia and Norway",
+    place: "Norway",
+    country: "Norway",
+    region: "Europe",
+    coordinates: [10.75, 59.91],
+    language: { code: "so", name: "Somali", endonym: "Soomaali" },
+    subtitleLanguages: [L.en],
+    duration: 193,
+    description:
+      "Aamiina and two brothers land in Norway in December with suitcases full of summer clothes. Somewhere beyond the airport doors is someone Aamiina has waited six years to see.",
+    storyContext: [
+      "Aamiina and two brothers land in Norway in December with suitcases full of summer clothes. Somewhere beyond the airport doors is someone Aamiina has waited six years to see.",
+      "Mohamed Iman Mohamed reads Aamiina’s account in Somali. At first the streets of the new town seem strangely empty. Later come friends, and a place to go after school for help with homework and sewing lessons.",
+      C18_NOTE,
+    ],
+    themes: ["Migration", "Winter", "Family", "Reunion", "New Homes"],
+    storyType: ["Personal Account", "Reading"],
+    transcript: ONLY_SUMMER_CLOTHES,
+    source: {
+      credit: "Imaanshaha Norway (Coming to Norway), by Aamiina for LIDA Stories. Somali translation by Mohamed Abdirashid. Read by Mohamed Iman Mohamed. Original illustrations by Julie Cornelia van Walsum, not used here. Audio LORE joined pages 2–9, omitted the spoken title, trimmed pauses and adapted the parallel text for English subtitles with new illustrations",
+      publication: {
+        title: "LIDA Stories · Imaanshaha Norway · 0029",
+        url: "https://lidastories.net/uk/stories/so/0029/",
+      },
+      license: BY_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "only-summer-clothes",
+      "An illustration from Only Summer Clothes",
+      "A scene from the film Only Summer Clothes",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0342",
+    slug: "the-whistling-man",
+    title: "The Whistling Man",
+    storyteller: "Asnath Mundjindjiri",
+    storytellerBio:
+      "Asnath Mundjindjiri reads Magda Swartz’s story in Otjiherero for Storybooks Namibia.",
+    community: "Namibia",
+    place: "Namibia",
+    country: "Namibia",
+    region: "Africa",
+    coordinates: [17.08, -22.56],
+    language: { code: "hz", name: "Otjiherero", endonym: "Otjiherero" },
+    subtitleLanguages: [L.en],
+    duration: 235,
+    description:
+      "At the Saturday market Rico can’t take his eyes off the tiny wooden giraffes and the beadwork. Then he hears a man whistling, and his mother has a whole walk’s worth of questions to answer.",
+    storyContext: [
+      "At the Saturday market Rico can’t take his eyes off the tiny wooden giraffes and the beadwork. Then he hears a man whistling, and his mother has a whole walk’s worth of questions to answer.",
+      "Asnath Mundjindjiri reads Magda Swartz’s story in Otjiherero. Rico wants to know how the man found his way to town and how he reads. When his mother explains what makes the two of them different, Rico has a correction to make.",
+      C18_NOTE,
+    ],
+    themes: ["Markets", "Blindness", "Curiosity", "Mothers", "Music"],
+    storyType: ["Children’s Story", "Reading"],
+    transcript: THE_WHISTLING_MAN,
+    source: {
+      credit: "Magda Swartz, The Whistling Man, African Storybook, Otjiherero translation by Asnath Mundjindjiri and Angelika Tjouṱuku. Read by Asnath Mundjindjiri for Storybooks Namibia. Original book illustrations by Petrus Amuthenu are not used. Pages 2–13 and 18–21 joined in sequence, pauses trimmed, English captions adapted and retimed from the parallel text, and new visuals added",
+      publication: {
+        title: "Storybooks Namibia · Omurumendu omutone worumbweze · 0367",
+        url: "https://storybooksnamibia.net/stories/hz/0367/",
+      },
+      license: BY_NC_SA_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added. The adapted film is shared under the same licence.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "the-whistling-man",
+      "An illustration from The Whistling Man",
+      "A scene from the film The Whistling Man",
+    ),
+  },
+  {
+    ...NONCOMMERCIAL,
+    id: "lore-0343",
+    slug: "a-photo-with-the-snack-bag",
+    title: "A Photo with the Snack Bag",
+    storyteller: "Hong Farina",
+    storytellerBio:
+      "Hong Farina moved from Vietnam to Kingston, New York, in 2019 and was interviewed in 2022 by Madoris Santana for the Kingston Library’s immigrant oral history collection.",
+    community: "Kingston, New York, USA",
+    place: "Kingston, New York",
+    country: "United States",
+    region: "North America",
+    coordinates: [-73.99, 41.93],
+    language: L.en,
+    subtitleLanguages: [L.en],
+    duration: 116,
+    description:
+      "Hong Farina first saw Kingston through a car window in 2019, repeating the same three words over and over. They came in handy on a first visit to a warehouse store.",
+    storyContext: [
+      "Hong Farina first saw Kingston through a car window in 2019, repeating the same three words over and over. They came in handy on a first visit to a warehouse store.",
+      "Asked what made for laughter after moving from Vietnam, Hong recalls a snack bag big enough to pose beside. At an American diner, the first meal was too much to finish. By the time of this interview, Hong could finish the whole plate.",
+      C18_NOTE,
+    ],
+    themes: ["Immigration", "Food", "Shopping", "Humour", "New Homes"],
+    storyType: ["Personal Account", "Anecdote"],
+    transcript: A_PHOTO_WITH_THE_SNACK_BAG,
+    source: {
+      credit: "Hong Farina interviewed by Madoris Santana at Kingston Library, New York, 19 May 2022. Kingston Immigrant Oral History Project. Recording excerpted, filtered, levelled and captioned",
+      publication: {
+        title: "Kingston Immigrant Oral History Project · Hong Farina",
+        url: "https://www.kingstonlibrary.org/kingston-immigrant-oral-history-collection/oral-history-farina-hong/",
+      },
+      license: BY_NC_SA_3,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added. The adapted film is shared under the same licence.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "a-photo-with-the-snack-bag",
+      "An illustration from A Photo with the Snack Bag",
+      "A scene from the film A Photo with the Snack Bag",
+    ),
+  },
+  {
+    ...RESEARCH_OPEN,
+    id: "lore-0344",
+    slug: "the-height-of-a-boy",
+    title: "The Height of a Boy",
+    storyteller: "Elsa Teixeira",
+    storytellerBio:
+      "Elsa Teixeira translated and reads this LIDA Portugal story in Portuguese for LIDA Stories.",
+    community: "Angola and Portugal",
+    place: "Portugal",
+    country: "Portugal",
+    region: "Europe",
+    coordinates: [-9.14, 38.72],
+    language: { code: "pt", name: "Portuguese", endonym: "Português" },
+    subtitleLanguages: [L.en],
+    duration: 98,
+    description:
+      "In Angola, recruiters are looking for tall boys to fight in the civil war. Edson’s mother sends him to Portugal. At his new school, a teacher notices him for a very different reason.",
+    storyContext: [
+      "In Angola, recruiters are looking for tall boys to fight in the civil war. Edson’s mother sends him to Portugal. At his new school, a teacher notices him for a very different reason.",
+      "Elsa Teixeira reads LIDA Portugal’s story in Portuguese. For Edson, it starts with a ball and a place on a team. Years later, he gets to decide who else gets a turn.",
+      C18_NOTE,
+    ],
+    themes: ["War", "Migration", "School", "Football", "Belonging"],
+    storyType: ["Educational Story", "Reading"],
+    transcript: THE_HEIGHT_OF_A_BOY,
+    source: {
+      credit: "Destacar-se pelo motivo certo (Standing out for the right reason), written by LIDA Portugal, translated and read in Portuguese by Elsa Teixeira. Original illustrations by Sunniva Høiby-Øiset, not used here. Recording LORE joined pages 2–7, omitted the spoken title, trimmed pauses and adapted the parallel text for English captions with new illustrations",
+      publication: {
+        title: "LIDA Stories · Destacar-se pelo motivo certo · 0027",
+        url: "https://lidastories.net/uk/stories/pt/0027/",
+      },
+      license: BY_4,
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added.",
+    },
+    publicationDate: "2027-01-02",
+    ...images(
+      "the-height-of-a-boy",
+      "An illustration from The Height of a Boy",
+      "A scene from the film The Height of a Boy",
     ),
   },
 ];

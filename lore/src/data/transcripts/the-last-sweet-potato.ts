@@ -1,0 +1,52 @@
+/**
+ * English text of The Last Sweet Potato, told by Emeliya Muleya.
+ * Taken from the English subtitle file supplied with the film, with its timings moved to match the LORE opening and title cards.
+ * Check against the film before treating it as final.
+ */
+import type { TranscriptSegment } from "../types";
+
+export const THE_LAST_SWEET_POTATO: TranscriptSegment[] = [
+  { start: 18.56, end: 20.78, english: "Will you begin?" },
+  { start: 21.49, end: 24.7, english: "One was in Kawambwa, let’s say." },
+  { start: 24.72, end: 28.34, english: "The other was here." },
+  { start: 30.53, end: 34.02, english: "He’d made an enormous garden." },
+  { start: 34.63, end: 39.29, english: "But pigs kept eating his crops." },
+  { start: 40.44, end: 47.45, english: "One day he found the pigs had eaten his sweet potatoes." },
+  { start: 48.46, end: 53.19, english: "These were no ordinary pigs." },
+  { start: 53.38, end: 56.42, english: "The pigs that ate them were like people." },
+  { start: 56.55, end: 59.54, english: "How many potatoes were left?" },
+  { start: 59.59, end: 62.44, english: "One. Just the one." },
+  { start: 62.45, end: 64.45, english: "He came along." },
+  { start: 65.49, end: 69.09, english: "“Who dug up this potato? I’ll see who it is.”" },
+  { start: 69.46, end: 75.38, english: "He even sat in a cifumbe bush." },
+  { start: 76.46, end: 82.62, english: "As he sat there, he put his water gourd beside him." },
+  { start: 83.47, end: 86.36, english: "He waited and waited till sunset." },
+  { start: 86.5, end: 93.49, english: "He dreamed and dreamed about that sweet potato." },
+  { start: 95.42, end: 101.34, english: "He came to the nsaka, the meeting shelter, left his bundle and went away." },
+  { start: 101.51, end: 106.12, english: "He went home and stayed and stayed." },
+  { start: 106.14, end: 109.36, english: "Then he came back." },
+  { start: 111.51, end: 117.16, english: "Nobody had eaten the sweet potato!" },
+  { start: 120.54, end: 123.45, english: "“Hmm! My friends!" },
+  { start: 123.5, end: 128.39, english: "I left my sweet potato here and nobody ate it!”" },
+  { start: 128.51, end: 132.37, english: "He left the nsaka. He didn’t want to live there anymore." },
+  { start: 133.48, end: 136.39, english: "He started another garden somewhere else." },
+  { start: 137.51, end: 141.68, english: "He grew all kinds of crops." },
+  { start: 141.83, end: 145.38, english: "And would you believe it?" },
+  { start: 145.48, end: 150.18, english: "People passing by would dig up the potatoes." },
+  { start: 150.3, end: 156.5, english: "When he found that potato again, he sat in the cifumbe bush." },
+  { start: 156.51, end: 161.08, english: "He waited and waited. Nobody came." },
+  { start: 162.45, end: 165.42, english: "He went to the nsaka. People were sitting there." },
+  { start: 167.46, end: 171.05, english: "He left his potato and went home." },
+  { start: 171.13, end: 173.44, english: "He stayed. He stayed…" },
+  { start: 174.42, end: 176.45, english: "Speak up!" },
+  { start: 176.51, end: 180.31, english: "He stayed and stayed!" },
+  { start: 180.4, end: 183.29, english: "He came back to the nsaka." },
+  { start: 183.3, end: 186.43, english: "What did they tell him then?" },
+  { start: 186.51, end: 189.05, english: "You elders?" },
+  { start: 189.07, end: 191.47, english: "I’ve already finished my story." },
+  { start: 191.54, end: 193.39, english: "Tell us what it means." },
+  { start: 193.55, end: 196.38, english: "Shall I tell you? I’ll tell you later." },
+  { start: 196.43, end: 201.49, english: "He came back to the nsaka and the potato was gone." },
+  { start: 201.52, end: 206.39, english: "When they’d eaten it, he said, “My friends, you like me.”" },
+  { start: 206.47, end: 208.54, english: "That’s how it was, mukwai." },
+];

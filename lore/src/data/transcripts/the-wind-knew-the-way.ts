@@ -1,0 +1,51 @@
+/**
+ * English text of The Wind Knew the Way, told by Archive speaker VR09.
+ * Taken from the English subtitle file supplied with the film, with its timings moved to match the LORE opening and title cards.
+ * Check against the film before treating it as final.
+ */
+import type { TranscriptSegment } from "../types";
+
+export const THE_WIND_KNEW_THE_WAY: TranscriptSegment[] = [
+  { start: 18.0, end: 31.24, english: "The older boy was about seven and the younger one four or five when their mother died." },
+  { start: 31.5, end: 38.02, english: "After she died, just as she’d said, their father took another wife." },
+  { start: 38.02, end: 44.44, english: "This woman was nothing like their mother." },
+  { start: 44.7, end: 55.54, english: "When their father went to the meeting house or the garden, their new mother would make them food." },
+  { start: 55.54, end: 60.26, english: "Then she’d eat it. Eat and eat." },
+  { start: 60.26, end: 65.13, english: "She’d smear a little of the juice on the boys." },
+  { start: 65.13, end: 69.29, english: "So when their father came home, he’d think, “My boys have eaten.”" },
+  { start: 69.29, end: 70.82, english: "They hadn’t." },
+  { start: 71.08, end: 79.69, english: "One morning the older boy said, “Bōar, how are you feeling?”" },
+  { start: 79.69, end: 83.95, english: "“This hunger’s getting the better of me.”" },
+  { start: 83.95, end: 89.96, english: "The little one said, “Let’s go and find our own mother.”" },
+  { start: 89.96, end: 93.02, english: "“All right. Let’s go.”" },
+  { start: 93.02, end: 97.85, english: "On the way, the little one cried for food." },
+  { start: 98.11, end: 102.86, english: "His big brother climbed up and picked some fruit." },
+  { start: 102.86, end: 106.96, english: "He came down, cracked it with a stone and fed him." },
+  { start: 106.96, end: 111.86, english: "“Stay here, Bōar. I’ll climb this tree and sing." },
+  { start: 111.86, end: 116.16, english: "Wherever Mother is, she’ll hear me and come for us.”" },
+  { start: 116.16, end: 118.23, english: "“All right.”" },
+  { start: 118.49, end: 125.11, english: "The wind carried his song to their mother at Wērēsurō, where she lived among the dead." },
+  { start: 125.11, end: 130.15, english: "When she heard it, she said, “Quiet, everyone!" },
+  { start: 130.15, end: 133.63, english: "I’m trying to tell whose voice that is.”" },
+  { start: 133.63, end: 137.63, english: "“No, you’re imagining things. It’s only birds." },
+  { start: 137.63, end: 142.34, english: "The wind’s carrying their voices over here.”" },
+  { start: 142.34, end: 146.53, english: "She let it go. The boys walked on." },
+  { start: 146.79, end: 150.74, english: "At Wērēsurō their mother sat listening." },
+  { start: 150.74, end: 154.94, english: "The wind brought her the voice of her eldest son." },
+  { start: 154.94, end: 158.0, english: "“Listen, everyone! That’s a human voice!”" },
+  { start: 158.0, end: 161.0, english: "“No, listen carefully. It’s a bird." },
+  { start: 161.0, end: 163.81, english: "The wind carries its voice.”" },
+  { start: 163.81, end: 166.88, english: "The boys kept walking." },
+  { start: 166.88, end: 172.9, english: "They came very close to Wērēsurō, where their mother was." },
+  { start: 172.9, end: 176.86, english: "Wēdin̄gōr, the older boy, climbed up again." },
+  { start: 176.86, end: 178.95, english: "At the top, he sang again." },
+  { start: 179.21, end: 183.31, english: "Their mother heard his voice. She heard their names." },
+  { start: 183.31, end: 186.39, english: "“Those are my children! I know it!”" },
+  { start: 186.39, end: 192.53, english: "She ran and ran, looking for them until she found them." },
+  { start: 192.53, end: 196.57, english: "They stood there crying. “Boys, what’s wrong?”" },
+  { start: 196.57, end: 202.95, english: "“Mum, when you left us, Dad married again." },
+  { start: 203.21, end: 206.95, english: "She didn’t look after us. We went hungry." },
+  { start: 206.95, end: 209.71, english: "So we came looking for you.”" },
+  { start: 209.71, end: 211.81, english: "“Come on. Let’s go.”" },
+  { start: 211.81, end: 216.83, english: "She took them to Wērēsurō and gave them food and water." },
+];

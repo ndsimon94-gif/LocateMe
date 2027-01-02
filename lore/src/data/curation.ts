@@ -25,6 +25,15 @@ export const HIDDEN: Record<string, string> = {
 };
 
 export const VOICES: string[] = [
+  "and-you-were-on-the-wing",
+  "fifth-grade",
+  "the-promise-he-took-home",
+  "tea-for-whom",
+  "the-i-made-it-smile",
+  "then-the-lions-came",
+  "where-the-headlights-stopped",
+  "the-river-side-of-church-street",
+  "a-photo-with-the-snack-bag",
   "when-we-made-the-rain",
   "youve-broken-it",
   "get-my-reindeer-out",

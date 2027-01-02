@@ -1,0 +1,50 @@
+/**
+ * English text of Only Summer Clothes, told by Mohamed Iman Mohamed.
+ * Taken from the English subtitle file supplied with the film, with its timings moved to match the LORE opening and title cards.
+ * Check against the film before treating it as final.
+ */
+import type { TranscriptSegment } from "../types";
+
+export const ONLY_SUMMER_CLOTHES: TranscriptSegment[] = [
+  { start: 18.0, end: 22.68, english: "My two brothers and I arrived in Norway in December 2016." },
+  { start: 22.68, end: 24.72, english: "We wore summer clothes." },
+  { start: 24.72, end: 28.72, english: "We thought Norway would be as warm as Somalia." },
+  { start: 28.72, end: 33.33, english: "But when we reached the airport, it was snowing." },
+  { start: 33.33, end: 36.64, english: "We were freezing." },
+  { start: 36.64, end: 41.9, english: "We’d brought several suitcases, all full of summer clothes." },
+  { start: 41.9, end: 46.16, english: "Even in the cold, I was so happy to be in Norway." },
+  { start: 46.16, end: 49.32, english: "I’d finally see my mum again." },
+  { start: 49.32, end: 51.46, english: "It had been six years." },
+  { start: 51.46, end: 54.64, english: "Mum and two friends came to meet us." },
+  { start: 54.64, end: 57.97, english: "We cried with joy when we saw her." },
+  { start: 57.97, end: 61.62, english: "We drove to her little town." },
+  { start: 61.62, end: 66.63, english: "Those first days in Mum’s town felt strange." },
+  { start: 66.63, end: 69.74, english: "It was cold and snowy. There wasn’t much to see." },
+  { start: 69.74, end: 72.63, english: "The streets were deserted." },
+  { start: 72.63, end: 78.5, english: "The few people I met seemed quiet and unfriendly." },
+  { start: 78.5, end: 81.38, english: "In Somalia, people were everywhere." },
+  { start: 81.38, end: 85.63, english: "Here, everything felt different." },
+  { start: 85.63, end: 90.91, english: "Mum and her friends gave us presents." },
+  { start: 90.91, end: 96.18, english: "Then she took us shopping for winter clothes." },
+  { start: 96.18, end: 102.54, english: "After Christmas I started taking Norwegian classes at the adult education centre." },
+  { start: 102.54, end: 107.02, english: "I studied there for two years, then went to school." },
+  { start: 107.02, end: 111.61, english: "I’m in my last year now. I’ve made lots of new friends." },
+  { start: 111.61, end: 116.29, english: "I’m sociable. I love meeting people." },
+  { start: 116.29, end: 121.0, english: "After school I go to a centre run by volunteers." },
+  { start: 121.0, end: 124.14, english: "They help me with my homework." },
+  { start: 124.14, end: 127.63, english: "I take sewing lessons there, too." },
+  { start: 127.63, end: 132.25, english: "In Somalia, I’d only gone to Quran school." },
+  { start: 132.25, end: 135.55, english: "I couldn’t read or write." },
+  { start: 135.55, end: 139.64, english: "Now I can write in Somali and Norwegian." },
+  { start: 139.64, end: 142.04, english: "I’ve learnt a lot more, too." },
+  { start: 142.04, end: 145.71, english: "Without an education I felt like nobody." },
+  { start: 145.71, end: 149.12, english: "Now I know things, and I’m happy." },
+  { start: 149.12, end: 155.07, english: "Next year I’ll start secondary school, in health and youth development." },
+  { start: 155.07, end: 158.95, english: "I want to be a youth worker." },
+  { start: 158.95, end: 163.34, english: "My dream is a steady job once I finish school." },
+  { start: 163.34, end: 168.15, english: "I want to learn to drive and get my licence, too." },
+  { start: 168.15, end: 173.23, english: "If I’d stayed in Somalia, I think I’d be a mother by now." },
+  { start: 173.23, end: 176.14, english: "Maybe I’d have lots of children." },
+  { start: 176.14, end: 180.97, english: "I wouldn’t have had the same chances as I’ve had here." },
+  { start: 180.97, end: 184.99, english: "I feel lucky to live in Norway." },
+];
