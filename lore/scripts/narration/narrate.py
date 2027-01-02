@@ -263,7 +263,7 @@ class Voice:
         return a
 
 
-def narrate(story: dict, voice: Voice, audio_dir: str, out_dir: str, card: dict | None = None) -> dict:
+def narrate(story: dict, voice: Voice, audio_dir: str, out_dir: str, card: dict | None = None, read_cards: bool = False) -> dict:
     slug = story["slug"]
     orig = decode(os.path.join(audio_dir, f"{slug}.m4a"))
     n = len(orig)
@@ -271,7 +271,9 @@ def narrate(story: dict, voice: Voice, audio_dir: str, out_dir: str, card: dict 
     active = np.zeros(n, dtype=np.float32)
     segs = parts(story["segments"], story["title"])
     first_line = next((s["start"] for s in segs if s["text"]), 0.0)
-    opening = intro(story, card, lambda t: voice.say(t, voice.speed), first_line)
+    # LORE rule: only the intro music is heard over the opening cards, so the
+    # title, teller and synopsis are not read aloud unless --read-cards is given.
+    opening = intro(story, card, lambda t: voice.say(t, voice.speed), first_line) if read_cards else []
     cursor = 0.0
     for it in opening:
         clip = voice.say(it["text"], voice.speed)
@@ -368,6 +370,7 @@ def main() -> None:
     p.add_argument("--cache", default=os.path.expanduser("~/.cache/lore-narration"))
     p.add_argument("--only", nargs="*")
     p.add_argument("--skip-existing", action="store_true")
+    p.add_argument("--read-cards", action="store_true", help="read the title, teller and synopsis over the opening cards (off by default)")
     p.add_argument("--cards", help="output of cards.py: when the title and synopsis cards are on screen")
     a = p.parse_args()
 
@@ -379,7 +382,7 @@ def main() -> None:
     for s in stories:
         if a.skip_existing and os.path.exists(os.path.join(a.out_dir, f"{s['slug']}.en.m4a")):
             continue
-        print(json.dumps(narrate(s, voice, a.audio_dir, a.out_dir, cards.get(s["slug"]))), flush=True)
+        print(json.dumps(narrate(s, voice, a.audio_dir, a.out_dir, cards.get(s["slug"]), a.read_cards)), flush=True)
 
 
 if __name__ == "__main__":
