@@ -15858,7 +15858,7 @@ export const STORIES: Story[] = [
     coordinates: [12.66, 41.46],
     language: L.it,
     subtitleLanguages: [L.en],
-    duration: 230,
+    duration: 231,
     description:
       "Maria insists on going along to pick grapes. When the soldiers arrive, Maria jumps a ditch and loses sight of the others. All a small child knows to ask for is the name of the place where the family sleeps.",
     storyContext: [
@@ -15942,7 +15942,7 @@ export const STORIES: Story[] = [
     coordinates: [28.75, -9.75],
     language: L.bem,
     subtitleLanguages: [L.en],
-    duration: 136,
+    duration: 129,
     description:
       "Peter Bwalya raises one hand to count the four men who set off to rescue a chief’s daughter. The hunter has a job to do. So does the thief. The last two men give the storyteller a little trouble.",
     storyContext: [
