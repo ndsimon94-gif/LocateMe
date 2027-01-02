@@ -14952,7 +14952,7 @@ export const STORIES: Story[] = [
     coordinates: [45.0, 46.3],
     language: { code: "xal", name: "Kalmyk", endonym: "Хальмг келн" },
     subtitleLanguages: [L.en],
-    duration: 160,
+    duration: 161,
     description:
       "Gerl loves a young man from her village. Her father prefers a rich stranger. Then a third suitor sees her drawing water from the well. When Gerl refuses him, the whole of Dzungaria has to live with his answer.",
     storyContext: [
