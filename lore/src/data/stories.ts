@@ -13839,7 +13839,7 @@ export const STORIES: Story[] = [
     coordinates: [-73.99, 41.93],
     language: L.en,
     subtitleLanguages: [L.en],
-    duration: 96,
+    duration: 86,
     description:
       "“What kind of Swiss cheese do you have?” It seems an easy enough question to ask at a cheese counter in Kingston. Then someone suggests Jarlsberg.",
     storyContext: [
@@ -13857,7 +13857,7 @@ export const STORIES: Story[] = [
         url: "https://www.kingstonlibrary.org/kingston-immigrant-oral-history-collection/oral-history-vischer-james-sarah-maria/",
       },
       license: BY_NC_SA_3,
-      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added. The adapted film is shared under the same licence.",
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added. The adapted film is shared under the same licence." + TRIMMED,
     },
     publicationDate: "2026-12-31",
     ...images(
@@ -14891,7 +14891,7 @@ export const STORIES: Story[] = [
     coordinates: [-73.99, 41.93],
     language: L.en,
     subtitleLanguages: [L.en],
-    duration: 116,
+    duration: 102,
     description:
       "Hong Farina first saw Kingston through a car window in 2019, repeating the same three words over and over. They came in handy on a first visit to a warehouse store.",
     storyContext: [
@@ -14909,7 +14909,7 @@ export const STORIES: Story[] = [
         url: "https://www.kingstonlibrary.org/kingston-immigrant-oral-history-collection/oral-history-farina-hong/",
       },
       license: BY_NC_SA_3,
-      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added. The adapted film is shared under the same licence.",
+      changes: "Adapted by LORE: an excerpt or complete telling, English captions edited for reading, titles, and illustration and animation (not documentary images). Original voice retained; no music added. The adapted film is shared under the same licence." + TRIMMED,
     },
     publicationDate: "2027-01-02",
     ...images(
