@@ -14890,7 +14890,7 @@ export const STORIES: Story[] = [
     coordinates: [-9.14, 38.72],
     language: { code: "pt", name: "Portuguese", endonym: "Português" },
     subtitleLanguages: [L.en],
-    duration: 98,
+    duration: 99,
     description:
       "In Angola, recruiters are looking for tall boys to fight in the civil war. Edson’s mother sends him to Portugal. At his new school, a teacher notices him for a very different reason.",
     storyContext: [
